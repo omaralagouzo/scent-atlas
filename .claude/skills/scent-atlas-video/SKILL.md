@@ -145,6 +145,23 @@ small, consistent nuances, and use them every time:
 5. Read every voiceover line aloud as the voice would: numbers, names, abbreviations.
 6. Commit code, data, voice clips and new library sounds. Don't commit renders (`out/`) or the key.
 
+## 8b. Arsenal: ideas parked for later (owner agreed, not built yet)
+
+- **Sonic signature:** a 2-second audio mark (perfume spray + chime motif) at the start and end of every video.
+- **Pronunciation dictionary** (ElevenLabs alias rules) for brand names the voice gets wrong.
+- **Burned-in word captions**, timed from the voiceover word timings, styled as part of the signature.
+- **Performance loop:** weekly insights (views, 3s hold, average watch %, saves, shares, follows) feeding the idea list.
+  Manual for now.
+- **New-release videos:** an approved release triggers a short, casual "reviewer" video:
+  - status: rumoured / officially announced / out now
+  - notes
+  - what it may smell like (our similarity engine)
+  - what it may be a twin of
+- **Posting package** sent with each video to the owner on Telegram:
+  - caption, hashtags, accounts to tag
+  - a comment prompt fitted to the idea ("rate it /10", "what is this a dupe of?", a poll)
+- Bottle photos: the owner confirmed general web images are fine to use.
+
 ## 9. Lessons log (newest first, add an entry every time)
 
 - **2026-11-28. Owner feedback: the videos felt fitted to the voice, not paced by it.**
