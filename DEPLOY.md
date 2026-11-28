@@ -78,6 +78,36 @@ Health check path: `/api/status` (exempt from the `ALLOWED_HOSTS` check, returns
   delivery is ever needed.
 * **Reviews** are public, one per member and perfume, in the `reviews` table.
 
+## Continue with Google (sign-up and sign-in)
+
+"Sign up with Google" works once `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` are set (`app/google_auth.py`: the
+server-side OpenID Connect code flow with PKCE; no Google script runs in the page). Without them the button is hidden on
+production and, on the development site, shown with a "being set up" message.
+
+1. https://console.cloud.google.com -> the Scent Atlas project -> **APIs & Services -> OAuth consent screen**
+   (Google Auth Platform -> **Branding**): app name *Scent Atlas*, support email, logo, home page
+   `https://scentatlas.app`, privacy policy `https://scentatlas.app/#/privacy`. **Audience**: External. Scopes:
+   `openid`, `email`, `profile` only (no verification review needed for these). **Publish app** (otherwise only listed
+   test users can sign in).
+2. **Clients -> Create client** -> *Web application* -> **Authorized redirect URIs** (exact, one per host):
+   - `https://scent-atlas-dev.onrender.com/api/auth/google/callback`
+   - `https://dev.scentatlas.app/api/auth/google/callback` (if that domain is attached)
+   - `https://scentatlas.app/api/auth/google/callback`
+   No "Authorized JavaScript origins" are needed.
+3. Render -> the service -> **Environment** -> `GOOGLE_CLIENT_ID` = the client ID, `GOOGLE_CLIENT_SECRET` = the client
+   secret (a secret: only ever in Render, never in the repo or a chat).
+
+A Google account is never attached to an existing account by email alone: if the email already has a password
+account, the visitor is asked to sign in with the password instead.
+
+## Newsletter
+
+The newsletter box on the sign-up form starts ticked, except for visitors whose device time zone is in the EU, EEA or
+UK (or unknown), where a pre-ticked box is not valid consent: there it starts unticked (`needsOptIn` in
+`web/src/lib/signup.ts`). `users.newsletter_at` = when they agreed; members can switch it off in the account menu. Admin -> `GET /api/admin/newsletter.csv` downloads the subscribers (email, name,
+username, date, google/email) for the mailing tool. Every newsletter must carry an unsubscribe link, and unsubscribes
+from the mailing tool should be reflected back (switch the member off) before the next export.
+
 ## Analytics (first-party, no Google Analytics)
 
 The site counts its own page views (`page_views` table; see `app/analytics.py` for exactly what is kept): page path
@@ -178,9 +208,10 @@ The catalogue is derived from public Fragrantica-based datasets released under *
 olgagmiufana1: <https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset>; further sources are listed in
 `data/BUILD_REPORT.md`). Therefore:
 
-* the site must stay **non-commercial** (no ads, no paid tier) and credit those sources - the `#/about` page does
-  this and every page's footer links to it ("About & credits"); do not remove either;
+* the site must stay **non-commercial** (no ads, no paid tier) and credit those sources - the last paragraph of the
+  privacy policy (`#/privacy`, linked from every page's footer) names the dataset creators and the licence; do not
+  remove it (About deliberately carries no source or image credits);
 * the derived catalogue (`data/deploy/catalog.db.gz`) stays under **CC BY-NC-SA 4.0** (share-alike);
 * bottle and note images are **(c) Fragrantica** and are only hotlinked, never stored or redistributed (no image files are in the
-  repository); a few note photos are Wikimedia Commons images credited on `#/about` (`/api/credits`);
+  repository); a few note photos are Wikimedia Commons images, credited in a caption on that note's own page (`/api/credits`);
 * the app is not affiliated with Fragrantica.

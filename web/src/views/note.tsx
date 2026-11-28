@@ -36,8 +36,30 @@ const SORTS: [string, string][] = [
 type NoteFull = Note & { layer_counts: { top: number; middle: number; base: number; general: number } }
 type Pair = Note & { cooccur: number; share: number }
 
+// A few note photos are openly licensed (e.g. Wikimedia Commons, CC BY / BY-SA): their licence asks for a credit where
+// the photo is shown, so the note's page carries a one-line caption. /api/credits maps slug -> "file - author - licence - url".
+let creditsOnce: Promise<Record<string, string>> | null = null
+function usePhotoCredit(slug: string) {
+  const [credit, setCredit] = useState<{ author: string; licence: string; url: string | null } | null>(null)
+  useEffect(() => {
+    let dead = false
+    creditsOnce ??= api.get('/api/credits').then((r) => (r.note_images || {}) as Record<string, string>).catch(() => ({}))
+    creditsOnce.then((all) => {
+      if (dead) return
+      const parts = (all[slug] || '').split(' - ')
+      const url = parts[parts.length - 1]?.startsWith('http') ? parts[parts.length - 1] : null
+      setCredit(parts.length >= 3 ? { author: parts[1], licence: parts[2], url } : null)
+    })
+    return () => {
+      dead = true
+    }
+  }, [slug])
+  return credit
+}
+
 export default function NoteView({ args, params }: ViewProps) {
   const slug = args.slug
+  const credit = usePhotoCredit(slug)
   const [layer, setLayer] = useState(params.get('layer') || '')
   const [sort, setSort] = useState(params.get('sort') || 'popularity')
   const [f, setF] = useState<Filters>(() => readFilters(params))
@@ -233,6 +255,19 @@ export default function NoteView({ args, params }: ViewProps) {
           </div>
         </div>
       </header>
+      {credit && (
+        <p className="-mt-8 mb-8 px-1 text-right text-[11px] text-muted-foreground">
+          Photo:{' '}
+          {credit.url ? (
+            <a href={credit.url} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">
+              {credit.author}
+            </a>
+          ) : (
+            credit.author
+          )}
+          , {credit.licence}
+        </p>
+      )}
 
       {/* ---------------------------------------------------------------- pairs */}
       {pairs.length > 0 && (

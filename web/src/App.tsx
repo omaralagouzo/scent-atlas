@@ -28,12 +28,15 @@ const Layering = lazy(() => import('@/views/layering'))
 const Collection = lazy(() => import('@/views/collection'))
 const Atlas = lazy(() => import('@/views/atlas'))
 const About = lazy(() => import('@/views/about'))
+const Privacy = lazy(() => import('@/views/privacy'))
 const Friends = lazy(() => import('@/views/friends'))
 const Profile = lazy(() => import('@/views/profile'))
 const PerfumePage = lazy(() => import('@/views/perfume'))
 const People = lazy(() => import('@/views/people'))
+const Welcome = lazy(() => import('@/views/welcome'))
 
 const ROUTES: [string, React.ComponentType<ViewProps>][] = [
+  ['/welcome', Welcome],
   ['/notes', Notes],
   ['/note/:slug', NoteView],
   ['/combine', Combine],
@@ -46,6 +49,7 @@ const ROUTES: [string, React.ComponentType<ViewProps>][] = [
   ['/layering/:id', Layering],
   ['/layering/:id/:other', Layering],
   ['/about', About],
+  ['/privacy', Privacy],
   ['/friends', Friends],
   ['/u/:username', Profile],
   ['/perfume/:id', PerfumePage],
@@ -87,6 +91,19 @@ function Router() {
   )
 }
 
+/** New members arriving from "Continue with Google" (#/collection?welcome=1): one hello, then the URL is tidied. */
+function NewMemberHello() {
+  const { user } = useSession()
+  const { path, params } = useLocation()
+  const hello = params.get('welcome') === '1'
+  useEffect(() => {
+    if (!hello || !user) return
+    history.replaceState(null, '', `#${path}`)
+    toast(`Welcome to Scent Atlas, ${user.needs_name ? user.username : user.first_name}. Start your shelf: search for a bottle you own.`, { duration: 7000 })
+  }, [hello, user?.id]) // eslint-disable-line react-hooks/exhaustive-deps
+  return null
+}
+
 /** Accounts still called "User Name" get one gentle, self-dismissing nudge per visit to add their real name. */
 function NamePrompt() {
   const { user } = useSession()
@@ -110,6 +127,8 @@ function NamePrompt() {
 
 export default function App() {
   const { status, down } = useStatus()
+  // the welcome page brings its own full-screen chrome
+  const welcome = useLocation().path === '/welcome'
   useEffect(() => {
     // "/" focuses the page's own search box (or opens global search)
     const onKey = (e: KeyboardEvent) => {
@@ -133,13 +152,14 @@ export default function App() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-card focus:px-3 focus:py-2" onClick={(e) => (e.preventDefault(), document.getElementById('main')?.focus())}>
         Skip to content
       </a>
-      <Header />
-      <Ribbon status={status} down={down} />
+      {!welcome && <Header />}
+      {!welcome && <Ribbon status={status} down={down} />}
       <main id="main" tabIndex={-1} className="min-h-[70vh] outline-none">
         <Router />
       </main>
-      <Footer />
+      {!welcome && <Footer />}
       <ProfileEditor />
+      <NewMemberHello />
       <NamePrompt />
       <CommandPalette />
       <AuthDialog />

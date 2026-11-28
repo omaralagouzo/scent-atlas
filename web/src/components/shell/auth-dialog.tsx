@@ -2,13 +2,15 @@
 import { useEffect, useState } from 'react'
 import { toast } from 'sonner'
 import { api, errorText } from '@/lib/api'
-import { authDialog, session, useAuthRequest } from '@/lib/store'
+import { authDialog, session, useAuthRequest, useSession } from '@/lib/store'
 import { go, parseHash } from '@/lib/router'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Logo } from '@/components/brand'
+import { GoogleButton, NewsletterConsent, OrDivider } from '@/components/signup'
+import { newsletterPref, suggestUsername } from '@/lib/signup'
 
 export function Field({ id, label, hint, children }: { id: string; label: string; hint?: string; children: React.ReactNode }) {
   return (
@@ -34,11 +36,19 @@ export function AuthDialog() {
   const [mode, setMode] = useState<'login' | 'signup'>('login')
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
+  // the username follows the email until the person edits it (or the server says it is taken)
+  const [username, setUsername] = useState('')
+  const [ownUsername, setOwnUsername] = useState(false)
+  const [showUsername, setShowUsername] = useState(false)
+  const { google } = useSession()
   useEffect(() => {
     if (req) {
       setMode(req.mode)
       setErr('')
       setBusy(false)
+      setUsername('')
+      setOwnUsername(false)
+      setShowUsername(false)
     }
   }, [req])
   const login = mode === 'login'
@@ -55,20 +65,31 @@ export function AuthDialog() {
     setBusy(true)
     try {
       if (login) await api.post('/api/auth/login', { identifier: String(f.get('identifier')).trim(), password: f.get('password') })
-      else
+      else {
+        const [first, ...rest] = String(f.get('name')).trim().split(/\s+/)
+        const email = String(f.get('email')).trim()
+        const uname = (username || suggestUsername(email)).trim()
+        if (!uname) {
+          setShowUsername(true)
+          throw new Error('Pick a username (3-32 letters, digits, dot, dash or underscore).')
+        }
         await api.post('/api/auth/signup', {
-          first_name: String(f.get('first_name')).trim(),
-          last_name: String(f.get('last_name') || '').trim(),
-          username: String(f.get('username')).trim(),
-          email: String(f.get('email')).trim(),
+          first_name: first,
+          last_name: rest.join(' '),
+          username: uname,
+          email,
           password: f.get('password'),
+          newsletter: newsletterPref.get(),
         })
+      }
       await session.refresh()
       const who = session.user && !session.user.needs_name ? session.user.first_name : session.user?.username
       toast(login ? `Welcome back, ${who}.` : `Welcome to Scent Atlas, ${who}.`)
       authDialog.close(true)
     } catch (ex) {
-      setErr(errorText(ex))
+      const msg = errorText(ex)
+      if (/username/i.test(msg)) setShowUsername(true)
+      setErr(msg)
       setBusy(false)
       const pw = form.elements.namedItem('password') as HTMLInputElement | null
       if (pw) {
@@ -80,12 +101,18 @@ export function AuthDialog() {
 
   return (
     <Dialog open={!!req} onOpenChange={(o) => !o && authDialog.close(false)}>
-      <DialogContent className="sm:max-w-[400px]">
+      <DialogContent className="max-h-[calc(100svh-24px)] overflow-y-auto sm:max-w-[400px]">
         <DialogHeader className="items-center text-center">
           <Logo size={44} />
           <DialogTitle className="mt-2 text-xl tracking-tight">{login ? 'Welcome back' : 'Create your account'}</DialogTitle>
           <DialogDescription>{req?.reason || (login ? 'Sign in to your collection, combos and saved searches.' : 'Rank your collection, share layering combos and vote.')}</DialogDescription>
         </DialogHeader>
+        {google !== 'off' && (
+          <div className="flex flex-col gap-4">
+            <GoogleButton className="w-full" label={login ? 'Continue with Google' : 'Sign up with Google'} />
+            <OrDivider>{login ? 'or with your password' : 'or with your email'}</OrDivider>
+          </div>
+        )}
         <form key={mode} noValidate onSubmit={submit} className="flex flex-col gap-4">
           {login ? (
             <Field id="au-id" label="Username or email">
@@ -93,25 +120,51 @@ export function AuthDialog() {
             </Field>
           ) : (
             <>
-              <div className="grid grid-cols-2 gap-3">
-                <Field id="au-first" label="First name">
-                  <Input id="au-first" name="first_name" autoComplete="given-name" required maxLength={40} autoFocus />
-                </Field>
-                <Field id="au-last" label="Last name">
-                  <Input id="au-last" name="last_name" autoComplete="family-name" maxLength={40} />
-                </Field>
-              </div>
-              <Field id="au-user" label="Username" hint="3-32 letters, digits, dot, dash or underscore.">
-                <Input id="au-user" name="username" autoComplete="username" required minLength={3} maxLength={32} pattern="[A-Za-z0-9][A-Za-z0-9_.\-]{2,31}" autoCapitalize="none" spellCheck={false} />
+              <Field id="au-name" label="Your name">
+                <Input id="au-name" name="name" autoComplete="name" required maxLength={81} placeholder="First and last name" autoFocus />
               </Field>
-              <Field id="au-mail" label="Email" hint="Used to identify your account only. We never send email.">
-                <Input id="au-mail" name="email" type="email" autoComplete="email" required maxLength={254} />
+              <Field id="au-mail" label="Email">
+                <Input
+                  id="au-mail"
+                  name="email"
+                  type="email"
+                  autoComplete="email"
+                  required
+                  maxLength={254}
+                  onChange={(e) => !ownUsername && setUsername(suggestUsername(e.target.value))}
+                />
               </Field>
+              {showUsername ? (
+                <Field id="au-user" label="Username" hint="3-32 letters, digits, dot, dash or underscore. Friends find you by it.">
+                  <Input
+                    id="au-user"
+                    name="username"
+                    autoComplete="username"
+                    required
+                    minLength={3}
+                    maxLength={32}
+                    pattern="[A-Za-z0-9][A-Za-z0-9_.\-]{2,31}"
+                    autoCapitalize="none"
+                    spellCheck={false}
+                    value={username}
+                    onChange={(e) => (setUsername(e.target.value), setOwnUsername(true))}
+                  />
+                </Field>
+              ) : null}
             </>
           )}
-          <Field id="au-pw" label="Password" hint={login ? undefined : 'At least 8 characters; not a common password.'}>
+          <Field id="au-pw" label="Password" hint={login ? undefined : 'At least 8 characters.'}>
             <Input id="au-pw" name="password" type="password" autoComplete={login ? 'current-password' : 'new-password'} required minLength={login ? undefined : 8} maxLength={128} />
           </Field>
+          {!login && !showUsername && username && (
+            <p className="-mt-1 text-xs text-muted-foreground">
+              Your username will be <span className="font-medium text-foreground">@{username}</span>.{' '}
+              <button type="button" className="font-medium text-foreground underline underline-offset-2" onClick={() => setShowUsername(true)}>
+                Change
+              </button>
+            </p>
+          )}
+          {!login && <NewsletterConsent />}
           <FormError>{err}</FormError>
           <Button type="submit" size="lg" disabled={busy}>
             {busy ? (login ? 'Signing in…' : 'Creating…') : login ? 'Sign in' : 'Create account'}
@@ -122,7 +175,12 @@ export function AuthDialog() {
               {login ? 'Create an account' : 'Sign in'}
             </button>
           </p>
-          <p className="text-center text-xs text-muted-foreground">Browsing and searching never need an account.</p>
+          <p className="text-center text-xs text-muted-foreground">
+            Browsing and searching never need an account.{' '}
+            <a href="#/privacy" onClick={() => authDialog.close(false)} className="underline underline-offset-2 hover:text-foreground">
+              Privacy
+            </a>
+          </p>
         </form>
       </DialogContent>
     </Dialog>
@@ -132,6 +190,7 @@ export function AuthDialog() {
 export function PasswordDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (o: boolean) => void }) {
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
+  const first = useSession().user?.has_password === false
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     const form = e.currentTarget
@@ -141,8 +200,9 @@ export function PasswordDialog({ open, onOpenChange }: { open: boolean; onOpenCh
     setBusy(true)
     setErr('')
     try {
-      await api.post('/api/auth/password', { current_password: f.get('cur'), new_password: f.get('new') })
-      toast('Password changed.')
+      await api.post('/api/auth/password', { current_password: f.get('cur') || '', new_password: f.get('new') })
+      toast(first ? 'Password set. You can now also sign in with it.' : 'Password changed.')
+      if (first) await session.refresh()
       onOpenChange(false)
     } catch (ex) {
       setErr(errorText(ex, 'Could not change the password.'))
@@ -153,13 +213,17 @@ export function PasswordDialog({ open, onOpenChange }: { open: boolean; onOpenCh
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-[400px]">
         <DialogHeader>
-          <DialogTitle>Change password</DialogTitle>
-          <DialogDescription>Other devices are signed out when you change your password.</DialogDescription>
+          <DialogTitle>{first ? 'Set a password' : 'Change password'}</DialogTitle>
+          <DialogDescription>
+            {first ? 'You sign in with Google. A password lets you sign in with your email too.' : 'Other devices are signed out when you change your password.'}
+          </DialogDescription>
         </DialogHeader>
         <form noValidate onSubmit={submit} className="flex flex-col gap-4">
-          <Field id="pw-cur" label="Current password">
-            <Input id="pw-cur" name="cur" type="password" autoComplete="current-password" required maxLength={128} autoFocus />
-          </Field>
+          {!first && (
+            <Field id="pw-cur" label="Current password">
+              <Input id="pw-cur" name="cur" type="password" autoComplete="current-password" required maxLength={128} autoFocus />
+            </Field>
+          )}
           <Field id="pw-new" label="New password" hint="At least 8 characters; not a common password.">
             <Input id="pw-new" name="new" type="password" autoComplete="new-password" required minLength={8} maxLength={128} />
           </Field>
@@ -168,7 +232,7 @@ export function PasswordDialog({ open, onOpenChange }: { open: boolean; onOpenCh
           </Field>
           <FormError>{err}</FormError>
           <Button type="submit" disabled={busy}>
-            Change password
+            {first ? 'Set password' : 'Change password'}
           </Button>
         </form>
       </DialogContent>
@@ -179,14 +243,17 @@ export function PasswordDialog({ open, onOpenChange }: { open: boolean; onOpenCh
 export function DeleteAccountDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (o: boolean) => void }) {
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
+  const noPassword = useSession().user?.has_password === false
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     const form = e.currentTarget
     if (!form.checkValidity()) return form.reportValidity()
+    const f = new FormData(form)
+    if (noPassword && String(f.get('confirm')).trim().toUpperCase() !== 'DELETE') return setErr('Type DELETE to confirm.')
     setBusy(true)
     setErr('')
     try {
-      await api.post('/api/auth/delete', { password: new FormData(form).get('password') })
+      await api.post('/api/auth/delete', { password: f.get('password') || '' })
       await session.refresh()
       onOpenChange(false)
       toast('Your account has been deleted.')
@@ -204,9 +271,15 @@ export function DeleteAccountDialog({ open, onOpenChange }: { open: boolean; onO
           <DialogDescription>This permanently deletes your account, favorites, collection, ratings, notes, saved searches and history. It cannot be undone.</DialogDescription>
         </DialogHeader>
         <form noValidate onSubmit={submit} className="flex flex-col gap-4">
-          <Field id="del-pw" label="Confirm with your password">
-            <Input id="del-pw" name="password" type="password" autoComplete="current-password" required maxLength={128} autoFocus />
-          </Field>
+          {noPassword ? (
+            <Field id="del-confirm" label="Type DELETE to confirm">
+              <Input id="del-confirm" name="confirm" required maxLength={10} autoCapitalize="characters" autoComplete="off" spellCheck={false} autoFocus />
+            </Field>
+          ) : (
+            <Field id="del-pw" label="Confirm with your password">
+              <Input id="del-pw" name="password" type="password" autoComplete="current-password" required maxLength={128} autoFocus />
+            </Field>
+          )}
           <FormError>{err}</FormError>
           <Button type="submit" variant="destructive" disabled={busy}>
             Delete my account
