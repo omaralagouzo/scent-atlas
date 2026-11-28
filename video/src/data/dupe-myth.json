@@ -1,0 +1,222 @@
+{
+ "generated": "2026-11-28",
+ "totals": {
+  "dupe_links": 4992,
+  "compared": 4992,
+  "perfumes": 140297
+ },
+ "high": {
+  "n": 552,
+  "note_median": 0.421,
+  "accord_median": 0.851,
+  "half_notes_or_more": 0.413,
+  "accord_90_plus": 0.359,
+  "two_notes_or_fewer": 0.219,
+  "shared_median": 5.0,
+  "note_hist": [
+   70,
+   64,
+   75,
+   60,
+   55,
+   48,
+   56,
+   38,
+   32,
+   54
+  ],
+  "accord_hist": [
+   3,
+   3,
+   6,
+   10,
+   17,
+   33,
+   63,
+   86,
+   133,
+   198
+  ]
+ },
+ "all": {
+  "n": 4992,
+  "note_median": 0.338,
+  "accord_median": 0.788,
+  "half_notes_or_more": 0.351,
+  "accord_90_plus": 0.254,
+  "two_notes_or_fewer": 0.308,
+  "shared_median": 4.0,
+  "note_hist": [
+   884,
+   719,
+   680,
+   530,
+   427,
+   408,
+   300,
+   310,
+   275,
+   459
+  ],
+  "accord_hist": [
+   65,
+   75,
+   124,
+   192,
+   284,
+   414,
+   626,
+   825,
+   1119,
+   1268
+  ]
+ },
+ "aventus_alternatives": 82,
+ "aventus_counts": {
+  "high": 13,
+  "medium": 30,
+  "low": 39
+ },
+ "cdnim_vs_aventus": {
+  "a": {
+   "id": 34696,
+   "name": "Club de Nuit Intense Man",
+   "brand": "Armaf",
+   "year": 2015,
+   "votes": 29183,
+   "rating": 4.07,
+   "img": "img/p/34696.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  "b": {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "year": 2010,
+   "votes": 28444,
+   "rating": 4.32,
+   "img": "img/p/9828.jpg",
+   "tags": [
+    "niche"
+   ]
+  },
+  "score": 0.5492,
+  "note_score": 0.5029,
+  "accord_similarity": 0.812,
+  "shared": [
+   {
+    "slug": "apple",
+    "name": "Apple",
+    "color": "#ef7b45",
+    "img": "img/n/apple.jpg"
+   },
+   {
+    "slug": "bergamot",
+    "name": "Bergamot",
+    "color": "#f2c94c",
+    "img": "img/n/bergamot.jpg"
+   },
+   {
+    "slug": "birch",
+    "name": "Birch",
+    "color": "#9a6b3f",
+    "img": "img/n/birch.jpg"
+   },
+   {
+    "slug": "black-currant",
+    "name": "Black Currant",
+    "color": "#ef7b45",
+    "img": "img/n/black-currant.jpg"
+   },
+   {
+    "slug": "lemon",
+    "name": "Lemon",
+    "color": "#f2c94c",
+    "img": "img/n/lemon.jpg"
+   },
+   {
+    "slug": "musk",
+    "name": "Musk",
+    "color": "#b59bb3",
+    "img": "img/n/musk.jpg"
+   },
+   {
+    "slug": "patchouli",
+    "name": "Patchouli",
+    "color": "#9a6b3f",
+    "img": "img/n/patchouli.jpg"
+   },
+   {
+    "slug": "pineapple",
+    "name": "Pineapple",
+    "color": "#ef7b45",
+    "img": "img/n/pineapple.jpg"
+   }
+  ],
+  "only_a": 4,
+  "only_b": 5
+ },
+ "khamrah_vs_angels": {
+  "a": {
+   "id": 75805,
+   "name": "Khamrah",
+   "brand": "Lattafa Perfumes",
+   "year": 2022,
+   "votes": 30398,
+   "rating": 4.21,
+   "img": "img/p/75805.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  "b": {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "year": 2020,
+   "votes": 23723,
+   "rating": 4.35,
+   "img": "img/p/62615.jpg",
+   "tags": [
+    "niche"
+   ]
+  },
+  "score": 0.276,
+  "note_score": 0.1716,
+  "accord_similarity": 0.867,
+  "shared": [
+   {
+    "slug": "cinnamon",
+    "name": "Cinnamon",
+    "color": "#c4492f",
+    "img": "img/n/cinnamon.jpg"
+   },
+   {
+    "slug": "praline",
+    "name": "Praline",
+    "color": "#b36a3c",
+    "img": "img/n/praline.jpg"
+   },
+   {
+    "slug": "tonka-bean",
+    "name": "Tonka Bean",
+    "color": "#b36a3c",
+    "img": "img/n/tonka-bean.jpg"
+   },
+   {
+    "slug": "vanilla",
+    "name": "Vanilla",
+    "color": "#b36a3c",
+    "img": "img/n/vanilla.jpg"
+   }
+  ],
+  "only_a": 9,
+  "only_b": 5
+ }
+}

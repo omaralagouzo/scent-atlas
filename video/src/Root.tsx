@@ -1,0 +1,46 @@
+import { AbsoluteFill, Composition, staticFile } from 'remotion'
+import { ProgressRail } from './engine/components/chrome'
+import { beatStarts, Story, type Beat } from './engine/story'
+import { FRAME } from './engine/theme'
+import { beats as dupeMyth } from './stories/dupe-myth'
+import { beats as middleEast } from './stories/middle-east'
+
+type Props = { vo: boolean; bed: boolean; durs: Record<string, number> }
+
+/** Beats with durations stretched so each voiceover line fits (line + a short breath), never shortened. */
+function fitted(beats: Beat[], durs: Record<string, number>) {
+  return beats.map((b) => (durs[b.id] ? { ...b, dur: Math.max(b.dur, durs[b.id]) } : b))
+}
+
+/**
+ * One story = one composition. With `vo: true` the voiceover in public/vo/<id>/ (scripts/voiceover.mts) is mixed in
+ * and every beat is lengthened to fit its line.
+ */
+function storyComposition(id: string, beats: Beat[]) {
+  const Comp = ({ vo, bed, durs }: Props) => (
+    <AbsoluteFill>
+      <Story beats={fitted(beats, durs)} bed={bed ? 'sfx/bed.wav' : undefined} bedVolume={vo ? 0.1 : 0.18} voFolder={vo ? `vo/${id}` : undefined} />
+      <ProgressRail />
+    </AbsoluteFill>
+  )
+  return (
+    <Composition key={id} id={id} component={Comp} fps={FRAME.fps} width={FRAME.w} height={FRAME.h}
+      durationInFrames={beatStarts(beats).total}
+      defaultProps={{ vo: false, bed: true, durs: {} } as Props}
+      calculateMetadata={async ({ props }) => {
+        if (!props.vo) return { durationInFrames: beatStarts(beats).total, props: { ...props, durs: {} } }
+        const sec: Record<string, number> = await (await fetch(staticFile(`vo/${id}/manifest.json`))).json()
+        const durs = Object.fromEntries(Object.entries(sec).map(([k, s]) => [k, Math.ceil((s + 0.45) * FRAME.fps) + 16]))
+        return { durationInFrames: beatStarts(fitted(beats, durs)).total, props: { ...props, durs } }
+      }} />
+  )
+}
+
+export function Root() {
+  return (
+    <>
+      {storyComposition('middle-east', middleEast)}
+      {storyComposition('dupe-myth', dupeMyth)}
+    </>
+  )
+}

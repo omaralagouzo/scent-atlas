@@ -1,0 +1,45 @@
+// Render a story to MP4 (H.264, 1080x1920, 30 fps) with optional still previews.
+//   node scripts/render.mjs <composition-id> [--vo] [--no-bed] [--stills 0,90,300] [--out out/<id>.mp4]
+// Uses CHROME_PATH (or the Playwright Chromium in /opt/pw-browsers when present) instead of downloading one.
+import { bundle } from '@remotion/bundler'
+import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
+import { existsSync, mkdirSync } from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const args = process.argv.slice(2)
+const id = args[0]
+if (!id) throw new Error('usage: node scripts/render.mjs <composition-id> [--vo] [--no-bed] [--stills a,b,c] [--out file]')
+const flag = (f) => args.includes(f)
+const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : undefined)
+
+const local = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell'
+const browserExecutable = process.env.CHROME_PATH || (existsSync(local) ? local : null)
+const inputProps = { vo: flag('--vo'), bed: !flag('--no-bed') }
+
+const serveUrl = await bundle({ entryPoint: path.join(root, 'src/index.ts'), publicDir: path.join(root, 'public') })
+const composition = await selectComposition({ serveUrl, id, inputProps, browserExecutable })
+mkdirSync(path.join(root, 'out'), { recursive: true })
+
+const stills = opt('--stills')
+if (stills) {
+  for (const f of stills.split(',').map(Number)) {
+    const output = path.join(root, 'out', `${id}-${f}.jpg`)
+    await renderStill({ serveUrl, composition, frame: f, output, inputProps, browserExecutable, imageFormat: 'jpeg', jpegQuality: 85 })
+    console.log('still', output)
+  }
+  process.exit(0)
+}
+
+const outputLocation = opt('--out') ?? path.join(root, 'out', `${id}.mp4`)
+let last = -1
+await renderMedia({
+  serveUrl, composition, codec: 'h264', outputLocation, inputProps, browserExecutable,
+  crf: 18, pixelFormat: 'yuv420p', audioCodec: 'aac', audioBitrate: '192k', concurrency: 4,
+  onProgress: ({ progress }) => {
+    const p = Math.floor(progress * 10)
+    if (p !== last) { last = p; console.log(`render ${p * 10}%`) }
+  },
+})
+console.log('wrote', outputLocation)
