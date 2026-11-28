@@ -2,7 +2,7 @@
 import { useId } from 'react'
 import { cn } from '@/lib/utils'
 
-const WINGS = [
+export const WINGS = [
   'M8 -8C13 -68 49 -118 99 -126C95 -68 63 -22 8 -8Z',
   'M8 8C11.3 47.6 35.06 80.6 68.06 85.88C65.42 47.6 44.3 17.24 8 8Z',
   'M-8 -8C-13 -68 -49 -118 -99 -126C-95 -68 -63 -22 -8 -8Z',

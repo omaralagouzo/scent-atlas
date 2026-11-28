@@ -13,7 +13,7 @@ export interface Loc {
 }
 
 export function parseHash(): { path: string; params: URLSearchParams } {
-  const raw = location.hash.replace(/^#/, '') || '/notes'
+  const raw = location.hash.replace(/^#/, '') || '/welcome'
   const i = raw.indexOf('?')
   const path = i < 0 ? raw : raw.slice(0, i)
   return { path, params: new URLSearchParams(i < 0 ? '' : raw.slice(i + 1)) }

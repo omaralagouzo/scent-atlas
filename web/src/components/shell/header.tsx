@@ -78,7 +78,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur-md supports-[backdrop-filter]:bg-background/70">
       <div className="mx-auto flex h-14 max-w-[1400px] items-center gap-3 px-4 sm:h-16 sm:gap-5 sm:px-6">
-        <a href="#/notes" className="flex shrink-0 items-center gap-2.5 rounded-lg focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none" aria-label="Scent Atlas home">
+        <a href={user ? '#/notes' : '#/welcome'} className="flex shrink-0 items-center gap-2.5 rounded-lg focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none" aria-label="Scent Atlas home">
           <Logo size={30} />
           <Wordmark className="hidden text-[17px] sm:inline" />
         </a>
