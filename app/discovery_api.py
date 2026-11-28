@@ -6,6 +6,7 @@ the app starts (discovery.merged_catalog); with RENDER_DEPLOY_HOOK_URL set, publ
 from __future__ import annotations
 
 import json
+import hmac
 import os
 import signal
 import threading
@@ -471,6 +472,32 @@ def make_admin_routes(router: APIRouter, ctx, require_admin, log, ip_of):
             raise HTTPException(422, str(e))
         log.info("admin started discovery run %s (%s) from %s", rid, body.kind, ip_of(request))
         return run(rid, Response())
+
+    @router.post("/discovery/scheduled")
+    def scheduled(request: Request, min_hours: float = Query(60, ge=0, le=24 * 30),
+                  budget_usd: float = Query(5.0, gt=0, le=50)):
+        """Machine trigger for the recurring research run (a cron job calls it; no admin session, a bearer token).
+        Off unless DISCOVERY_CRON_TOKEN (24+ chars) is set. Starts a `full` run (discover new releases, then fill the
+        gaps of incomplete ones) with default settings and a `budget_usd` cap, unless one is going or one started
+        within `min_hours` (a daily cron + min_hours=60 = one run every 3 days)."""
+        token = os.environ.get("DISCOVERY_CRON_TOKEN") or ""
+        given = (request.headers.get("authorization") or "").removeprefix("Bearer ").strip()
+        if len(token) < 24 or not hmac.compare_digest(given.encode(), token.encode()):
+            raise HTTPException(404, "Not found.")
+        if not engine.ready():
+            raise HTTPException(409, "Set ANTHROPIC_API_KEY on the server to run research.")
+        if engine.running():
+            return {"started": False, "reason": "a run is already going", "running": engine.running()}
+        with store.eng.connect() as c:
+            last = c.execute(sa.select(sa.func.max(discovery_runs.c.created_at))
+                             .where(discovery_runs.c.kind != "import")).scalar()
+        if last and time.time() - last < min_hours * 3600:
+            return {"started": False, "reason": f"last run started {round((time.time() - last) / 3600, 1)}h ago"}
+        body = RunBody(kind="full", budget_usd=budget_usd)
+        rid = engine.start(body.kind, segments=body.segments, model=body.model, complete_model=body.complete_model,
+                           budget_usd=body.budget_usd, max_items=body.max_items, since=body.since)
+        log.info("scheduled discovery run %s started (from %s)", rid, ip_of(request))
+        return {"started": True, "run": run(rid, Response())}
 
     @router.post("/discovery/runs/{rid}/cancel", dependencies=auth)
     def cancel(rid: int, request: Request):
