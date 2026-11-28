@@ -78,6 +78,35 @@ Health check path: `/api/status` (exempt from the `ALLOWED_HOSTS` check, returns
   delivery is ever needed.
 * **Reviews** are public, one per member and perfume, in the `reviews` table.
 
+## Continue with Google (sign-up and sign-in)
+
+"Sign up with Google" works once `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` are set (`app/google_auth.py`: the
+server-side OpenID Connect code flow with PKCE; no Google script runs in the page). Without them the button is hidden on
+production and, on the development site, shown with a "being set up" message.
+
+1. https://console.cloud.google.com -> the Scent Atlas project -> **APIs & Services -> OAuth consent screen**
+   (Google Auth Platform -> **Branding**): app name *Scent Atlas*, support email, logo, home page
+   `https://scentatlas.app`, privacy policy `https://scentatlas.app/#/privacy`. **Audience**: External. Scopes:
+   `openid`, `email`, `profile` only (no verification review needed for these). **Publish app** (otherwise only listed
+   test users can sign in).
+2. **Clients -> Create client** -> *Web application* -> **Authorized redirect URIs** (exact, one per host):
+   - `https://scent-atlas-dev.onrender.com/api/auth/google/callback`
+   - `https://dev.scentatlas.app/api/auth/google/callback` (if that domain is attached)
+   - `https://scentatlas.app/api/auth/google/callback`
+   No "Authorized JavaScript origins" are needed.
+3. Render -> the service -> **Environment** -> `GOOGLE_CLIENT_ID` = the client ID, `GOOGLE_CLIENT_SECRET` = the client
+   secret (a secret: only ever in Render, never in the repo or a chat).
+
+A Google account is never attached to an existing account by email alone: if the email already has a password
+account, the visitor is asked to sign in with the password instead.
+
+## Newsletter
+
+Sign-up includes the newsletter unless the visitor unticks it (`users.newsletter_at` = when they agreed; members can
+switch it off in the account menu). Admin -> `GET /api/admin/newsletter.csv` downloads the subscribers (email, name,
+username, date, google/email) for the mailing tool. Every newsletter must carry an unsubscribe link, and unsubscribes
+from the mailing tool should be reflected back (switch the member off) before the next export.
+
 ## Analytics (first-party, no Google Analytics)
 
 The site counts its own page views (`page_views` table; see `app/analytics.py` for exactly what is kept): page path

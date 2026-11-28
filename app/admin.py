@@ -34,6 +34,7 @@ import auth
 import discovery_api
 import social_api
 import user_api
+import userdb
 
 log = logging.getLogger("scent-atlas.admin")
 ADMIN_COOKIE = "sa_admin"
@@ -279,6 +280,28 @@ def make_admin_router(ctx) -> APIRouter:
             "last_seen_at": max((t for t in (u["last_view"], u["last_session"], u["last_login_at"]) if t), default=None),
             "views_30d": u["views"], "owned": u["owned"], "friends": u["friends"], "reviews": u["reviews"],
             "sessions": u["sessions"]} for u in rows]}
+
+    @router.get("/newsletter.csv", dependencies=[Depends(require_admin)])
+    def newsletter_csv():
+        """Everyone who agreed to the newsletter (email, name, when, how they signed up), for the mailing tool."""
+        import csv
+        import io
+        from datetime import datetime, timezone
+        buf = io.StringIO()
+        w = csv.writer(buf)
+        w.writerow(["email", "first_name", "last_name", "username", "subscribed_at_utc", "signed_up_with"])
+        for r in store.newsletter_subscribers():
+            first, last = (r["first_name"] or ""), (r["last_name"] or "")
+            if (first, last) == userdb.PLACEHOLDER_NAME:
+                first = last = ""
+            cells = [r["email"], first, last, r["username"],
+                     datetime.fromtimestamp(r["newsletter_at"], timezone.utc).strftime("%Y-%m-%d %H:%M"),
+                     "google" if r["google_sub"] else "email"]
+            # spreadsheet formula injection: a cell starting with = + - @ is shown as text
+            w.writerow(["'" + c if isinstance(c, str) and c[:1] in ("=", "+", "-", "@") else c for c in cells])
+        stamp = time.strftime("%Y-%m-%d")
+        return Response(buf.getvalue(), media_type="text/csv; charset=utf-8", headers={
+            "Content-Disposition": f'attachment; filename="scent-atlas-newsletter-{stamp}.csv"', "Cache-Control": "no-store"})
 
     @router.get("/analytics", dependencies=[Depends(require_admin)])
     def analytics_report(response: Response, days: int = Query(30, ge=1, le=365), tz: str | None = Query(None, max_length=64)):

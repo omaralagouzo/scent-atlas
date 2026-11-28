@@ -64,6 +64,12 @@ export interface User {
   needs_name: boolean
   created_at?: number
   top?: TopBottle | null
+  /** false for accounts made with Google that have not set a password yet */
+  has_password?: boolean
+  /** signs in with Google */
+  google?: boolean
+  /** subscribed to the newsletter */
+  newsletter?: boolean
 }
 
 export type Status = 'owned' | 'tried' | 'wishlist'

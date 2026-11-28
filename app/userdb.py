@@ -30,7 +30,14 @@ users = sa.Table(
     sa.Column("first_name", sa.String(40)),                    # shown on profiles; accounts from before v4 get the
     sa.Column("last_name", sa.String(40)),                     # placeholder "User Name" until they set their own
     sa.Column("avatar_at", sa.BigInteger),                     # profile photo version (unix time), NULL = none
+    sa.Column("google_sub", sa.String(64)),                    # Google account id ("Continue with Google"), NULL = none;
+                                                               # unique through ix_users_google_sub (migration v8)
+    sa.Column("newsletter_at", sa.BigInteger),                 # when they agreed to the newsletter, NULL = not subscribed
 )
+
+# Accounts made with Google have no password until they set one: this marker never verifies (not an argon2 hash).
+NO_PASSWORD = "!"
+
 
 # Profile photos: one small re-encoded WebP per user (about 20-60 KB), served from /api/avatars/<id>.webp
 avatars = sa.Table(
@@ -328,8 +335,18 @@ def _migrate_v7(conn):
     metadata.create_all(conn, tables=[discovery_runs, discovery_items, discovery_images])
 
 
+def _migrate_v8(conn):
+    """Sign in with Google (users.google_sub) and newsletter consent (users.newsletter_at)."""
+    cols = {c["name"] for c in sa.inspect(conn).get_columns("users")}
+    if "google_sub" not in cols:
+        conn.execute(sa.text("ALTER TABLE users ADD COLUMN google_sub VARCHAR(64)"))
+    if "newsletter_at" not in cols:
+        conn.execute(sa.text("ALTER TABLE users ADD COLUMN newsletter_at BIGINT"))
+    conn.execute(sa.text("CREATE UNIQUE INDEX IF NOT EXISTS ix_users_google_sub ON users (google_sub)"))
+
+
 _MIGRATIONS = {1: _migrate_v1, 2: _migrate_v2, 3: _migrate_v3, 4: _migrate_v4, 5: _migrate_v5,
-               7: _migrate_v7}   # 6 is the marketplace (on dev); versions are recorded one by one
+               7: _migrate_v7, 8: _migrate_v8}   # 6 is the marketplace (on dev); versions are recorded one by one
 
 
 def init_schema(eng: sa.Engine) -> None:
@@ -371,22 +388,51 @@ class UserStore:
             return int(c.execute(sa.select(sa.func.count()).select_from(users)).scalar() or 0)
 
     def create_user(self, username: str, email: str, password_hash: str,
-                    first_name: str | None = None, last_name: str | None = None):
-        """Returns the user row dict; raises ValueError('username'|'email') when taken (case-insensitive)."""
+                    first_name: str | None = None, last_name: str | None = None,
+                    google_sub: str | None = None, newsletter: bool = False):
+        """Returns the user row dict; raises ValueError('username'|'email'|'google') when taken (case-insensitive)."""
         now = _now()
         try:
             with self.eng.begin() as c:
                 r = c.execute(users.insert().values(
                     username=username, username_lower=username.lower(), email=email, email_lower=email.lower(),
                     password_hash=password_hash, created_at=now, last_login_at=now,
-                    first_name=first_name or PLACEHOLDER_NAME[0], last_name=last_name or PLACEHOLDER_NAME[1]))
+                    first_name=first_name or PLACEHOLDER_NAME[0], last_name=last_name or PLACEHOLDER_NAME[1],
+                    google_sub=google_sub, newsletter_at=now if newsletter else None))
                 uid = int(r.inserted_primary_key[0])
         except IntegrityError:
             with self.eng.connect() as c:
                 if c.execute(sa.select(users.c.id).where(users.c.username_lower == username.lower())).first():
                     raise ValueError("username")
+                if google_sub and c.execute(sa.select(users.c.id).where(users.c.google_sub == google_sub)).first():
+                    raise ValueError("google")
             raise ValueError("email")
         return self.get_user(uid)
+
+    def username_taken(self, username: str) -> bool:
+        with self.eng.connect() as c:
+            return c.execute(sa.select(users.c.id).where(users.c.username_lower == username.lower())).first() is not None
+
+    def user_by_google(self, sub: str):
+        with self.eng.connect() as c:
+            r = c.execute(sa.select(users).where(users.c.google_sub == sub)).mappings().first()
+        return dict(r) if r else None
+
+    def set_newsletter(self, uid: int, on: bool):
+        """Subscribe (keeps the first consent time) or unsubscribe."""
+        with self.eng.begin() as c:
+            if on:
+                c.execute(users.update().where(users.c.id == uid, users.c.newsletter_at.is_(None)).values(newsletter_at=_now()))
+            else:
+                c.execute(users.update().where(users.c.id == uid).values(newsletter_at=None))
+
+    def newsletter_subscribers(self):
+        """Everyone subscribed to the newsletter, oldest first (for the admin export)."""
+        with self.eng.connect() as c:
+            rows = c.execute(sa.select(users.c.email, users.c.first_name, users.c.last_name, users.c.username,
+                                       users.c.newsletter_at, users.c.google_sub)
+                             .where(users.c.newsletter_at.is_not(None)).order_by(users.c.newsletter_at, users.c.id)).mappings()
+            return [dict(r) for r in rows]
 
     def get_user(self, uid: int):
         with self.eng.connect() as c:
