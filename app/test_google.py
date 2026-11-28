@@ -111,12 +111,14 @@ def test_google_state_must_match(gapp):
 
 
 def test_google_unconfigured(tmp_path, tiny_db):
-    prod = TestClient(make_app(tmp_path, tiny_db, site_env="production"))
+    import config
+    prod = TestClient(make_app(tmp_path, tiny_db))  # production by default: no button without keys
     assert prod.get("/api/me").json()["google"] == "off"
     r = prod.get("/api/auth/google/start", follow_redirects=False)
     assert r.status_code == 303 and r.headers["location"] == "/#/welcome?auth=google_unavailable"
-    dev = TestClient(make_app(tmp_path / "d", tiny_db, site_env="development"))
-    assert dev.get("/api/me").json()["google"] == "preview"
+    if "site_env" in config.Settings.__dataclass_fields__:  # the development site (dev branch) shows it as a preview
+        dev = TestClient(make_app(tmp_path / "d", tiny_db, site_env="development"))
+        assert dev.get("/api/me").json()["google"] == "preview"
 
 
 def test_google_only_account_password_and_delete(gapp, monkeypatch):

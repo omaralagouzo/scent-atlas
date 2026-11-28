@@ -128,7 +128,7 @@ production and, on the development site, shown with a "being set up" message.
 
 1. https://console.cloud.google.com -> the Scent Atlas project -> **APIs & Services -> OAuth consent screen**
    (Google Auth Platform -> **Branding**): app name *Scent Atlas*, support email, logo, home page
-   `https://scentatlas.app`, privacy policy `https://scentatlas.app/#/about`. **Audience**: External. Scopes:
+   `https://scentatlas.app`, privacy policy `https://scentatlas.app/#/privacy`. **Audience**: External. Scopes:
    `openid`, `email`, `profile` only (no verification review needed for these). **Publish app** (otherwise only listed
    test users can sign in).
 2. **Clients -> Create client** -> *Web application* -> **Authorized redirect URIs** (exact, one per host):
@@ -250,9 +250,10 @@ The catalogue is derived from public Fragrantica-based datasets released under *
 olgagmiufana1: <https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset>; further sources are listed in
 `data/BUILD_REPORT.md`). Therefore:
 
-* the site must stay **non-commercial** (no ads, no paid tier) and credit those sources - the `#/about` page does
-  this and every page's footer links to it ("About & credits"); do not remove either;
+* the site must stay **non-commercial** (no ads, no paid tier) and credit those sources - the last paragraph of the
+  privacy policy (`#/privacy`, linked from every page's footer) names the dataset creators and the licence; do not
+  remove it (About deliberately carries no source or image credits);
 * the derived catalogue (`data/deploy/catalog.db.gz`) stays under **CC BY-NC-SA 4.0** (share-alike);
 * bottle and note images are **(c) Fragrantica** and are only hotlinked, never stored or redistributed (no image files are in the
-  repository); a few note photos are Wikimedia Commons images credited on `#/about` (`/api/credits`);
+  repository); a few note photos are Wikimedia Commons images, credited in a caption on that note's own page (`/api/credits`);
 * the app is not affiliated with Fragrantica.
