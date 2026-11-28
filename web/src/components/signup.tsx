@@ -1,9 +1,9 @@
 // Sign-up building blocks shared by the welcome page and the sign-in dialog: the Google button and the newsletter line
-// (ticked by default; "What you'll get" opens the details).
+// (ticked by default outside the EU/EEA/UK; "What you'll get" opens the details).
 import { useId, useState } from 'react'
 import { Check, Mail } from 'lucide-react'
 import { cn } from '@/lib/utils'
-import { continueWithGoogle, useNewsletterPref } from '@/lib/signup'
+import { NEWSLETTER_DEFAULT, continueWithGoogle, useNewsletterPref } from '@/lib/signup'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 
@@ -88,7 +88,7 @@ export function NewsletterDetails({ open, onOpenChange }: { open: boolean; onOpe
             <Mail className="size-5" />
           </span>
           <DialogTitle className="text-lg tracking-tight">The Scent Atlas newsletter</DialogTitle>
-          <DialogDescription>Signing up includes it, unless you untick it.</DialogDescription>
+          <DialogDescription>{NEWSLETTER_DEFAULT ? 'Signing up includes it, unless you untick it.' : 'Tick the box when you sign up and we will send it to you.'}</DialogDescription>
         </DialogHeader>
         <dl className="flex flex-col gap-3.5 text-sm">
           {rows.map(([k, v]) => (
