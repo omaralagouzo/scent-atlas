@@ -1,5 +1,5 @@
-// Renders a story's voiceover with ElevenLabs: one MP3 per beat + a manifest of durations, so the composition
-// can stretch each beat to fit its line (Root.tsx calculateMetadata).
+// Renders a story's voiceover with ElevenLabs: one MP3 per beat + a manifest of durations and word timings. The
+// voice comes first: beats take their length from their line, and animations cue on its words (useCue).
 //
 //   ELEVENLABS_API_KEY=... npx tsx scripts/voiceover.mts <story> [--voice <voice_id>] [--model eleven_multilingual_v2] [--only hook,cta]
 //
@@ -38,13 +38,29 @@ for (const [id, line] of Object.entries(script)) {
 const out = path.join(root, 'public/vo', story)
 mkdirSync(out, { recursive: true })
 const manifestPath = path.join(out, 'manifest.json')
-const manifest: Record<string, number> = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
+type Word = { w: string; start: number; end: number }
+type Entry = number | { sec: number; words: Word[] } // old manifests hold just the length
+const manifest: Record<string, Entry> = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
+
+/** Character timings -> word timings (seconds). */
+function toWords(a: { characters: string[]; character_start_times_seconds: number[]; character_end_times_seconds: number[] }): Word[] {
+  const out: Word[] = []
+  let cur: Word | null = null
+  a.characters.forEach((ch, i) => {
+    if (/\s/.test(ch)) { if (cur) out.push(cur); cur = null; return }
+    if (!cur) cur = { w: '', start: a.character_start_times_seconds[i], end: a.character_end_times_seconds[i] }
+    cur.w += ch
+    cur.end = a.character_end_times_seconds[i]
+  })
+  if (cur) out.push(cur)
+  return out
+}
 
 for (const [i, id] of ids.entries()) {
   if (only && !only.includes(id)) continue
-  const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_128`, {
+  const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}/with-timestamps?output_format=mp3_44100_128`, {
     method: 'POST',
-    headers: { 'xi-api-key': key, 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
+    headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
     body: JSON.stringify({
       text: script[id],
       model_id: model,
@@ -56,9 +72,11 @@ for (const [i, id] of ids.entries()) {
   })
   if (!res.ok) throw new Error(`${id}: ElevenLabs ${res.status} ${await res.text()}`)
   const file = path.join(out, `${id}.mp3`)
-  writeFileSync(file, Buffer.from(await res.arrayBuffer()))
+  const body = (await res.json()) as { audio_base64: string; alignment: Parameters<typeof toWords>[0] }
+  writeFileSync(file, Buffer.from(body.audio_base64, 'base64'))
   const sec = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString().trim())
-  manifest[id] = Math.round(sec * 1000) / 1000
+  // word timings let the video land animations on the words (useCue in src/engine/story.tsx)
+  manifest[id] = { sec: Math.round(sec * 1000) / 1000, words: toWords(body.alignment) }
   console.log(`${id}: ${sec.toFixed(2)}s  "${script[id]}"`)
 }
 writeFileSync(manifestPath, JSON.stringify(manifest, null, 1))

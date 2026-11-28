@@ -8,8 +8,9 @@ import { linearTiming, TransitionSeries, type TransitionPresentation } from '@re
 import { fade } from '@remotion/transitions/fade'
 import { slide } from '@remotion/transitions/slide'
 import { wipe } from '@remotion/transitions/wipe'
+import { dustSweep } from './components/dust'
 
-export type TransitionKind = 'fade' | 'slide-up' | 'slide-left' | 'wipe' | 'cut'
+export type TransitionKind = 'fade' | 'slide-up' | 'slide-left' | 'wipe' | 'dust' | 'cut'
 
 export interface Beat {
   id: string
@@ -29,11 +30,12 @@ const presentation = (k: TransitionKind): TransitionPresentation<any> => {
     case 'slide-up': return slide({ direction: 'from-bottom' })
     case 'slide-left': return slide({ direction: 'from-right' })
     case 'wipe': return wipe({ direction: 'from-bottom' })
+    case 'dust': return dustSweep()
     default: return fade()
   }
 }
 
-const tDur = (b: Beat) => (b.enter === 'cut' ? 0 : b.enterDur ?? 12)
+const tDur = (b: Beat) => (b.enter === 'cut' ? 0 : b.enterDur ?? (b.enter === 'dust' ? 26 : 12))
 
 /** Frame at which each beat starts on the master timeline (transitions overlap the previous beat). */
 export function beatStarts(beats: Beat[]) {
@@ -47,7 +49,7 @@ export function beatStarts(beats: Beat[]) {
   return { starts: out, total: t }
 }
 
-export function Story({ beats, bed, bedVolume = 0.18, voFolder }: { beats: Beat[]; bed?: string; bedVolume?: number; voFolder?: string }) {
+export function Story({ beats, bed, bedVolume = 0.18, voFolder, cues = {} }: { beats: Beat[]; bed?: string; bedVolume?: number; voFolder?: string; cues?: Record<string, VoWord[]> }) {
   const { starts } = beatStarts(beats)
   return (
     <AbsoluteFill>
@@ -55,7 +57,9 @@ export function Story({ beats, bed, bedVolume = 0.18, voFolder }: { beats: Beat[
         {beats.flatMap((b, i) => {
           const seq = (
             <TransitionSeries.Sequence key={b.id} durationInFrames={b.dur}>
-              <b.Comp dur={b.dur} />
+              <CueContext.Provider value={{ words: cues[b.id] ?? [], offset: VO_OFFSET }}>
+                <b.Comp dur={b.dur} />
+              </CueContext.Provider>
             </TransitionSeries.Sequence>
           )
           if (i === 0 || b.enter === 'cut') return [seq]
@@ -67,7 +71,7 @@ export function Story({ beats, bed, bedVolume = 0.18, voFolder }: { beats: Beat[
       </TransitionSeries>
       {bed && <Bed src={bed} volume={bedVolume} />}
       {voFolder && beats.filter((b) => b.vo).map((b) => (
-        <Sequence key={b.id + '-vo'} from={starts[b.id] + 4}>
+        <Sequence key={b.id + '-vo'} from={starts[b.id] + VO_OFFSET}>
           <Audio src={staticFile(`${voFolder}/${b.id}.mp3`)} />
         </Sequence>
       ))}
@@ -81,6 +85,29 @@ function Bed({ src, volume }: { src: string; volume: number }) {
   return (
     <Audio src={staticFile(src)} volume={(f) => interpolate(f, [0, 15, durationInFrames - 30, durationInFrames], [0, volume, volume, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })} />
   )
+}
+
+/** Word timings of the current beat's voiceover line (seconds), set by Story. */
+export type VoWord = { w: string; start: number; end: number }
+const CueContext = createContext<{ words: VoWord[]; offset: number }>({ words: [], offset: 0 })
+const VO_OFFSET = 4 // the line starts this many frames into its beat (see Story)
+
+const normWord = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
+
+/**
+ * The local frame at which the voice says `word` in this beat (the n-th time, 1-based), so a reveal lands on its
+ * word. Matches the start of words, ignoring case and punctuation ("thirty" matches "thirty-eight,").
+ * Without a voiceover (or no match) it returns `fallback`. Use `edge: 'end'` for the end of the word.
+ */
+export function useCue(word: string, fallback: number, { nth = 1, edge = 'start' }: { nth?: number; edge?: 'start' | 'end' } = {}) {
+  const { words, offset } = useContext(CueContext)
+  const { fps } = useVideoConfig()
+  const target = normWord(word)
+  let seen = 0
+  for (const w of words) {
+    if (normWord(w.w).startsWith(target) && ++seen === nth) return offset + Math.round((edge === 'end' ? w.end : w.start) * fps)
+  }
+  return fallback
 }
 
 /** Effects play quieter when a voiceover is on (set by the composition). */

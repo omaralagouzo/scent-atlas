@@ -9,6 +9,25 @@ The engine lives in `video/` (Remotion + React). `video/README.md` documents the
 and lessons**: read it before starting a video, and **update it** whenever we learn something, change the design
 system, or the user corrects a video (add an entry to the log at the bottom).
 
+## 0. Order of work (owner's rule, 2026-11-28)
+
+**Script → voiceover → video.** Never build the visuals first and squeeze the voice in afterwards: it shows.
+1. Write the script (`src/stories/<id>/script.ts`, one line per beat) and read it aloud for pacing.
+2. Render the voice (`npx tsx scripts/voiceover.mts <id>`). It also saves **word timings**.
+3. Build the beats on top of the voice.
+   - Each beat takes its length from its line.
+   - Land every reveal on its word with `useCue('word', fallback)` from `src/engine/story.tsx`: the counter lands on
+     the number, the #1 appears on "number one", the strike-through hits on "Paris".
+   - Silence is a beat too: leave about 0.3s after a punchline before the next line.
+4. Preview with `--vo` from the first draft on.
+
+**Direction:** follow video #1 ("The Middle Eastern takeover").
+- Story-led.
+- Big kinetic type.
+- Real data reveals.
+- Bottles as heroes.
+- A product moment that proves the point.
+
 ## 1. Pick the format before the topic
 
 - Use the Content Format Radar method (`video/CONTENT_RADAR.md`). Each video is one cell: a content style (what it does)
@@ -47,6 +66,24 @@ system, or the user corrects a video (add an entry to the log at the bottom).
 - **Safe area:** keep everything that matters between y 250 and y 1520, and x 72 to 1008. The platform UI covers the rest.
 - **Sources:** every stat carries a source line (`<Source>`). Say how a search was filtered (e.g. "perfumes with
   1,000+ ratings").
+
+## 3b. Signature: recognisable without the logo
+
+The goal is that someone who sees any of our videos with the logo hidden still knows it's Scent Atlas. Build a set of
+small, consistent nuances, and use them every time:
+
+- **Ember dust** (`src/engine/components/dust.tsx`). The logo tile's grainy orange, imagined as millions of tiny
+  ember particles: squares coloured along the brand gradient with grain-like brightness jitter. Use:
+  - `enter: 'dust'` as the signature transition between beats: a diagonal sweep along the gradient's direction.
+  - `<DustLogo>` to assemble the mark (opening or closing).
+  - `<DustBurst>` when a number or #1 lands.
+  - `<DustField>` for faint drift on dark and brand scenes.
+  - Keep it ember only (never other colours) and never glowing.
+  - Use 2-3 dust moments per video, not every cut.
+- One narrator voice ("Brian").
+- The same sound family from the library: the glass set-down, the perfume spray on the end card.
+- Mono numerals, the progress rail, source lines, sand canvas with ember accents.
+- A new signature element needs the owner's approval. Record it here once approved.
 
 ## 4. Data and honesty
 
@@ -109,6 +146,12 @@ system, or the user corrects a video (add an entry to the log at the bottom).
 6. Commit code, data, voice clips and new library sounds. Don't commit renders (`out/`) or the key.
 
 ## 9. Lessons log (newest first, add an entry every time)
+
+- **2026-11-28. Owner feedback: the videos felt fitted to the voice, not paced by it.**
+  - New order: script → voice → video.
+  - `voiceover.mts` now saves word timings, and `useCue()` lands animations on words.
+  - Direction: more like #1.
+  - Ember dust v1 added (`dust-demo` composition is the sampler).
 
 - **2026-11-28. Flicker in all three videos.**
   - (a) Rendering 4 frames in parallel let Chrome screenshot half-painted frames, so whole cards, rings and tags

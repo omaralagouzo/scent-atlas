@@ -1,12 +1,13 @@
 import { AbsoluteFill, Composition, staticFile } from 'remotion'
 import { ProgressRail } from './engine/components/chrome'
-import { beatStarts, SfxGain, Story, type Beat } from './engine/story'
+import { beatStarts, SfxGain, Story, type Beat, type VoWord } from './engine/story'
 import { FRAME } from './engine/theme'
 import { beats as dupeMyth } from './stories/dupe-myth'
+import { beats as dustDemo } from './stories/dust-demo'
 import { beats as middleEast } from './stories/middle-east'
 import { beats as threeNotes } from './stories/three-notes'
 
-type Props = { vo: boolean; bed: boolean; durs: Record<string, number> }
+type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]> }
 
 /** Beats with durations stretched so each voiceover line fits (line + a short breath), never shortened. */
 function fitted(beats: Beat[], durs: Record<string, number>) {
@@ -18,10 +19,10 @@ function fitted(beats: Beat[], durs: Record<string, number>) {
  * and every beat is lengthened to fit its line.
  */
 function storyComposition(id: string, beats: Beat[]) {
-  const Comp = ({ vo, bed, durs }: Props) => (
+  const Comp = ({ vo, bed, durs, cues }: Props) => (
     <AbsoluteFill>
       <SfxGain.Provider value={vo ? 0.7 : 1}>
-      <Story beats={fitted(beats, durs)} bed={bed ? 'sfx/bed.wav' : undefined} bedVolume={vo ? 0.1 : 0.18} voFolder={vo ? `vo/${id}` : undefined} />
+      <Story beats={fitted(beats, durs)} bed={bed ? 'sfx/bed.wav' : undefined} bedVolume={vo ? 0.1 : 0.18} voFolder={vo ? `vo/${id}` : undefined} cues={vo ? cues : {}} />
       </SfxGain.Provider>
       <ProgressRail />
     </AbsoluteFill>
@@ -29,12 +30,15 @@ function storyComposition(id: string, beats: Beat[]) {
   return (
     <Composition key={id} id={id} component={Comp} fps={FRAME.fps} width={FRAME.w} height={FRAME.h}
       durationInFrames={beatStarts(beats).total}
-      defaultProps={{ vo: false, bed: true, durs: {} } as Props}
+      defaultProps={{ vo: false, bed: true, durs: {}, cues: {} } as Props}
       calculateMetadata={async ({ props }) => {
-        if (!props.vo) return { durationInFrames: beatStarts(beats).total, props: { ...props, durs: {} } }
-        const sec: Record<string, number> = await (await fetch(staticFile(`vo/${id}/manifest.json`))).json()
-        const durs = Object.fromEntries(Object.entries(sec).map(([k, s]) => [k, Math.ceil(s * FRAME.fps) + 22]))
-        return { durationInFrames: beatStarts(fitted(beats, durs)).total, props: { ...props, durs } }
+        if (!props.vo) return { durationInFrames: beatStarts(beats).total, props: { ...props, durs: {}, cues: {} } }
+        type Entry = number | { sec: number; words: VoWord[] }
+        const man: Record<string, Entry> = await (await fetch(staticFile(`vo/${id}/manifest.json`))).json()
+        const sec = (e: Entry) => (typeof e === 'number' ? e : e.sec)
+        const durs = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, Math.ceil(sec(e) * FRAME.fps) + 22]))
+        const cues = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, typeof e === 'number' ? [] : e.words]))
+        return { durationInFrames: beatStarts(fitted(beats, durs)).total, props: { ...props, durs, cues } }
       }} />
   )
 }
@@ -45,6 +49,7 @@ export function Root() {
       {storyComposition('middle-east', middleEast)}
       {storyComposition('dupe-myth', dupeMyth)}
       {storyComposition('three-notes', threeNotes)}
+      {storyComposition('dust-demo', dustDemo)}
     </>
   )
 }
