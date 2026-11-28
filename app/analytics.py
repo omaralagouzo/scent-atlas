@@ -37,7 +37,7 @@ SECTIONS = [  # (key, label, matcher on the first path segment)
     ("profile", "Profiles", ("u", "atlas")),
     ("friends", "Friends", ("friends",)),
     ("collection", "My Collection", ("collection",)),
-    ("about", "About", ("about",)),
+    ("about", "About & privacy", ("about", "privacy")),
 ]
 SECTION_OF = {seg: (key, label) for key, label, segs in SECTIONS for seg in segs}
 

@@ -66,7 +66,7 @@ or its row: either starts a new stacking context and the photo's white backgroun
 Top bar: **Discover fragrances** (a menu of the exploring tools, each with a one-line explanation: Smells like,
 Layering, Notes library, Combination search, Scent pyramid builder), **Discover people**, **Friends** and **My
 Collection**; then search, the notifications bell, the theme switch and the account menu. Below `lg` the same links
-scroll sideways under the header. The footer only names the site and links to About & credits.
+scroll sideways under the header. The footer only names the site and links to About (who we are, what we do, our members) and Privacy (the privacy policy, `views/privacy.tsx`; keep it in step with what the code does).
 
 ## Pages for things
 
