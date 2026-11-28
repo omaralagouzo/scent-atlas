@@ -66,6 +66,12 @@ export interface User {
   top?: TopBottle | null
   /** whether a delivery address is saved (the address itself is only at /api/me/address) */
   has_address?: boolean
+  /** false for accounts made with Google that have not set a password yet */
+  has_password?: boolean
+  /** signs in with Google */
+  google?: boolean
+  /** subscribed to the newsletter */
+  newsletter?: boolean
 }
 
 export type Status = 'owned' | 'tried' | 'wishlist'

@@ -6,11 +6,14 @@
 import '@fontsource/instrument-serif/latin-400-italic.css'
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
 import { AnimatePresence, MotionConfig, animate, motion, useMotionValue, useReducedMotion, type AnimationPlaybackControls, type MotionValue } from 'motion/react'
-import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Mail, Pause, Play } from 'lucide-react'
+import { toast } from 'sonner'
 import type { ViewProps } from '@/App'
 import { cn } from '@/lib/utils'
 import { go } from '@/lib/router'
 import { authDialog, useSession } from '@/lib/store'
+import { AUTH_PROBLEMS, continueWithGoogle } from '@/lib/signup'
+import { GoogleG, NewsletterConsent } from '@/components/signup'
 import { Logo, Wordmark } from '@/components/brand'
 import { ALL_IMAGES } from '@/components/welcome/data'
 import { EASE_IN, EASE_OUT } from '@/components/welcome/kit'
@@ -26,8 +29,6 @@ interface Chapter {
   Scene: React.ComponentType
   /** seconds on screen before moving on (0: the end card waits) */
   dur: number
-  /** the "try it" link under the main button */
-  explore: { label: string; to: string }
   /** page tint behind everything */
   tint: string
 }
@@ -40,7 +41,6 @@ const CHAPTERS: Chapter[] = [
     body: 'Explore 140,000 perfumes and their notes, find what smells alike, and build a shelf your friends can see.',
     Scene: IntroScene,
     dur: 6,
-    explore: { label: 'Explore the atlas', to: '/notes' },
     tint: 'var(--ember-500)',
   },
   {
@@ -50,7 +50,6 @@ const CHAPTERS: Chapter[] = [
     body: 'Mark what you own, have tried or want. Your bottles stand on a lit display shelf that levels up as it grows.',
     Scene: CollectionScene,
     dur: 6,
-    explore: { label: 'Explore the atlas', to: '/notes' },
     tint: '#b88b58',
   },
   {
@@ -60,7 +59,6 @@ const CHAPTERS: Chapter[] = [
     body: 'Quick this-or-that duels sort your collection into a podium, a top 10 and a full ranking.',
     Scene: RankScene,
     dur: 6,
-    explore: { label: 'Explore the atlas', to: '/notes' },
     tint: 'var(--gold)',
   },
   {
@@ -70,7 +68,6 @@ const CHAPTERS: Chapter[] = [
     body: 'Add friends, visit their shelves and see the bottles your whole circle owns and loves most.',
     Scene: FriendsScene,
     dur: 7,
-    explore: { label: 'Discover people', to: '/people' },
     tint: 'var(--chart-3)',
   },
   {
@@ -80,7 +77,6 @@ const CHAPTERS: Chapter[] = [
     body: 'Pick a fragrance you love. See its notes, its closest matches and the dupes the community voted for.',
     Scene: SmellsScene,
     dur: 6.5,
-    explore: { label: 'Try it with Baccarat Rouge 540', to: '/like/33519' },
     tint: 'var(--chart-5)',
   },
   {
@@ -90,7 +86,6 @@ const CHAPTERS: Chapter[] = [
     body: 'Layering ideas rated by the community, and a pyramid builder that finds fragrances from the notes you pick.',
     Scene: LayeringScene,
     dur: 6,
-    explore: { label: 'Try layering', to: '/layering' },
     tint: 'var(--chart-2)',
   },
   {
@@ -100,7 +95,6 @@ const CHAPTERS: Chapter[] = [
     body: 'Make an account to build your shelf, rank your favourites and follow friends. Browsing never needs one.',
     Scene: JoinScene,
     dur: 0,
-    explore: { label: 'Explore without an account', to: '/notes' },
     tint: 'var(--ember-500)',
   },
 ]
@@ -197,8 +191,16 @@ function Segment({ state, progress, onClick, label }: { state: 'done' | 'active'
   )
 }
 
-export default function Welcome(_: ViewProps) {
+export default function Welcome({ params }: ViewProps) {
   const { user, loaded } = useSession()
+  // back from Google without an account: say why (and for an existing email, offer the password sign-in)
+  useEffect(() => {
+    const problem = params.get('auth')
+    if (!problem) return
+    history.replaceState(null, '', '#/welcome')
+    if (problem === 'email_exists') authDialog.open({ mode: 'login', reason: AUTH_PROBLEMS.email_exists })
+    else toast(AUTH_PROBLEMS[problem] || AUTH_PROBLEMS.google_failed, { duration: 6000 })
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
   // the bare site address (no #/...) is the front door: members go straight into the app, everyone else lands here
   const [bare] = useState(() => !location.hash || location.hash === '#' || location.hash === '#/')
   useEffect(() => {
@@ -241,6 +243,7 @@ function useWide() {
 function Story() {
   const reduced = useReducedMotion()
   const wide = useWide()
+  const { google } = useSession()
   const [index, setIndex] = useState(0)
   const [dir, setDir] = useState(0)
   const [held, setHeld] = useState(false)
@@ -358,37 +361,43 @@ function Story() {
     </motion.div>
   )
 
-  const join = index === LAST
-  const ctas = (
-    <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-3">
-      <motion.button
-        type="button"
-        onClick={signUp}
-        whileTap={{ scale: 0.97 }}
-        className="group relative inline-flex h-12 items-center justify-center gap-2 overflow-hidden rounded-full bg-brand px-7 text-[15px] font-semibold text-brand-foreground shadow-[0_10px_30px_-10px_color-mix(in_oklab,var(--brand)_80%,transparent)] transition-shadow outline-none hover:shadow-[0_14px_36px_-10px_color-mix(in_oklab,var(--brand)_90%,transparent)] focus-visible:ring-[3px] focus-visible:ring-ring/60 sm:h-[52px]"
-      >
-        Create free account
-        <ArrowRight className="size-4 transition-transform duration-300 ease-out group-hover:translate-x-0.5" />
-      </motion.button>
-      {join ? (
-        <button type="button" onClick={signIn} className="inline-flex h-11 items-center justify-center rounded-full px-5 text-[15px] font-medium outline-none hover:bg-foreground/5 focus-visible:ring-[3px] focus-visible:ring-ring/50">
-          I already have an account
-        </button>
-      ) : (
-        <AnimatePresence mode="wait" initial={false}>
-          <motion.a
-            key={ch.explore.to}
-            href={`#${ch.explore.to}`}
-            className="group inline-flex h-11 items-center justify-center gap-1.5 rounded-full px-5 text-[14px] font-medium text-muted-foreground transition-colors outline-none hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50"
-            initial={{ opacity: 0, y: 6 }}
-            animate={{ opacity: 1, y: 0, transition: { duration: 0.6, ease: EASE_OUT, delay: 0.3 } }}
-            exit={{ opacity: 0, y: -4, transition: { duration: 0.2 } }}
+  // sign up in one tap with Google, or with an email; the newsletter tick applies to both
+  const ctas = (size: 'sm' | 'lg') => (
+    <div className={cn('flex flex-col', size === 'sm' ? 'gap-2.5' : 'gap-4')}>
+      <div className={cn('flex gap-2.5', size === 'sm' ? 'flex-col' : 'flex-row items-center gap-3')}>
+        {google !== 'off' && (
+          <motion.button
+            type="button"
+            onClick={continueWithGoogle}
+            whileTap={{ scale: 0.97 }}
+            className={cn(
+              'group relative inline-flex items-center justify-center gap-3 rounded-full bg-brand pr-7 pl-2 text-[15px] font-semibold text-brand-foreground shadow-[0_10px_30px_-10px_color-mix(in_oklab,var(--brand)_80%,transparent)] transition-shadow outline-none hover:shadow-[0_14px_36px_-10px_color-mix(in_oklab,var(--brand)_90%,transparent)] focus-visible:ring-[3px] focus-visible:ring-ring/60',
+              size === 'sm' ? 'h-12' : 'h-[52px]',
+            )}
           >
-            {ch.explore.label}
-            <ArrowRight className="size-3.5 transition-transform duration-300 ease-out group-hover:translate-x-0.5" />
-          </motion.a>
-        </AnimatePresence>
-      )}
+            <span className={cn('grid place-items-center rounded-full bg-white', size === 'sm' ? 'size-8' : 'size-9', size === 'sm' && 'absolute left-2')}>
+              <GoogleG className="size-[18px]" />
+            </span>
+            Sign up with Google
+          </motion.button>
+        )}
+        <motion.button
+          type="button"
+          onClick={signUp}
+          whileTap={{ scale: 0.97 }}
+          className={cn(
+            'group inline-flex items-center justify-center gap-2.5 rounded-full font-semibold transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/60',
+            google === 'off'
+              ? 'bg-brand text-brand-foreground shadow-[0_10px_30px_-10px_color-mix(in_oklab,var(--brand)_80%,transparent)]'
+              : 'bg-card text-foreground shadow-[0_1px_2px_rgb(40_24_12/0.06)] ring-1 ring-foreground/12 hover:ring-foreground/25',
+            size === 'sm' ? (google === 'off' ? 'h-12 text-[15px]' : 'h-11 text-[14.5px]') : 'h-[52px] px-7 text-[15px]',
+          )}
+        >
+          <Mail className="size-[17px]" />
+          Sign up with email
+        </motion.button>
+      </div>
+      <NewsletterConsent className={size === 'sm' ? 'justify-center text-center' : ''} align={size === 'sm' ? 'center' : 'start'} />
     </div>
   )
 
@@ -432,7 +441,10 @@ function Story() {
           </a>
           <div className="ml-auto flex items-center">
             {pauseButton}
-            <button type="button" onClick={signIn} className="h-9 rounded-full px-3.5 text-[14px] font-medium outline-none hover:bg-foreground/5 focus-visible:ring-[3px] focus-visible:ring-ring/50">
+            <a href="#/notes" className="grid h-9 place-items-center rounded-full px-3 text-[14px] text-muted-foreground outline-none hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50">
+              Explore
+            </a>
+            <button type="button" onClick={signIn} className="h-9 rounded-full px-3 text-[14px] font-medium outline-none hover:bg-foreground/5 focus-visible:ring-[3px] focus-visible:ring-ring/50">
               Sign in
             </button>
           </div>
@@ -440,8 +452,8 @@ function Story() {
         <div className="relative min-h-0 flex-1 pt-1">{stage}</div>
         <div className="pt-5">
           <Eyebrow index={index} label={ch.label} className="mb-3" />
-          <div className="min-h-[clamp(158px,44vw,178px)]">{copy('sm')}</div>
-          <div className="mt-5">{ctas}</div>
+          <div className="min-h-[clamp(150px,42vw,170px)]">{copy('sm')}</div>
+          <div className="mt-4">{ctas('sm')}</div>
         </div>
       </div>
       )}
@@ -470,7 +482,7 @@ function Story() {
           <div className="flex h-full max-h-[760px] min-h-0 flex-col justify-center py-6">
             <Eyebrow index={index} label={ch.label} className="mb-6" />
             <div className="min-h-[250px] xl:min-h-[290px]">{copy('lg')}</div>
-            <div className="mt-8">{ctas}</div>
+            <div className="mt-8">{ctas('lg')}</div>
             <ol className="mt-auto grid grid-cols-7 gap-3 pt-10" aria-label="Chapters">
               {CHAPTERS.map((c, i) => {
                 const state = i < index ? 'done' : i > index ? 'todo' : 'active'

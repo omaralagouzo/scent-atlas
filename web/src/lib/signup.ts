@@ -1,0 +1,55 @@
+// Shared sign-up state: the newsletter tick (on by default, the same on the welcome page and in the sign-up dialog)
+// and "Continue with Google", which leaves the page for Google and comes back signed in (see app/google_auth.py).
+import { useSyncExternalStore } from 'react'
+import { toast } from 'sonner'
+import { session } from './store'
+
+let newsletter = true
+const subs = new Set<() => void>()
+
+export const newsletterPref = {
+  get: () => newsletter,
+  set(v: boolean) {
+    newsletter = v
+    subs.forEach((f) => f())
+  },
+}
+
+export function useNewsletterPref() {
+  const v = useSyncExternalStore(
+    (cb) => (subs.add(cb), () => subs.delete(cb)),
+    () => newsletter,
+  )
+  return [v, newsletterPref.set] as const
+}
+
+export function continueWithGoogle() {
+  if (session.google !== 'on') {
+    toast('Google sign-in is being set up. Use your email for now.', { duration: 6000 })
+    return
+  }
+  location.href = `/api/auth/google/start?newsletter=${newsletter ? 1 : 0}`
+}
+
+/** messages for /#/welcome?auth=<reason> (where the Google callback sends people when it cannot sign them in) */
+export const AUTH_PROBLEMS: Record<string, string> = {
+  google_cancelled: 'Google sign-in was cancelled.',
+  google_expired: 'That sign-in took too long. Please try again.',
+  google_failed: 'Google sign-in did not work. Please try again.',
+  google_unverified: 'That Google account has no verified email address.',
+  google_unavailable: 'Google sign-in is being set up. Use your email for now.',
+  email_exists: 'You already have an account with that email. Sign in with your password.',
+}
+
+/** a username suggestion from an email address (the person can change it before signing up) */
+export function suggestUsername(email: string) {
+  const local = (email.split('@')[0] || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9._-]+/g, '.')
+    .replace(/[._-]{2,}/g, '.')
+    .replace(/^[._-]+|[._-]+$/g, '')
+    .slice(0, 24)
+  return local.length >= 3 ? local : ''
+}
