@@ -98,6 +98,9 @@ export function NewsletterDetails({ open, onOpenChange }: { open: boolean; onOpe
             </div>
           ))}
         </dl>
+        <a href="#/privacy" onClick={() => onOpenChange(false)} className="text-sm font-medium underline decoration-border underline-offset-[3px] hover:decoration-foreground">
+          Read the privacy policy
+        </a>
         <DialogFooter className="mt-2 flex-row items-center justify-between gap-3 sm:justify-between">
           <label className="flex cursor-pointer items-center gap-2 text-sm">
             <input type="checkbox" checked={on} onChange={(e) => setOn(e.target.checked)} className="size-4 accent-[var(--foreground)]" />
