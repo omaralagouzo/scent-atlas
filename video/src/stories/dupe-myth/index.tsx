@@ -69,7 +69,7 @@ function Hook() {
           We measured all <span style={{ ...type.mono, color: tones.dark.fg }}>{data.totals.dupe_links.toLocaleString('en-US')}</span> dupes in our atlas.
         </div>
       </Safe>
-      <Sfx at={2} src="hit" volume={0.7} />
+      <Sfx at={2} src="stamp-thud" volume={0.8} />
       <Sfx at={52} src="tick" volume={0.4} />
     </Canvas>
   )
@@ -77,13 +77,16 @@ function Hook() {
 
 // ------------------------------------------------------------------------------------------------ 2-3. the screen recording
 const tapCompare = rec.taps[2].frame // recording frame where "Compare notes" is tapped
-function Demo() {
+const DEMO_END = 176 // recording frame where the demo hands over to the compare beat
+function Demo({ dur }: { dur: number }) {
   return (
     <AbsoluteFill>
-      <ScreenRec rec={rec} from={1} speed={1.25} />
-      <Callout at={4} until={52}>Let's test the most-duped<br />perfume on earth.</Callout>
-      <Callout at={60} until={128} top={1180}>Creed Aventus:<br /><span style={{ color: ember[300] }}>{data.aventus_alternatives} known alternatives</span></Callout>
-      <Sfx at={0} src="whoosh" volume={0.3} />
+      <ScreenRec rec={rec} from={1} speed={(DEMO_END - 1) / dur} />
+      <Callout at={4} until={Math.round(dur * 0.38)}>Let's test the most-duped<br />perfume on earth.</Callout>
+      <Callout at={Math.round(dur * 0.43)} until={dur - 10} top={1180}>Creed Aventus:<br /><span style={{ color: ember[300] }}>{data.aventus_alternatives} known alternatives</span></Callout>
+      <Sfx at={0} src="whoosh-air" volume={0.3} />
+      <Sfx at={4} src="card-swipe" volume={0.4} />
+      <Sfx at={60} src="card-swipe" volume={0.4} />
     </AbsoluteFill>
   )
 }
@@ -91,11 +94,11 @@ function Demo() {
 function Compare() {
   return (
     <AbsoluteFill>
-      <ScreenRec rec={rec} from={Math.round(1 + 140 * 1.25)} speed={1} zoom={{ x: 0.12, y: 0.5, to: 1.32, start: 66, dur: 40 }} />
+      <ScreenRec rec={rec} from={DEMO_END} speed={1} zoom={{ x: 0.12, y: 0.5, to: 1.32, start: 66, dur: 40 }} />
       <Callout at={6} until={60} top={1260}>Its closest dupe:<br />Club de Nuit Intense Man</Callout>
       <Callout at={76} top={270} size={58}><span style={{ ...type.mono, color: ember[300] }}>{pct(cdnim.score)}%</span> match.<br />Not 100.</Callout>
-      <Sfx at={tapCompare - 176} src="pop" volume={0.4} />
-      <Sfx at={76} src="hit" volume={0.5} />
+      <Sfx at={tapCompare - DEMO_END} src="tick" volume={0.5} />
+      <Sfx at={76} src="impact-deep" volume={0.5} />
     </AbsoluteFill>
   )
 }
@@ -118,7 +121,8 @@ function TruthNotes() {
         <Label style={{ marginTop: 16, ...enter(frame, 60) }}>Spread all over the place. {pct(H.two_notes_or_fewer)}% share two notes or fewer.</Label>
       </Safe>
       <Source start={40}>Note match = the Scent Atlas similarity score on the note pyramids · community-confirmed dupe links</Source>
-      <Sfx at={30} src="ticks" volume={0.35} />
+      <Sfx at={2} src="stamp-thud" volume={0.6} />
+      <Sfx at={30} src="counter-run" volume={0.3} />
     </Canvas>
   )
 }
@@ -143,7 +147,7 @@ function TruthAccords() {
         </div>
       </Safe>
       <Source start={40}>Accord match = similarity of the two accord profiles · Scent Atlas</Source>
-      <Sfx at={36} src="rise" volume={0.35} />
+      <Sfx at={36} src="riser-soft" volume={0.35} />
     </Canvas>
   )
 }
@@ -182,8 +186,8 @@ function Proof() {
         </div>
         <div style={{ marginTop: 34 }}><Kinetic size={64} start={86} stagger={3} text={"…and still smell like *twins.*"} /></div>
       </Safe>
-      <Sfx at={8} src="whoosh" volume={0.3} />
-      <Sfx at={86} src="hit" volume={0.4} />
+      <Sfx at={8} src="whoosh-air" volume={0.3} />
+      <Sfx at={86} src="impact-deep" volume={0.4} />
     </Canvas>
   )
 }
@@ -227,8 +231,9 @@ function Cta() {
           <span style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 38, background: '#fff', color: ember[700], padding: '20px 42px', borderRadius: 999 }}>Free · link in bio</span>
         </div>
       </AbsoluteFill>
-      <Sfx at={2} src="pop" volume={0.7} />
-      <Sfx at={2} src="shimmer" volume={0.35} />
+      <Sfx at={2} src="glass-set-down" volume={0.7} />
+      <Sfx at={2} src="sparkle-chime" volume={0.3} />
+      <Sfx at={20} src="perfume-spray" volume={0.5} />
     </Canvas>
   )
 }

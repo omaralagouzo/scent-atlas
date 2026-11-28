@@ -1,7 +1,8 @@
 // A story = an ordered list of beats (scenes) joined by transitions, plus an optional music bed and voiceover.
 // Each beat is a component that animates against its own local frame 0..dur, so beats can be re-timed
 // (e.g. stretched to fit a voiceover line) without touching their internals.
-import type { FC } from 'react'
+import { createContext, useContext, type FC } from 'react'
+import library from '../../public/sfx-library/library.json'
 import { AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig, interpolate } from 'remotion'
 import { linearTiming, TransitionSeries, type TransitionPresentation } from '@remotion/transitions'
 import { fade } from '@remotion/transitions/fade'
@@ -13,7 +14,8 @@ export type TransitionKind = 'fade' | 'slide-up' | 'slide-left' | 'wipe' | 'cut'
 export interface Beat {
   id: string
   dur: number
-  Comp: FC
+  /** receives its (possibly voiceover-stretched) duration */
+  Comp: FC<{ dur: number }>
   /** how this beat enters (ignored for the first one) */
   enter?: TransitionKind
   enterDur?: number
@@ -53,7 +55,7 @@ export function Story({ beats, bed, bedVolume = 0.18, voFolder }: { beats: Beat[
         {beats.flatMap((b, i) => {
           const seq = (
             <TransitionSeries.Sequence key={b.id} durationInFrames={b.dur}>
-              <b.Comp />
+              <b.Comp dur={b.dur} />
             </TransitionSeries.Sequence>
           )
           if (i === 0 || b.enter === 'cut') return [seq]
@@ -81,11 +83,20 @@ function Bed({ src, volume }: { src: string; volume: number }) {
   )
 }
 
-/** A one-shot sound effect at a local frame of the current beat. */
+/** Effects play quieter when a voiceover is on (set by the composition). */
+export const SfxGain = createContext(1)
+
+const LIB: Record<string, string> = Object.fromEntries(library.map((e) => [e.id, `sfx-library/${e.file}`]))
+
+/**
+ * A one-shot sound effect at a local frame of the current beat. `src` is an id from the sound library
+ * (public/sfx-library, scripts/sfx_library.mts) or a synthesised kit sound (public/sfx, scripts/sfx.py: tick, ticks...).
+ */
 export function Sfx({ at, src, volume = 0.6 }: { at: number; src: string; volume?: number }) {
+  const gain = useContext(SfxGain)
   return (
     <Sequence from={at} layout="none">
-      <Audio src={staticFile(`sfx/${src}.wav`)} volume={volume} />
+      <Audio src={staticFile(LIB[src] ?? `sfx/${src}.wav`)} volume={volume * gain} />
     </Sequence>
   )
 }

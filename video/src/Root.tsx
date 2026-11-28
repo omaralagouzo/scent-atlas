@@ -1,9 +1,10 @@
 import { AbsoluteFill, Composition, staticFile } from 'remotion'
 import { ProgressRail } from './engine/components/chrome'
-import { beatStarts, Story, type Beat } from './engine/story'
+import { beatStarts, SfxGain, Story, type Beat } from './engine/story'
 import { FRAME } from './engine/theme'
 import { beats as dupeMyth } from './stories/dupe-myth'
 import { beats as middleEast } from './stories/middle-east'
+import { beats as threeNotes } from './stories/three-notes'
 
 type Props = { vo: boolean; bed: boolean; durs: Record<string, number> }
 
@@ -19,7 +20,9 @@ function fitted(beats: Beat[], durs: Record<string, number>) {
 function storyComposition(id: string, beats: Beat[]) {
   const Comp = ({ vo, bed, durs }: Props) => (
     <AbsoluteFill>
+      <SfxGain.Provider value={vo ? 0.7 : 1}>
       <Story beats={fitted(beats, durs)} bed={bed ? 'sfx/bed.wav' : undefined} bedVolume={vo ? 0.1 : 0.18} voFolder={vo ? `vo/${id}` : undefined} />
+      </SfxGain.Provider>
       <ProgressRail />
     </AbsoluteFill>
   )
@@ -30,7 +33,7 @@ function storyComposition(id: string, beats: Beat[]) {
       calculateMetadata={async ({ props }) => {
         if (!props.vo) return { durationInFrames: beatStarts(beats).total, props: { ...props, durs: {} } }
         const sec: Record<string, number> = await (await fetch(staticFile(`vo/${id}/manifest.json`))).json()
-        const durs = Object.fromEntries(Object.entries(sec).map(([k, s]) => [k, Math.ceil((s + 0.45) * FRAME.fps) + 16]))
+        const durs = Object.fromEntries(Object.entries(sec).map(([k, s]) => [k, Math.ceil(s * FRAME.fps) + 22]))
         return { durationInFrames: beatStarts(fitted(beats, durs)).total, props: { ...props, durs } }
       }} />
   )
@@ -41,6 +44,7 @@ export function Root() {
     <>
       {storyComposition('middle-east', middleEast)}
       {storyComposition('dupe-myth', dupeMyth)}
+      {storyComposition('three-notes', threeNotes)}
     </>
   )
 }

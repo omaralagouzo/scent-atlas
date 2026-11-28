@@ -28,6 +28,21 @@ const FLOWS = {
     { tapRole: ['button', 'Compare notes'] }, { hold: 8 },
     { scrollBy: 400, frames: 26 }, { hold: 75 },
   ],
+  // the three-notes experiment: compose a pyramid (filter: 1,000+ ratings) and scroll to the closest matches
+  'pyramid-aventus': [
+    { goto: '/pyramid?votes_min=1000' }, { hold: 12 },
+    { tapPlaceholder: 'Add top note…' }, { type: 'black curr' }, { hold: 8 }, { key: 'Enter' }, { hold: 6 },
+    { tapPlaceholder: 'Add heart note…' }, { type: 'pineapple' }, { hold: 8 }, { key: 'Enter' }, { hold: 6 },
+    { tapPlaceholder: 'Add base note…' }, { type: 'birch' }, { hold: 8 }, { key: 'Enter' }, { hold: 16 },
+    { scrollToText: 'Closest matches', offset: 70, frames: 40 }, { hold: 70 },
+  ],
+  'pyramid-br540': [
+    { goto: '/pyramid?votes_min=1000' }, { hold: 12 },
+    { tapPlaceholder: 'Add top note…' }, { type: 'saffron' }, { hold: 8 }, { key: 'Enter' }, { hold: 6 },
+    { tapPlaceholder: 'Add top note…' }, { type: 'jasmine' }, { hold: 8 }, { key: 'Enter' }, { hold: 6 },
+    { tapPlaceholder: 'Add heart note…' }, { type: 'amberwood' }, { hold: 8 }, { key: 'Enter' }, { hold: 16 },
+    { scrollToText: 'Closest matches', offset: 70, frames: 40 }, { hold: 70 },
+  ],
   // Khamrah -> what it was inspired by -> compare
   'khamrah-check': [
     { goto: '/perfume/75805' }, { hold: 12 },
@@ -81,6 +96,8 @@ async function main() {
     if (s.goto) { await page.goto(base + '/#' + s.goto); await settle(); await page.waitForTimeout(800); await shot() }
     else if (s.hold) { await page.waitForTimeout(60); await shot(s.hold) }
     else if (s.tap) await tapAt(page.locator(s.tap).first())
+    else if (s.tapPlaceholder) await tapAt(page.getByPlaceholder(s.tapPlaceholder).first())
+    else if (s.key) { await page.keyboard.press(s.key); await settle(); await shot(2) }
     else if (s.tapRole) await tapAt(page.getByRole(s.tapRole[0], { name: s.tapRole[1] }).first())
     else if (s.tapText) {
       const opts = page.getByRole('option').filter({ hasText: s.tapText }).filter({ hasText: s.near })

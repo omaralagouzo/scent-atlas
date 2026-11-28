@@ -3,7 +3,8 @@
 // Uses CHROME_PATH (or the Playwright Chromium in /opt/pw-browsers when present) instead of downloading one.
 import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
-import { existsSync, mkdirSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { existsSync, mkdirSync, renameSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -42,4 +43,10 @@ await renderMedia({
     if (p !== last) { last = p; console.log(`render ${p * 10}%`) }
   },
 })
-console.log('wrote', outputLocation)
+// Master the audio for social: -14 LUFS integrated, -1 dBTP (Reels / TikTok / Shorts normalise around there).
+// Video is copied, not re-encoded.
+const tmp = outputLocation.replace(/\.mp4$/, '.master.mp4')
+execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', outputLocation, '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1:LRA=11',
+  '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp])
+renameSync(tmp, outputLocation)
+console.log('wrote', outputLocation, '(audio mastered to -14 LUFS)')

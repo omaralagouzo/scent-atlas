@@ -16,8 +16,8 @@ const story = args[0]
 const opt = (f: string) => (args.includes(f) ? args[args.indexOf(f) + 1] : undefined)
 if (!story) throw new Error('usage: npx tsx scripts/voiceover.mts <story> [--voice id] [--model id] [--only a,b]')
 
-// A calm, warm narrator by default; change per story with --voice (ElevenLabs voice library id).
-const voice = opt('--voice') ?? process.env.ELEVENLABS_VOICE_ID ?? 'JBFqnCBsd6RMkjVDRZzb'
+// One narrator for every video (channel identity); change per story with --voice (ElevenLabs voice id).
+const voice = opt('--voice') ?? process.env.ELEVENLABS_VOICE_ID ?? 'nPczCjzI2devNBz1zQrb' // "Brian": the house narrator
 const model = opt('--model') ?? 'eleven_multilingual_v2'
 const only = opt('--only')?.split(',')
 const key = process.env.ELEVENLABS_API_KEY ?? 'injected-by-proxy'

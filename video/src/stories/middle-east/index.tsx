@@ -55,8 +55,8 @@ function Hook() {
         </div>
       </Safe>
       <Source tone="dark" start={40} top={1490}>Most-rated fragrances launched 2020-2025 · Scent Atlas catalog</Source>
-      <Sfx at={0} src="hit" volume={0.7} />
-      <Sfx at={30} src="whoosh" volume={0.35} />
+      <Sfx at={0} src="impact-deep" volume={0.7} />
+      <Sfx at={30} src="whoosh-air" volume={0.35} />
       <Sfx at={92} src="tick" volume={0.5} />
     </Canvas>
   )
@@ -83,8 +83,8 @@ function Reveal() {
           <span style={{ ...type.body, fontSize: 34, color: tones.light.muted }}>ratings · {khamrah.year}</span>
         </div>
       </Safe>
-      <Sfx at={4} src="pop" volume={0.7} />
-      <Sfx at={24} src="ticks" volume={0.35} />
+      <Sfx at={4} src="glass-set-down" volume={0.7} />
+      <Sfx at={24} src="counter-run" volume={0.35} />
     </Canvas>
   )
 }
@@ -123,7 +123,7 @@ function Trend() {
         </div>
       </Safe>
       <Source start={30}>Share of community ratings by launch year · {fmt(data.totals.perfumes)} fragrances · Scent Atlas</Source>
-      <Sfx at={26} src="rise" volume={0.45} />
+      <Sfx at={26} src="riser-soft" volume={0.45} />
     </Canvas>
   )
 }
@@ -160,7 +160,7 @@ function Volume() {
         </div>
       </Safe>
       <Source tone="dark" start={30}>{data.totals.me_brands} houses tagged Middle Eastern in the Scent Atlas catalog</Source>
-      <Sfx at={24} src="ticks" volume={0.35} />
+      <Sfx at={24} src="counter-run" volume={0.35} />
     </Canvas>
   )
 }
@@ -205,7 +205,7 @@ function Twins() {
         </div>
       </Safe>
       <Source start={60}>Known dupe links · Baccarat Rouge 540 has {data.br540_me_dupes_total} more · Scent Atlas</Source>
-      <Sfx at={0} src="hit" volume={0.5} />
+      <Sfx at={0} src="impact-deep" volume={0.5} />
       {Array.from({ length: 12 }, (_, i) => <Sfx key={i} at={40 + i * 3} src="tick" volume={0.25} />)}
     </Canvas>
   )
@@ -249,8 +249,8 @@ function Twist() {
         <Label style={{ marginTop: 8, ...enter(frame, 76) }}>accord match · shared notes</Label>
       </Safe>
       <Source start={50}>Angels' Share is #4 on that same list · twin link: {data.khamrah_vs_angels.basis}</Source>
-      <Sfx at={16} src="whoosh" volume={0.35} />
-      <Sfx at={70} src="rise" volume={0.3} />
+      <Sfx at={16} src="whoosh-air" volume={0.35} />
+      <Sfx at={70} src="riser-soft" volume={0.3} />
     </Canvas>
   )
 }
@@ -281,7 +281,7 @@ function Playbook() {
         </div>
       </Safe>
       <Source start={30}>Top-3 accord of 2024-25 launches · Middle Eastern houses vs everyone else</Source>
-      <Sfx at={78} src="hit" volume={0.45} />
+      <Sfx at={78} src="impact-deep" volume={0.45} />
     </Canvas>
   )
 }
@@ -347,8 +347,9 @@ function Cta() {
           </span>
         </div>
       </AbsoluteFill>
-      <Sfx at={2} src="pop" volume={0.7} />
-      <Sfx at={2} src="shimmer" volume={0.35} />
+      <Sfx at={2} src="glass-set-down" volume={0.7} />
+      <Sfx at={2} src="sparkle-chime" volume={0.3} />
+      <Sfx at={20} src="perfume-spray" volume={0.5} />
     </Canvas>
   )
 }

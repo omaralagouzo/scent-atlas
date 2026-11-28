@@ -226,7 +226,53 @@ def story_dupe_myth(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth}
+def post_json(api: str, path: str, body: dict):
+    req = urllib.request.Request(api + path, data=json.dumps(body).encode(), headers={**UA, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+# the experiment: each round is three signature notes, in the layers the original lists them in
+THREE_NOTES_ROUNDS = [
+    {"id": "aventus", "target": 9828, "notes": [("black-currant", "top"), ("pineapple", "middle"), ("birch", "base")]},
+    {"id": "br540", "target": 33519, "notes": [("saffron", "top"), ("jasmine", "top"), ("amberwood", "middle")]},
+]
+THREE_NOTES_MIN_VOTES = 1000  # only perfumes people know (the same filter is preset in the recording)
+
+
+def story_three_notes(db: sqlite3.Connection, api: str) -> dict:
+    """Experiment: can three notes find a perfume among the whole catalog?"""
+    cache: dict = {}
+    rounds = []
+    for r in THREE_NOTES_ROUNDS:
+        res = post_json(api, "/api/similar", {"notes": [{"slug": s, "layer": l} for s, l in r["notes"]],
+                                              "filters": {"votes_min": THREE_NOTES_MIN_VOTES}, "offset": 0, "limit": 60})
+        ids = [x["id"] for x in res["results"]]
+        target = perfume(api, r["target"], cache)
+        notes = {n["slug"]: n for layer in target["pyramid"].values() for n in layer}
+        def all_notes(p):
+            return [n["name"] for layer in ("top", "middle", "base", "general") for n in p["pyramid"].get(layer, [])]
+
+        top = [dict(short(perfume(api, x["id"], cache)), score=round(x["score"], 3),
+                    notes=all_notes(perfume(api, x["id"], cache))) for x in res["results"][:3]]
+        rounds.append({
+            "id": r["id"],
+            "notes": [dict(notes[s], layer=l) if s in notes else {"slug": s, "name": s, "layer": l} for s, l in r["notes"]],
+            "target": dict(short(target), notes=all_notes(target)),
+            "target_rank": ids.index(r["target"]) + 1 if r["target"] in ids else None,
+            "candidates": res["total"],
+            "top": top,
+        })
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "totals": {"perfumes": db.execute("select count(*) from perfumes").fetchone()[0],
+                   "known": db.execute("select count(*) from perfumes where rating_count >= ?", (THREE_NOTES_MIN_VOTES,)).fetchone()[0]},
+        "min_votes": THREE_NOTES_MIN_VOTES,
+        "rounds": rounds,
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes}
 
 
 def main() -> None:

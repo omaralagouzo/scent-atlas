@@ -1,0 +1,265 @@
+{
+ "generated": "2026-11-28",
+ "totals": {
+  "perfumes": 140297,
+  "known": 4341
+ },
+ "min_votes": 1000,
+ "rounds": [
+  {
+   "id": "aventus",
+   "notes": [
+    {
+     "slug": "black-currant",
+     "name": "Black Currant",
+     "color": "#ef7b45",
+     "img": "img/n/black-currant.jpg",
+     "layer": "top"
+    },
+    {
+     "slug": "pineapple",
+     "name": "Pineapple",
+     "color": "#ef7b45",
+     "img": "img/n/pineapple.jpg",
+     "layer": "middle"
+    },
+    {
+     "slug": "birch",
+     "name": "Birch",
+     "color": "#9a6b3f",
+     "img": "img/n/birch.jpg",
+     "layer": "base"
+    }
+   ],
+   "target": {
+    "id": 9828,
+    "name": "Aventus",
+    "brand": "Creed",
+    "year": 2010,
+    "votes": 28444,
+    "rating": 4.32,
+    "img": "img/p/9828.jpg",
+    "tags": [
+     "niche"
+    ],
+    "notes": [
+     "Bergamot",
+     "Black Currant",
+     "Apple",
+     "Lemon",
+     "Pink Pepper",
+     "Pineapple",
+     "Patchouli",
+     "Moroccan Jasmine",
+     "Birch",
+     "Musk",
+     "Oakmoss",
+     "Cedarwood",
+     "Ambroxan"
+    ]
+   },
+   "target_rank": 1,
+   "candidates": 452,
+   "top": [
+    {
+     "id": 9828,
+     "name": "Aventus",
+     "brand": "Creed",
+     "year": 2010,
+     "votes": 28444,
+     "rating": 4.32,
+     "img": "img/p/9828.jpg",
+     "tags": [
+      "niche"
+     ],
+     "score": 0.524,
+     "notes": [
+      "Bergamot",
+      "Black Currant",
+      "Apple",
+      "Lemon",
+      "Pink Pepper",
+      "Pineapple",
+      "Patchouli",
+      "Moroccan Jasmine",
+      "Birch",
+      "Musk",
+      "Oakmoss",
+      "Cedarwood",
+      "Ambroxan"
+     ]
+    },
+    {
+     "id": 65525,
+     "name": "Mixed Emotions",
+     "brand": "Byredo",
+     "year": 2021,
+     "votes": 3282,
+     "rating": 3.77,
+     "img": "img/p/65525.jpg",
+     "tags": [
+      "niche"
+     ],
+     "score": 0.445,
+     "notes": [
+      "Black Currant",
+      "Mate",
+      "Tea",
+      "Violet Leaf",
+      "Birch",
+      "Papyrus"
+     ]
+    },
+    {
+     "id": 34696,
+     "name": "Club de Nuit Intense Man",
+     "brand": "Armaf",
+     "year": 2015,
+     "votes": 29183,
+     "rating": 4.07,
+     "img": "img/p/34696.jpg",
+     "tags": [
+      "dupe",
+      "middle_eastern",
+      "middle_eastern_dupe"
+     ],
+     "score": 0.437,
+     "notes": [
+      "Lemon",
+      "Pineapple",
+      "Bergamot",
+      "Black Currant",
+      "Apple",
+      "Birch",
+      "Jasmine",
+      "Rose",
+      "Musk",
+      "Ambergris",
+      "Patchouli",
+      "Vanilla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "br540",
+   "notes": [
+    {
+     "slug": "saffron",
+     "name": "Saffron",
+     "color": "#c4492f",
+     "img": "img/n/saffron.jpg",
+     "layer": "top"
+    },
+    {
+     "slug": "jasmine",
+     "name": "Jasmine",
+     "color": "#e57fa3",
+     "img": "img/n/jasmine.jpg",
+     "layer": "top"
+    },
+    {
+     "slug": "amberwood",
+     "name": "Amberwood",
+     "color": "#9a6b3f",
+     "img": "img/n/amberwood.jpg",
+     "layer": "middle"
+    }
+   ],
+   "target": {
+    "id": 33519,
+    "name": "Baccarat Rouge 540",
+    "brand": "Maison Francis Kurkdjian",
+    "year": 2015,
+    "votes": 29764,
+    "rating": 3.75,
+    "img": "img/p/33519.jpg",
+    "tags": [
+     "niche"
+    ],
+    "notes": [
+     "Saffron",
+     "Jasmine",
+     "Amberwood",
+     "Ambergris",
+     "Hedione",
+     "Fir Resin",
+     "Cedar",
+     "Sugar",
+     "Ambroxan",
+     "Oakmoss"
+    ]
+   },
+   "target_rank": 2,
+   "candidates": 1523,
+   "top": [
+    {
+     "id": 78476,
+     "name": "Club de Nuit Untold",
+     "brand": "Armaf",
+     "year": 2022,
+     "votes": 3626,
+     "rating": 4.06,
+     "img": "img/p/78476.jpg",
+     "tags": [
+      "dupe",
+      "middle_eastern",
+      "middle_eastern_dupe"
+     ],
+     "score": 0.657,
+     "notes": [
+      "Saffron",
+      "Jasmine",
+      "Amberwood",
+      "Ambergris",
+      "Fir Resin",
+      "Cedar"
+     ]
+    },
+    {
+     "id": 33519,
+     "name": "Baccarat Rouge 540",
+     "brand": "Maison Francis Kurkdjian",
+     "year": 2015,
+     "votes": 29764,
+     "rating": 3.75,
+     "img": "img/p/33519.jpg",
+     "tags": [
+      "niche"
+     ],
+     "score": 0.491,
+     "notes": [
+      "Saffron",
+      "Jasmine",
+      "Amberwood",
+      "Ambergris",
+      "Hedione",
+      "Fir Resin",
+      "Cedar",
+      "Sugar",
+      "Ambroxan",
+      "Oakmoss"
+     ]
+    },
+    {
+     "id": 70646,
+     "name": "11 11",
+     "brand": "Lake & Skye",
+     "year": 2019,
+     "votes": 1344,
+     "rating": 4.19,
+     "img": "img/p/70646.jpg",
+     "tags": [
+      "niche"
+     ],
+     "score": 0.422,
+     "notes": [
+      "Ozonic notes",
+      "Amberwood",
+      "White Musk"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -23,9 +23,10 @@ video/
     fetch_assets.py    builds src/data/<story>.json + downloads bottle/note images (catalog DB + app API)
     record_app.cjs     scripted screen recording of the app -> public/rec/<flow>/ frames + taps
     capture_screens.cjs full-page phone captures for the Phone component -> public/screens/
-    sfx.py             synthesises the sound kit + music bed -> public/sfx/
-    voiceover.mts      ElevenLabs, one clip per beat -> public/vo/<story>/ (+ durations)
-    render.mjs         renders MP4 or still frames
+    sfx.py             synthesises the free kit (tick, ticks, ...) + the music bed -> public/sfx/ (not committed)
+    sfx_library.mts    the ElevenLabs sound library -> public/sfx-library/ (committed; never generate a sound twice)
+    voiceover.mts      ElevenLabs narration, one clip per beat -> public/vo/<story>/ (committed, + durations)
+    render.mjs         renders MP4 (audio mastered to -14 LUFS) or still frames
   CONTENT_RADAR.md     which formats to make next, and why
 ```
 
@@ -82,6 +83,17 @@ ELEVENLABS_API_KEY=... npx tsx scripts/voiceover.mts dupe-myth
 ```bash
 node scripts/render.mjs dupe-myth --vo
 ```
+
+## Sound
+
+- **Library first.** `npx tsx scripts/sfx_library.mts list` shows every generated effect (id, length, tags, prompt).
+  Use one with `<Sfx at={frame} src="<id>" />`. Only when nothing fits:
+  `npx tsx scripts/sfx_library.mts add <id> "<prompt>" --seconds 1 --tags a,b`. It refuses duplicate ids and prompts
+  that look like an existing sound, normalises the new file to -1 dBFS peak, and rejects near-silent results.
+- **Synth kit** (`tick`, `ticks`, `hit`, `whoosh`, `pop`, `rise`, `shimmer`) and the music bed are free to regenerate.
+- **Voice**: one narrator for every video ("Brian", ElevenLabs `nPczCjzI2devNBz1zQrb`, set in `voiceover.mts`).
+  Lines live in `src/stories/<id>/script.ts`. Spell names for the ear ("five-forty"). Re-render one line with
+  `--only <beat>`. With `--vo`, each beat stretches to fit its line, and effects duck to 70%.
 
 ## A new story
 
