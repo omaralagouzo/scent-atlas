@@ -102,7 +102,21 @@ Use shadcn primitives first (`Button`, `Badge`, `Dialog`, `Sheet`, `DropdownMenu
 - `Page`, `PageHeader`, `SectionTitle`, `EmptyState`, `ListStatus` (`components/page.tsx`)
 - `Logo`, `Glyph`, `Wordmark` (`components/brand.tsx`)
 
+## Welcome page
+
+Signed-out visitors who open the bare site address land on `#/welcome` (`views/welcome.tsx`); members are sent on to
+the Notes library, and the header logo leads signed-out visitors back here. It is a story-style carousel of seven
+chapters (what Scent Atlas is, the shelf, rankings, friends, smells like, layering, join) with its own full-screen
+chrome (no site header or footer): it plays by itself, can be swiped or tapped through (left third goes back), pauses
+while held or with the pause button, and ends on the sign-up card. Phones get a full-screen story with segment bars;
+from `lg` a split layout with the chapter list. Scenes live in `components/welcome/` and size themselves in container
+units (`cqmin`) so one choreography scales from a phone to a desktop stage; the perfumes, notes and match score they
+show are real catalogue data (`components/welcome/data.ts`). It is the one place headlines mix in **Instrument Serif
+italic** for an accent word, and, like the signed-out welcome it replaces, its intro and join scenes use `mesh` + `grain`.
+
 ## Motion
 
 150–200ms ease-out for state changes; a spring (`ease-spring`) only for game moments (rank changes, votes).
-Everything respects `prefers-reduced-motion`.
+The welcome page is the exception: it is choreographed with `motion` (loaded with that page only) using expo-out
+entrances, faster expo-in exits, quart in-out camera moves and springs for physical objects (`components/welcome/kit.tsx`).
+Everything respects `prefers-reduced-motion` (the welcome page then stops auto-playing and skips the movement).

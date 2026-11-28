@@ -32,8 +32,10 @@ const Friends = lazy(() => import('@/views/friends'))
 const Profile = lazy(() => import('@/views/profile'))
 const PerfumePage = lazy(() => import('@/views/perfume'))
 const People = lazy(() => import('@/views/people'))
+const Welcome = lazy(() => import('@/views/welcome'))
 
 const ROUTES: [string, React.ComponentType<ViewProps>][] = [
+  ['/welcome', Welcome],
   ['/notes', Notes],
   ['/note/:slug', NoteView],
   ['/combine', Combine],
@@ -110,6 +112,8 @@ function NamePrompt() {
 
 export default function App() {
   const { status, down } = useStatus()
+  // the welcome page brings its own full-screen chrome
+  const welcome = useLocation().path === '/welcome'
   useEffect(() => {
     // "/" focuses the page's own search box (or opens global search)
     const onKey = (e: KeyboardEvent) => {
@@ -133,12 +137,12 @@ export default function App() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-card focus:px-3 focus:py-2" onClick={(e) => (e.preventDefault(), document.getElementById('main')?.focus())}>
         Skip to content
       </a>
-      <Header />
-      <Ribbon status={status} down={down} />
+      {!welcome && <Header />}
+      {!welcome && <Ribbon status={status} down={down} />}
       <main id="main" tabIndex={-1} className="min-h-[70vh] outline-none">
         <Router />
       </main>
-      <Footer />
+      {!welcome && <Footer />}
       <ProfileEditor />
       <NamePrompt />
       <CommandPalette />
