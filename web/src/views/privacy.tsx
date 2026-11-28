@@ -159,7 +159,7 @@ export default function PrivacyView(_: ViewProps) {
 
       <p className="border-t pt-6 text-sm text-muted-foreground">
         Perfume names, brands and bottle images belong to their respective owners. Scent Atlas is not affiliated with any brand. Catalogue data is adapted
-        from open community datasets licensed under{' '}
+        from open datasets by Decant and olgagmiufana1, licensed under{' '}
         <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-foreground">
           CC BY-NC-SA 4.0
         </a>
