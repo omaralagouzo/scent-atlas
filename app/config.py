@@ -63,6 +63,8 @@ class Settings:
     site_env: str = "production"             # SITE_ENV: production | development (dev: banner, noindex, demo data)
     seed_demo: bool = False                  # SEED_DEMO=1: fill an EMPTY user database with made-up demo data
     google_maps_key: str | None = None       # GOOGLE_MAPS_API_KEY: browser key (Maps JS + Places), domain-restricted
+    google_client_id: str | None = None      # GOOGLE_CLIENT_ID: OAuth client for "Continue with Google" (with the secret)
+    google_client_secret: str | None = field(default=None, repr=False)  # GOOGLE_CLIENT_SECRET
     extra: dict = field(default_factory=dict)
 
     @classmethod
@@ -101,6 +103,8 @@ class Settings:
             site_env="development" if (e.get("SITE_ENV") or "").strip().lower() in ("dev", "development") else "production",
             seed_demo=_bool(e.get("SEED_DEMO")),
             google_maps_key=(e.get("GOOGLE_MAPS_API_KEY") or "").strip() or None,
+            google_client_id=(e.get("GOOGLE_CLIENT_ID") or "").strip() or None,
+            google_client_secret=(e.get("GOOGLE_CLIENT_SECRET") or "").strip() or None,
         )
 
     def with_(self, **kw) -> "Settings":

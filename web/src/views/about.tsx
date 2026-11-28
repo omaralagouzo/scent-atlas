@@ -49,6 +49,11 @@ export default function AboutView(_: ViewProps) {
           are signed in, your account. There is no Google Analytics, no advertising and nothing is shared with anyone. IP addresses are never stored, and visit
           records are deleted after about a year.
         </p>
+        <p>
+          Your email address is used for your account and, if you left the box ticked when you signed up, for the Scent Atlas newsletter (a couple of emails a
+          month at most). It is never sold or shared. You can unsubscribe with the link in any newsletter or from the account menu. If you sign in with Google,
+          we receive only your name, email address and Google account ID.
+        </p>
       </Section>
 
       <Section title="Data">

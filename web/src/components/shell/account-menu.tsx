@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { LogOut, Moon, Sun, UserRound } from 'lucide-react'
+import { Check, LogOut, Mail, Moon, Sun, UserRound } from 'lucide-react'
 import { toast } from 'sonner'
 import { api } from '@/lib/api'
 import { authDialog, session, useSession } from '@/lib/store'
@@ -20,6 +20,16 @@ import { openProfileEditor } from '@/components/profile-editor'
 import { DeleteAccountDialog, PasswordDialog } from './auth-dialog'
 
 export { UserAvatar }
+
+async function setNewsletter(on: boolean) {
+  try {
+    await api.put('/api/me/newsletter', { on })
+    await session.refresh()
+    toast(on ? 'You are subscribed to the newsletter.' : 'You are unsubscribed from the newsletter.')
+  } catch {
+    toast('Could not update the newsletter setting.')
+  }
+}
 
 async function signOut() {
   try {
@@ -73,8 +83,13 @@ export function AccountMenu() {
             {theme === 'dark' ? <Sun /> : <Moon />}
             {theme === 'dark' ? 'Light theme' : 'Dark theme'}
           </DropdownMenuItem>
+          <DropdownMenuItem onSelect={(e) => (e.preventDefault(), setNewsletter(!user.newsletter))}>
+            <Mail />
+            Newsletter
+            {user.newsletter && <Check className="ml-auto" aria-label="subscribed" />}
+          </DropdownMenuItem>
           <DropdownMenuSeparator />
-          <DropdownMenuItem onSelect={() => setPw(true)}>Change password</DropdownMenuItem>
+          <DropdownMenuItem onSelect={() => setPw(true)}>{user.has_password === false ? 'Set a password' : 'Change password'}</DropdownMenuItem>
           <DropdownMenuItem onSelect={() => setDel(true)} className="text-destructive focus:text-destructive">
             Delete account…
           </DropdownMenuItem>

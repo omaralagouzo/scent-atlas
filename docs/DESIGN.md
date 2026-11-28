@@ -122,6 +122,9 @@ from `lg` a split layout with the chapter list. Scenes live in `components/welco
 units (`cqmin`) so one choreography scales from a phone to a desktop stage; the perfumes, notes and match score they
 show are real catalogue data (`components/welcome/data.ts`). It is the one place headlines mix in **Instrument Serif
 italic** for an accent word, and, like the signed-out welcome it replaces, its intro and join scenes use `mesh` + `grain`.
+Its sign-up block is **Sign up with Google** (the brand button, Google's G on a white disc), **Sign up with email**
+(quiet) and the newsletter line, ticked by default with a "What you'll get" details dialog (`components/signup.tsx`;
+the same pieces sit at the top of the sign-up dialog).
 
 ## Motion
 

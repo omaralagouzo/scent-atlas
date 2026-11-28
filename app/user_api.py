@@ -7,10 +7,12 @@ from dataclasses import dataclass
 from urllib.parse import urlencode
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 
 import analytics
 import auth
+import google_auth
 import market_api
 import collection
 import layer_api
@@ -70,7 +72,16 @@ def clear_session_cookie(response: Response, request: Request, settings):
 
 def public_user(u: dict) -> dict:
     return {"id": u["id"], "username": u["username"], "email": u["email"], "created_at": u["created_at"],
-            **social_api.name_fields(u), "needs_name": social_api.needs_name(u)}
+            **social_api.name_fields(u), "needs_name": social_api.needs_name(u),
+            "has_password": u.get("password_hash") != userdb.NO_PASSWORD, "google": bool(u.get("google_sub")),
+            "newsletter": u.get("newsletter_at") is not None}
+
+
+def google_mode(settings) -> str:
+    """on: configured. preview: not configured, but the button is shown on the development site. off: hidden."""
+    if settings.google_client_id and settings.google_client_secret:
+        return "on"
+    return "preview" if settings.site_env == "development" else "off"
 
 
 def sanitize_state(cat, kind: str, state: dict) -> dict:
@@ -132,6 +143,11 @@ class SignupBody(BaseModel):
     username: str = Field(max_length=64)
     email: str = Field(max_length=320)
     password: str = Field(max_length=1024)
+    newsletter: bool = False
+
+
+class NewsletterBody(BaseModel):
+    on: bool
 
 
 class LoginBody(BaseModel):
@@ -145,7 +161,7 @@ class PasswordBody(BaseModel):
 
 
 class DeleteBody(BaseModel):
-    password: str = Field(max_length=1024)
+    password: str = Field(default="", max_length=1024)
 
 
 class FavBody(BaseModel):
@@ -183,6 +199,11 @@ class HistoryBody(BaseModel):
     kind: str
     perfume_id: int | None = None
     state: dict | None = None
+
+
+def secrets_equal(a: str, b: str) -> bool:
+    import secrets
+    return secrets.compare_digest(a.encode(), b.encode())
 
 
 def csrf_guard(request: Request):
@@ -257,7 +278,8 @@ def make_router(ctx: Ctx) -> APIRouter:
         if problem:
             raise HTTPException(422, problem)
         try:
-            user = store.create_user(username, email, auth.hash_password(body.password), *(names or (None, None)))
+            user = store.create_user(username, email, auth.hash_password(body.password), *(names or (None, None)),
+                                     newsletter=body.newsletter)
         except ValueError as e:
             raise HTTPException(409, "That username is already taken." if str(e) == "username"
                                 else "An account with that email already exists.")
@@ -273,16 +295,98 @@ def make_router(ctx: Ctx) -> APIRouter:
         user = store.find_user(ident) if ident else None
         ok = auth.verify_password(user["password_hash"] if user else None, body.password)
         if not (user and ok):
+            if user and user["password_hash"] == userdb.NO_PASSWORD:
+                raise HTTPException(401, "This account signs in with Google. Use Continue with Google.")
             raise HTTPException(401, "Invalid username/email or password.")
         if auth.needs_rehash(user["password_hash"]):
             store.update_hash(user["id"], auth.hash_password(body.password))
+        signed_in(user)
+        start_session(response, request, user["id"])
+        return {"user": public_user(user)}
+
+    def signed_in(user):
         store.touch_login(user["id"])
         if social_api.needs_name(user) and not store.has_notification(user["id"], "name_reminder"):
             store.notify(user["id"], "name_reminder")   # once; it goes away when they set their name
         if not store.has_address(user["id"]) and not store.has_notification(user["id"], "address_reminder"):
             store.notify(user["id"], "address_reminder")  # once; it goes away when they add an address
-        start_session(response, request, user["id"])
-        return {"user": public_user(user)}
+
+    # ---- continue with Google ------------------------------------------------------------------
+    def google_redirect_uri(request: Request) -> str:
+        scheme = "https" if is_https(request, settings) else "http"
+        return f"{scheme}://{request.headers.get('host', '').strip().lower()}/api/auth/google/callback"
+
+    def back_to_welcome(reason: str, request: Request):
+        r = RedirectResponse(f"/#/welcome?auth={reason}", status_code=303)
+        r.delete_cookie(google_auth.STATE_COOKIE, path="/api/auth/google", secure=cookie_is_secure(request, settings))
+        return r
+
+    @router.get("/auth/google/start")
+    def google_start(request: Request, newsletter: int = 1):
+        if google_mode(settings) != "on":
+            return back_to_welcome("google_unavailable", request)
+        limited(ctx.limit_login_ip, f"ip:{ip_of(request)}")
+        flow, challenge = google_auth.new_flow(bool(newsletter))
+        r = RedirectResponse(google_auth.auth_url(settings.google_client_id, google_redirect_uri(request), flow, challenge),
+                             status_code=303)
+        r.set_cookie(google_auth.STATE_COOKIE, google_auth.pack(flow), max_age=google_auth.STATE_MAX_AGE,
+                     path="/api/auth/google", httponly=True, samesite="lax", secure=cookie_is_secure(request, settings))
+        return r
+
+    @router.get("/auth/google/callback")
+    def google_callback(request: Request, code: str = "", state: str = "", error: str = ""):
+        if google_mode(settings) != "on":
+            return back_to_welcome("google_unavailable", request)
+        if error:
+            return back_to_welcome("google_cancelled", request)
+        flow = google_auth.unpack(request.cookies.get(google_auth.STATE_COOKIE))
+        if not flow or not code or not secrets_equal(state, flow["s"]):
+            return back_to_welcome("google_expired", request)
+        limited(ctx.limit_login_ip, f"ip:{ip_of(request)}")
+        try:
+            tokens = google_auth.exchange(code, settings.google_client_id, settings.google_client_secret,
+                                          google_redirect_uri(request), flow["v"])
+            claims = google_auth.id_claims(tokens.get("id_token", ""), settings.google_client_id, flow["n"])
+        except (ValueError, OSError):
+            return back_to_welcome("google_failed", request)
+        if claims.get("email_verified") is not True:
+            return back_to_welcome("google_unverified", request)
+        sub, email = str(claims["sub"]), str(claims["email"]).strip()
+        user, new = store.user_by_google(sub), False
+        if user is None:
+            if store.find_user(email):
+                # never attach Google to an existing password account by email alone (account pre-hijacking)
+                return back_to_welcome("email_exists", request)
+            names = auth.clean_name(claims.get("given_name") or claims.get("name"), claims.get("family_name"))
+            names = names if isinstance(names, tuple) else (None, None)
+            for candidate in google_auth.username_candidates(claims.get("given_name"), claims.get("family_name"), email):
+                if auth.valid_username(candidate) or store.username_taken(candidate):
+                    continue
+                try:
+                    user = store.create_user(candidate, email, userdb.NO_PASSWORD, *names, google_sub=sub,
+                                             newsletter=bool(flow.get("nl")))
+                    break
+                except ValueError as e:
+                    if str(e) == "username":
+                        continue
+                    user = store.user_by_google(sub) if str(e) == "google" else None  # a parallel sign-in won
+                    if user is None:
+                        return back_to_welcome("email_exists", request)
+                    break
+            if user is None:
+                return back_to_welcome("google_failed", request)
+            new = True
+        else:
+            signed_in(user)
+        r = RedirectResponse("/#/collection?welcome=1" if new else "/#/notes", status_code=303)
+        r.delete_cookie(google_auth.STATE_COOKIE, path="/api/auth/google", secure=cookie_is_secure(request, settings))
+        start_session(r, request, user["id"])
+        return r
+
+    @router.put("/me/newsletter")
+    def newsletter_set(body: NewsletterBody, user=Depends(require_user)):
+        store.set_newsletter(user["id"], body.on)
+        return {"newsletter": body.on}
 
     @router.post("/auth/logout")
     def logout(request: Request, response: Response):
@@ -296,7 +400,7 @@ def make_router(ctx: Ctx) -> APIRouter:
     @router.post("/auth/password")
     def change_password(body: PasswordBody, request: Request, user=Depends(require_user)):
         limited(ctx.limit_pw_acct, f"pw:{user['id']}")
-        if not auth.verify_password(user["password_hash"], body.current_password):
+        if user["password_hash"] != userdb.NO_PASSWORD and not auth.verify_password(user["password_hash"], body.current_password):
             raise HTTPException(403, "Current password is incorrect.")
         problem = auth.password_problem(body.new_password, user["username"], user["email"])
         if problem:
@@ -307,7 +411,7 @@ def make_router(ctx: Ctx) -> APIRouter:
     @router.post("/auth/delete")
     def delete_account(body: DeleteBody, request: Request, response: Response, user=Depends(require_user)):
         limited(ctx.limit_pw_acct, f"pw:{user['id']}")
-        if not auth.verify_password(user["password_hash"], body.password):
+        if user["password_hash"] != userdb.NO_PASSWORD and not auth.verify_password(user["password_hash"], body.password):
             raise HTTPException(403, "Password is incorrect.")
         store.delete_user(user["id"])
         clear_session_cookie(response, request, settings)
@@ -323,8 +427,8 @@ def make_router(ctx: Ctx) -> APIRouter:
     def me(response: Response, user=Depends(current_user)):
         response.headers["Cache-Control"] = "no-store"
         if user is None:
-            return {"user": None, "favorites": {"perfumes": [], "notes": []}, "statuses": {}}
-        return {"user": {**public_user(user), "top": social_api.top_summaries(store, cat, [user["id"]]).get(user["id"]),
+            return {"user": None, "favorites": {"perfumes": [], "notes": []}, "statuses": {}, "google": google_mode(settings)}
+        return {"google": google_mode(settings), "user": {**public_user(user), "top": social_api.top_summaries(store, cat, [user["id"]]).get(user["id"]),
                          "has_address": store.has_address(user["id"])},
                 "favorites": store.list_favorites(user["id"]), "statuses": statuses_compact(user["id"])}
 
