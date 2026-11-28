@@ -1,4 +1,6 @@
 {
   "_doc": "How the narrator should SAY names (voice only; on-screen text keeps the real spelling). Keys match whole words, any case; possessive 's is kept. Respell phonetically with dashes, capitals mark stress, keep each respelling one token (no spaces) so word cues still find the original word. Add a word the first time the voice gets it wrong; see .claude/skills/scent-atlas-video/SKILL.md.",
-  "words": {}
+  "words": {
+    "Bujairami": "Boo-JAIR-ah-mee"
+  }
 }

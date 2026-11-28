@@ -35,7 +35,7 @@ const presentation = (k: TransitionKind): TransitionPresentation<any> => {
   }
 }
 
-const tDur = (b: Beat) => (b.enter === 'cut' ? 0 : b.enterDur ?? (b.enter === 'dust' ? 26 : 12))
+export const tDur = (b: Beat) => (b.enter === 'cut' ? 0 : b.enterDur ?? (b.enter === 'dust' ? 26 : 12))
 
 /** Frame at which each beat starts on the master timeline (transitions overlap the previous beat). */
 export function beatStarts(beats: Beat[]) {

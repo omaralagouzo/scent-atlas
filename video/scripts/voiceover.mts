@@ -6,7 +6,7 @@
 // Then render with the voice track:  node scripts/render.mjs <story> --vo
 // The key can also be injected by a proxy (cloud sessions): any placeholder value works then.
 import { execFileSync } from 'node:child_process'
-import { mkdirSync, writeFileSync, existsSync, readFileSync } from 'node:fs'
+import { mkdirSync, writeFileSync, existsSync, readFileSync, renameSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -52,7 +52,14 @@ if (args.includes('--say')) {
   process.exit(0)
 }
 
-const { script } = (await import(path.join(root, 'src/stories', story, 'script.ts'))) as { script: Record<string, string> }
+const mod = (await import(path.join(root, 'src/stories', story, 'script.ts'))) as { script: Record<string, string>; voice?: { model?: string; voiceId?: string; tempo?: number } }
+// tempo > 1 speeds the delivery up after generation (pitch kept, timings scaled): v3 ignores most speed settings
+const tempo = mod.voice?.tempo ?? 1
+const script = mod.script
+// a story can pick its voice model (e.g. eleven_v3 for directed delivery: [tags], CAPS, "...")
+const storyModel = opt('--model') ?? mod.voice?.model ?? model
+const storyVoice = opt('--voice') ?? mod.voice?.voiceId ?? voice
+const v3 = storyModel.startsWith('eleven_v3')
 const ids = Object.keys(script)
 
 // Guard: the voice misreads digit groups ("4,341"). Numbers >= 1000 must be written out (src/engine/spoken.ts);
@@ -88,12 +95,15 @@ function toWords(a: { characters: string[]; character_start_times_seconds: numbe
 
 for (const [i, id] of ids.entries()) {
   if (only && !only.includes(id)) continue
-  const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}/with-timestamps?output_format=mp3_44100_128`, {
+  const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${storyVoice}/with-timestamps?output_format=mp3_44100_128`, {
     method: 'POST',
     headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
+    body: JSON.stringify(v3 ? {
+      // v3 takes its direction from the text itself; stability 0.5 = "natural"
+      text: forVoice(script[id]), model_id: storyModel, voice_settings: { stability: 0.5 },
+    } : {
       text: forVoice(script[id]),
-      model_id: model,
+      model_id: storyModel,
       // neighbouring lines keep the intonation continuous across beats
       previous_text: i > 0 ? forVoice(script[ids[i - 1]]) : undefined,
       next_text: i < ids.length - 1 ? forVoice(script[ids[i + 1]]) : undefined,
@@ -104,10 +114,17 @@ for (const [i, id] of ids.entries()) {
   const file = path.join(out, `${id}.mp3`)
   const body = (await res.json()) as { audio_base64: string; alignment: Parameters<typeof toWords>[0] }
   writeFileSync(file, Buffer.from(body.audio_base64, 'base64'))
+  if (tempo !== 1) {
+    const tmp = file.replace(/\.mp3$/, '.tmp.mp3')
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-filter:a', `atempo=${tempo}`, '-b:a', '128k', tmp])
+    renameSync(tmp, file)
+    for (const k of ['character_start_times_seconds', 'character_end_times_seconds'] as const) body.alignment[k] = body.alignment[k].map((t) => t / tempo)
+  }
   const sec = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString().trim())
   // word timings let the video land animations on the words (useCue in src/engine/story.tsx)
   manifest[id] = { sec: Math.round(sec * 1000) / 1000, words: toWords(body.alignment).map((w) => ({ ...w, w: realWord(w.w) })) }
   console.log(`${id}: ${sec.toFixed(2)}s  "${script[id]}"`)
 }
+for (const k of Object.keys(manifest)) if (!(k in script)) delete manifest[k]
 writeFileSync(manifestPath, JSON.stringify(manifest, null, 1))
 console.log('wrote', manifestPath)

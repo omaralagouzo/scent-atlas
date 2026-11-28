@@ -1,7 +1,8 @@
 import { AbsoluteFill, Composition, staticFile } from 'remotion'
 import { ProgressRail } from './engine/components/chrome'
-import { beatStarts, SfxGain, Story, type Beat, type VoWord } from './engine/story'
+import { beatStarts, SfxGain, Story, tDur, type Beat, type VoWord } from './engine/story'
 import { FRAME } from './engine/theme'
+import { beats as bujairami } from './stories/bujairami'
 import { beats as dupeMyth } from './stories/dupe-myth'
 import { beats as dustDemo } from './stories/dust-demo'
 import { beats as middleEast } from './stories/middle-east'
@@ -9,9 +10,12 @@ import { beats as threeNotes } from './stories/three-notes'
 
 type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]> }
 
-/** Beats with durations stretched so each voiceover line fits (line + a short breath), never shortened. */
+/**
+ * Beats with durations stretched so each voiceover line fits (line + a short breath), never shortened. The next
+ * beat's transition overlaps this one, so its length is added: the breath survives a long (dust) transition.
+ */
 function fitted(beats: Beat[], durs: Record<string, number>) {
-  return beats.map((b) => (durs[b.id] ? { ...b, dur: Math.max(b.dur, durs[b.id]) } : b))
+  return beats.map((b, i) => (durs[b.id] ? { ...b, dur: Math.max(b.dur, durs[b.id] + (beats[i + 1] ? tDur(beats[i + 1]) : 0)) } : b))
 }
 
 /**
@@ -36,7 +40,7 @@ function storyComposition(id: string, beats: Beat[]) {
         type Entry = number | { sec: number; words: VoWord[] }
         const man: Record<string, Entry> = await (await fetch(staticFile(`vo/${id}/manifest.json`))).json()
         const sec = (e: Entry) => (typeof e === 'number' ? e : e.sec)
-        const durs = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, Math.ceil(sec(e) * FRAME.fps) + 22]))
+        const durs = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, Math.ceil(sec(e) * FRAME.fps) + 12]))
         const cues = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, typeof e === 'number' ? [] : e.words]))
         return { durationInFrames: beatStarts(fitted(beats, durs)).total, props: { ...props, durs, cues } }
       }} />
@@ -50,6 +54,7 @@ export function Root() {
       {storyComposition('dupe-myth', dupeMyth)}
       {storyComposition('three-notes', threeNotes)}
       {storyComposition('dust-demo', dustDemo)}
+      {storyComposition('bujairami', bujairami)}
     </>
   )
 }

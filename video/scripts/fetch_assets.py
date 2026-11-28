@@ -272,7 +272,27 @@ def story_three_notes(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes}
+def story_bujairami(db: sqlite3.Connection, api: str) -> dict:
+    """Bujairami feature. Catalog facts (launches by year, top ratings); brand facts are cited in the story's script.ts."""
+    by_year = [{"year": y, "n": n} for y, n in db.execute(
+        "select year, count(*) from perfumes where brand='Bujairami' and year between 2020 and 2026 group by year order by year")]
+    hectic = db.execute("select id, name, rating, rating_count from perfumes where brand='Bujairami' and name='Hectic'").fetchone()
+
+    def bottle(pid: int) -> dict:
+        r = db.execute("select id, name, brand, year, rating, rating_count from perfumes where id=?", (pid,)).fetchone()
+        img = download(f"https://fimgs.net/mdimg/perfume/375x500.{r[0]}.jpg", IMG / "p" / f"{r[0]}.jpg")
+        return {"id": r[0], "name": r[1], "brand": r[2], "year": r[3], "rating": r[4], "votes": r[5], "img": img}
+
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": db.execute("select count(*) from perfumes where brand='Bujairami'").fetchone()[0],
+        "by_year": by_year,
+        "hectic": {"rating": round(hectic[2], 2), "votes": hectic[3]},
+        "originals": {"hectic": bottle(67370), "too-damn-good": bottle(108421), "boss-life": bottle(97924)},
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami}
 
 
 def main() -> None:

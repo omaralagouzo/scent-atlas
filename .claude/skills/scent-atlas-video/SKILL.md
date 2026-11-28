@@ -166,7 +166,24 @@ small, consistent nuances, and use them every time:
   - a comment prompt fitted to the idea ("rate it /10", "what is this a dupe of?", a poll)
 - Bottle photos: the owner confirmed general web images are fine to use.
 
+## 7b. Third-party media (social clips, brand photos)
+
+- List every clip and image in `src/stories/<id>/media.json` (source URL, in point, length, credit).
+- `scripts/fetch_media.py <id>` re-downloads and re-cuts them. Files are not committed.
+- Clips are muted, 2-6s long, shown in a `ClipCard`, and always credited on screen (`@handle · TikTok`).
+- Use the brand's own clips first, reviewers' clips sparingly.
+- If a video's captions can tell us what a person said, read them; founder interviews are the best source for origin
+  stories.
+
 ## 9. Lessons log (newest first, add an entry every time)
+
+- **2026-11-29. First voice-first video (Bujairami).**
+  - eleven_v3 (`voice = { model: 'eleven_v3' }` in script.ts) directs the delivery with [tags], CAPS and "...".
+    It is slower than v2: every "..." costs about 0.5-1s, so keep them for the hook and the payoff only, and use
+    `tempo` (about 1.1) in script.ts.
+  - Budget about 120-150 spoken words for 60s.
+  - Node's fetch only goes through the cloud proxy (which injects the ElevenLabs key) with `NODE_USE_ENV_PROXY=1`.
+  - A long transition would eat the pause between two lines, so `fitted()` in Root adds the next transition's length.
 
 - **2026-11-28. Owner feedback: the videos felt fitted to the voice, not paced by it.**
   - New order: script → voice → video.
