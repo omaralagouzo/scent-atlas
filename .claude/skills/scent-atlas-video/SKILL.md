@@ -101,6 +101,10 @@ small, consistent nuances, and use them every time:
 - Lines live in `src/stories/<id>/script.ts`, one per beat, built from the data.
 - **Numbers of 1,000 or more must be words.** Use `about()` (e.g. "over four thousand") or `words()` from
   `src/engine/spoken.ts`. `voiceover.mts` refuses lines with digit groups. Years (2019) are fine.
+- **Pronunciations** live in `video/pronunciations.json`. They are applied to the voice text only: on-screen text keeps
+  the real spelling, and word timings map back to the real word. Audition a candidate with
+  `npx tsx scripts/voiceover.mts --say "text" --out out/x.mp3` and let the owner pick. The current key can't create
+  ElevenLabs pronunciation dictionaries, so we do it ourselves.
 - Spell names for the ear: "Baccarat Rouge five-forty".
   - Known names to watch: Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit.
   - For repeat offenders, add an ElevenLabs pronunciation dictionary (alias rules work on multilingual v2; phoneme

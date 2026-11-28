@@ -14,13 +14,43 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const args = process.argv.slice(2)
 const story = args[0]
 const opt = (f: string) => (args.includes(f) ? args[args.indexOf(f) + 1] : undefined)
-if (!story) throw new Error('usage: npx tsx scripts/voiceover.mts <story> [--voice id] [--model id] [--only a,b]')
+if (!story) throw new Error('usage: npx tsx scripts/voiceover.mts <story> [--voice id] [--model id] [--only a,b]  |  --say "text" [--out f.mp3]')
 
 // One narrator for every video (channel identity); change per story with --voice (ElevenLabs voice id).
 const voice = opt('--voice') ?? process.env.ELEVENLABS_VOICE_ID ?? 'nPczCjzI2devNBz1zQrb' // "Brian": the house narrator
 const model = opt('--model') ?? 'eleven_multilingual_v2'
 const only = opt('--only')?.split(',')
 const key = process.env.ELEVENLABS_API_KEY ?? 'injected-by-proxy'
+
+// House pronunciations (pronunciations.json): respell names for the voice, then map the timings back to the real
+// words so useCue('Bujairami') still finds them.
+const pron: Record<string, string> = JSON.parse(readFileSync(path.join(root, 'pronunciations.json'), 'utf8')).words ?? {}
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+function forVoice(line: string) {
+  let out = line
+  for (const [word, say] of Object.entries(pron)) out = out.replace(new RegExp(`\\b${esc(word)}\\b`, 'gi'), say)
+  return out
+}
+const back = new Map(Object.entries(pron).map(([w, say]) => [say.toLowerCase().replace(/[^a-z0-9]/g, ''), w]))
+function realWord(spoken: string) {
+  const core = spoken.toLowerCase().replace(/'s$/, '').replace(/[^a-z0-9]/g, '')
+  const w = back.get(core)
+  return w ? spoken.replace(/^[^'.,!?;:]+/, w) : spoken
+}
+
+// --say "text" [--out file.mp3]: a one-off sample (to audition a pronunciation), not part of a story
+if (args.includes('--say')) {
+  const text = forVoice(opt('--say')!)
+  const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_128`, {
+    method: 'POST', headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text, model_id: model, voice_settings: { stability: 0.45, similarity_boost: 0.8, style: 0.25, use_speaker_boost: true, speed: 1.05 } }),
+  })
+  if (!res.ok) throw new Error(`ElevenLabs ${res.status} ${await res.text()}`)
+  const file = opt('--out') ?? path.join(root, 'out', 'say.mp3')
+  writeFileSync(file, Buffer.from(await res.arrayBuffer()))
+  console.log('wrote', file, `("${text}")`)
+  process.exit(0)
+}
 
 const { script } = (await import(path.join(root, 'src/stories', story, 'script.ts'))) as { script: Record<string, string> }
 const ids = Object.keys(script)
@@ -62,11 +92,11 @@ for (const [i, id] of ids.entries()) {
     method: 'POST',
     headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      text: script[id],
+      text: forVoice(script[id]),
       model_id: model,
       // neighbouring lines keep the intonation continuous across beats
-      previous_text: i > 0 ? script[ids[i - 1]] : undefined,
-      next_text: i < ids.length - 1 ? script[ids[i + 1]] : undefined,
+      previous_text: i > 0 ? forVoice(script[ids[i - 1]]) : undefined,
+      next_text: i < ids.length - 1 ? forVoice(script[ids[i + 1]]) : undefined,
       voice_settings: { stability: 0.45, similarity_boost: 0.8, style: 0.25, use_speaker_boost: true, speed: 1.05 },
     }),
   })
@@ -76,7 +106,7 @@ for (const [i, id] of ids.entries()) {
   writeFileSync(file, Buffer.from(body.audio_base64, 'base64'))
   const sec = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString().trim())
   // word timings let the video land animations on the words (useCue in src/engine/story.tsx)
-  manifest[id] = { sec: Math.round(sec * 1000) / 1000, words: toWords(body.alignment) }
+  manifest[id] = { sec: Math.round(sec * 1000) / 1000, words: toWords(body.alignment).map((w) => ({ ...w, w: realWord(w.w) })) }
   console.log(`${id}: ${sec.toFixed(2)}s  "${script[id]}"`)
 }
 writeFileSync(manifestPath, JSON.stringify(manifest, null, 1))
