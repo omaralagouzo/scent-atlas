@@ -1,10 +1,29 @@
-// Shared sign-up state: the newsletter tick (on by default, the same on the welcome page and in the sign-up dialog)
+// Shared sign-up state: the newsletter tick (on by default outside the EU/EEA/UK, the same on the welcome page and in
+// the sign-up dialog)
 // and "Continue with Google", which leaves the page for Google and comes back signed in (see app/google_auth.py).
 import { useSyncExternalStore } from 'react'
 import { toast } from 'sonner'
 import { session } from './store'
 
-let newsletter = true
+/** EU, EEA and UK visitors (GDPR / UK GDPR): a pre-ticked box is not valid consent there, so the newsletter box starts
+ * unticked. Read from the device's time zone (no IP lookup). Errs strict: every Europe/* zone, the EU's outermost
+ * regions, Cyprus, Iceland and an unknown time zone all count. */
+const EU_UK_TZ =
+  /^(Europe\/.+|Atlantic\/(Canary|Madeira|Azores|Faroe|Reykjavik)|Asia\/(Nicosia|Famagusta)|Arctic\/Longyearbyen|Indian\/(Reunion|Mayotte)|America\/(Guadeloupe|Martinique|Cayenne|Marigot))$/
+
+export function needsOptIn(tz?: string): boolean {
+  try {
+    const zone = tz ?? Intl.DateTimeFormat().resolvedOptions().timeZone
+    return !zone || EU_UK_TZ.test(zone)
+  } catch {
+    return true
+  }
+}
+
+/** whether the newsletter box starts ticked for this visitor */
+export const NEWSLETTER_DEFAULT = !needsOptIn()
+
+let newsletter = NEWSLETTER_DEFAULT
 const subs = new Set<() => void>()
 
 export const newsletterPref = {

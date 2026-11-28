@@ -144,8 +144,9 @@ account, the visitor is asked to sign in with the password instead.
 
 ## Newsletter
 
-Sign-up includes the newsletter unless the visitor unticks it (`users.newsletter_at` = when they agreed; members can
-switch it off in the account menu). Admin -> `GET /api/admin/newsletter.csv` downloads the subscribers (email, name,
+The newsletter box on the sign-up form starts ticked, except for visitors whose device time zone is in the EU, EEA or
+UK (or unknown), where a pre-ticked box is not valid consent: there it starts unticked (`needsOptIn` in
+`web/src/lib/signup.ts`). `users.newsletter_at` = when they agreed; members can switch it off in the account menu. Admin -> `GET /api/admin/newsletter.csv` downloads the subscribers (email, name,
 username, date, google/email) for the mailing tool. Every newsletter must carry an unsubscribe link, and unsubscribes
 from the mailing tool should be reflected back (switch the member off) before the next export.
 

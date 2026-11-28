@@ -54,8 +54,9 @@ export default function PrivacyView(_: ViewProps) {
       <Section title="Email and the newsletter">
         <p>Your email address is used to identify your account and, if you agreed to it, to send you the Scent Atlas newsletter.</p>
         <p>
-          Signing up includes the newsletter unless you untick the box on the sign-up form. It carries new releases, layering ideas and community favourites,
-          a couple of times a month at most. We keep the date you agreed. You can unsubscribe with the link in any newsletter or with <b>Newsletter</b> in
+          It carries new releases, layering ideas and community favourites, a couple of times a month at most. In the EU, the EEA and the UK the newsletter
+          box on the sign-up form starts unticked, and you get the newsletter only if you tick it. Elsewhere it starts ticked and you can untick it. We go by
+          your device's time zone to tell which applies. We keep the date you agreed. You can unsubscribe with the link in any newsletter or with <b>Newsletter</b> in
           the account menu, and we stop sending it.
         </p>
       </Section>
@@ -139,6 +140,16 @@ export default function PrivacyView(_: ViewProps) {
         <p>
           If you are in the EU or UK you also have the right to ask for a copy of your data, to object to how it is used, and to complain to your data
           protection authority.
+        </p>
+      </Section>
+
+      <Section title="Contact">
+        <p>
+          Questions about your data or this policy, or a request to see or remove what we hold about you: write to{' '}
+          <a href="mailto:omaragouz@gmail.com" className="font-medium text-foreground underline decoration-border underline-offset-[3px] hover:decoration-foreground">
+            omaragouz@gmail.com
+          </a>
+          .
         </p>
       </Section>
 
