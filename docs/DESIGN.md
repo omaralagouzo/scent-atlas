@@ -66,7 +66,7 @@ or its row: either starts a new stacking context and the photo's white backgroun
 Top bar: **Discover fragrances** (a menu of the exploring tools, each with a one-line explanation: Smells like,
 Layering, Notes library, Combination search, Scent pyramid builder), **Discover people**, **Friends** and **My
 Collection**; then search, the notifications bell, the theme switch and the account menu. Below `lg` the same links
-scroll sideways under the header. The footer only names the site and links to About & credits.
+scroll sideways under the header. The footer only names the site and links to About (who we are, what we do, our members) and Privacy (the privacy policy, `views/privacy.tsx`; keep it in step with what the code does).
 
 ## Pages for things
 
@@ -114,7 +114,7 @@ units (`cqmin`) so one choreography scales from a phone to a desktop stage; the 
 show are real catalogue data (`components/welcome/data.ts`). It is the one place headlines mix in **Instrument Serif
 italic** for an accent word, and, like the signed-out welcome it replaces, its intro and join scenes use `mesh` + `grain`.
 Its sign-up block is **Sign up with Google** (the brand button, Google's G on a white disc), **Sign up with email**
-(quiet) and the newsletter line, ticked by default with a "What you'll get" details dialog (`components/signup.tsx`;
+(quiet) and the newsletter line, ticked by default (unticked for EU/EEA/UK time zones) with a "What you'll get" details dialog (`components/signup.tsx`;
 the same pieces sit at the top of the sign-up dialog).
 
 ## Motion

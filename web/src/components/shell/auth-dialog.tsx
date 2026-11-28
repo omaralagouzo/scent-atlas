@@ -175,7 +175,12 @@ export function AuthDialog() {
               {login ? 'Create an account' : 'Sign in'}
             </button>
           </p>
-          <p className="text-center text-xs text-muted-foreground">Browsing and searching never need an account.</p>
+          <p className="text-center text-xs text-muted-foreground">
+            Browsing and searching never need an account.{' '}
+            <a href="#/privacy" onClick={() => authDialog.close(false)} className="underline underline-offset-2 hover:text-foreground">
+              Privacy
+            </a>
+          </p>
         </form>
       </DialogContent>
     </Dialog>

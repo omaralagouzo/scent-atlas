@@ -31,7 +31,10 @@ export function Footer() {
           <Glyph size={14} className="text-brand" /> Scent Atlas
         </span>
         <a className="underline-offset-2 hover:text-foreground hover:underline" href="#/about">
-          About &amp; credits
+          About
+        </a>
+        <a className="underline-offset-2 hover:text-foreground hover:underline" href="#/privacy">
+          Privacy
         </a>
         <span className="ml-auto hidden sm:inline">
           <kbd className="rounded border bg-muted px-1.5 font-mono">/</kbd> to search

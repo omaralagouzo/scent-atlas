@@ -102,8 +102,9 @@ account, the visitor is asked to sign in with the password instead.
 
 ## Newsletter
 
-Sign-up includes the newsletter unless the visitor unticks it (`users.newsletter_at` = when they agreed; members can
-switch it off in the account menu). Admin -> `GET /api/admin/newsletter.csv` downloads the subscribers (email, name,
+The newsletter box on the sign-up form starts ticked, except for visitors whose device time zone is in the EU, EEA or
+UK (or unknown), where a pre-ticked box is not valid consent: there it starts unticked (`needsOptIn` in
+`web/src/lib/signup.ts`). `users.newsletter_at` = when they agreed; members can switch it off in the account menu. Admin -> `GET /api/admin/newsletter.csv` downloads the subscribers (email, name,
 username, date, google/email) for the mailing tool. Every newsletter must carry an unsubscribe link, and unsubscribes
 from the mailing tool should be reflected back (switch the member off) before the next export.
 
@@ -207,9 +208,10 @@ The catalogue is derived from public Fragrantica-based datasets released under *
 olgagmiufana1: <https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset>; further sources are listed in
 `data/BUILD_REPORT.md`). Therefore:
 
-* the site must stay **non-commercial** (no ads, no paid tier) and credit those sources - the `#/about` page does
-  this and every page's footer links to it ("About & credits"); do not remove either;
+* the site must stay **non-commercial** (no ads, no paid tier) and credit those sources - the last paragraph of the
+  privacy policy (`#/privacy`, linked from every page's footer) names the dataset creators and the licence; do not
+  remove it (About deliberately carries no source or image credits);
 * the derived catalogue (`data/deploy/catalog.db.gz`) stays under **CC BY-NC-SA 4.0** (share-alike);
 * bottle and note images are **(c) Fragrantica** and are only hotlinked, never stored or redistributed (no image files are in the
-  repository); a few note photos are Wikimedia Commons images credited on `#/about` (`/api/credits`);
+  repository); a few note photos are Wikimedia Commons images, credited in a caption on that note's own page (`/api/credits`);
 * the app is not affiliated with Fragrantica.
