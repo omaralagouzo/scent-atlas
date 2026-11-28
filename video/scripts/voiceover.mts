@@ -24,6 +24,17 @@ const key = process.env.ELEVENLABS_API_KEY ?? 'injected-by-proxy'
 
 const { script } = (await import(path.join(root, 'src/stories', story, 'script.ts'))) as { script: Record<string, string> }
 const ids = Object.keys(script)
+
+// Guard: the voice misreads digit groups ("4,341"). Numbers >= 1000 must be written out (src/engine/spoken.ts);
+// years (1900-2099) are fine.
+for (const [id, line] of Object.entries(script)) {
+  for (const m of line.matchAll(/\d[\d,.]*/g)) {
+    const raw = m[0].replace(/[.,]$/, '')
+    const n = Number(raw.replace(/,/g, ''))
+    const year = /^(19|20)\d\d$/.test(raw)
+    if (raw.includes(',') || (n >= 1000 && !year)) throw new Error(`${story}/${id}: write "${raw}" out in words (about()/words() in src/engine/spoken.ts): "${line}"`)
+  }
+}
 const out = path.join(root, 'public/vo', story)
 mkdirSync(out, { recursive: true })
 const manifestPath = path.join(out, 'manifest.json')

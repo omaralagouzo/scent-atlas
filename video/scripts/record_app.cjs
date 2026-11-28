@@ -67,6 +67,7 @@ async function main() {
   const page = await ctx.newPage()
   let n = 0
   const taps = []
+  const marks = [] // { kind: 'scroll', start, end } in recording frames: played back at real speed, never time-stretched
   const shot = async (k = 1) => {
     const buf = await page.screenshot({ type: 'jpeg', quality: 82 })
     for (let i = 0; i < k; i++) fs.writeFileSync(path.join(out, String(++n).padStart(4, '0') + '.jpg'), buf)
@@ -85,6 +86,7 @@ async function main() {
   }
   const smoothScroll = async (to, frames) => {
     const from = await page.evaluate(() => window.scrollY)
+    marks.push({ kind: 'scroll', start: n + 1, end: n + frames })
     for (let i = 1; i <= frames; i++) {
       await page.evaluate((y) => window.scrollTo(0, y), from + (to - from) * ease(i / frames))
       await page.waitForTimeout(30)
@@ -117,7 +119,7 @@ async function main() {
       await smoothScroll(y + s.scrollBy, s.frames)
     }
   }
-  const manifest = JSON.stringify({ flow, frames: n, width: W * SCALE, height: H * SCALE, taps }, null, 1)
+  const manifest = JSON.stringify({ flow, frames: n, width: W * SCALE, height: H * SCALE, taps, marks }, null, 1)
   fs.writeFileSync(path.join(out, 'manifest.json'), manifest)
   // the composition imports the manifest at build time (the frames themselves stay out of git)
   fs.mkdirSync(path.join(ROOT, 'src', 'data', 'rec'), { recursive: true })

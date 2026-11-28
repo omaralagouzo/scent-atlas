@@ -6,6 +6,9 @@ come from the catalog, bottles and notes from the catalog's images, and UI from 
 
 > Remotion is free for individuals and companies with up to 3 people. Larger teams need a company licence.
 
+**Rules, checklist and lessons learned:** `.claude/skills/scent-atlas-video/SKILL.md` (read it before making a video,
+update it when something changes).
+
 ## Layout
 
 ```
@@ -16,7 +19,9 @@ video/
     story.tsx          Story = beats joined by transitions + music bed + per-beat voiceover; <Sfx>
     components/        brand (animated logo), canvas (light/dark/brand + grain), text (Kinetic, Counter),
                        perfume (BottleTile, NoteBubble, ScoreRing, Rank, TagChip, Bar), chrome (Watermark,
-                       ProgressRail, Source, Phone, Callout, Captions), screenrec (app recording + taps)
+                       ProgressRail, Source, Phone, Callout, Captions), screenrec (ScreenRec / RecWindow:
+                       app recordings played as clips, scrolls at real speed, touch indicators)
+    spoken.ts          numbers for the narrator (words(), about()): never raw digit groups in voiceover lines
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
   src/data/            story data JSON (generated, committed so the composition builds)
   scripts/
@@ -26,7 +31,9 @@ video/
     sfx.py             synthesises the free kit (tick, ticks, ...) + the music bed -> public/sfx/ (not committed)
     sfx_library.mts    the ElevenLabs sound library -> public/sfx-library/ (committed; never generate a sound twice)
     voiceover.mts      ElevenLabs narration, one clip per beat -> public/vo/<story>/ (committed, + durations)
-    render.mjs         renders MP4 (audio mastered to -14 LUFS) or still frames
+    render.mjs         renders MP4 (one frame at a time, audio mastered to -14 LUFS, then QA) or still frames
+    qa.py              blink / format / loudness checks on a render (runs after every render)
+    motion_check.py    per-frame motion of a region: checks that recorded scrolls play smoothly
   CONTENT_RADAR.md     which formats to make next, and why
 ```
 

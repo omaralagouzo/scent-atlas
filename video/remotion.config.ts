@@ -5,4 +5,4 @@ import { Config } from '@remotion/cli/config'
 if (process.env.CHROME_PATH) Config.setBrowserExecutable(process.env.CHROME_PATH)
 Config.setVideoImageFormat('jpeg')
 Config.setJpegQuality(92)
-Config.setConcurrency(4)
+Config.setConcurrency(1) // parallel tabs can capture half-painted frames (see scripts/render.mjs)

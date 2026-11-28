@@ -8,7 +8,7 @@ import { Logo, Wordmark } from '../../engine/components/brand'
 import { Canvas } from '../../engine/components/canvas'
 import { Callout, Safe, Source, Watermark } from '../../engine/components/chrome'
 import { Bar, BottleTile, NoteBubble, PerfumeTitle, type PerfumeLite } from '../../engine/components/perfume'
-import { ScreenRec } from '../../engine/components/screenrec'
+import { clipLocal, ScreenRec } from '../../engine/components/screenrec'
 import { Counter, Kinetic, Label } from '../../engine/components/text'
 import { font, type } from '../../engine/fonts'
 import { enter, prog, useSpringAt } from '../../engine/motion'
@@ -81,7 +81,7 @@ const DEMO_END = 176 // recording frame where the demo hands over to the compare
 function Demo({ dur }: { dur: number }) {
   return (
     <AbsoluteFill>
-      <ScreenRec rec={rec} from={1} speed={(DEMO_END - 1) / dur} />
+      <ScreenRec rec={rec} clip={{ from: 1, to: DEMO_END, dur }} />
       <Callout at={4} until={Math.round(dur * 0.38)}>Let's test the most-duped<br />perfume on earth.</Callout>
       <Callout at={Math.round(dur * 0.43)} until={dur - 10} top={1180}>Creed Aventus:<br /><span style={{ color: ember[300] }}>{data.aventus_alternatives} known alternatives</span></Callout>
       <Sfx at={0} src="whoosh-air" volume={0.3} />
@@ -91,13 +91,14 @@ function Demo({ dur }: { dur: number }) {
   )
 }
 
-function Compare() {
+function Compare({ dur }: { dur: number }) {
+  const clip = { from: DEMO_END, to: rec.frames, dur }
   return (
     <AbsoluteFill>
-      <ScreenRec rec={rec} from={DEMO_END} speed={1} zoom={{ x: 0.12, y: 0.5, to: 1.32, start: 66, dur: 40 }} />
+      <ScreenRec rec={rec} clip={clip} zoom={{ x: 0.12, y: 0.5, to: 1.32, start: 66, dur: 40 }} />
       <Callout at={6} until={60} top={1260}>Its closest dupe:<br />Club de Nuit Intense Man</Callout>
       <Callout at={76} top={270} size={58}><span style={{ ...type.mono, color: ember[300] }}>{pct(cdnim.score)}%</span> match.<br />Not 100.</Callout>
-      <Sfx at={tapCompare - DEMO_END} src="tick" volume={0.5} />
+      <Sfx at={clipLocal(rec, clip, tapCompare)} src="tick" volume={0.5} />
       <Sfx at={76} src="impact-deep" volume={0.5} />
     </AbsoluteFill>
   )

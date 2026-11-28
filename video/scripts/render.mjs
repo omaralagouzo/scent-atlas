@@ -3,7 +3,7 @@
 // Uses CHROME_PATH (or the Playwright Chromium in /opt/pw-browsers when present) instead of downloading one.
 import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
-import { execFileSync } from 'node:child_process'
+import { execFileSync, spawnSync } from 'node:child_process'
 import { existsSync, mkdirSync, renameSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -18,6 +18,11 @@ const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : undefined)
 const local = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell'
 const browserExecutable = process.env.CHROME_PATH || (existsSync(local) ? local : null)
 const inputProps = { vo: flag('--vo'), bed: !flag('--no-bed') }
+const frameRange = opt('--frames') ? opt('--frames').split('-').map(Number) : undefined
+// One frame at a time. Parallel tabs let Chrome screenshot half-painted frames (whole elements blink for a frame),
+// and on this machine one tab is also faster (no contention). Raise only for a draft, and run QA after.
+const concurrency = Number(opt('--concurrency') ?? 1)
+const gl = opt('--gl') // e.g. swangle | angle | swiftshader | egl
 
 const serveUrl = await bundle({ entryPoint: path.join(root, 'src/index.ts'), publicDir: path.join(root, 'public') })
 const composition = await selectComposition({ serveUrl, id, inputProps, browserExecutable })
@@ -37,7 +42,8 @@ const outputLocation = opt('--out') ?? path.join(root, 'out', `${id}.mp4`)
 let last = -1
 await renderMedia({
   serveUrl, composition, codec: 'h264', outputLocation, inputProps, browserExecutable,
-  crf: 18, pixelFormat: 'yuv420p', audioCodec: 'aac', audioBitrate: '192k', concurrency: 4,
+  crf: 18, pixelFormat: 'yuv420p', audioCodec: 'aac', audioBitrate: '192k', concurrency, frameRange,
+  chromiumOptions: gl ? { gl } : {},
   onProgress: ({ progress }) => {
     const p = Math.floor(progress * 10)
     if (p !== last) { last = p; console.log(`render ${p * 10}%`) }
@@ -50,3 +56,5 @@ execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', outputLocation, '-c:v', 'copy
   '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp])
 renameSync(tmp, outputLocation)
 console.log('wrote', outputLocation, '(audio mastered to -14 LUFS)')
+const qa = spawnSync('python3', [path.join(root, 'scripts/qa.py'), outputLocation], { stdio: 'inherit' })
+if (qa.status !== 0) { console.error('QA found problems: look at the frames above before publishing'); process.exitCode = 1 }

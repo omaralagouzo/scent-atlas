@@ -10,7 +10,7 @@ import { Logo, Wordmark } from '../../engine/components/brand'
 import { Canvas } from '../../engine/components/canvas'
 import { Safe, Source, Watermark } from '../../engine/components/chrome'
 import { BottleTile, NoteBubble, PerfumeTitle, Rank, ScoreRing, TagChip, type PerfumeLite } from '../../engine/components/perfume'
-import { RecWindow, type RecManifest } from '../../engine/components/screenrec'
+import { clipLocal, RecWindow, type RecManifest } from '../../engine/components/screenrec'
 import { Kinetic, Label } from '../../engine/components/text'
 import { font, type } from '../../engine/fonts'
 import { enter, mix, prog, useSpringAt } from '../../engine/motion'
@@ -78,9 +78,9 @@ function NoteSlot({ n, at }: { n: { name: string; img?: string | null; layer: st
 }
 
 function Build({ dur, rec, round, enters, title, n }: { dur: number; rec: RecManifest; round: typeof r1; enters: number[]; title: string; n: number }) {
-  const end = RESULTS_AT(enters) + 50 // hold on the results the app returns
-  const speed = (end - 1) / dur
-  const local = (recFrame: number) => Math.round((recFrame - 1) / speed)
+  const clip = { from: 1, to: RESULTS_AT(enters) + 50, dur } // ends holding on the results the app returns
+  const local = (recFrame: number) => clipLocal(rec, clip, recFrame)
+  const scroll = rec.marks?.find((m) => m.kind === 'scroll')
   return (
     <Canvas tone="light">
       <Watermark />
@@ -93,9 +93,9 @@ function Build({ dur, rec, round, enters, title, n }: { dur: number; rec: RecMan
           {round.notes.map((note, i) => <NoteSlot key={note.slug} n={note} at={local(enters[i])} />)}
         </div>
       </div>
-      <RecWindow rec={rec} speed={speed} top={720} height={1200} pan={[[1, 100], [enters[2], 100], [RESULTS_AT(enters) - 30, 20], [999, 20]]} />
+      <RecWindow rec={rec} clip={clip} top={720} height={1200} y={100} />
       {enters.map((e, i) => <Sfx key={i} at={local(e)} src="glass-set-down" volume={0.35} />)}
-      <Sfx at={local(RESULTS_AT(enters) - 30)} src="whoosh-air" volume={0.3} />
+      {scroll && <Sfx at={local(scroll.start)} src="whoosh-air" volume={0.3} />}
     </Canvas>
   )
 }
