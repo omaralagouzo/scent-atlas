@@ -166,11 +166,11 @@ data/sources/instagram/
 
 ## 8. Session prompts (copy into a new session)
 
-- **Pipeline:** "Read CLAUDE.md and docs/CONTENT_ENGINE.md (check out the branch named in its section 8 first). Build
+- **Pipeline:** "Read CLAUDE.md and docs/CONTENT_ENGINE.md (check out the branch named in its section 9 first). Build
   workstream 1: the Telegram review loop and the new-release videos. Start by getting the Telegram chat id (I've
   messaged the bot) and sending me a test message with the current Bujairami final. Propose the design before the
   scheduled task, then build it."
-- **Discovery:** "Read CLAUDE.md and docs/CONTENT_ENGINE.md (check out the branch in section 8 first). Build workstream
+- **Discovery:** "Read CLAUDE.md and docs/CONTENT_ENGINE.md (check out the branch in section 9 first). Build workstream
   2: close the discovery learning loop (skip complete items, fill and re-check held/incomplete ones, record my reasons)
   and the Instagram sources consumer for the contract in section 6. Changes to the app go to `dev` through a PR. Check
   run #5's outcome in the dev admin data first."
