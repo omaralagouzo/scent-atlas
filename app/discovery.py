@@ -45,6 +45,14 @@ STATES = ("incomplete", "complete", "duplicate", "approved", "published", "rejec
 SOURCE_KINDS = ("official", "retailer", "news", "aggregator", "social")
 IMAGE_MAX_BYTES = 6_000_000
 
+# The backlog: what research keeps looking for, per field, on candidates in the queue and on published perfumes.
+GAP_FIELDS = ("notes", "image", "perfumers", "release_date", "gender")
+GAP_RETRY_DAYS = (3, 10, 30)    # wait after the 1st, 2nd, 3rd and later searches that found nothing
+GAP_AUTO_STOP = 3               # stop after this many empty searches (not notes: only the owner stops those)
+NEVER_AUTO_STOP = ("notes",)
+LIVE_FILL_MIN_CONF = 0.6        # a value found for an empty field of a live perfume goes live from this confidence
+AUTO_STOPPED, OWNER_STOPPED = "auto", "owner"
+
 
 # ---------------------------------------------------------------------------- cleaning
 def norm(s: str | None) -> str:
@@ -251,23 +259,34 @@ CONC_STRIP = re.compile(r"\b(eau de parfum|eau de toilette|eau de cologne|extrai
 
 def catalogue_match(cat, brand: str, name: str, conc: str | None = None) -> int | None:
     """Catalogue perfume id this candidate seems to repeat (same brand, same name; concentration-aware)."""
+    return catalogue_match_kind(cat, brand, name, conc)[0]
+
+
+def catalogue_match_kind(cat, brand: str, name: str, conc: str | None = None) -> tuple[int | None, bool]:
+    """(catalogue id it seems to repeat, exact). Exact = the very same brand and the very same name (word order and
+    punctuation aside): the catalogue already has it. Not exact = a likely repeat worth a look (brand spelled a bit
+    differently, or the same name once concentration words are set aside)."""
     nn = name_key(name)
     try:
         hits = cat.find_perfumes(f"{name}", 40, budget=0.05)
     except Exception:
-        return None
+        return None, False
     nc = norm(conc or "")
+    loose = None
     for h in hits:
         hn = name_key(h.get("name"))
         if not hn or not same_brand(brand, h.get("brand")):
             continue
         if hn == nn or hn == name_key(display_name(name, conc)):
-            return int(h["id"])
+            if brand_key(brand) == brand_key(h.get("brand")):
+                return int(h["id"]), True
+            loose = loose or int(h["id"])
+            continue
         # "Sauvage Elixir" vs "Sauvage" + conc "Elixir": compare with concentration words removed on both sides
         if (sorted(CONC_STRIP.sub("", hn).split()) == sorted(CONC_STRIP.sub("", nn).split())
                 and (not nc or nc in norm(h.get("name")) or nc in norm(name))):
-            return int(h["id"])
-    return None
+            loose = loose or int(h["id"])
+    return loose, False
 
 
 # ---------------------------------------------------------------------------- store helpers
@@ -290,8 +309,10 @@ def recompute(store, iid: int):
         state = r["state"]
         if state in ("incomplete", "complete"):
             state = "complete" if not missing else "incomplete"
-        c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(
-            missing=json.dumps(missing), overall=overall, state=state, updated_at=int(time.time())))
+        vals = dict(missing=json.dumps(missing), overall=overall, state=state)
+        if state != "published":    # a published row's updated_at is the published list's version: only real changes
+            vals["updated_at"] = int(time.time())
+        c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(**vals))
 
 
 def _merge_list(a: list, b: list) -> list:
@@ -302,10 +323,213 @@ def _merge_list(a: list, b: list) -> list:
     return out
 
 
+# ---------------------------------------------------------------------------- the backlog (gaps)
+def _jl(s, default):
+    if isinstance(s, (dict, list)):
+        return s
+    try:
+        return json.loads(s) if s else default
+    except ValueError:
+        return default
+
+
+def gaps_of(row: dict, has_image: bool) -> list[str]:
+    """The backlog fields this perfume still lacks."""
+    out = []
+    if n_notes(_jl(row.get("notes"), {})) < MIN_NOTES:
+        out.append("notes")
+    if not has_image:
+        out.append("image")
+    if not _jl(row.get("perfumers"), []):
+        out.append("perfumers")
+    if not row.get("release_date"):
+        out.append("release_date")
+    if not row.get("gender"):
+        out.append("gender")
+    return out
+
+
+def gap_info(row: dict, has_image: bool) -> dict:
+    """{field: {attempts, last_at, next_at, stopped}} for every field still missing (fresh fields have attempts 0)."""
+    g = _jl(row.get("gaps"), {})
+    return {f: {"attempts": 0, "last_at": None, "next_at": None, "stopped": None, **(g.get(f) or {})}
+            for f in gaps_of(row, has_image)}
+
+
+def due_gaps(row: dict, has_image: bool, now: float | None = None) -> list[str]:
+    """Missing fields research should look for now: not stopped, and their wait after the last search is over."""
+    now = time.time() if now is None else now
+    return [f for f, g in gap_info(row, has_image).items()
+            if not g["stopped"] and (not g["next_at"] or g["next_at"] <= now)]
+
+
+def note_search(store, iid: int, fields: list[str], now: int | None = None):
+    """Record that research looked for `fields` of this perfume: fields still missing wait longer before the next
+    search (GAP_RETRY_DAYS) and stop after GAP_AUTO_STOP empty searches (never for notes); found ones leave the
+    backlog."""
+    now = int(time.time()) if now is None else now
+    with store.eng.begin() as c:
+        r = _row(c, iid)
+        if not r:
+            return
+        still = set(gaps_of(r, _has_image(c, iid)))
+        g = {f: v for f, v in _jl(r["gaps"], {}).items() if f in still}
+        for f in fields:
+            if f not in still:
+                continue
+            e = dict(g.get(f) or {})
+            e["attempts"] = int(e.get("attempts") or 0) + 1
+            e["last_at"] = now
+            e["next_at"] = now + GAP_RETRY_DAYS[min(e["attempts"], len(GAP_RETRY_DAYS)) - 1] * 86400
+            if e["attempts"] >= GAP_AUTO_STOP and f not in NEVER_AUTO_STOP and not e.get("stopped"):
+                e["stopped"] = AUTO_STOPPED
+            g[f] = e
+        c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(gaps=json.dumps(g)))
+
+
+def set_gap_stopped(store, ids: list[int], field: str, stop: bool) -> int:
+    """The owner stops (or resumes) the search for one field of these perfumes. Resuming searches again at the next run."""
+    if field not in GAP_FIELDS:
+        raise ValueError("unknown field")
+    n = 0
+    with store.eng.begin() as c:
+        for iid in ids:
+            r = _row(c, iid)
+            if not r:
+                continue
+            g = _jl(r["gaps"], {})
+            e = dict(g.get(field) or {})
+            if stop:
+                e["stopped"] = OWNER_STOPPED
+            else:
+                e.update(stopped=None, next_at=None, attempts=0)
+            g[field] = e
+            c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(gaps=json.dumps(g)))
+            n += 1
+    return n
+
+
+# ---------------------------------------------------------------------------- merging into a published perfume
+def _merge_notes(old: dict, new: dict) -> dict:
+    """old's notes kept as they are, new ones added layer by layer (nothing the owner approved is removed)."""
+    out = {k: list(old.get(k) or []) for k in LAYERS}
+    seen = {norm(n) for k in LAYERS for n in out[k]}
+    for k in LAYERS:
+        for n in new.get(k) or []:
+            if norm(n) not in seen and len(out[k]) < 25:
+                seen.add(norm(n))
+                out[k].append(n)
+    return out
+
+
+def _supporting(sources: list[dict], conf_field: str) -> list[str]:
+    return [s["url"] for s in sources if conf_field in (s.get("supports") or [])][:5]
+
+
+def _merge_live(cur: dict, it: dict, run_id, now: int) -> tuple[dict, bool]:
+    """A new finding about a perfume that is already on the site. Empty fields are filled at once when the finding is
+    confident enough (LIVE_FILL_MIN_CONF): research filling a blank is what the backlog is for. Anything that would
+    change a value already there (or a fill that is not confident enough) waits in `pending` for the owner.
+    Returns (column updates, whether the site's catalogue data changed)."""
+    conf_old, conf_new = _jl(cur["confidence"], {}), it["confidence"]
+    pending = _jl(cur["pending"], {})
+    upd: dict = {}
+    live = False
+
+    def propose(field, value, conf_field):
+        pending[field] = {"value": value, "confidence": conf_new.get(conf_field, 0), "run_id": run_id,
+                          "found_at": now, "sources": _supporting(it["sources"], conf_field)}
+
+    def fill(field, value, conf_field, column=None):
+        nonlocal live
+        upd[column or field] = value if not isinstance(value, (list, dict)) else json.dumps(value)
+        conf_old[conf_field] = max(conf_old.get(conf_field, 0), conf_new.get(conf_field, 0))
+        pending.pop(field, None)
+        live = True
+
+    for field in ("release_date", "gender"):
+        v = it[field]
+        if not v or v == cur[field]:
+            continue
+        if not cur[field] and conf_new.get(field, 0) >= LIVE_FILL_MIN_CONF:
+            fill(field, v, field)
+        else:
+            propose(field, v, field)
+    notes_old, notes_new = _jl(cur["notes"], {}), it["notes"]
+    if n_notes(notes_new):
+        merged = _merge_notes(notes_old, notes_new)
+        if n_notes(notes_old) < MIN_NOTES and conf_new.get("notes", 0) >= LIVE_FILL_MIN_CONF:
+            if n_notes(merged) > n_notes(notes_old):
+                fill("notes", merged, "notes")
+        elif n_notes(merged) > n_notes(notes_old) or n_notes(notes_old) < MIN_NOTES:
+            propose("notes", notes_new, "notes")
+    perf_old = _jl(cur["perfumers"], [])
+    if it["perfumers"]:
+        merged_p = _merge_list(perf_old, it["perfumers"])
+        if not perf_old and conf_new.get("perfumers", 0) >= LIVE_FILL_MIN_CONF:
+            fill("perfumers", merged_p, "perfumers")
+        elif len(merged_p) > len(perf_old):
+            propose("perfumers", it["perfumers"], "perfumers")
+    if it["image_url"] and it["image_url"] != cur["image_url"]:
+        # the image itself is only fetched (and checked) afterwards; an image already shown is never swapped here
+        if not cur["image_url"] or cur.get("_no_image"):
+            upd["image_url"] = it["image_url"]
+            conf_old["image"] = max(conf_old.get("image", 0), conf_new.get("image", 0))
+        else:
+            propose("image_url", it["image_url"], "image")
+    for f in ("family", "description", "official_url", "release_status"):
+        if it[f] and not cur[f]:
+            upd[f] = it[f]
+    srcs = _jl(cur["sources"], [])
+    urls = {s["url"] for s in srcs}
+    upd["sources"] = json.dumps((srcs + [s for s in it["sources"] if s["url"] not in urls])[:30])
+    upd["confidence"] = json.dumps(conf_old)
+    upd["pending"] = json.dumps(pending) if pending else None
+    upd.update(last_run_id=run_id, attempts=(cur["attempts"] or 0) + 1)
+    if live:
+        upd["updated_at"] = now     # the published list's version changes (dev follows it)
+    return upd, live
+
+
+def apply_pending(store, iid: int, field: str, accept: bool) -> tuple[bool, bool]:
+    """The owner accepts or dismisses one waiting change. Returns (found, the site's catalogue data changed).
+    An accepted value counts as verified (confidence 1). An accepted image URL is fetched by the caller."""
+    with store.eng.begin() as c:
+        r = _row(c, iid)
+        pending = _jl(r["pending"], {}) if r else {}
+        if field not in pending:
+            return False, False
+        p = pending.pop(field)
+        vals: dict = {"pending": json.dumps(pending) if pending else None}
+        live = False
+        if accept:
+            conf = _jl(r["confidence"], {})
+            v = p["value"]
+            if field == "notes":
+                vals["notes"] = json.dumps(_merge_notes(_jl(r["notes"], {}), v) if n_notes(_jl(r["notes"], {})) else v)
+                conf["notes"] = 1.0
+            elif field == "perfumers":
+                vals["perfumers"] = json.dumps(_merge_list(_jl(r["perfumers"], []), v))
+                conf["perfumers"] = 1.0
+            elif field in ("release_date", "gender"):
+                vals[field] = v
+                conf[field] = 1.0
+            elif field == "image_url":
+                vals["image_url"] = v
+            vals["confidence"] = json.dumps(conf)
+            live = field != "image_url"
+            if live:
+                vals["updated_at"] = int(time.time())
+        c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(**vals))
+    recompute(store, iid)
+    return True, live
+
+
 def ingest(store, cat, raws: list[dict], run_id: int | None = None, origin: str = "engine") -> dict:
-    """Add or merge research results. Returns {new, updated, skipped, ids}."""
+    """Add or merge research results. Returns {new, updated, skipped, ids, live_changed, rejected}.
+    live_changed: published perfumes whose catalogue data changed (they need a deploy to show it)."""
     now = int(time.time())
-    stats = {"new": 0, "updated": 0, "skipped": 0, "ids": []}
+    stats = {"new": 0, "updated": 0, "skipped": 0, "ids": [], "live_changed": [], "rejected": 0}
     for raw in raws:
         it = clean_item(raw) if isinstance(raw, dict) else None
         if not it:
@@ -327,53 +551,70 @@ def ingest(store, cat, raws: list[dict], run_id: int | None = None, origin: str 
                         cur = r
                         break
             if cur is None:
-                dup = catalogue_match(cat, it["brand"], it["name"], it["concentration"])
+                dup, exact = catalogue_match_kind(cat, it["brand"], it["name"], it["concentration"])
                 vals = {k: it[k] for k in ("brand", "name", "concentration", "gender", "release_date", "release_status",
                                            "family", "description", "image_url", "official_url", "comment")}
+                # the very same brand and name is already in the catalogue: set aside at once (Restore brings it back)
+                state = "rejected" if exact else ("duplicate" if dup else "incomplete")
                 vals.update(key=key, perfumers=json.dumps(it["perfumers"]), notes=json.dumps(it["notes"]),
                             sources=json.dumps(it["sources"]), confidence=json.dumps(it["confidence"]), overall=0.0,
-                            missing="[]", state="duplicate" if dup else "incomplete", duplicate_of=dup, origin=origin[:60],
+                            missing="[]", state=state, duplicate_of=dup, origin=origin[:60],
+                            review_note="Already in the catalogue (set aside automatically)" if exact else None,
                             first_run_id=run_id, last_run_id=run_id, attempts=1, created_at=now, updated_at=now)
                 iid = int(c.execute(discovery_items.insert().values(**vals)).inserted_primary_key[0])
                 stats["new"] += 1
+                stats["rejected"] += int(exact)
             else:
                 cur = dict(cur)
                 iid = cur["id"]
-                if cur["state"] in ("published", "rejected"):
+                if cur["state"] == "rejected":
                     stats["skipped"] += 1
                     continue
-                conf_old, conf_new = json.loads(cur["confidence"] or "{}"), it["confidence"]
-                notes_old = json.loads(cur["notes"] or "{}")
-                upd: dict = {}
-                # a field is replaced when it was empty, or the new finding is more confident about it
-                def better(field):
-                    return conf_new.get(field, 0) > conf_old.get(field, 0)
-                for f, conf_f in (("release_date", "release_date"), ("gender", "gender"), ("concentration", "concentration")):
-                    if it[f] and (not cur[f] or better(conf_f)):
-                        upd[f] = it[f]
-                if upd.get("concentration") and not cur["concentration"] and key != cur["key"] and not c.execute(
-                        sa.select(discovery_items.c.id).where(discovery_items.c.key == key)).first():
-                    upd["key"] = key
-                if n_notes(it["notes"]) and (n_notes(notes_old) < MIN_NOTES or better("notes")):
-                    upd["notes"] = json.dumps(it["notes"])
-                if it["perfumers"]:
-                    upd["perfumers"] = json.dumps(_merge_list(json.loads(cur["perfumers"] or "[]"), it["perfumers"]))
-                for f in ("family", "description", "official_url", "release_status", "comment"):
-                    if it[f] and not cur[f]:
-                        upd[f] = it[f]
-                if it["image_url"] and (not cur["image_url"] or better("image")):
-                    upd["image_url"] = it["image_url"]
-                srcs = json.loads(cur["sources"] or "[]")
-                urls = {s["url"] for s in srcs}
-                upd["sources"] = json.dumps((srcs + [s for s in it["sources"] if s["url"] not in urls])[:30])
-                upd["confidence"] = json.dumps({k: max(conf_old.get(k, 0), conf_new.get(k, 0))
-                                                for k in set(conf_old) | set(conf_new)})
-                upd.update(last_run_id=run_id, attempts=(cur["attempts"] or 0) + 1, updated_at=now)
-                c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(**upd))
-                stats["updated"] += 1
+                if cur["state"] == "published":
+                    cur["_no_image"] = not _has_image(c, iid)
+                    upd, live = _merge_live(cur, it, run_id, now)
+                    c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(**upd))
+                    stats["updated"] += 1
+                    if live:
+                        stats["live_changed"].append(iid)
+                else:
+                    _merge_queued(c, cur, it, key, run_id, now)
+                    stats["updated"] += 1
         stats["ids"].append(iid)
         recompute(store, iid)
     return stats
+
+
+def _merge_queued(c, cur: dict, it: dict, key: str, run_id, now: int):
+    """A new finding about a candidate still in review: fields are filled or replaced by more confident findings."""
+    conf_old, conf_new = json.loads(cur["confidence"] or "{}"), it["confidence"]
+    notes_old = json.loads(cur["notes"] or "{}")
+    upd: dict = {}
+    # a field is replaced when it was empty, or the new finding is more confident about it
+    def better(field):
+        return conf_new.get(field, 0) > conf_old.get(field, 0)
+    for f, conf_f in (("release_date", "release_date"), ("gender", "gender"), ("concentration", "concentration")):
+        if it[f] and (not cur[f] or better(conf_f)):
+            upd[f] = it[f]
+    if upd.get("concentration") and not cur["concentration"] and key != cur["key"] and not c.execute(
+            sa.select(discovery_items.c.id).where(discovery_items.c.key == key)).first():
+        upd["key"] = key
+    if n_notes(it["notes"]) and (n_notes(notes_old) < MIN_NOTES or better("notes")):
+        upd["notes"] = json.dumps(it["notes"])
+    if it["perfumers"]:
+        upd["perfumers"] = json.dumps(_merge_list(json.loads(cur["perfumers"] or "[]"), it["perfumers"]))
+    for f in ("family", "description", "official_url", "release_status", "comment"):
+        if it[f] and not cur[f]:
+            upd[f] = it[f]
+    if it["image_url"] and (not cur["image_url"] or better("image")):
+        upd["image_url"] = it["image_url"]
+    srcs = json.loads(cur["sources"] or "[]")
+    urls = {s["url"] for s in srcs}
+    upd["sources"] = json.dumps((srcs + [s for s in it["sources"] if s["url"] not in urls])[:30])
+    upd["confidence"] = json.dumps({k: max(conf_old.get(k, 0), conf_new.get(k, 0))
+                                    for k in set(conf_old) | set(conf_new)})
+    upd.update(last_run_id=run_id, attempts=(cur["attempts"] or 0) + 1, updated_at=now)
+    c.execute(discovery_items.update().where(discovery_items.c.id == cur["id"]).values(**upd))
 
 
 # ---------------------------------------------------------------------------- images
@@ -483,11 +724,23 @@ def _give_back_memory():
         pass
 
 
-def fetch_image(store, iid: int) -> bool:
-    """Download, re-encode (WebP, <= 800 px, metadata dropped) and store the candidate's image."""
+def fetch_image(store, iid: int, verify=None, force: bool = False) -> bool:
+    """Download, re-encode (WebP, <= 800 px, metadata dropped) and store the candidate's image.
+
+    verify(webp_bytes, row) -> (ok, reason) is the vision check (see discovery_engine): its verdict is kept in
+    image_check. A published perfume's image goes live the moment it is stored, so there it is only stored when the
+    check passes; without a check (or when it fails) the URL waits in `pending` for the owner. An image already shown
+    on a published perfume is never replaced here. force: the owner chose this image (accepted / edited)."""
     with store.eng.connect() as c:
         r = _row(c, iid)
+        stored = c.execute(sa.select(discovery_images.c.source_url).where(discovery_images.c.item_id == iid)).first()
+    had = stored is not None
     if not r or not r["image_url"]:
+        return False
+    if had and stored.source_url == r["image_url"] and not force and r.get("image_check"):
+        return True       # already fetched (and checked) from this very address
+    live = r["state"] == "published" and not force
+    if live and had:
         return False
     try:
         data = bottle_webp(download_image(r["image_url"]))
@@ -495,20 +748,101 @@ def fetch_image(store, iid: int) -> bool:
         return False
     finally:
         _give_back_memory()
+    check = None
+    if verify is not None and not force:
+        try:
+            ok, reason = verify(data, r)
+            check = "ok" if ok else f"no: {reason or 'not a bottle of this perfume'}"[:300]
+        except Exception as e:   # noqa: BLE001  (the check could not run: treat as unchecked)
+            check = None
+            print(f"[scent-atlas] image check failed for discovery item {iid}: {e!r}")
+    if live and check != "ok":
+        with store.eng.begin() as c:
+            pending = _jl(_row(c, iid)["pending"], {})
+            pending["image_url"] = {"value": r["image_url"], "confidence": _jl(r["confidence"], {}).get("image", 0),
+                                    "found_at": int(time.time()), "run_id": r["last_run_id"],
+                                    "sources": [], "check": check or "not checked"}
+            c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(
+                pending=json.dumps(pending), image_check=check, image_url=None))
+        return False
     with store.eng.begin() as c:
         c.execute(discovery_images.delete().where(discovery_images.c.item_id == iid))
         c.execute(discovery_images.insert().values(item_id=iid, data=data, mime="image/webp",
                                                    source_url=r["image_url"], fetched_at=int(time.time())))
+        c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(
+            image_check="ok" if force else check))
     recompute(store, iid)
     return True
 
 
-def fetch_images_async(store, ids: list[int], workers: int = 4):
+def fetch_images_async(store, ids: list[int], workers: int = 4, verify=None, done=None):
+    """Fetch these candidates' images in the background; done() is called once all have been tried."""
     def run():
         from concurrent.futures import ThreadPoolExecutor
-        with ThreadPoolExecutor(workers) as ex:
-            list(ex.map(lambda i: fetch_image(store, i), ids))
-    threading.Thread(target=run, daemon=True, name="discovery-images").start()
+        try:
+            with ThreadPoolExecutor(workers) as ex:
+                list(ex.map(lambda i: fetch_image(store, i, verify=verify), ids))
+        finally:
+            if done:
+                done()
+    t = threading.Thread(target=run, daemon=True, name="discovery-images")
+    t.start()
+    return t
+
+
+# ---------------------------------------------------------------------------- auto-approval
+AUTO_MIN_IDENTITY = 0.9
+AUTO_MIN_NOTES = 0.6
+
+
+def _domain(url: str) -> str:
+    h = (urllib.parse.urlsplit(url).hostname or "").lower()
+    return h[4:] if h.startswith("www.") else h
+
+
+def auto_approvable(row: dict) -> tuple[bool, str]:
+    """Can this candidate go live without the owner? Complete, not a possible duplicate, identity confirmed by the
+    brand's own site or by two independent sites, confident notes, and a bottle image that passed the vision check."""
+    if row["state"] != "complete":
+        return False, "not complete"
+    if row["duplicate_of"]:
+        return False, "looks like a catalogue perfume"
+    conf = _jl(row["confidence"], {})
+    if conf.get("identity", 0) < AUTO_MIN_IDENTITY:
+        return False, "identity not confirmed enough"
+    if conf.get("notes", 0) < AUTO_MIN_NOTES:
+        return False, "notes not confident enough"
+    if row.get("image_check") != "ok":
+        return False, "image not checked"
+    srcs = [x for x in _jl(row["sources"], []) if "identity" in (x.get("supports") or [])]
+    official = any(x.get("kind") == "official" for x in srcs)
+    if not official and len({_domain(x["url"]) for x in srcs}) < 2:
+        return False, "needs the brand's own page or two independent sources"
+    return True, ""
+
+
+def auto_approve(store) -> list[int]:
+    """Publish every candidate auto_approvable() accepts (approved_by = auto). Returns their ids."""
+    done = []
+    with store.eng.begin() as c:
+        rows = [dict(r) for r in c.execute(sa.select(discovery_items).where(discovery_items.c.state == "complete")).mappings()]
+        now = int(time.time())
+        for r in rows:
+            ok, _ = auto_approvable(r)
+            if ok:
+                c.execute(discovery_items.update().where(discovery_items.c.id == r["id"]).values(
+                    state="published", perfume_id=r["perfume_id"] or ID_BASE + r["id"], reviewed_at=now,
+                    published_at=now, updated_at=now, approved_by="auto",
+                    review_note="Approved automatically: complete, confirmed, image checked"))
+                done.append(r["id"])
+    return done
+
+
+AUTO_APPROVE_META = "discovery_auto_approve"
+
+
+def auto_approve_on(store) -> bool:
+    return (store.get_meta(AUTO_APPROVE_META) or "1") == "1"     # on unless the owner switched it off
 
 
 def image_url(iid: int) -> str:

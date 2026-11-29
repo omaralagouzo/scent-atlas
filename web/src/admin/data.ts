@@ -311,6 +311,57 @@ export interface DiscItem {
   published_at: number | null
   /** published only: already in the running catalogue (false: live after the next restart) */
   live?: boolean
+  approved_by: 'owner' | 'auto' | null
+  /** the vision check of the bottle image: "ok" or "no: <reason>" (null: not checked) */
+  image_check: string | null
+  /** research findings that would change a published perfume, waiting for your decision */
+  pending: Partial<Record<PendingField, PendingChange>>
+  /** the backlog: per missing field, how often research looked and when it looks next */
+  gaps: Partial<Record<GapField, GapInfo>>
+}
+
+export type GapField = 'notes' | 'image' | 'perfumers' | 'release_date' | 'gender'
+export type PendingField = 'notes' | 'perfumers' | 'release_date' | 'gender' | 'image_url'
+
+export interface GapInfo {
+  attempts: number
+  last_at: number | null
+  next_at: number | null
+  /** owner: you stopped it; auto: stopped after several searches found nothing */
+  stopped: 'owner' | 'auto' | null
+}
+
+export interface PendingChange {
+  value: string | string[] | Partial<DiscNotes>
+  confidence: number
+  found_at: number
+  sources: string[]
+  /** image changes: the vision check's verdict */
+  check?: string
+}
+
+export interface BacklogItem {
+  id: number
+  brand: string
+  name: string
+  concentration: string | null
+  state: DiscState
+  perfume_id: number | null
+  published_at: number | null
+  days_live: number | null
+  created_at: number
+  note_count: number
+  image: string | null
+  gap: GapInfo
+  approved_by: 'owner' | 'auto' | null
+}
+
+export type BacklogCounts = Record<GapField, { live: number; queue: number; searching: number; stopped: number }>
+
+export interface BacklogPage {
+  field: GapField
+  items: BacklogItem[]
+  counts: BacklogCounts
 }
 
 export interface DiscItemsPage {
@@ -325,8 +376,11 @@ export interface DiscConfig {
   deploy_hook: boolean
   pending_restart: number
   /** how approvals reach the site: a Render deploy, the app restarting itself, or a manual restart; due_at = when */
-  live: { mode: 'deploy_hook' | 'self_restart' | 'manual'; due_at: number | null }
+  live: { mode: 'deploy_hook' | 'self_restart' | 'manual'; due_at: number | null; waiting_for_run?: boolean }
   counts: DiscCounts
+  auto_approve: boolean
+  pending_changes: number
+  backlog: BacklogCounts
   segments: { key: string; title: string }[]
   models: { sonnet: string; haiku: string }
   default_budget_usd: number
@@ -357,6 +411,10 @@ export interface DiscRun {
     new?: number
     updated?: number
     skipped?: number
+    set_aside?: number
+    live_filled?: number
+    image_checks?: number
+    auto_approved?: number
     segments?: Record<string, DiscSegmentStat>
   }
   error: string | null
