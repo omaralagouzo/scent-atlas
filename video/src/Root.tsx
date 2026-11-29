@@ -4,11 +4,12 @@ import { beatStarts, SfxGain, Story, tDur, type Beat, type VoWord } from './engi
 import { FRAME } from './engine/theme'
 import { beats as bujairami } from './stories/bujairami'
 import { beats as dupeMyth } from './stories/dupe-myth'
+import { beats as lab } from './stories/lab'
 import { beats as dustDemo } from './stories/dust-demo'
 import { beats as middleEast } from './stories/middle-east'
 import { beats as threeNotes } from './stories/three-notes'
 
-type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]> }
+type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]>; voTag?: string }
 
 /**
  * Beats with durations stretched so each voiceover line fits (line + a short breath), never shortened. The next
@@ -23,10 +24,10 @@ function fitted(beats: Beat[], durs: Record<string, number>) {
  * and every beat is lengthened to fit its line.
  */
 function storyComposition(id: string, beats: Beat[]) {
-  const Comp = ({ vo, bed, durs, cues }: Props) => (
+  const Comp = ({ vo, bed, durs, cues, voTag }: Props) => (
     <AbsoluteFill>
       <SfxGain.Provider value={vo ? 0.7 : 1}>
-      <Story beats={fitted(beats, durs)} bed={bed ? 'sfx/bed.wav' : undefined} bedVolume={vo ? 0.1 : 0.18} voFolder={vo ? `vo/${id}` : undefined} cues={vo ? cues : {}} />
+      <Story beats={fitted(beats, durs)} bed={bed ? 'sfx/bed.wav' : undefined} bedVolume={vo ? 0.1 : 0.18} voFolder={vo ? `vo/${id}${voTag ? '@' + voTag : ''}` : undefined} cues={vo ? cues : {}} />
       </SfxGain.Provider>
       <ProgressRail />
     </AbsoluteFill>
@@ -38,7 +39,7 @@ function storyComposition(id: string, beats: Beat[]) {
       calculateMetadata={async ({ props }) => {
         if (!props.vo) return { durationInFrames: beatStarts(beats).total, props: { ...props, durs: {}, cues: {} } }
         type Entry = number | { sec: number; words: VoWord[] }
-        const man: Record<string, Entry> = await (await fetch(staticFile(`vo/${id}/manifest.json`))).json()
+        const man: Record<string, Entry> = await (await fetch(staticFile(`vo/${id}${props.voTag ? '@' + props.voTag : ''}/manifest.json`))).json()
         const sec = (e: Entry) => (typeof e === 'number' ? e : e.sec)
         const durs = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, Math.ceil(sec(e) * FRAME.fps) + 12]))
         const cues = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, typeof e === 'number' ? [] : e.words]))
@@ -55,6 +56,7 @@ export function Root() {
       {storyComposition('three-notes', threeNotes)}
       {storyComposition('dust-demo', dustDemo)}
       {storyComposition('bujairami', bujairami)}
+      {storyComposition('lab', lab)}
     </>
   )
 }

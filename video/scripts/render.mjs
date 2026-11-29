@@ -1,5 +1,5 @@
 // Render a story to MP4 (H.264, 1080x1920, 30 fps) with optional still previews.
-//   node scripts/render.mjs <composition-id> [--vo] [--no-bed] [--stills 0,90,300] [--out out/<id>.mp4]
+//   node scripts/render.mjs <composition-id> [--vo | --vo-tag <name>] [--no-bed] [--stills 0,90,300] [--out out/<id>.mp4]
 // Uses CHROME_PATH (or the Playwright Chromium in /opt/pw-browsers when present) instead of downloading one.
 import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
@@ -17,7 +17,8 @@ const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : undefined)
 
 const local = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell'
 const browserExecutable = process.env.CHROME_PATH || (existsSync(local) ? local : null)
-const inputProps = { vo: flag('--vo'), bed: !flag('--no-bed') }
+// --vo-tag <name>: use the voice take in public/vo/<id>@<name>/ (scripts/voiceover.mts --tag)
+const inputProps = { vo: flag('--vo') || !!opt('--vo-tag'), bed: !flag('--no-bed'), voTag: opt('--vo-tag') }
 const frameRange = opt('--frames') ? opt('--frames').split('-').map(Number) : undefined
 // One frame at a time. Parallel tabs let Chrome screenshot half-painted frames (whole elements blink for a frame),
 // and on this machine one tab is also faster (no contention). Raise only for a draft, and run QA after.

@@ -9,6 +9,7 @@ import { fade } from '@remotion/transitions/fade'
 import { slide } from '@remotion/transitions/slide'
 import { wipe } from '@remotion/transitions/wipe'
 import { dustSweep } from './components/dust'
+import { DustTitles } from './components/dusttext'
 
 export type TransitionKind = 'fade' | 'slide-up' | 'slide-left' | 'wipe' | 'dust' | 'cut'
 
@@ -22,6 +23,10 @@ export interface Beat {
   enterDur?: number
   /** voiceover line for this beat (scripts/voiceover.mts renders public/vo/<story>/<id>.mp3 from it) */
   vo?: string
+  /** the dust headline for this section (DustTitles): a string forms it, null clears it, undefined keeps the last */
+  title?: string | null
+  /** the word in the voiceover on which the title lands (default: 10 frames into the beat) */
+  titleCue?: string
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -69,6 +74,12 @@ export function Story({ beats, bed, bedVolume = 0.18, voFolder, cues = {} }: { b
           ]
         })}
       </TransitionSeries>
+      {beats.some((b) => b.title !== undefined) && (
+        <DustTitles items={beats.filter((b) => b.title !== undefined).map((b) => {
+          const w = b.titleCue ? (cues[b.id] ?? []).find((x) => x.w.toLowerCase().replace(/[^a-z0-9]/g, '').startsWith(b.titleCue!.toLowerCase())) : undefined
+          return { at: starts[b.id] + (w ? VO_OFFSET + Math.round(w.start * 30) : 10), text: b.title ?? null }
+        })} />
+      )}
       {bed && <Bed src={bed} volume={bedVolume} />}
       {voFolder && beats.filter((b) => b.vo).map((b) => (
         <Sequence key={b.id + '-vo'} from={starts[b.id] + VO_OFFSET}>

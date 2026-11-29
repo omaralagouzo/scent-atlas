@@ -85,6 +85,24 @@ small, consistent nuances, and use them every time:
 - Mono numerals, the progress rail, source lines, sand canvas with ember accents.
 - A new signature element needs the owner's approval. Record it here once approved.
 
+## 3c. Visual rules (owner, 2026-11-29)
+
+- **No static charts or "boring storytelling" scenes.** Every idea gets a moving metaphor:
+  - growth: 3D columns rising (`Columns3D`)
+  - "everywhere / worldwide": the dotted 3D globe with pins and arcs (`Globe3D`)
+  - crowds: a queue filling dot by dot (`CrowdLine`)
+  - likes or love: a heart stream (`HeartStream`)
+  - comparisons or reveals: flip cards (`FlipCard`)
+  - volume or price: a bottle filling up and a price tag swinging in
+- **Dust text is the signature:**
+  - each section's title is made of ember particles and morphs into the next section's title (`beat.title`,
+    `beat.titleCue`)
+  - punchlines and key numbers are spelled in dust (`DustWords`)
+  - the end card assembles the logo from dust (`DustLogo`)
+- **Numbers use Geist with tabular figures, never Geist Mono.** The owner rejected the slashed zero.
+- **Sound effects go on the frame where the motion lands, not where it starts.** Use `useLand(at)` for motions and
+  put the `<Sfx>` on `at`; motions start about 12 frames before their word.
+
 ## 4. Data and honesty
 
 - Every number on screen or in the voice comes from `scripts/fetch_assets.py` (catalog DB + app API). Never type a
@@ -96,12 +114,23 @@ small, consistent nuances, and use them every time:
 
 ## 5. Voiceover (ElevenLabs)
 
-- One narrator for every video: "Brian" (`nPczCjzI2devNBz1zQrb`), model `eleven_multilingual_v2`, set in
-  `scripts/voiceover.mts`. The key comes from an env var and is never committed.
+- **Model:** `eleven_v4` (set per story in script.ts: `voice = { model: 'eleven_v4' }`).
+  - Every line gets a delivery tag ([excited], [warm, storytelling], [playful]...): flat delivery makes flat scenes.
+  - CAPS stress a word.
+  - Keep "..." for real beats only.
+- **Narrator:** being chosen by the owner (candidates: Jerry B. `J9NvviOEdVm6E7Hwdpdj`, Akira `aHYS10erl9IGphnXtDeD`,
+  Asher `UaYTS0wayjmO9KD1LR4R`).
+  - Audition takes: `voiceover.mts <id> --voice <voiceId> --tag <name>`
+  - Render with a take: `render.mjs <id> --vo-tag <name>`
+  - Earlier videos used "Brian" (`nPczCjzI2devNBz1zQrb`) on v2/v3.
+- **The ElevenLabs key** is a network secret on the cloud environment (header `xi-api-key`, injected by the proxy).
+  It is never in the repo. Run node with `NODE_USE_ENV_PROXY=1`.
 - Lines live in `src/stories/<id>/script.ts`, one per beat, built from the data.
 - **Numbers of 1,000 or more must be words.** Use `about()` (e.g. "over four thousand") or `words()` from
   `src/engine/spoken.ts`. `voiceover.mts` refuses lines with digit groups. Years (2019) are fine.
-- **Pronunciations** live in `video/pronunciations.json`. They are applied to the voice text only: on-screen text keeps
+- **Pronunciations** live in `video/pronunciations.json`, one entry per word:
+  - `ipa`: exact sounds, used on eleven_v4. This is the reliable option; respellings drift between lines on v3.
+  - `say`: respelling, used on older models. They are applied to the voice text only: on-screen text keeps
   the real spelling, and word timings map back to the real word. Audition a candidate with
   `npx tsx scripts/voiceover.mts --say "text" --out out/x.mp3` and let the owner pick. The current key can't create
   ElevenLabs pronunciation dictionaries, so we do it ourselves.
@@ -176,6 +205,13 @@ small, consistent nuances, and use them every time:
   stories.
 
 ## 9. Lessons log (newest first, add an entry every time)
+
+- **2026-11-29. Owner feedback on Bujairami v1:**
+  - **"Bujairami" right at first, butchered later:** v3 read the respelling inconsistently. Fixed with IPA on v4.
+  - **Sound effects out of sync:** sounds sat on the motion's start. They now land with the motion.
+  - **Sections monotone and static:** rebuilt with 3D, metaphors and dust text (v2).
+  - **Voice:** three narrators auditioned on the same script.
+  - **Zeros:** slashed zeros removed (no Geist Mono).
 
 - **2026-11-29. First voice-first video (Bujairami).**
   - eleven_v3 (`voice = { model: 'eleven_v3' }` in script.ts) directs the delivery with [tags], CAPS and "...".

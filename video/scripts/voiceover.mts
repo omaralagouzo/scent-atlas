@@ -24,18 +24,25 @@ const key = process.env.ELEVENLABS_API_KEY ?? 'injected-by-proxy'
 
 // House pronunciations (pronunciations.json): respell names for the voice, then map the timings back to the real
 // words so useCue('Bujairami') still finds them.
-const pron: Record<string, string> = JSON.parse(readFileSync(path.join(root, 'pronunciations.json'), 'utf8')).words ?? {}
+type Pron = string | { say?: string; ipa?: string }
+const pronRaw: Record<string, Pron> = JSON.parse(readFileSync(path.join(root, 'pronunciations.json'), 'utf8')).words ?? {}
+// eleven_v4 reads IPA between slashes: use it when the entry has one; other models get the respelling
+let useIpa = false
+const sayOf = (p: Pron) => (typeof p === 'string' ? p : (useIpa && p.ipa) || p.say || '')
+const pronFor = () => Object.fromEntries(Object.entries(pronRaw).map(([w, p]) => [w, sayOf(p)]).filter(([, v]) => v))
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 function forVoice(line: string) {
   let out = line
-  for (const [word, say] of Object.entries(pron)) out = out.replace(new RegExp(`\\b${esc(word)}\\b`, 'gi'), say)
+  for (const [word, say] of Object.entries(pronFor())) out = out.replace(new RegExp(`\\b${esc(word)}\\b`, 'gi'), say)
   return out
 }
-const back = new Map(Object.entries(pron).map(([w, say]) => [say.toLowerCase().replace(/[^a-z0-9]/g, ''), w]))
+const norm = (x: string) => x.toLowerCase().replace(/'s$/, '').replace(/[.,!?;:…]+$/, '')
+const back = () => new Map(Object.entries(pronRaw).flatMap(([w, p]) => [typeof p === 'string' ? p : p.say, typeof p === 'string' ? '' : p.ipa].filter(Boolean).map((v) => [norm(v as string), w] as [string, string])))
 function realWord(spoken: string) {
-  const core = spoken.toLowerCase().replace(/'s$/, '').replace(/[^a-z0-9]/g, '')
-  const w = back.get(core)
-  return w ? spoken.replace(/^[^'.,!?;:]+/, w) : spoken
+  const w = back().get(norm(spoken))
+  if (!w) return spoken
+  const tail = spoken.match(/('s)?[.,!?;:…]*$/)?.[0] ?? ''
+  return w + tail
 }
 
 // --say "text" [--out file.mp3]: a one-off sample (to audition a pronunciation), not part of a story
@@ -59,7 +66,8 @@ const script = mod.script
 // a story can pick its voice model (e.g. eleven_v3 for directed delivery: [tags], CAPS, "...")
 const storyModel = opt('--model') ?? mod.voice?.model ?? model
 const storyVoice = opt('--voice') ?? mod.voice?.voiceId ?? voice
-const v3 = storyModel.startsWith('eleven_v3')
+const v3 = storyModel.startsWith('eleven_v3') || storyModel.startsWith('eleven_v4') // directed-delivery models
+useIpa = storyModel.startsWith('eleven_v4')
 const ids = Object.keys(script)
 
 // Guard: the voice misreads digit groups ("4,341"). Numbers >= 1000 must be written out (src/engine/spoken.ts);
@@ -72,7 +80,9 @@ for (const [id, line] of Object.entries(script)) {
     if (raw.includes(',') || (n >= 1000 && !year)) throw new Error(`${story}/${id}: write "${raw}" out in words (about()/words() in src/engine/spoken.ts): "${line}"`)
   }
 }
-const out = path.join(root, 'public/vo', story)
+// --tag <name>: render an alternative take into public/vo/<story>@<name>/ (e.g. one per candidate voice)
+const tag = opt('--tag')
+const out = path.join(root, 'public/vo', tag ? `${story}@${tag}` : story)
 mkdirSync(out, { recursive: true })
 const manifestPath = path.join(out, 'manifest.json')
 type Word = { w: string; start: number; end: number }

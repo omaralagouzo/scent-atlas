@@ -1,15 +1,16 @@
-// Geist (UI + headings), Geist Mono (anything that reads as a score), Instrument Serif (rare editorial accent).
+// Geist (UI, headings and numbers), Instrument Serif (rare editorial accent).
+// Numbers: Geist with tabular figures (fixed width, so counters don't jiggle). Not Geist Mono: its slashed zero
+// was rejected by the owner (2026-11-29).
 import { loadFont as loadGeist } from '@remotion/google-fonts/Geist'
-import { loadFont as loadGeistMono } from '@remotion/google-fonts/GeistMono'
 import { loadFont as loadSerif } from '@remotion/google-fonts/InstrumentSerif'
 
 const sans = loadGeist('normal', { weights: ['400', '500', '600', '700', '800'], subsets: ['latin'] })
-const mono = loadGeistMono('normal', { weights: ['400', '500', '600'], subsets: ['latin'] })
 const serif = loadSerif('italic', { weights: ['400'], subsets: ['latin'] })
 
 export const font = {
   sans: `${sans.fontFamily}, ui-sans-serif, system-ui, sans-serif`,
-  mono: `${mono.fontFamily}, ui-monospace, monospace`,
+  /** numbers that read as a score: Geist, tabular figures (see `type.mono`) */
+  mono: `${sans.fontFamily}, ui-sans-serif, system-ui, sans-serif`,
   serif: `${serif.fontFamily}, Georgia, serif`,
 }
 
@@ -19,5 +20,5 @@ export const type = {
   h1: { fontFamily: font.sans, fontWeight: 650, letterSpacing: '-0.03em', lineHeight: 1.05 },
   h2: { fontFamily: font.sans, fontWeight: 600, letterSpacing: '-0.02em', lineHeight: 1.12 },
   body: { fontFamily: font.sans, fontWeight: 450, letterSpacing: '-0.005em', lineHeight: 1.3 },
-  mono: { fontFamily: font.mono, fontWeight: 500, letterSpacing: '-0.02em', fontVariantNumeric: 'tabular-nums' as const },
+  mono: { fontFamily: font.mono, fontWeight: 600, letterSpacing: '-0.03em', fontVariantNumeric: 'tabular-nums' as const, fontFeatureSettings: '"tnum" 1, "zero" 0' },
 } as const
