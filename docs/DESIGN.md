@@ -12,7 +12,7 @@ Tokens are in `web/src/index.css`; shadcn primitives in `web/src/components/ui/`
 2. **Calm canvas, loud moments.** The site already carries a lot of colour (note photos, bottles, accord colours).
    The UI chrome stays neutral (sand) so that colour always means *data*.
 3. **Game meets social.** Feeds, profiles and combos behave like a social app (avatars, handles, counts, relative
-   time). Ranks, podiums, scores and votes are the game layer: they get mono numerals, medal colours and motion.
+   time). Ranks, podiums, scores and votes are the game layer: they get tabular numerals (`font-mono`), medal colours and motion.
 4. **No glare.** Gradients are directional colour shifts only: no radial highlights, white hotspots, inner shine or
    glow. Brand surfaces get 15% monochrome static (`grain` utility).
 
@@ -33,7 +33,9 @@ Tokens are in `web/src/index.css`; shadcn primitives in `web/src/components/ui/`
 
 - **Geist** (UI): headings 600 with negative tracking (`tracking-[-0.03em]` for H1, `-0.02em` for H2).
 - Perfume names: Geist semibold with slight negative tracking (clean, not condensed).
-- **Geist Mono** (`font-mono`): anything that reads as a score: ranks, %, vote counts, years, XP.
+- **Numbers** (`font-mono`): anything that reads as a score: ranks, %, vote counts, prices, years, XP. Set in Geist with
+  tabular figures (equal-width digits that line up, plain zero); the utility keeps its old name. No monospace font is
+  loaded: Geist Mono was dropped for its slashed zero.
 
 ## Shape & elevation
 
