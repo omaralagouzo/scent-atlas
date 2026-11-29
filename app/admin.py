@@ -17,6 +17,7 @@ import base64
 import binascii
 import hashlib
 import json
+import os
 import hmac
 import logging
 import struct
@@ -206,6 +207,12 @@ def _digest(s: str) -> bytes:
     return hashlib.sha256(s.encode("utf-8")).digest()
 
 
+class PhotoDecision(BaseModel):
+    """Admin -> Note photos: keep one candidate photo, reject them all, or (verdict None) undo."""
+    verdict: str | None = Field(default=None, pattern="^(keep|reject)$")
+    file: str | None = Field(default=None, max_length=300)
+
+
 def make_admin_router(ctx) -> APIRouter:
     store, settings, cat = ctx.store, ctx.settings, ctx.cat
     # only 32 bits: enough to notice a changed password / key, far too few to help anyone guess the password
@@ -322,6 +329,38 @@ def make_admin_router(ctx) -> APIRouter:
         if not u:
             raise HTTPException(404, "User not found.")
         return u
+
+    # ---- note photos: freely licensed replacements for the note images, kept or rejected one by one ----------
+    photos_file = Path(os.environ.get("NOTE_PHOTOS_FILE") or HERE.parent / "data" / "note_photos" / "candidates.json")
+    photos_cache: dict = {}
+
+    def photo_candidates() -> dict:
+        """slug -> candidate entry, read once per file change."""
+        try:
+            mtime = photos_file.stat().st_mtime
+        except OSError:
+            return {}
+        if photos_cache.get("mtime") != mtime:
+            data = json.loads(photos_file.read_text(encoding="utf-8"))
+            photos_cache.update(mtime=mtime, meta=data.get("meta", {}), by_slug={n["slug"]: n for n in data.get("notes", [])})
+        return photos_cache["by_slug"]
+
+    @router.get("/note-photos", dependencies=[Depends(require_admin)])
+    def note_photos(response: Response):
+        response.headers["Cache-Control"] = "no-store"
+        notes = list(photo_candidates().values())
+        return {"meta": photos_cache.get("meta", {}), "notes": notes, "decisions": store.note_photo_decisions()}
+
+    @router.post("/note-photos/{slug}", dependencies=[Depends(require_admin)])
+    def note_photo_decide(slug: str, body: PhotoDecision):
+        n = photo_candidates().get(slug)
+        if n is None:
+            raise HTTPException(404, "No photo candidates for that note.")
+        files = [c["file"] for c in [n.get("new")] + n.get("alts", []) if c]
+        if body.verdict == "keep" and body.file not in files:
+            raise HTTPException(422, "Keep one of this note's candidate photos.")
+        store.set_note_photo_decision(slug, body.verdict, body.file if body.verdict == "keep" else None)
+        return {"slug": slug, "verdict": body.verdict, "file": body.file if body.verdict == "keep" else None}
 
     @router.post("/users/{uid}/password", dependencies=[Depends(require_admin)])
     def reset_password(uid: int, body: NewPasswordBody, request: Request):

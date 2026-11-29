@@ -4,33 +4,39 @@ Only free licences that allow commercial use are accepted: public domain / CC0, 
 need an attribution line wherever the photo is shown). Every candidate's licence is read from Wikimedia's own
 metadata (extmetadata), never assumed.
 
-Search order per note (first hit wins; the "match" field says which):
-  exact      Wikipedia article with the note's own name (after redirects), with a lead photo
+Search per note, first hit wins (the "match" field says which):
+  hint       a hand-picked Wikipedia article (HINTS) or file (FILE_HINTS) for notes whose name is ambiguous
+  exact      a Wikidata item whose English label or alias is the note's name
   base       the same after dropping qualifiers: origins ("Sicilian lemon"), forms ("rose absolute", "oud accord")
-  variant    a disambiguated article: "<term> (plant)", "(fruit)", "(spice)", ...
-  search     Wikipedia full-text search, top article whose title contains the term
-  commons    Wikimedia Commons file search (photos only)
+Items come from the Wikidata Query Service (their "image", P18), people / works / places / colours are left out, and
+plants, foods and materials win over namesakes. Up to five candidate photos per note; licences are checked through the
+Commons API in batches of 50, paced for this network's limit (the Action API allows unidentified clients 10/min).
 Abstract notes ("fresh", "powdery accord", "skin") and brand/molecule names whose only pictures are diagrams end up
 in the not-found list (candidates for generated artwork).
 
-Writes a JSON report (one entry per note) for the review page. Nothing is downloaded or changed in the catalogue.
-Usage:  python pipeline/find_free_note_images.py --notes notes.json --out report.json
+Writes a JSON report (one entry per note) and, with --admin-out, data/note_photos/candidates.json, which the admin's
+Note photos tab reads for review. Nothing is downloaded or changed in the catalogue.
+Usage:  python pipeline/find_free_note_images.py --notes notes.json --out report.json --cache .cache/note-photos \
+            --admin-out data/note_photos/candidates.json      (notes.json: every page of /api/notes)
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
+from pathlib import Path
 
 UA = "ScentAtlasNoteImages/1.0 (https://scentatlas.app; finds freely licensed note photos)"
 WP = "https://en.wikipedia.org/w/api.php"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
-THUMB = 480
+THUMB = 330   # one of Wikimedia's standard thumbnail widths
 VARIANTS = ("plant", "fruit", "spice", "flower", "food", "herb", "tree", "resin", "beverage")
 
 # words that describe a form or preparation of the material, not a different thing
@@ -53,7 +59,7 @@ ORIGINS = {"italian", "sicilian", "calabrian", "calabria", "bulgarian", "turkish
            "scottish", "irish", "british", "german", "bavarian", "tuscan", "provencal", "provence", "corsican",
            "andalusian", "damascena", "damask", "taif", "cambodian", "laotian", "hainan", "papuan", "new", "caledonian",
            "yunnan", "kashmiri", "kashmir", "anatolian", "balkan", "mediterranean", "alpine", "nordic", "jamaican",
-           "caribbean", "wild", "sweet", "bitter", "black", "white", "red", "pink", "green", "yellow", "blue", "golden",
+           "caribbean", "amalfi", "sorrento", "capri", "ligurian", "sardinian", "sicily", "wild", "sweet", "bitter", "black", "white", "red", "pink", "green", "yellow", "blue", "golden",
            "dark", "fresh", "dried", "dry", "roasted", "toasted", "smoked", "smoky", "candied", "sugared", "crushed",
            "ripe", "juicy", "creamy", "iced", "frozen", "warm", "hot", "cold", "soft", "young", "aged", "old", "mature",
            "organic", "natural", "pure", "noble", "precious", "rare", "royal", "sacred", "holy", "true", "common",
@@ -65,13 +71,19 @@ ABSTRACT = {"fresh", "sweet", "warm", "woody", "floral", "florals", "fruity", "s
             "oriental", "chypre", "fougere", "aldehydic", "aldehydes", "aldehyde", "skin", "cashmere", "suede", "velvet",
             "silk", "musk", "musks", "white musk", "warm notes", "notes", "accord", "accords", "nutty", "sugary",
             "amber woods", "ambery", "woods", "spices", "fruits", "flowers", "florals", "resins", "mystika", "nirvanolide",
-            "symphonide", "ambrofix", "ambroxan", "ambrox", "ambroxide", "iso e super", "hedione", "cetalox", "javanol",
+            "symphonide", "woodsy", "watery", "amberwood", "ambery woods", "ambrofix", "ambroxan", "ambrox", "ambroxide", "iso e super", "hedione", "cetalox", "javanol",
             "sandalore", "galaxolide", "habanolide", "helvetolide", "ethylene brassylate", "calone", "dihydromyrcenol",
             "norlimbanol", "akigalawood", "clearwood", "georgywood", "cashmeran", "karanal", "timbersilk", "safraleine",
             "ambrocenide", "amber xtreme", "orcanox", "paradisone", "romandolide", "serenolide", "pomarose", "aurelione"}
+# Notes whose Wikidata item has no photo: the photo the Wikipedia article itself uses (its licence is still checked).
+FILE_HINTS = {"oud": "File:Agarwood.jpg", "agarwood": "File:Agarwood.jpg", "agarwood oud": "File:Agarwood.jpg"}
+
 # Hand-picked Wikipedia articles: the term's own title is ambiguous ("Oud" is the instrument, "Cedar" a disambiguation)
 # or a more specific article has the better photo. Checked before anything else ("hint").
 HINTS = {
+    "vanille": "Vanilla", "jasmine sambac": "Jasminum sambac", "sambac": "Jasminum sambac", "palisander": "Dalbergia",
+    "palisander rosewood": "Dalbergia", "cypriol or nagarmotha": "Cyperus scariosus", "elemi": "Canarium luzonicum",
+    "petitgrain": "Petitgrain", "amalfi lemon": "Lemon",
     "oud": "Agarwood", "agarwood": "Agarwood", "cedar": "Cedrus", "cedarwood": "Cedrus", "bergamot": "Bergamot orange",
     "orange": "Orange (fruit)", "sweet orange": "Orange (fruit)", "bitter orange": "Bitter orange", "lavender": "Lavandula",
     "mint": "Mentha", "peppermint": "Peppermint", "spearmint": "Spearmint", "citrus": "Citrus", "citruses": "Citrus",
@@ -91,7 +103,7 @@ HINTS = {
     "gardenia": "Gardenia jasminoides", "lotus": "Nelumbo nucifera", "water lily": "Nymphaea", "orchid": "Orchidaceae",
     "lily": "Lilium", "hyacinth": "Hyacinthus orientalis", "narcissus": "Narcissus (plant)", "osmanthus": "Osmanthus fragrans",
     "honeysuckle": "Lonicera periclymenum", "cyclamen": "Cyclamen", "champaca": "Magnolia champaca",
-    "frangipani": "Plumeria", "plumeria": "Plumeria", "orris": "Orris root", "orris root": "Orris root",
+    "frangipani": "Plumeria", "plumeria": "Plumeria", "orris": "Iris pallida", "orris root": "Iris pallida", "orris butter": "Iris pallida",
     "myrtle": "Myrtus communis", "cistus": "Cistus", "styrax": "Styrax", "opoponax": "Opopanax (plant)",
     "tolu balsam": "Balsam of Tolu", "peru balsam": "Balsam of Peru", "castoreum": "Castoreum", "beeswax": "Beeswax",
     "honey": "Honey", "coffee": "Coffee bean", "cacao": "Cocoa bean", "cocoa": "Cocoa bean", "chocolate": "Chocolate",
@@ -122,28 +134,57 @@ HINTS = {
     "raspberry": "Raspberry", "black currant": "Blackcurrant", "blackcurrant": "Blackcurrant", "cassis": "Blackcurrant",
 }
 
-NON_PHOTO = re.compile(r"(structur|formula|molecul|skelet|ball.and.stick|space.fill|3d|diagram|chart|map\b|range|distribution|"
-                       r"logo|icon|symbol|flag|coat.of.arms|label|illustration|drawing|plate|herbarium|k(o|ö|oe)hler|koeh-|medizinal|"
-                       r"thom[eé]|flora.von|botanical|lithograph|engraving|painting|woodcut|stamp|banknote|coin|met.dp|"
-                       r"\.svg$|\.gif$|\.tif|\.pdf$|\.webm|\.ogv)", re.I)
+NON_PHOTO = re.compile(r"(structur|formula|molecul|skelet|ball.and.stick|space.fill|\b3d\b|diagram|\bchart\b|\bmaps?\b|"
+                       r"\brange\b|distribution|\blogo|\bicons?\b|\bsymbol|\bflag\b|coat.of.arms|\blabel\b|illustration|"
+                       r"drawing|\bplates?\b|herbari|erbario|herbier|exsiccat|k(o|ö|oe)hler|koeh-|medizinal|thom[eé]|flora.von|botanical|lithograph|"
+                       r"engraving|painting|woodcut|\bstamp|banknote|\bcoins?\b|met.dp|haeckel|larousse|blackwell|curtis|"
+                       r"redout|besler|plantae|tafel|\.svg$|\.gif$|\.tiff?$|\.pdf$|\.webm$|\.ogv$|\.djvu$)", re.I)
 FREE = re.compile(r"^(cc0|public domain|pd|cc by(-sa)?( \d(\.\d)?)?( [a-z]{2})?|attribution|attribution-sharealike)", re.I)
 
 
-def get(url: str, params: dict, tries: int = 4) -> dict:
+CACHE: "Path | None" = None      # set by --cache: every API answer is kept, so a rerun repeats no request
+MIN_GAP = 6.0                     # seconds between Action API calls: this network gets the 10/min "unidentified" limit
+_last = [0.0]
+
+
+def get(url: str, params: dict, tries: int = 6) -> dict:
+    """One polite API call: cached on disk, paced, and backing off on 429/503 as Wikimedia asks (Retry-After, else 5 s+)."""
     params = {**params, "format": "json", "formatversion": "2", "maxlag": "5"}
-    q = url + "?" + urllib.parse.urlencode(params)
-    for i in range(tries):
+    q = url + "?" + urllib.parse.urlencode(sorted(params.items()))
+    key = None
+    if CACHE:
+        key = CACHE / (hashlib.sha1(q.encode()).hexdigest() + ".json")
+        if key.exists():
+            return json.loads(key.read_text())
+    wait = 5.0
+    for _ in range(tries):
+        gap = MIN_GAP - (time.time() - _last[0])
+        if gap > 0:
+            time.sleep(gap)
+        _last[0] = time.time()
         try:
             req = urllib.request.Request(q, headers={"User-Agent": UA, "Accept": "application/json"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 d = json.loads(r.read())
             if d.get("error", {}).get("code") == "maxlag":
-                time.sleep(5)
+                time.sleep(wait)
+                wait *= 2
                 continue
-            time.sleep(0.12)
+            if key:
+                key.write_text(json.dumps(d))
             return d
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503):
+                ra = e.headers.get("Retry-After")
+                pause = float(ra) if ra and ra.isdigit() else wait
+                print(f"  {e.code}: waiting {pause:.0f}s", file=sys.stderr)
+                time.sleep(pause)
+                wait = min(wait * 2, 300)
+                continue
+            return {}
         except Exception:
-            time.sleep(2 * (i + 1))
+            time.sleep(wait)
+            wait = min(wait * 2, 120)
     return {}
 
 
@@ -173,11 +214,11 @@ def terms_for(name: str) -> list[tuple[str, str]]:
     loose = [x for x in trimmed if x not in WEAK_FORM_WORDS] or trimmed     # "orange blossom" -> "orange" (last resort)
     if loose != trimmed:
         add(loose, "base")
-    for t, how in list(out):                                                # plural -> singular
-        if t.endswith("ies") and len(t) > 5:
-            add([t[:-3] + "y"], how)
+    for t, how in list(out):                                                # plural -> singular (a guess: "orris" is
+        if t.endswith("ies") and len(t) > 5:                                # not a plural), so always checked closely
+            add([t[:-3] + "y"], "base")
         elif t.endswith("s") and not t.endswith("ss") and len(t) > 4:
-            add([t[:-1]], how)
+            add([t[:-1]], "base")
     return out
 
 
@@ -188,70 +229,114 @@ def is_abstract(name: str) -> bool:
     return " ".join(w) in ABSTRACT or core in ABSTRACT or not stripped or all(x in ABSTRACT for x in stripped)
 
 
-def page_info(titles: list[str]) -> dict[str, dict]:
-    """title -> {title, disambig, image} for existing articles (after redirects)."""
-    res: dict[str, dict] = {}
-    queue = [titles[i:i + 50] for i in range(0, len(titles), 50)]
-    while queue:
-        batch = queue.pop(0)
-        d = get(WP, {"action": "query", "titles": "|".join(batch), "redirects": "1", "prop": "pageimages|pageprops",
-                     "piprop": "name", "ppprop": "disambiguation"})
-        if "query" not in d:
-            if len(batch) > 1:
-                queue += [batch[j:j + 5] for j in range(0, len(batch), 5)]
-            else:
-                print(f"  lookup failed: {batch[0]}", file=sys.stderr)
-            continue
-        q = d.get("query", {})
-        alias = {}
-        for k in ("normalized", "redirects"):
-            for m in q.get(k, []):
-                alias[m["from"]] = m["to"]
-        pages = {p["title"]: p for p in q.get("pages", [])}
-        for t in batch:
-            cur = t
-            for _ in range(3):
-                cur = alias.get(cur, cur)
-            p = pages.get(cur)
-            if p and not p.get("missing"):
-                res[t] = {"title": p["title"], "disambig": "disambiguation" in p.get("pageprops", {}), "image": p.get("pageimage")}
-    return res
+WDQS = "https://query.wikidata.org/sparql"
+# Wikidata classes whose items are never the note itself (people, names, works, places, colours, instruments, ...)
+BLOCK = {"Q5", "Q202444", "Q101352", "Q4167410", "Q11424", "Q482994", "Q134556", "Q7366", "Q215380", "Q5398426",
+         "Q571", "Q3305213", "Q1075", "Q43229", "Q891723", "Q4830453", "Q15632617", "Q95074", "Q7889", "Q34379",
+         "Q1254773", "Q532", "Q515", "Q3957", "Q4022", "Q8502", "Q23397", "Q3624078", "Q6256", "Q484170", "Q11446",
+         "Q16970", "Q13442814", "Q732577", "Q7725634", "Q47461344", "Q838948", "Q1004", "Q11032", "Q41298", "Q1002697",
+         "Q15416", "Q169930", "Q1371849", "Q4502142", "Q14897293", "Q105543609", "Q2088357", "Q4164871", "Q3331189",
+         "Q2424752", "Q1107679"}
+# classes that are what a note usually is: a plant, fruit, spice, food, drink, material, resin, animal product
+PREFER = {"Q16521", "Q2095", "Q1364", "Q42527", "Q185217", "Q28803", "Q40050", "Q11004", "Q27668", "Q214609", "Q178694",
+          "Q11173", "Q756", "Q10884", "Q506", "Q25403900", "Q1440300", "Q2934", "Q10675206", "Q19861951", "Q3314483"}
 
 
-def wp_search(term: str) -> dict | None:
-    d = get(WP, {"action": "query", "list": "search", "srsearch": term, "srlimit": "5", "srnamespace": "0",
-                 "srwhat": "text", "srprop": ""})
-    hits = [h["title"] for h in d.get("query", {}).get("search", [])]
-    key = term.lower()
-    hits = [h for h in hits if re.sub(r"\s*\(.*\)$", "", h).lower() == key and "(disambiguation)" not in h.lower()]
-    if not hits:
-        return None
-    info = page_info(hits[:3])
-    for h in hits[:3]:
-        p = info.get(h)
-        if p and not p["disambig"] and p["image"]:
-            return p
-    return None
+def sparql(query: str, tries: int = 14) -> list[dict]:
+    """Wikidata Query Service (not under the Action API's request limits); cached like the API calls."""
+    key = CACHE / ("wdqs-" + hashlib.sha1(query.encode()).hexdigest() + ".json") if CACHE else None
+    if key and key.exists():
+        return json.loads(key.read_text())
+    wait = 5.0
+    for _ in range(tries):
+        try:
+            data = urllib.parse.urlencode({"query": query}).encode()
+            req = urllib.request.Request(WDQS, data=data, headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                rows = json.loads(r.read())["results"]["bindings"]
+            out = [{k: v["value"] for k, v in row.items()} for row in rows]
+            if key:
+                key.write_text(json.dumps(out))
+            time.sleep(4)        # this network shares the service with others: stay well under its limits
+            return out
+        except urllib.error.HTTPError as e:
+            ra = e.headers.get("Retry-After")
+            pause = max(float(ra) if ra and ra.isdigit() else 0, wait)
+            print(f"  wdqs {e.code}: waiting {pause:.0f}s", file=sys.stderr)
+            time.sleep(pause)
+            wait = min(wait * 2, 300)
+        except Exception:
+            time.sleep(wait)
+            wait = min(wait * 2, 300)
+    raise SystemExit("Wikidata Query Service kept refusing; rerun later (answers so far are cached)")
 
 
-def article_files(titles: list[str]) -> dict[str, list[str]]:
-    """article -> its image files (jpg/png), to fall back on when the lead image is a diagram or not freely licensed."""
-    out: dict[str, list[str]] = {}
-    for i in range(0, len(titles), 20):
-        batch = titles[i:i + 20]
-        d = get(WP, {"action": "query", "titles": "|".join(batch), "prop": "images", "imlimit": "max"})
-        for p in d.get("query", {}).get("pages", []):
-            fs = [im["title"] for im in p.get("images", []) if re.search(r"\.(jpe?g|png|webp)$", im["title"], re.I)]
-            out[p["title"]] = [f for f in fs if not NON_PHOTO.search(f)][:12]
+def lit(t: str) -> str:
+    return '"' + t.replace("\\", "\\\\").replace('"', '\\"') + '"@en'
+
+
+def items_by_label(terms: list[str]) -> dict[str, list[dict]]:
+    """term (lower case) -> Wikidata items whose English label or alias is the term, each with its photos."""
+    out: dict[str, list[dict]] = {}
+    forms = sorted({f for t in terms for f in (t, t[:1].upper() + t[1:], t.title())})
+    for i in range(0, len(forms), 120):
+        vals = " ".join(lit(f) for f in forms[i:i + 120])
+        rows = sparql(f"""SELECT ?term ?item ?img ?links (GROUP_CONCAT(DISTINCT ?cls; separator=" ") AS ?types) WHERE {{
+  VALUES ?term {{ {vals} }}
+  ?item rdfs:label|skos:altLabel ?term ; wdt:P18 ?img ; wikibase:sitelinks ?links .
+  OPTIONAL {{ ?item wdt:P31 ?cls }}
+}} GROUP BY ?term ?item ?img ?links""")
+        for r in rows:
+            out.setdefault(r["term"].lower(), []).append(r)
+        print(f"  labels {min(i + 120, len(forms))}/{len(forms)}", file=sys.stderr)
     return out
 
 
-def commons_search(term: str) -> list[str]:
-    d = get(COMMONS, {"action": "query", "list": "search", "srsearch": f"{term} filetype:bitmap", "srnamespace": "6",
-                      "srlimit": "8", "srprop": ""})
-    files = [h["title"] for h in d.get("query", {}).get("search", [])]
-    key = term.lower().split()
-    return [f for f in files if all(k in f.lower() for k in key)][:4]
+def items_by_article(titles: list[str]) -> dict[str, list[dict]]:
+    """English Wikipedia title -> its Wikidata item's photos (for the hand-picked HINTS)."""
+    out: dict[str, list[dict]] = {}
+    for i in range(0, len(titles), 150):
+        vals = " ".join(lit(t) for t in titles[i:i + 150])
+        rows = sparql(f"""SELECT ?title ?item ?img ?links WHERE {{
+  VALUES ?title {{ {vals} }}
+  ?article schema:name ?title ; schema:isPartOf <https://en.wikipedia.org/> ; schema:about ?item .
+  ?item wdt:P18 ?img ; wikibase:sitelinks ?links .
+}}""")
+        for r in rows:
+            out.setdefault(r["title"], []).append(r)
+    return out
+
+
+def related_species(parents: list[str]) -> dict[str, list[tuple[str, str]]]:
+    """item -> [(child taxon, File:...)] for taxa whose parent taxon (P171) is the item, best known first."""
+    out: dict[str, list[tuple[str, str]]] = {}
+    for i in range(0, len(parents), 80):
+        vals = " ".join(f"wd:{p}" for p in parents[i:i + 80])
+        rows = sparql(f"""SELECT ?parent ?child ?img ?links WHERE {{
+  VALUES ?parent {{ {vals} }}
+  ?child wdt:P171 ?parent ; wdt:P18 ?img ; wikibase:sitelinks ?links .
+}} ORDER BY DESC(?links) LIMIT 2000""")
+        for r in rows:
+            f = "File:" + urllib.parse.unquote(r["img"].rsplit("/", 1)[-1]).replace("_", " ")
+            out.setdefault(r["parent"].rsplit("/", 1)[-1], []).append((r["child"].rsplit("/", 1)[-1], f))
+    return out
+
+
+def rank_items(rows: list[dict]) -> list[tuple[str, list[str]]]:
+    """[(item, [file, ...])] best first: preferred classes, then the most Wikipedia languages; blocked classes dropped."""
+    items: dict[str, dict] = {}
+    for r in rows:
+        it = items.setdefault(r["item"], {"links": int(r.get("links", 0)), "types": set(), "imgs": []})
+        it["types"] |= {t.rsplit("/", 1)[-1] for t in r.get("types", "").split()}
+        f = "File:" + urllib.parse.unquote(r["img"].rsplit("/", 1)[-1]).replace("_", " ")
+        if f not in it["imgs"]:
+            it["imgs"].append(f)
+    keep = [(k, v) for k, v in items.items() if not (v["types"] & BLOCK)]
+    # when the name belongs to a plant, food or material, never fall back to a namesake (a district, an aircraft)
+    if any(v["types"] & PREFER for _, v in keep):
+        keep = [(k, v) for k, v in keep if v["types"] & PREFER]
+    keep.sort(key=lambda kv: (bool(kv[1]["types"] & PREFER), kv[1]["links"]), reverse=True)
+    return [(k.rsplit("/", 1)[-1], v["imgs"]) for k, v in keep]
 
 
 def file_info(files: list[str]) -> dict[str, dict]:
@@ -297,110 +382,110 @@ def usable(fi: dict | None) -> str | None:
     return None
 
 
+def write_admin_file(report: list[dict], path: str):
+    """The admin's Note photos list: every note with its best candidate and alternatives (no rejection log)."""
+    notes = [{k: r[k] for k in ("slug", "name", "family", "count", "old", "abstract", "new", "alts")} for r in report]
+    meta = {"generated": time.strftime("%Y-%m-%d"), "source": "Wikidata (P18) + hand-picked Wikipedia articles; "
+            "licences read from Wikimedia Commons metadata (public domain, CC0, CC BY, CC BY-SA only)",
+            "found": sum(1 for n in notes if n["new"]), "total": len(notes)}
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    Path(path).write_text(json.dumps({"meta": meta, "notes": notes}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--notes", required=True, help="JSON list from /api/notes (slug, name, family, count, image)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--cache", help="directory that keeps every API answer (reruns repeat no request)")
+    ap.add_argument("--admin-out", help="also write the admin's Note photos file (e.g. data/note_photos/candidates.json)")
     a = ap.parse_args()
+    global CACHE
+    if a.cache:
+        CACHE = Path(a.cache)
+        CACHE.mkdir(parents=True, exist_ok=True)
     notes = json.load(open(a.notes))
     if a.limit:
         notes = notes[:a.limit]
 
-    # 1. every lookup term, in one batched pass
+    # 1. Wikidata: items for every lookup term, and for the hand-picked articles
     plan = {n["slug"]: ([] if is_abstract(n["name"]) else terms_for(n["name"])) for n in notes}
-    all_titles = sorted({t[:1].upper() + t[1:] for ts in plan.values() for t, _ in ts} | {h for h in HINTS.values() if h})
-    print(f"{len(notes)} notes, {sum(1 for v in plan.values() if not v)} abstract, {len(all_titles)} titles to look up", file=sys.stderr)
-    info = page_info(all_titles)
-    ambiguous = [T for T, p in info.items() if p["disambig"]]
-    variants = [f"{T} ({v})" for T in ambiguous for v in VARIANTS]
-    print(f"{len(ambiguous)} ambiguous titles, {len(variants)} variants to look up", file=sys.stderr)
-    info.update(page_info(variants))
+    terms = sorted({t for ts in plan.values() for t, _ in ts})
+    print(f"{len(notes)} notes, {sum(1 for v in plan.values() if not v)} abstract, {len(terms)} terms", file=sys.stderr)
+    by_label = items_by_label(terms)
+    by_article = items_by_article(sorted({h for h in HINTS.values() if h}))
 
-    # 2. choose an article (or a few commons files) per note
-    chosen: dict[str, list[tuple[str, str, str]]] = {}   # slug -> [(file, match, article)]
-    for k, n in enumerate(notes):
+    # 2. candidate photos per note (up to 4, from the best two items), best first
+    chosen: dict[str, list[tuple[str, str, str]]] = {}
+    for n in notes:
         slug, cands = n["slug"], []
-        for t, _ in plan[slug]:
-            if t in HINTS:
-                h = HINTS[t]
-                p = info.get(h) if h else None
-                if p and not p["disambig"]:
-                    cands.append(("File:" + p["image"] if p["image"] else "", "hint", p["title"]))
-                break
-        for t, how in ([] if cands or any(t in HINTS and HINTS[t] is None for t, _ in plan[slug]) else plan[slug]):
-            T = t[:1].upper() + t[1:]
-            p = info.get(T)
-            if p and not p["disambig"]:
-                cands.append(("File:" + p["image"] if p["image"] else "", how, p["title"]))
-                break
-            if p and p["disambig"]:
-                for v in VARIANTS:
-                    pv = info.get(f"{T} ({v})")
-                    if pv and not pv["disambig"] and pv["image"]:
-                        cands.append(("File:" + pv["image"], "variant", pv["title"]))
-                        break
-                if cands:
+        cands += [(FILE_HINTS[t], "hint", "") for t, _ in plan[slug][:1] if t in FILE_HINTS]
+        hint = next((HINTS[t] for t, _ in plan[slug] if t in HINTS), "")
+        if hint:
+            for item, imgs in rank_items(by_article.get(hint, []))[:1]:
+                cands += [(f, "hint", item) for f in imgs[:3]]
+        if hint is not None:   # name matches too: the main pick when there is no hint, backups when there is
+            for t, how in plan[slug]:
+                ranked = rank_items(by_label.get(t, []))
+                if ranked:
+                    for item, imgs in ranked[:3]:
+                        cands += [(f, how, item) for f in imgs[:2] if f not in {c[0] for c in cands}]
                     break
-        if not cands and plan[slug]:
-            for t, how in plan[slug][:2]:
-                p = wp_search(t)
-                if p:
-                    cands.append(("File:" + p["image"], "search", p["title"]))
-                    break
-        chosen[slug] = cands
-        if k % 200 == 0:
-            print(f"  {k}/{len(notes)}", file=sys.stderr)
+        chosen[slug] = [c for c in cands if not NON_PHOTO.search(c[0])][:5]
 
-    # 3. every article's other photos, then licences
-    arts = sorted({a for c in chosen.values() for _, _, a in c if a})
-    print(f"listing photos of {len(arts)} articles", file=sys.stderr)
-    af = article_files(arts)
-    names = {n["slug"]: n["name"] for n in notes}
-    for slug, c in chosen.items():
-        more = []
-        for f, how, art in c:
-            if f:
-                more.append((f, how, art))
-            key = {w for w in words(names[slug]) + words(art) if len(w) >= 4 and w not in FORM_WORDS and w not in ORIGINS}
-            related = [g for g in af.get(art, []) if g != f and any(k in g.lower() for k in key)]
-            more += [(g, how, art) for g in related]
-        chosen[slug] = more
-    files = sorted({f for c in chosen.values() for f, _, _ in c})
-    print(f"checking {len(files)} files", file=sys.stderr)
-    fi = file_info(files)
+    # 3. licences: first candidates for everyone, then the next ones only where the first failed
+    fi: dict[str, dict] = {}
+    for depth in range(5):
+        want = []
+        for slug, c in chosen.items():
+            if len(c) > depth and not any(usable(fi.get(f)) is None for f, _, _ in c[:depth]):
+                want.append(c[depth][0])
+        want = sorted(set(want) - set(fi))
+        if not want:
+            break
+        print(f"licence check, round {depth + 1}: {len(want)} files", file=sys.stderr)
+        fi.update(file_info(want))
 
-    # 4. still nothing usable: a direct Commons photo search on the best term
-    def first_usable(slug):
-        return next((f for f, _, _ in chosen[slug] if usable(fi.get(f)) is None), None)
-    retry = [n for n in notes if plan[n["slug"]] and not first_usable(n["slug"])]
-    print(f"commons search for {len(retry)} notes", file=sys.stderr)
+    # 4. still nothing usable but we know the plant: a closely related species' photo (Lavandula -> Lavandula
+    #    angustifolia, Betula -> Betula pendula), marked "relative" so the review checks it
+    stuck = {slug: [it for _, _, it in c if it] for slug, c in chosen.items()
+             if c and not any(usable(fi.get(f)) is None for f, _, _ in c)}
+    parents = sorted({it for its in stuck.values() for it in its[:2]})
+    kids = related_species(parents)
     extra = {}
-    for n in retry:
-        t = plan[n["slug"]][min(1, len(plan[n["slug"]]) - 1)][0]
-        extra[n["slug"]] = [(f, "commons", "") for f in commons_search(t) if f not in {x for x, _, _ in chosen[n["slug"]]}]
-    fi.update(file_info(sorted({f for c in extra.values() for f, _, _ in c} - set(fi))))
+    for slug, its in stuck.items():
+        for it in its[:2]:
+            extra.setdefault(slug, [])
+            extra[slug] += [(f, "relative", child) for child, f in kids.get(it, [])[:3] if not NON_PHOTO.search(f)]
+    want = sorted({f for c in extra.values() for f, _, _ in c} - set(fi))
+    print(f"related species for {len(stuck)} notes: {len(want)} files", file=sys.stderr)
+    fi.update(file_info(want))
     for slug, c in extra.items():
-        chosen[slug] += c
+        chosen[slug] = chosen[slug] + c
 
     report = []
     for n in notes:
         entry = {"slug": n["slug"], "name": n["name"], "family": n.get("family"), "count": n.get("count", 0),
                  "old": n.get("image") if str(n.get("image", "")).startswith("http") else None,
                  "abstract": not plan[n["slug"]], "new": None, "rejected": []}
-        for f, how, article in chosen[n["slug"]]:
+        entry["alts"] = []
+        for f, how, item in chosen[n["slug"]]:
             why = usable(fi.get(f))
             if why is None:
                 x = fi[f]
-                entry["new"] = {"thumb": x["thumb"], "page": x["page"], "file": x["file"], "licence": x["licence"],
-                                "licence_url": x["licence_url"], "artist": x["artist"], "match": how, "article": article,
-                                "attribution": not re.match(r"^(cc0|public domain|pd)", x["licence"], re.I),
-                                "lead": f == (chosen[n["slug"]][0][0] if chosen[n["slug"]] else None)}
-                break
-            if len(entry["rejected"]) < 6:
+                c = {"thumb": x["thumb"], "page": x["page"], "file": x["file"], "licence": x["licence"],
+                     "licence_url": x["licence_url"], "artist": x["artist"], "match": how, "wikidata": item,
+                     "attribution": not re.match(r"^(cc0|public domain|pd)", x["licence"], re.I)}
+                if entry["new"] is None:
+                    entry["new"] = c
+                else:
+                    entry["alts"].append(c)
+            elif len(entry["rejected"]) < 6:
                 entry["rejected"].append({"file": f, "why": why})
         report.append(entry)
     json.dump(report, open(a.out, "w"), indent=0)
+    if a.admin_out:
+        write_admin_file(report, a.admin_out)
     found = sum(1 for r in report if r["new"])
     print(f"found {found} / {len(report)}", file=sys.stderr)
 
