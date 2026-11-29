@@ -126,6 +126,8 @@ small, consistent nuances, and use them every time:
 - **The ElevenLabs key** is a network secret on the cloud environment (header `xi-api-key`, injected by the proxy).
   It is never in the repo. Run node with `NODE_USE_ENV_PROXY=1`.
 - Lines live in `src/stories/<id>/script.ts`, one per beat, built from the data.
+- **Years before "..." get clipped on v4** ("2020..." came out as half a year). Write years in words ("twenty
+  twenty") and end that sentence with a full stop. Check every number in the word timings: a year needs about 0.6s.
 - **Numbers of 1,000 or more must be words.** Use `about()` (e.g. "over four thousand") or `words()` from
   `src/engine/spoken.ts`. `voiceover.mts` refuses lines with digit groups. Years (2019) are fine.
 - **Pronunciations** live in `video/pronunciations.json`, one entry per word:

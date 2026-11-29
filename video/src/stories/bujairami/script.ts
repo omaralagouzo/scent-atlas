@@ -6,7 +6,8 @@
 export const voice = { model: 'eleven_v4' }
 
 export const script: Record<string, string> = {
-  hook: '[excited] Bujairami put out only FOUR fragrances in 2020... in 2025?? SEVENTY-SIX!',
+  // years in words, and a full stop (not "...") after the first: "2020..." made v4 clip the year short
+  hook: '[excited] Bujairami put out only FOUR fragrances in twenty twenty. In twenty twenty-five?? SEVENTY-SIX!',
   origin: "[warm, storytelling] Founder Adam Bujairami was working with refugees when COVID hit, so he went back to his family's roots: his grandfather made perfume. [proud] In 2020, he opened one small box store in Sydney's west.",
   formula: "[playful] The formula? A hundred mils for about fifty Aussie dollars, and every name tells you EXACTLY what it's inspired by. [impressed] Over nine hundred of them, they say.",
   top3: "[enthusiastic] Our top three? Hectic, Louis Vuitton's Imagination. Too Damn Good, Byredo's Bal d'Afrique. And Boss Life, Amouage's Outlands.",

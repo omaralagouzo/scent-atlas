@@ -42,7 +42,7 @@ function Pill({ at, until, children, size = 44, accent }: { at: number; until?: 
 // ------------------------------------------------------------------------------------------------ 1. hook
 function Hook() {
   const cFour = useCue('FOUR', 50)
-  const c2025 = useCue('2025', 130)
+  const c2025 = useCue('twenty-five', 130)
   const c76 = useCue('SEVENTY', 185)
   const ys = data.by_year.filter((y) => y.year <= 2025)
   const cols = ys.map((y, i) => ({
