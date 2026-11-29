@@ -238,6 +238,10 @@ discovery_items = sa.Table(
     sa.Column("updated_at", sa.BigInteger, nullable=False),
     sa.Column("reviewed_at", sa.BigInteger),
     sa.Column("published_at", sa.BigInteger),
+    sa.Column("gaps", sa.Text),                                   # JSON {field: {attempts, last_at, next_at, stopped}}: the backlog
+    sa.Column("pending", sa.Text),                                # JSON {field: {value, confidence, sources, found_at}}: changes to review
+    sa.Column("approved_by", sa.String(10)),                      # owner | auto
+    sa.Column("image_check", sa.String(300)),                     # "ok" or "no: <reason>" (vision check of the bottle image)
     sa.Index("ix_discovery_items_state", "state", "overall"),
 )
 
@@ -360,8 +364,17 @@ def _migrate_v9(conn):
     metadata.create_all(conn, tables=[note_photo_reviews])
 
 
+def _migrate_v10(conn):
+    """New-release backlog: per-field research gaps, changes waiting for review, who approved, image check."""
+    cols = {c["name"] for c in sa.inspect(conn).get_columns("discovery_items")}
+    for col, typ in (("gaps", "TEXT"), ("pending", "TEXT"), ("approved_by", "VARCHAR(10)"),
+                     ("image_check", "VARCHAR(300)")):
+        if col not in cols:
+            conn.execute(sa.text(f"ALTER TABLE discovery_items ADD COLUMN {col} {typ}"))
+
+
 _MIGRATIONS = {1: _migrate_v1, 2: _migrate_v2, 3: _migrate_v3, 4: _migrate_v4, 5: _migrate_v5,
-               7: _migrate_v7, 8: _migrate_v8, 9: _migrate_v9}   # 6 is the marketplace (on dev); versions are recorded one by one
+               7: _migrate_v7, 8: _migrate_v8, 9: _migrate_v9, 10: _migrate_v10}   # 6 is the marketplace (on dev); versions are recorded one by one
 
 
 def init_schema(eng: sa.Engine) -> None:

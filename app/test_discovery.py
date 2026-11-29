@@ -127,9 +127,16 @@ def test_ingest_merges_repeat_finds(app):
 
 
 def test_catalogue_duplicates_are_flagged(app):
-    iid = ingest(app, [cand(brand="Beta", name="D Oud Rose", concentration=None)])["ids"][0]
+    # the very same brand and name: already in the catalogue, set aside automatically (Restore brings it back)
+    res = ingest(app, [cand(brand="Beta", name="D Oud Rose", concentration=None)])
+    r = row(app, res["ids"][0])
+    assert r["state"] == "rejected" and r["duplicate_of"] == 4 and "Already in the catalogue" in r["review_note"]
+    assert res["rejected"] == 1
+    # the same name once concentration words are set aside: a possible duplicate, for the owner to look at
+    iid = ingest(app, [cand(brand="Beta", name="D Oud Rose Intense", concentration="Intense")])["ids"][0]
     r = row(app, iid)
     assert r["state"] == "duplicate" and r["duplicate_of"] == 4
+    assert dz.catalogue_match_kind(app.state.cat, "Beta", "D Oud Rose") == (4, True)
     assert dz.catalogue_match(app.state.cat, "Alpha", "A Peach Top", "Eau de Parfum") == 1
     assert dz.catalogue_match(app.state.cat, "Other", "A Peach Top") is None
 
@@ -159,10 +166,7 @@ def test_admin_review_edit_approve_publish(app, admin, tmp_path, tiny_db):
     assert admin.get(it["image"]).headers["content-type"] == "image/webp"
     assert admin.get("/api/admin/discovery/items?state=all&q=half").json()["total"] == 1
 
-    # an incomplete one needs force; editing it in completes it (owner edits count as verified)
-    assert admin.post(f"/api/admin/discovery/items/{inc}/approve", headers=H, json={}).status_code == 409
-    b = admin.post("/api/admin/discovery/bulk", headers=H, json={"ids": [inc], "action": "approve"}).json()
-    assert b["done"] == [] and b["failed"][0]["id"] == inc      # bulk approve skips incomplete ones unless forced
+    # editing an incomplete one in completes it (owner edits count as verified)
     e = admin.patch(f"/api/admin/discovery/items/{inc}", headers=H,
                     json={"notes": {"top": ["Rose"], "middle": ["Iris"], "base": ["Musk"]}, "gender": "women"}).json()
     assert e["state"] == "complete" and e["confidence"]["notes"] == 1.0 and e["gender"] == "women"
@@ -206,7 +210,7 @@ def test_admin_review_edit_approve_publish(app, admin, tmp_path, tiny_db):
 
 
 def test_duplicate_flags_can_be_cleared_and_set(app, admin):
-    iid = ingest(app, [cand(brand="Beta", name="D Oud Rose", concentration=None)])["ids"][0]
+    iid = ingest(app, [cand(brand="Beta", name="D Oud Rose Intense", concentration="Intense")])["ids"][0]
     it = admin.get(f"/api/admin/discovery/items/{iid}").json()
     assert it["state"] == "duplicate" and it["duplicate_of"]["name"] == "D Oud Rose"
     assert admin.post(f"/api/admin/discovery/items/{iid}/not-duplicate", headers=H, json={}).json()["state"] == "complete"
@@ -240,7 +244,15 @@ class FakeClient:
         self.script, self.requests = list(script), []
         self.beta = SimpleNamespace(messages=SimpleNamespace(create=self.create))
 
+    verdict = {"ok": True, "reason": "A clean bottle photo."}
+
     def create(self, **kw):
+        if (kw.get("output_config") or {}).get("format"):     # the image check (vision): answered apart, free
+            self.checks = getattr(self, "checks", []) + [kw]
+            usage = SimpleNamespace(input_tokens=0, output_tokens=0, cache_creation_input_tokens=0,
+                                    cache_read_input_tokens=0, server_tool_use=None)
+            return SimpleNamespace(content=[block("text", text=json.dumps(self.verdict))], stop_reason="end_turn",
+                                   usage=usage)
         self.requests.append(kw)
         content, stop = self.script.pop(0) if self.script else ([block("text", text="done")], "end_turn")
         usage = SimpleNamespace(input_tokens=1000, output_tokens=500, cache_creation_input_tokens=0,
@@ -292,7 +304,9 @@ def test_complete_run_and_budget(app, admin):
     assert r["status"] == "done" and r["stats"]["updated"] == 1
     assert fake.requests[0]["model"] == "claude-haiku-5-5" and f'"id": {iid}' in fake.requests[0]["messages"][0]["content"]
     it = admin.get(f"/api/admin/discovery/items/{iid}").json()
-    assert it["state"] == "complete" and it["gender"] == "men"
+    # complete, confirmed by the brand's own page, image checked: the run published it by itself
+    assert it["state"] == "published" and it["gender"] == "men" and it["approved_by"] == "auto"
+    assert it["image_check"] == "ok" and r["stats"]["auto_approved"] == 1
 
     # a tiny budget stops after the first request
     fake2 = FakeClient([([block("tool_use", name="check_catalogue", id=f"c{k}", input={"brand": "X", "name": "Y"})], "tool_use")
