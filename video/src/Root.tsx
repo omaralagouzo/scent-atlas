@@ -35,7 +35,7 @@ function storyComposition(id: string, beats: Beat[]) {
   return (
     <Composition key={id} id={id} component={Comp} fps={FRAME.fps} width={FRAME.w} height={FRAME.h}
       durationInFrames={beatStarts(beats).total}
-      defaultProps={{ vo: false, bed: true, durs: {}, cues: {} } as Props}
+      defaultProps={{ vo: false, bed: false, durs: {}, cues: {} } as Props}
       calculateMetadata={async ({ props }) => {
         if (!props.vo) return { durationInFrames: beatStarts(beats).total, props: { ...props, durs: {}, cues: {} } }
         type Entry = number | { sec: number; words: VoWord[] }

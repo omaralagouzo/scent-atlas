@@ -118,11 +118,10 @@ small, consistent nuances, and use them every time:
   - Every line gets a delivery tag ([excited], [warm, storytelling], [playful]...): flat delivery makes flat scenes.
   - CAPS stress a word.
   - Keep "..." for real beats only.
-- **Narrator:** being chosen by the owner (candidates: Jerry B. `J9NvviOEdVm6E7Hwdpdj`, Akira `aHYS10erl9IGphnXtDeD`,
-  Asher `UaYTS0wayjmO9KD1LR4R`).
-  - Audition takes: `voiceover.mts <id> --voice <voiceId> --tag <name>`
-  - Render with a take: `render.mjs <id> --vo-tag <name>`
-  - Earlier videos used "Brian" (`nPczCjzI2devNBz1zQrb`) on v2/v3.
+- **Narrator: Asher** (`UaYTS0wayjmO9KD1LR4R`, British, confident and playful). The owner chose him on 2026-11-29;
+  he is the default in `voiceover.mts`.
+  - Earlier videos used "Brian" (`nPczCjzI2devNBz1zQrb`).
+  - Audition other voices with `--voice <id> --tag <name>`, and render a take with `--vo-tag <name>`.
 - **The ElevenLabs key** is a network secret on the cloud environment (header `xi-api-key`, injected by the proxy).
   It is never in the repo. Run node with `NODE_USE_ENV_PROXY=1`.
 - Lines live in `src/stories/<id>/script.ts`, one per beat, built from the data.
@@ -148,7 +147,9 @@ small, consistent nuances, and use them every time:
 - **Library first.** `npx tsx scripts/sfx_library.mts list`. Use an existing id in `<Sfx src="…">`.
 - Generate a new effect only when nothing fits: `sfx_library.mts add <id> "<prompt>"`. It refuses duplicates,
   normalises the level, and rejects near-silent results. **Never generate the same sound twice.**
-- The synth kit (`tick`, `ticks`, `hit`…) and the music bed come from `scripts/sfx.py` and are free.
+- The synth kit (`tick`, `ticks`, `hit`…) comes from `scripts/sfx.py` and is free.
+- **No background music.** The owner never wanted the bed. Renders have none by default; `--bed` exists only on
+  request.
 
 ## 7. App recordings
 
@@ -207,6 +208,8 @@ small, consistent nuances, and use them every time:
   stories.
 
 ## 9. Lessons log (newest first, add an entry every time)
+
+- **2026-11-29. Asher is the house narrator. Background music removed for good** (the owner never wanted it).
 
 - **2026-11-29. Owner feedback on Bujairami v1:**
   - **"Bujairami" right at first, butchered later:** v3 read the respelling inconsistently. Fixed with IPA on v4.

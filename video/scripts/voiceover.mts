@@ -17,8 +17,8 @@ const opt = (f: string) => (args.includes(f) ? args[args.indexOf(f) + 1] : undef
 if (!story) throw new Error('usage: npx tsx scripts/voiceover.mts <story> [--voice id] [--model id] [--only a,b]  |  --say "text" [--out f.mp3]')
 
 // One narrator for every video (channel identity); change per story with --voice (ElevenLabs voice id).
-const voice = opt('--voice') ?? process.env.ELEVENLABS_VOICE_ID ?? 'nPczCjzI2devNBz1zQrb' // "Brian": the house narrator
-const model = opt('--model') ?? 'eleven_multilingual_v2'
+const voice = opt('--voice') ?? process.env.ELEVENLABS_VOICE_ID ?? 'UaYTS0wayjmO9KD1LR4R' // "Asher": the house narrator (owner, 2026-11-29)
+const model = opt('--model') ?? 'eleven_v4'
 const only = opt('--only')?.split(',')
 const key = process.env.ELEVENLABS_API_KEY ?? 'injected-by-proxy'
 
