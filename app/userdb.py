@@ -359,6 +359,16 @@ discovery_images = sa.Table(
     sa.Column("fetched_at", sa.BigInteger, nullable=False),
 )
 
+# Note photo review (admin -> Note photos): the owner's keep / reject decision per note for a freely licensed
+# replacement photo (candidates come from pipeline/find_free_note_images.py, shipped as data/note_photos/candidates.json).
+note_photo_reviews = sa.Table(
+    "note_photo_reviews", metadata,
+    sa.Column("slug", sa.String(160), primary_key=True),
+    sa.Column("verdict", sa.String(10), nullable=False),        # keep | reject
+    sa.Column("file", sa.String(300)),                          # the Commons file kept (one of the note's candidates)
+    sa.Column("decided_at", sa.BigInteger, nullable=False),
+)
+
 schema_migrations = sa.Table(
     "schema_migrations", metadata,
     sa.Column("version", sa.Integer, primary_key=True),
@@ -459,8 +469,13 @@ def _migrate_v8(conn):
     conn.execute(sa.text("CREATE UNIQUE INDEX IF NOT EXISTS ix_users_google_sub ON users (google_sub)"))
 
 
+def _migrate_v9(conn):
+    """Note photo review decisions (new table only)."""
+    metadata.create_all(conn, tables=[note_photo_reviews])
+
+
 _MIGRATIONS = {1: _migrate_v1, 2: _migrate_v2, 3: _migrate_v3, 4: _migrate_v4, 5: _migrate_v5, 6: _migrate_v6,
-               7: _migrate_v7, 8: _migrate_v8}
+               7: _migrate_v7, 8: _migrate_v8, 9: _migrate_v9}
 
 
 def init_schema(eng: sa.Engine) -> None:
@@ -485,6 +500,22 @@ class UserStore:
 
     def dispose(self):
         self.eng.dispose()
+
+    # ------------------------------------------------------------------ note photo review
+    def note_photo_decisions(self) -> dict[str, dict]:
+        with self.eng.connect() as c:
+            rows = c.execute(sa.select(note_photo_reviews)).mappings()
+            return {r["slug"]: {"verdict": r["verdict"], "file": r["file"], "decided_at": r["decided_at"]} for r in rows}
+
+    def set_note_photo_decision(self, slug: str, verdict: str | None, file: str | None = None):
+        """verdict keep | reject records the decision; None clears it."""
+        with self.eng.begin() as c:
+            if verdict is None:
+                c.execute(note_photo_reviews.delete().where(note_photo_reviews.c.slug == slug))
+                return
+            stmt = self._insert(note_photo_reviews).values(slug=slug, verdict=verdict, file=file, decided_at=_now())
+            c.execute(stmt.on_conflict_do_update(index_elements=["slug"], set_={
+                "verdict": stmt.excluded.verdict, "file": stmt.excluded.file, "decided_at": stmt.excluded.decided_at}))
 
     # ------------------------------------------------------------------ meta
     def get_meta(self, key: str):
