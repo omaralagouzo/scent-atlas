@@ -103,7 +103,7 @@ HINTS = {
     "gardenia": "Gardenia jasminoides", "lotus": "Nelumbo nucifera", "water lily": "Nymphaea", "orchid": "Orchidaceae",
     "lily": "Lilium", "hyacinth": "Hyacinthus orientalis", "narcissus": "Narcissus (plant)", "osmanthus": "Osmanthus fragrans",
     "honeysuckle": "Lonicera periclymenum", "cyclamen": "Cyclamen", "champaca": "Magnolia champaca",
-    "frangipani": "Plumeria", "plumeria": "Plumeria", "orris": "Orris root", "orris root": "Orris root",
+    "frangipani": "Plumeria", "plumeria": "Plumeria", "orris": "Iris pallida", "orris root": "Iris pallida", "orris butter": "Iris pallida",
     "myrtle": "Myrtus communis", "cistus": "Cistus", "styrax": "Styrax", "opoponax": "Opopanax (plant)",
     "tolu balsam": "Balsam of Tolu", "peru balsam": "Balsam of Peru", "castoreum": "Castoreum", "beeswax": "Beeswax",
     "honey": "Honey", "coffee": "Coffee bean", "cacao": "Cocoa bean", "cocoa": "Cocoa bean", "chocolate": "Chocolate",
@@ -136,7 +136,7 @@ HINTS = {
 
 NON_PHOTO = re.compile(r"(structur|formula|molecul|skelet|ball.and.stick|space.fill|\b3d\b|diagram|\bchart\b|\bmaps?\b|"
                        r"\brange\b|distribution|\blogo|\bicons?\b|\bsymbol|\bflag\b|coat.of.arms|\blabel\b|illustration|"
-                       r"drawing|\bplates?\b|herbarium|k(o|ö|oe)hler|koeh-|medizinal|thom[eé]|flora.von|botanical|lithograph|"
+                       r"drawing|\bplates?\b|herbari|erbario|herbier|exsiccat|k(o|ö|oe)hler|koeh-|medizinal|thom[eé]|flora.von|botanical|lithograph|"
                        r"engraving|painting|woodcut|\bstamp|banknote|\bcoins?\b|met.dp|haeckel|larousse|blackwell|curtis|"
                        r"redout|besler|plantae|tafel|\.svg$|\.gif$|\.tiff?$|\.pdf$|\.webm$|\.ogv$|\.djvu$)", re.I)
 FREE = re.compile(r"^(cc0|public domain|pd|cc by(-sa)?( \d(\.\d)?)?( [a-z]{2})?|attribution|attribution-sharealike)", re.I)
@@ -214,11 +214,11 @@ def terms_for(name: str) -> list[tuple[str, str]]:
     loose = [x for x in trimmed if x not in WEAK_FORM_WORDS] or trimmed     # "orange blossom" -> "orange" (last resort)
     if loose != trimmed:
         add(loose, "base")
-    for t, how in list(out):                                                # plural -> singular
-        if t.endswith("ies") and len(t) > 5:
-            add([t[:-3] + "y"], how)
+    for t, how in list(out):                                                # plural -> singular (a guess: "orris" is
+        if t.endswith("ies") and len(t) > 5:                                # not a plural), so always checked closely
+            add([t[:-3] + "y"], "base")
         elif t.endswith("s") and not t.endswith("ss") and len(t) > 4:
-            add([t[:-1]], how)
+            add([t[:-1]], "base")
     return out
 
 

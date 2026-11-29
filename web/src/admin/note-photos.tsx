@@ -11,7 +11,7 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Skeleton } from '@/components/ui/skeleton'
 import { admin, num, useLoad } from './data'
-import { Muted, PageHead } from './parts'
+import { PageHead } from './parts'
 
 interface Cand {
   thumb: string
@@ -75,9 +75,9 @@ function Row({ n, decision, onDecide }: { n: NoteCand; decision?: Decision; onDe
     <div className={cn('grid gap-4 border-b py-5 md:grid-cols-[minmax(0,1fr)_auto_auto_minmax(0,1.3fr)] md:items-center', decision?.verdict === 'keep' && 'bg-success/5', decision?.verdict === 'reject' && 'bg-destructive/5')}>
       <div className="min-w-0">
         <div className="text-base font-semibold tracking-[-0.01em] break-words">{n.name}</div>
-        <Muted className="text-xs">
+        <p className="text-xs text-muted-foreground">
           {n.family || 'other'} · in <span className="font-mono text-foreground">{num(n.count)}</span> perfumes
-        </Muted>
+        </p>
       </div>
       <div className="flex gap-4 md:contents">
         <figure className="flex flex-col items-center gap-1.5">
@@ -116,7 +116,7 @@ function Row({ n, decision, onDecide }: { n: NoteCand; decision?: Decision; onDe
                 <Cell src={x.thumb} alt="" size="sm" />
               </button>
             ))}
-            <Muted className="text-xs">{all.length} candidates</Muted>
+            <p className="text-xs text-muted-foreground">{all.length} candidates</p>
           </div>
         )}
         <div className="flex gap-2">
@@ -272,7 +272,7 @@ export function NotePhotos() {
             <h2 id="gen-h" className="text-xl font-semibold tracking-[-0.02em]">
               To generate <span className="font-mono text-base font-normal text-muted-foreground">{num(toGenerate)}</span>
             </h2>
-            <Muted className="mt-1 text-sm">These notes get generated artwork instead of a photo.</Muted>
+            <p className="mt-1 text-sm text-muted-foreground">These notes get generated artwork instead of a photo.</p>
             {[
               ['Rejected by you', rejected, true],
               ['No usable free photo found', none, false],
@@ -291,9 +291,9 @@ export function NotePhotos() {
                           <div className="truncate text-sm font-medium" title={n.name}>
                             {n.name}
                           </div>
-                          <Muted className="text-xs">
+                          <p className="text-xs text-muted-foreground">
                             {n.family || 'other'} · <span className="font-mono">{num(n.count)}</span>
-                          </Muted>
+                          </p>
                         </div>
                         {undo && (
                           <Button size="icon-sm" variant="ghost" onClick={() => decide(n.slug, null)} aria-label={`Undo reject of ${n.name}`} title="Undo">
