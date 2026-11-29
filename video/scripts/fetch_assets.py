@@ -292,7 +292,64 @@ def story_bujairami(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami}
+def accord_colors() -> dict:
+    """The app's accord colours (app/palette.py), so a video's accord marks match the site."""
+    sys.path.insert(0, str(ROOT.parent))
+    from app import palette  # noqa: PLC0415
+    return dict(palette.ACCORD_COLORS)
+
+
+SWEET = ("sweet", "vanilla", "caramel", "chocolate", "cacao", "honey")
+
+
+def story_sugar_era(db: sqlite3.Connection, api: str) -> dict:
+    """'Perfume turned into dessert': the share of popular launches (100+ ratings) whose strongest accord is sweet.
+    Catalog only (no API). Images: the larger o.<id>.jpg photos, cut out by scripts/cutout.py."""
+    MIN = 100
+
+    def lead(acc: str | None):
+        a = json.loads(acc or "[]")
+        return a[0]["name"] if a else None
+
+    def share(year: int, gender: str | None = None) -> dict:
+        q = "select accords from perfumes where year=? and rating_count>=?" + (" and gender=?" if gender else "")
+        rows = [lead(a) for (a,) in db.execute(q, (year, MIN, gender) if gender else (year, MIN))]
+        rows = [r for r in rows if r]
+        s = sum(r in SWEET for r in rows)
+        return {"year": year, "n": len(rows), "sweet": s, "pct": round(100 * s / len(rows), 1)}
+
+    def ranking(year: int, k: int = 6) -> list:
+        from collections import Counter
+        c = Counter(lead(a) for (a,) in db.execute("select accords from perfumes where year=? and rating_count>=?", (year, MIN)))
+        c.pop(None, None)
+        n = sum(c.values())
+        return [{"accord": a, "pct": round(100 * v / n, 1)} for a, v in c.most_common(k)]
+
+    def bottle(pid: int) -> dict:
+        r = db.execute("select id, name, brand, year, gender, rating_count, accords from perfumes where id=?", (pid,)).fetchone()
+        img = download(f"https://fimgs.net/mdimg/perfume/o.{r[0]}.jpg", IMG / "p" / f"{r[0]}.jpg")
+        acc = [{"name": x["name"], "strength": x["strength"]} for x in json.loads(r[6] or "[]")][:6]
+        return {"id": r[0], "name": r[1], "brand": r[2], "year": r[3], "gender": r[4], "votes": r[5], "accords": acc,
+                "lead": acc[0]["name"] if acc else None, "img": img}
+
+    pairs = [(18471, 126365), (3747, 71708), (430, 81642)]  # Invictus, 1 Million, Le Male -> their vanilla-led Elixirs
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "min_ratings": MIN, "sweet_accords": list(SWEET),
+        "catalog_count": db.execute("select count(*) from perfumes").fetchone()[0],
+        "accord_colors": accord_colors(),
+        "by_year": [share(y) for y in range(2005, 2026)],
+        "men": {"2015": share(2015, "men"), "2025": share(2025, "men")},
+        "ranking": {"2015": ranking(2015, 10), "2025": ranking(2025, 10)},
+        "pairs": [{"original": bottle(a), "flanker": bottle(b)} for a, b in pairs],
+        # sweet-led bestsellers of 2023-2025 (the wall behind the headline number)
+        "sweet_wall": [bottle(pid) for (pid,) in db.execute(
+            "select id from perfumes where year between 2023 and 2025 and rating_count>=3000 and json_extract(accords,'$[0].name') in "
+            "('sweet','vanilla','caramel','chocolate','cacao','honey') order by rating_count desc limit 12")],
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era}
 
 
 def main() -> None:

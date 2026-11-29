@@ -1,6 +1,75 @@
 [
-  {"id": "IDEA-001", "title": "The Middle Eastern takeover", "hook": "The most-rated perfume of the 2020s isn't from Paris.", "angle": "ME houses' share of ratings 3.4% (2019) -> 28.9% (2025); Khamrah #1 since 2020", "format": "Story x motion graphics", "data": "catalog vote share by launch year, dupe links", "sources": [], "status": "rendered", "time_sensitive": null, "notes": "older look and voice; not re-rendered", "added_by": "claude", "added": "2026-11-28"},
-  {"id": "IDEA-002", "title": "Dupes smell exactly like the original (myth)", "hook": "MYTH: a dupe smells exactly like the original.", "angle": "552 high-confidence dupes: median 42% note match, 85% accord match", "format": "Myth vs truth x screen recording", "data": "compare API over all dupe links", "sources": [], "status": "rendered", "time_sensitive": null, "notes": "older look and voice", "added_by": "claude", "added": "2026-11-28"},
-  {"id": "IDEA-003", "title": "Can 3 notes find a perfume?", "hook": "Can 3 notes find a perfume?", "angle": "Aventus #1 from its 3 notes; BR540's notes -> its Armaf twin wins", "format": "Experiment x split screen", "data": "pyramid builder (/api/similar, 1000+ ratings)", "sources": [], "status": "rendered", "time_sensitive": null, "notes": "older look and voice", "added_by": "claude", "added": "2026-11-28"},
-  {"id": "IDEA-004", "title": "Bujairami: from one box store to the world", "hook": "Bujairami put out only FOUR fragrances in twenty twenty. In twenty twenty-five?? SEVENTY-SIX!", "angle": "brand feature that the brand will repost (tag @bujairamiperfumes)", "format": "Brand feature x 3D + dust + social clips", "data": "catalog launches by year, Hectic rating; brand site, TikTok, founder interview", "sources": ["https://bujairami.com.au", "https://www.tiktok.com/@mikescolognesandkicks/video/7532407106545143058"], "status": "rendered", "time_sensitive": null, "notes": "final = bujairami@asher-1.2 (68.8 s); owner posts", "added_by": "owner", "added": "2026-11-29"}
+ {
+  "id": "IDEA-001",
+  "title": "The Middle Eastern takeover",
+  "hook": "The most-rated perfume of the 2020s isn't from Paris.",
+  "angle": "ME houses' share of ratings 3.4% (2019) -> 28.9% (2025); Khamrah #1 since 2020",
+  "format": "Story x motion graphics",
+  "data": "catalog vote share by launch year, dupe links",
+  "sources": [],
+  "status": "rendered",
+  "time_sensitive": null,
+  "notes": "older look and voice; not re-rendered",
+  "added_by": "claude",
+  "added": "2026-11-28"
+ },
+ {
+  "id": "IDEA-002",
+  "title": "Dupes smell exactly like the original (myth)",
+  "hook": "MYTH: a dupe smells exactly like the original.",
+  "angle": "552 high-confidence dupes: median 42% note match, 85% accord match",
+  "format": "Myth vs truth x screen recording",
+  "data": "compare API over all dupe links",
+  "sources": [],
+  "status": "rendered",
+  "time_sensitive": null,
+  "notes": "older look and voice",
+  "added_by": "claude",
+  "added": "2026-11-28"
+ },
+ {
+  "id": "IDEA-003",
+  "title": "Can 3 notes find a perfume?",
+  "hook": "Can 3 notes find a perfume?",
+  "angle": "Aventus #1 from its 3 notes; BR540's notes -> its Armaf twin wins",
+  "format": "Experiment x split screen",
+  "data": "pyramid builder (/api/similar, 1000+ ratings)",
+  "sources": [],
+  "status": "rendered",
+  "time_sensitive": null,
+  "notes": "older look and voice",
+  "added_by": "claude",
+  "added": "2026-11-28"
+ },
+ {
+  "id": "IDEA-004",
+  "title": "Bujairami: from one box store to the world",
+  "hook": "Bujairami put out only FOUR fragrances in twenty twenty. In twenty twenty-five?? SEVENTY-SIX!",
+  "angle": "brand feature that the brand will repost (tag @bujairamiperfumes)",
+  "format": "Brand feature x 3D + dust + social clips",
+  "data": "catalog launches by year, Hectic rating; brand site, TikTok, founder interview",
+  "sources": [
+   "https://bujairami.com.au",
+   "https://www.tiktok.com/@mikescolognesandkicks/video/7532407106545143058"
+  ],
+  "status": "rendered",
+  "time_sensitive": null,
+  "notes": "final = bujairami@asher-1.2 (68.8 s); owner posts",
+  "added_by": "owner",
+  "added": "2026-11-29"
+ },
+ {
+  "id": "IDEA-005",
+  "title": "The sugar era: perfume turned into dessert",
+  "hook": "Invictus used to smell like the sea. Its newest Elixir? Vanilla.",
+  "angle": "Sweet-led popular launches went from 1 in 9 (2015) to 1 in 4 (2025); sweet replaced woody as the #1 lead accord; men's sweet-led launches more than tripled; classic men's lines flipped to vanilla in their Elixirs. Ends on a judgment question: is perfume getting better, or just easier to like?",
+  "format": "Hot take with receipts x studio 3D",
+  "data": "catalog: strongest accord of launches with 100+ ratings by year (fetch_assets.py --story sugar-era)",
+  "sources": [],
+  "status": "rendered",
+  "time_sensitive": null,
+  "notes": "First video in the studio look (light stage, bottles as objects, 3D sugar cubes).",
+  "added_by": "claude",
+  "added": "2026-11-29"
+ }
 ]

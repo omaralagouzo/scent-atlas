@@ -4,6 +4,10 @@
     "Bujairami": {
       "say": "Boo-JAIR-ah-mee",
       "ipa": "/buːˈdʒɛəɹəmi/"
+    },
+    "Male": {
+      "say": "MAHL",
+      "ipa": "/mal/"
     }
   }
 }

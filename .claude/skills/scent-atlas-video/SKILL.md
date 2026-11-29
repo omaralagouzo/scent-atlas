@@ -33,7 +33,8 @@ system, or the user corrects a video (add an entry to the log at the bottom).
 - Use the Content Format Radar method (`video/CONTENT_RADAR.md`). Each video is one cell: a content style (what it does)
   × a visual style (what you see). Prefer cells we haven't used yet and cells that are open in the niche.
 - Done so far: Story × motion graphics (#1 middle-east), Myth vs truth × screen recording (#2 dupe-myth),
-  Experiment × split screen (#3 three-notes).
+  Experiment × split screen (#3 three-notes), Brand feature × 3D + dust (#4 bujairami),
+  Hot take with receipts × studio 3D (#5 sugar-era).
 - The radar's rule applies to us: never invent numbers. A matrix without measured views is a hypothesis; say so.
 
 ## 2. Story structure (every video)
@@ -46,6 +47,35 @@ system, or the user corrects a video (add an entry to the log at the bottom).
    just show a feature list.
 5. **One call to action.** Prefer a comment prompt ("Comment 3 notes…"); add "link in bio" as the secondary line.
 6. **Length:** 35-60s with the voice. Lines of about 6s or less; longer lines stretch the beat and slow the video.
+
+## 2b. Pacing and tone (from the competitor study, 2026-11-29)
+
+The owner studied seven top videos from a faceless explainer account (90-140k views each). The full study is in
+`video/research/explainer-style-study.md`. The rules we took from it:
+
+- **Skeleton:**
+  - hook with a named bottle and a claim that the thing people believe is incomplete
+  - one stat
+  - a short "So…?" pivot by ~10s
+  - 4-7 beats, each with one number or one named thing
+  - a reframe line
+  - the product as proof, ~70% of the way in
+  - a judgment question at the end ("is that fair, or just business?")
+- **Comments come from the topic, not the prompt.** "Answer in the comments" did nothing for them. A topic the
+  community is already arguing about, with a side taken, did.
+- **Voice: a curious storyteller with something to reveal (owner).** Never hyped, never a sales voice in the product
+  part.
+  - Tags like [curious], [measured], [thoughtful], [intrigued].
+  - Slow down on the claim and the surprising fact; say the questions lightly and quickly.
+- **Pace:**
+  - Something new on screen every 0.5-1s, never more than ~2s still.
+  - A new caption card every ~3s; the scene changes on a topic change, not every sentence.
+  - Pauses of 0.2-0.5s: the blur-out carries the beat, not silence.
+- **Kinetic lines** (`components/lines.tsx`): the spoken phrase builds on screen.
+  - A small lead-in, then the stressed words in big caps that snap from blurred to sharp.
+  - A marker highlight wipes in behind them. Its colour means something: the accord's own colour when the word
+    is an accord, ember-soft for the twist, sand for numbers.
+  - The card leaves with blur + drift when the next one starts.
 
 ## 3. Design system in video (mirrors docs/DESIGN.md)
 
@@ -102,6 +132,29 @@ small, consistent nuances, and use them every time:
 - **Numbers use Geist with tabular figures, never Geist Mono.** The owner rejected the slashed zero.
 - **Sound effects go on the frame where the motion lands, not where it starts.** Use `useLand(at)` for motions and
   put the `<Sfx>` on `at`; motions start about 12 frames before their word.
+
+## 3d. Studio look (owner, 2026-11-29, second batch)
+
+- **Never a dark background.** Every scene is light.
+  - `Stage` (`components/studio.tsx`) is a seamless studio sweep in cool / warm / neutral light, cross-fadeable or
+    split.
+  - `Canvas tone="dark"` and `DustField` on dark are retired.
+- **The bottle is a real object, not a component.** No tiles, cards or frames around a bottle.
+  - Cut the photos out: `scripts/cutout.py <ids>` writes `public/img/cut/<id>.png` (rembg) plus `src/data/cuts.json`
+    (sizes).
+  - Stand them on the floor with `<Bottle>`: contact shadow, floor reflection, depth-of-field blur, tint masked to
+    the bottle's shape.
+  - Drop them in with `useDrop` (a spring with a squash) and put the glass sound on the landing.
+  - Panels (accord lists, etc.) stand *next to* the bottle, never around it.
+- **Sophisticated motion, nothing simple.**
+  - 3D for the big metaphors (`components/sugar3d.tsx`): sugar cubes with real shadows, caramel flips, stacks.
+  - Physical objects for data (`components/objects.tsx`):
+    - `AccordTubes`: glass tubes that pour and re-sort
+    - `FillGrid`: flacons filling with liquid
+    - `Blotter`: the paper strip, sprayed and stained
+    - `FocusRing`: the app's ember ring, drawn on
+  - Floating matter (`Particles`: sugar, vanilla seeds, sea mist).
+  - The house dissolve between scenes is `enter: 'blur'` (a focus pull). `dust` is for the signature moments.
 
 ## 4. Data and honesty
 
@@ -215,6 +268,16 @@ small, consistent nuances, and use them every time:
   stories.
 
 ## 9. Lessons log (newest first, add an entry every time)
+
+- **2026-11-29. #5 "The sugar era" (perfume turned into dessert): first video in the studio look.**
+  - Built on the competitor study (section 2b) and the owner's new rules (section 3d).
+  - New engine pieces: `Stage`, `Bottle`, `useDrop`, `Particles`, `AccordTag`, `blur` transition, `Lines`,
+    `SugarGrid` / `SugarStacks` / `SugarMacro`, `AccordTubes`, `FillGrid`, `Blotter`, `FocusRing`.
+  - rembg's isnet model clipped a corner of the 1 Million Elixir (gold on white). A white flood-fill from the corners
+    fixed it. Check every cutout on a contact sheet before using it.
+  - fimgs `o.<id>.jpg` is the larger photo (up to ~1600px); the 375x500 one is too small for a hero bottle.
+  - Write "Le Male" as IPA `/mal/`, otherwise "male".
+  - A "Name? Vanilla." pattern was heard back as "elixirs?"; a colon ("Elixir: vanilla") reads cleaner.
 
 - **2026-11-29. The owner watched at 1.25x and found the pacing much better; 1.2x is the house pace.**
   - First attempt: stretching the finished video with rubberband. It ruined the voice and was rejected.

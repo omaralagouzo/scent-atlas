@@ -10,8 +10,9 @@ import { slide } from '@remotion/transitions/slide'
 import { wipe } from '@remotion/transitions/wipe'
 import { dustSweep } from './components/dust'
 import { DustTitles } from './components/dusttext'
+import { blurDissolve } from './components/studio'
 
-export type TransitionKind = 'fade' | 'slide-up' | 'slide-left' | 'wipe' | 'dust' | 'cut'
+export type TransitionKind = 'fade' | 'slide-up' | 'slide-left' | 'wipe' | 'dust' | 'cut' | 'blur'
 
 export interface Beat {
   id: string
@@ -36,11 +37,12 @@ const presentation = (k: TransitionKind): TransitionPresentation<any> => {
     case 'slide-left': return slide({ direction: 'from-right' })
     case 'wipe': return wipe({ direction: 'from-bottom' })
     case 'dust': return dustSweep()
+    case 'blur': return blurDissolve()
     default: return fade()
   }
 }
 
-export const tDur = (b: Beat) => (b.enter === 'cut' ? 0 : b.enterDur ?? (b.enter === 'dust' ? 26 : 12))
+export const tDur = (b: Beat) => (b.enter === 'cut' ? 0 : b.enterDur ?? (b.enter === 'dust' ? 26 : b.enter === 'blur' ? 14 : 12))
 
 /** Frame at which each beat starts on the master timeline (transitions overlap the previous beat). */
 export function beatStarts(beats: Beat[]) {
