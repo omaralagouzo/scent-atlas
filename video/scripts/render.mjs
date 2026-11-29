@@ -4,6 +4,7 @@
 import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
 import { execFileSync, spawnSync } from 'node:child_process'
+import { pace } from './pace.mjs'
 import { existsSync, mkdirSync, renameSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -50,6 +51,13 @@ await renderMedia({
     if (p !== last) { last = p; console.log(`render ${p * 10}%`) }
   },
 })
+// House pace: the finished video plays 1.2x faster (pitch-preserving), owner's choice 2026-11-29. --speed 1 = off.
+const speed = Number(opt('--speed') ?? 1.2)
+if (speed !== 1) {
+  const sped = outputLocation.replace(/\.mp4$/, '.paced.mp4')
+  pace(outputLocation, sped, speed)
+  renameSync(sped, outputLocation)
+}
 // Master the audio for social: -14 LUFS integrated, -1 dBTP (Reels / TikTok / Shorts normalise around there).
 // Video is copied, not re-encoded.
 const tmp = outputLocation.replace(/\.mp4$/, '.master.mp4')

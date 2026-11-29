@@ -148,6 +148,10 @@ small, consistent nuances, and use them every time:
 - Generate a new effect only when nothing fits: `sfx_library.mts add <id> "<prompt>"`. It refuses duplicates,
   normalises the level, and rejects near-silent results. **Never generate the same sound twice.**
 - The synth kit (`tick`, `ticks`, `hit`…) comes from `scripts/sfx.py` and is free.
+- **House pace: 1.2x.** Every finished video is sped up 1.2x: picture via timestamps, voice and effects via
+  rubberband (pitch and formants preserved). `render.mjs` does it by default (`scripts/pace.mjs`; `--speed 1` turns
+  it off). Plan for it: a script read at natural speed loses about 17% of its length, so about 80s of voice ships as
+  about 67s.
 - **No background music.** The owner never wanted the bed. Renders have none by default; `--bed` exists only on
   request.
 
@@ -208,6 +212,8 @@ small, consistent nuances, and use them every time:
   stories.
 
 ## 9. Lessons log (newest first, add an entry every time)
+
+- **2026-11-29. Owner watched at 1.25x and found the pacing much better; 1.2x is the house pace from now on.**
 
 - **2026-11-29. Asher is the house narrator. Background music removed for good** (the owner never wanted it).
 
