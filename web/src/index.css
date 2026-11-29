@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "@fontsource-variable/geist";
-@import "@fontsource-variable/geist-mono";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -131,7 +130,9 @@
 
 @theme inline {
   --font-sans: "Geist Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "Geist Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
+  /* numbers: Geist itself with tabular figures (equal-width digits, plain zero). The token keeps its old name, so every
+     `font-mono` (scores, ranks, counts, prices, years) gets it; see the base rule below. */
+  --font-mono: "Geist Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
 
   --radius-sm: calc(var(--radius) - 6px);
@@ -216,6 +217,10 @@
   body {
     @apply bg-background text-foreground font-sans antialiased;
     font-feature-settings: "ss01", "cv11";
+  }
+  /* digits line up in columns wherever numbers are set (the old Geist Mono job), without its slashed zero */
+  .font-mono {
+    font-variant-numeric: tabular-nums;
   }
   ::selection {
     background: color-mix(in srgb, var(--ember-300) 45%, transparent);
