@@ -60,6 +60,7 @@ Health check path: `/api/status` (exempt from the `ALLOWED_HOSTS` check, returns
 | `MALLOC_ARENA_MAX` | optional | `2` | keeps glibc's per-thread arenas (and RSS) small. |
 | `PYTHON_VERSION` | yes | `3.11.11` | Render Python version. |
 | `ANTHROPIC_API_KEY` | optional | a Claude API key (console.anthropic.com -> API keys) | lets the admin's **New releases** tab run web research itself (Claude Sonnet 5.5 / Haiku 5.5 with web search). Without it the tab still works for reviewing and publishing; only "Start a run" is off. Spend is per run (a budget you set on each run). |
+| `DISCOVERY_CRON_TOKEN` | optional | a random string, 24+ characters (the same value on the cron job) | lets the daily cron job start research runs (`/api/admin/discovery/scheduled`, see New releases). Unset = that endpoint answers 404. |
 | `RENDER_DEPLOY_HOOK_URL` | recommended | Render -> the service -> Settings -> **Deploy Hook** URL | approved new releases go live through a zero-downtime deploy. Without it the app restarts itself to load them (about half a minute offline). |
 
 ## Members, photos and notifications (no extra services)
@@ -181,16 +182,38 @@ The catalogue is a snapshot, so new launches are found by research and reviewed 
 - Every candidate carries a confidence score from 0 to 1 for each field (identity, release date, notes, perfumers,
   image, gender, concentration) and an overall score. It also lists its sources.
 - **Complete** means it has a brand, name, release year, at least 3 notes, a fetched bottle image and a gender.
-  **Incomplete** lists what is missing. "Complete the incomplete" runs research on exactly those gaps, and a later
-  find of the same perfume merges into the candidate it matches.
-- **Possible duplicates** are candidates that look like a perfume already in the catalogue. Clear the flag with
-  "Not a duplicate".
+  **Incomplete** lists what is missing. You can approve an incomplete candidate: it goes live with what it has, and
+  the backlog keeps researching the rest.
+- **Possible duplicates** look like a perfume already in the catalogue (a slightly different brand spelling, or the
+  same name once concentration words are set aside). Approving one needs a confirmation; "Not a duplicate" clears the
+  flag. A candidate with the **very same** brand and name as a catalogue perfume is set aside automatically (it lands
+  in Rejected as "Already in the catalogue"; Restore brings it back).
 - **Approve** a candidate and it is published: it joins the site's catalogue with an id from 10,000,000 up, and the
   image stored with it. The catalogue is loaded at start, so the app restarts once, 30 seconds after your last
   approval (approve a batch and they go live together; `DISCOVERY_RESTART_DELAY` changes the wait). With
   `RENDER_DEPLOY_HOOK_URL` set the restart is a zero-downtime deploy. Without it the app stops itself and Render
-  starts it again, so the site is offline for about half a minute. Admin sign-ins survive restarts. Unpublish takes a
-  perfume off the site the same way.
+  starts it again, so the site is offline for about half a minute. **While a research run is going, the restart
+  waits for it to finish** (a deploy would end the run). Admin sign-ins survive restarts. Unpublish takes a perfume
+  off the site the same way.
+- **The backlog** (New releases -> Backlog): every perfume, in review or already live, that still misses notes (fewer
+  than 3), an image, a perfumer, a release date or a gender. Each run's backlog pass looks for what is due: a field
+  that wasn't found waits 3, then 10, then 30 days before the next search. Perfumer, release date and gender stop
+  after 3 empty searches; **notes are never stopped automatically** (you stop them: select perfumes in Backlog ->
+  Notes -> Stop searching; Search again resumes). The list shows how many days each live perfume has been on the site
+  without notes. Perfumes that only lack an image get a cheaper image-only search.
+- **Live perfumes are updated automatically, carefully**: research that fills an *empty* field of a published
+  perfume with confidence 0.6 or more goes live (in one deploy after the run). Anything that would change a value
+  already shown, or a less confident find, waits under **Changes to review** (Accept / Dismiss). A new image for a
+  live perfume is only stored after the **image check** (Claude Haiku looks at the downloaded image and confirms it is
+  a clean bottle photo of that perfume); without the check, or when it says no, the image waits for review. An image
+  already shown is never replaced by research.
+- **Auto-approve** (the switch on New releases, on by default): at the end of each run, candidates that are complete,
+  not possible duplicates, confirmed (identity 0.9+ from the brand's own page or two independent sites, notes 0.6+),
+  and whose image passed the check are published without you. They carry an "Auto" badge under Published.
+- **Scheduled runs**: `POST https://admin.scentatlas.app/api/admin/discovery/scheduled?min_hours=60&budget_usd=5`
+  with `Authorization: Bearer $DISCOVERY_CRON_TOKEN` (24+ characters; unset = 404) starts a full run (find, then the
+  backlog) unless one is going or one started within `min_hours`. A daily Render cron job calls it; with
+  `ADMIN_HOST` set the URL must use the admin host (the admin API answers 404 anywhere else).
 - **Costs** are shown per run, estimated at list prices. A segment with Sonnet 5.5 typically costs about $1-3.
   Completing a batch with Haiku 5.5 costs cents. Web searches are $10 per 1,000. A run stops at the budget you set.
 - **Images** are downloaded from the URL the research found, but only from public addresses. They are re-encoded to

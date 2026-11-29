@@ -85,6 +85,21 @@ class RunBody(BaseModel):
     since: str = Field(default="2026-07-01", pattern=r"^\d{4}-\d{2}-\d{2}$")
 
 
+class GapStopBody(BaseModel):
+    ids: list[int] = Field(min_length=1, max_length=2000)
+    field: str = Field(max_length=20)
+    stop: bool = True            # False: search for it again from the next run
+
+
+class PendingBody(BaseModel):
+    field: str = Field(max_length=20)
+    accept: bool
+
+
+class SettingsBody(BaseModel):
+    auto_approve: bool
+
+
 def _j(s, default):
     try:
         return json.loads(s) if s else default
@@ -120,18 +135,29 @@ class LiveRefresh:
     def mode(self) -> str:
         return "deploy_hook" if self.hook() else ("self_restart" if os.environ.get("RENDER") else "manual")
 
-    def schedule(self):
+    RUN_WAIT = 60.0      # while a research run is going, check again this often (a restart would end the run)
+
+    def schedule(self, delay: float | None = None):
+        delay = self.delay if delay is None else delay
         with self._lock:
             if self._timer:
                 self._timer.cancel()
-            self.due_at = time.time() + self.delay
-            self._timer = threading.Timer(self.delay, self._fire)
+            self.due_at = time.time() + delay
+            self._timer = threading.Timer(delay, self._fire)
             self._timer.daemon = True
             self._timer.start()
+
+    def waiting_for_run(self) -> bool:
+        eng = getattr(self.ctx, "discovery_engine", None)
+        return bool(eng and eng.running())
 
     def _fire(self):
         with self._lock:
             self._timer = None
+        if self.waiting_for_run():
+            self.log.info("new releases: waiting for the research run to finish before going live")
+            self.schedule(self.RUN_WAIT)
+            return
         try:
             self._restart()
         except Exception as e:   # noqa: BLE001
@@ -158,6 +184,7 @@ def make_admin_routes(router: APIRouter, ctx, require_admin, log, ip_of):
     ctx.discovery_engine = engine
     live = getattr(ctx, "live_refresh", None) or LiveRefresh(ctx, log)
     ctx.live_refresh = live
+    engine.on_live_change = live.schedule     # a run that published or changed live perfumes deploys once it ends
     auth = [Depends(require_admin)]
 
     def images_of(ids: list[int]) -> dict[int, int]:
@@ -202,7 +229,9 @@ def make_admin_routes(router: APIRouter, ctx, require_admin, log, ip_of):
              "missing": _j(r["missing"], []), "duplicate_of": dup_out(r["duplicate_of"]), "perfume_id": r["perfume_id"],
              "review_note": r["review_note"], "comment": r["comment"], "origin": r["origin"], "attempts": r["attempts"],
              "created_at": r["created_at"], "updated_at": r["updated_at"], "reviewed_at": r["reviewed_at"],
-             "published_at": r["published_at"]}
+             "published_at": r["published_at"], "approved_by": r.get("approved_by"),
+             "image_check": r.get("image_check"), "pending": _j(r.get("pending"), {}),
+             "gaps": dz.gap_info(r, img is not None)}
         if r["state"] == "published":
             d["live"] = r["perfume_id"] is not None and cat.idx_of(r["perfume_id"]) is not None
         return d
@@ -308,11 +337,14 @@ def make_admin_routes(router: APIRouter, ctx, require_admin, log, ip_of):
             return r
         if r["state"] == "rejected":
             raise HTTPException(409, "Restore it before approving.")
-        if not force and r["state"] != "complete":
-            raise HTTPException(409, "It is still missing data (or looks like a duplicate). Approve anyway with force.")
+        # anything that isn't a possible duplicate can go live with gaps: the backlog keeps researching them
+        if not force and r["state"] == "duplicate":
+            raise HTTPException(409, "It looks like a catalogue perfume. Approve anyway with force.")
+        if not force and _j(r["confidence"], {}).get("identity", 0.5) < 0.5:
+            raise HTTPException(409, "Research could not confirm it exists. Approve anyway with force.")
         now = int(time.time())   # approving publishes: it joins the site's catalogue at the restart that follows
         put(iid, state="published", perfume_id=r["perfume_id"] or dz.ID_BASE + iid, reviewed_at=now, published_at=now,
-            review_note=None)
+            review_note=None, approved_by="owner")
         return r
 
     def reject_one(iid: int, reason: str | None):
@@ -370,7 +402,7 @@ def make_admin_routes(router: APIRouter, ctx, require_admin, log, ip_of):
         r = get(iid)
         if not r["image_url"]:
             raise HTTPException(422, "It has no image URL.")
-        if not dz.fetch_image(store, iid):
+        if not dz.fetch_image(store, iid, force=True):
             raise HTTPException(502, "Could not download a usable image from that URL.")
         return one_out(iid)
 
@@ -422,7 +454,8 @@ def make_admin_routes(router: APIRouter, ctx, require_admin, log, ip_of):
         return one_out(iid)
 
     def live_out() -> dict:
-        return {"mode": live.mode(), "due_at": int(live.due_at) if live.due_at else None}
+        return {"mode": live.mode(), "due_at": int(live.due_at) if live.due_at else None,
+                "waiting_for_run": bool(live.due_at) and live.waiting_for_run()}
 
     # ------------------------------------------------------------ runs
     def run_out(r: dict, full: bool = False) -> dict:
@@ -436,8 +469,13 @@ def make_admin_routes(router: APIRouter, ctx, require_admin, log, ip_of):
     @router.get("/discovery/config", dependencies=auth)
     def config(response: Response):
         response.headers["Cache-Control"] = "no-store"
+        with store.eng.connect() as c:
+            n_pending = sum(1 for (p,) in c.execute(sa.select(discovery_items.c.pending)
+                                                    .where(discovery_items.c.pending.is_not(None))) if _j(p, {}))
         return {"engine_ready": engine.ready(), "running": engine.running(), "deploy_hook": bool(live.hook()),
                 "pending_restart": pending_restart(), "live": live_out(), "counts": counts(),
+                "auto_approve": dz.auto_approve_on(store), "pending_changes": n_pending,
+                "backlog": backlog_counts(backlog_rows()),
                 "segments": [{"key": s["key"], "title": s["title"]} for s in de.SEGMENTS],
                 "models": {"sonnet": de.MODELS["sonnet"], "haiku": de.MODELS["haiku"]},
                 "default_budget_usd": de.DEFAULT_BUDGET_USD}
@@ -505,6 +543,96 @@ def make_admin_routes(router: APIRouter, ctx, require_admin, log, ip_of):
             raise HTTPException(409, "That run is not going.")
         log.info("admin cancelled discovery run %s from %s", rid, ip_of(request))
         return {"ok": True}
+
+    # ------------------------------------------------------------ the backlog
+    def backlog_rows() -> list[tuple[dict, bool]]:
+        with store.eng.connect() as c:
+            rows = [dict(r) for r in c.execute(sa.select(discovery_items).where(
+                discovery_items.c.state.in_(("published", "incomplete", "complete")))).mappings()]
+        imgs = images_of([r["id"] for r in rows])
+        return [(r, r["id"] in imgs) for r in rows]
+
+    def backlog_counts(rows) -> dict:
+        out = {f: {"live": 0, "queue": 0, "searching": 0, "stopped": 0} for f in dz.GAP_FIELDS}
+        for r, has_img in rows:
+            for f, g in dz.gap_info(r, has_img).items():
+                out[f]["live" if r["state"] == "published" else "queue"] += 1
+                out[f]["stopped" if g["stopped"] else "searching"] += 1
+        return out
+
+    @router.get("/discovery/backlog", dependencies=auth)
+    def backlog(response: Response, field: str = Query("notes", max_length=20),
+                scope: str = Query("live", pattern="^(live|queue|all)$"),
+                status: str = Query("all", pattern="^(all|searching|stopped)$")):
+        """Perfumes still missing `field` (notes: fewer than 3), with how long they have been live like that, how often
+        research looked, when it looks next, and whether the search was stopped (by the owner or after empty tries)."""
+        response.headers["Cache-Control"] = "no-store"
+        if field not in dz.GAP_FIELDS:
+            raise HTTPException(422, "Unknown field.")
+        rows = backlog_rows()
+        imgs = images_of([r["id"] for r, has_img in rows if has_img])
+        now = int(time.time())
+        items = []
+        for r, has_img in rows:
+            g = dz.gap_info(r, has_img).get(field)
+            if g is None:
+                continue
+            is_live = r["state"] == "published"
+            if (scope == "live" and not is_live) or (scope == "queue" and is_live):
+                continue
+            if (status == "searching" and g["stopped"]) or (status == "stopped" and not g["stopped"]):
+                continue
+            notes = _j(r["notes"], {})
+            items.append({"id": r["id"], "brand": r["brand"], "name": r["name"], "concentration": r["concentration"],
+                          "state": r["state"], "perfume_id": r["perfume_id"], "published_at": r["published_at"],
+                          "days_live": (now - r["published_at"]) // 86400 if r["published_at"] else None,
+                          "created_at": r["created_at"], "note_count": dz.n_notes(notes),
+                          "image": admin_image_url(r["id"], imgs.get(r["id"])),
+                          "gap": g, "approved_by": r.get("approved_by")})
+        items.sort(key=lambda x: (x["published_at"] or x["created_at"] or 0))     # longest waiting first
+        return {"field": field, "items": items, "counts": backlog_counts(rows)}
+
+    @router.post("/discovery/backlog/stop", dependencies=auth)
+    def backlog_stop(body: GapStopBody, request: Request):
+        try:
+            n = dz.set_gap_stopped(store, body.ids, body.field, body.stop)
+        except ValueError:
+            raise HTTPException(422, "Unknown field.")
+        log.info("admin %s the %s search for %s perfumes from %s", "stopped" if body.stop else "resumed",
+                 body.field, n, ip_of(request))
+        return {"changed": n}
+
+    # ------------------------------------------------------------ changes waiting for review (live perfumes)
+    @router.get("/discovery/pending", dependencies=auth)
+    def pending_list(response: Response):
+        response.headers["Cache-Control"] = "no-store"
+        with store.eng.connect() as c:
+            rows = [dict(r) for r in c.execute(sa.select(discovery_items).where(discovery_items.c.pending.is_not(None))
+                                               .where(discovery_items.c.pending != "{}")
+                                               .order_by(discovery_items.c.updated_at.desc())).mappings()]
+        imgs = images_of([r["id"] for r in rows])
+        return {"items": [out(r, imgs.get(r["id"])) for r in rows if _j(r["pending"], {})]}
+
+    @router.post("/discovery/items/{iid}/pending", dependencies=auth)
+    def pending_decide(iid: int, body: PendingBody, request: Request):
+        get(iid)
+        found, changed = dz.apply_pending(store, iid, body.field, body.accept)
+        if not found:
+            raise HTTPException(404, "No such change waiting.")
+        if body.accept and body.field == "image_url":
+            if not dz.fetch_image(store, iid, force=True):
+                raise HTTPException(502, "Could not download a usable image from that URL.")
+        if changed and get(iid)["state"] == "published":
+            live.schedule()
+        log.info("admin %s the %s change of discovery item %s from %s", "accepted" if body.accept else "dismissed",
+                 body.field, iid, ip_of(request))
+        return one_out(iid)
+
+    @router.post("/discovery/settings", dependencies=auth)
+    def settings(body: SettingsBody, request: Request):
+        store.set_meta(dz.AUTO_APPROVE_META, "1" if body.auto_approve else "0")
+        log.info("admin turned auto-approval %s from %s", "on" if body.auto_approve else "off", ip_of(request))
+        return {"auto_approve": dz.auto_approve_on(store)}
 
     # ------------------------------------------------------------ admin image preview
     @router.get("/discovery/images/{iid}.webp", dependencies=auth)

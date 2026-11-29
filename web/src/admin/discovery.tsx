@@ -13,8 +13,10 @@ import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, D
 import { Input } from '@/components/ui/input'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { Skeleton } from '@/components/ui/skeleton'
+import { Switch } from '@/components/ui/switch'
 import { Textarea } from '@/components/ui/textarea'
 import { admin, num, useDebounced, useLoad, useVisibleInterval, type DiscConfig, type DiscCounts, type DiscItem, type DiscItemsPage, type DiscState } from './data'
+import { Backlog, PendingChanges } from './discovery-backlog'
 import { CandidateRow, useNoteTips, type ActionKind } from './discovery-card'
 import { EditSheet } from './discovery-edit'
 import { RunsPanel } from './discovery-runs'
@@ -50,6 +52,8 @@ export function useCompleteCount() {
 
 // ---- tabs and sorting -----------------------------------------------------------------------------------------------
 
+type View = DiscState | 'backlog' | 'changes'
+
 const TABS: { value: DiscState; label: string; empty: string }[] = [
   { value: 'complete', label: 'Complete', empty: 'Nothing waiting for review. Start a research run to find new releases.' },
   { value: 'incomplete', label: 'Incomplete', empty: 'No incomplete candidates. A run that completes the incomplete fills these in.' },
@@ -78,11 +82,13 @@ type RejectTarget = { ids: number[]; name: string; reason: string }
 // ---- the screen -------------------------------------------------------------------------------------------------------
 
 export function Discovery() {
-  const [state, setState] = useState<DiscState>('complete')
+  const [view, setView] = useState<View>('complete')
+  const listView = view !== 'backlog' && view !== 'changes'
+  const state: DiscState = listView ? view : 'complete'
   const [q, setQ] = useState('')
   const dq = useDebounced(q.trim(), 250)
   const [sort, setSort] = useState('confidence')
-    const items = useLoad<DiscItemsPage>('/discovery/items', { state, q: dq, sort, limit: LIMIT })
+  const items = useLoad<DiscItemsPage>(listView ? '/discovery/items' : null, { state, q: dq, sort, limit: LIMIT })
   const cfg = useLoad<DiscConfig>('/discovery/config')
   const [selected, setSelected] = useState<Set<number>>(new Set())
   const [busyId, setBusyId] = useState<number | null>(null)
@@ -153,11 +159,11 @@ export function Discovery() {
     setBusyId(it.id)
     try {
       await admin.post(`/discovery/items/${it.id}/approve`, {})
-      toast.success(`Approved ${label(it)}. It goes live on the site in a couple of minutes.`)
+      toast.success(`Approved ${label(it)}. It goes live on the site in a couple of minutes.${it.missing.length ? ` Research keeps looking for its ${missingText(it)}.` : ''}`)
       refresh()
     } catch (e) {
-      // 409: still incomplete (or a possible duplicate): offer to approve anyway
-      if (e instanceof ApiError && e.status === 409 && (it.state === 'incomplete' || it.state === 'duplicate')) setAnyway(it)
+      // 409: a possible duplicate, or research could not confirm it exists: offer to approve anyway
+      if (e instanceof ApiError && e.status === 409) setAnyway(it)
       else toast.error(errorText(e, 'Could not approve that.'))
     } finally {
       setBusyId(null)
@@ -171,7 +177,7 @@ export function Discovery() {
     try {
       const r = await admin.post<BulkResult>('/discovery/bulk', { ids, action, ...(force ? { force: true } : {}) })
       const verb = action === 'approve' ? 'Approved' : 'Restored'
-      const live = action === 'approve' ? ' They go live on the site in about a minute.' : ''
+      const live = action === 'approve' ? ' They go live on the site in a couple of minutes; research keeps filling what they miss.' : ''
       if (r.failed.length) toast.warning(`${verb} ${r.done.length}.${live} ${r.failed.length} could not be ${verb.toLowerCase()}: ${r.failed[0].error}`, { duration: 8000 })
       else toast.success(`${verb} ${r.done.length}.${live}`)
       setSelected(new Set(keep))
@@ -182,10 +188,10 @@ export function Discovery() {
       setBulkBusy(false)
     }
   }
-  // Approve on a selection that holds incomplete / duplicate candidates asks once whether to approve those anyway
+  // incomplete ones go live with their gaps (the backlog keeps researching them); possible duplicates need a yes
   const bulkApprove = () => {
     const picked = (list || []).filter((i) => selected.has(i.id))
-    const weak = picked.filter((i) => i.state === 'incomplete' || i.state === 'duplicate')
+    const weak = picked.filter((i) => i.state === 'duplicate')
     if (weak.length) setConfirmAnyway({ picked, weak })
     else void runBulk(picked.map((i) => i.id), 'approve', false)
   }
@@ -220,8 +226,9 @@ export function Discovery() {
 
   return (
     <>
-      <PageHead title="New releases" lede="Perfumes found by research wait here for your review. Approve the ones you want and they go live on the site within a couple of minutes.">
+      <PageHead title="New releases" lede="Research finds new perfumes and keeps filling in what they miss. Approve the ones you want; anything missing stays in the backlog.">
         <div className="flex flex-wrap items-center gap-2">
+          {!!config && <AutoApprove on={config.auto_approve} onChanged={refresh} />}
           <Button variant="ghost" size="sm" onClick={refresh} disabled={items.loading} className="text-muted-foreground">
             <RefreshCw className={cn(items.loading && items.data && 'animate-spin')} />
             Refresh
@@ -239,12 +246,12 @@ export function Discovery() {
 
       <RunsPanel config={config} onChanged={refresh} />
 
-      <Segmented<DiscState>
+      <Segmented<View>
         label="Candidate state"
         className="mb-3"
-        value={state}
-        onChange={setState}
-        options={TABS.filter((t) => t.value !== 'approved' || (counts?.approved ?? 0) > 0 || state === 'approved').map((t) => {
+        value={view}
+        onChange={setView}
+        options={[...TABS.filter((t) => t.value !== 'approved' || (counts?.approved ?? 0) > 0 || view === 'approved').map((t) => {
           const n = counts?.[t.value]
           return {
             value: t.value,
@@ -257,8 +264,29 @@ export function Discovery() {
               </>
             ),
           }
-        })}
+        }), {
+          value: 'backlog' as View,
+          label: (
+            <>
+              Backlog
+              {!!config && <span className="min-w-5 rounded-full bg-foreground/[0.07] px-1.5 py-px text-center font-mono text-[11px] leading-4 text-muted-foreground tabular-nums">{num(config.backlog.notes.live)}</span>}
+            </>
+          ),
+          title: 'Live perfumes still missing notes (and the other gaps research keeps looking for)',
+        }, {
+          value: 'changes' as View,
+          label: (
+            <>
+              Changes to review
+              {!!config && <span className={cn('min-w-5 rounded-full px-1.5 py-px text-center font-mono text-[11px] leading-4 tabular-nums', config.pending_changes > 0 ? 'bg-primary text-primary-foreground' : 'bg-foreground/[0.07] text-muted-foreground')}>{num(config.pending_changes)}</span>}
+            </>
+          ),
+        }]}
       />
+
+      {view === 'backlog' && <Backlog counts={config?.backlog} onChanged={reloadConfig} />}
+      {view === 'changes' && <PendingChanges onChanged={reloadConfig} />}
+      {listView && (<>
 
       <div className="mb-4 flex flex-wrap items-center gap-2">
         <div className="relative min-w-0 flex-1 basis-56 sm:max-w-sm">
@@ -318,7 +346,9 @@ export function Discovery() {
         </>
       )}
 
-      {someOn && (
+      </>)}
+
+      {listView && someOn && (
         <div className="sticky bottom-3 z-30 mt-4 flex flex-wrap items-center gap-2 rounded-xl border bg-card p-2.5 pl-4 shadow-lg" role="region" aria-label="Selected candidates">
           <span className="mr-auto text-sm font-medium" aria-live="polite">
             {num(selected.size)} selected
@@ -379,7 +409,7 @@ export function Discovery() {
           const t = confirmAnyway!
           setConfirmAnyway(null)
           if (all) void runBulk(t.picked.map((i) => i.id), 'approve', true)
-          else void runBulk(t.picked.filter((i) => i.state === 'complete').map((i) => i.id), 'approve', false, t.weak.map((i) => i.id))
+          else void runBulk(t.picked.filter((i) => i.state !== 'duplicate').map((i) => i.id), 'approve', false, t.weak.map((i) => i.id))
         }}
       />
       <PublishDialog
@@ -507,8 +537,8 @@ function ApproveAnywayDialog({ item, onClose, onDone }: { item: DiscItem | null;
             <DialogHeader>
               <DialogTitle className="pr-6 break-words">Approve “{it.name}” anyway?</DialogTitle>
               <DialogDescription>
-                {it.state === 'duplicate' ? 'It looks like a perfume the catalogue already has. ' : `It is still missing: ${missingText(it)}. `}
-                If you approve it now, it will be published with the data it has.
+                {it.state === 'duplicate' ? 'It looks like a perfume the catalogue already has. ' : 'Research could not confirm this perfume exists. '}
+                If you approve it now, it will be published with the data it has, and research keeps filling what it misses.
               </DialogDescription>
             </DialogHeader>
             {err && (
@@ -546,10 +576,10 @@ function BulkAnywayDialog({ target, onClose, onChoose }: { target: { picked: Dis
     <Dialog open={!!target} onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="max-w-[calc(100%-1rem)] sm:max-w-md">
         <DialogHeader>
-          <DialogTitle>Approve incomplete ones too?</DialogTitle>
+          <DialogTitle>Approve possible duplicates too?</DialogTitle>
           <DialogDescription>
-            {t.weak.length === t.picked.length ? (t.picked.length === 1 ? 'The selected perfume' : `All ${num(t.picked.length)} selected`) : `${num(t.weak.length)} of the ${num(t.picked.length)} selected`} still miss{t.weak.length === 1 ? 'es' : ''} data{top.length ? ` (${top.join(', ')}${tally.size > top.length ? '…' : ''})` : ''}
-            {dups > 0 ? ` or may be duplicates (${num(dups)})` : ''}. Approve them anyway? Approved perfumes go live on the site in about a minute.
+            {t.weak.length === t.picked.length ? (t.picked.length === 1 ? 'The selected perfume looks' : `All ${num(t.picked.length)} selected look`) : `${num(dups)} of the ${num(t.picked.length)} selected look`} like perfume{dups === 1 ? '' : 's'} the catalogue already has. Approve them anyway?
+            {top.length ? ` Missing data (${top.join(', ')}) is fine: research keeps looking for it.` : ''}
           </DialogDescription>
         </DialogHeader>
         <DialogFooter className="gap-2">
@@ -557,7 +587,7 @@ function BulkAnywayDialog({ target, onClose, onChoose }: { target: { picked: Dis
             Cancel
           </Button>
           <Button type="button" variant="outline" disabled={complete === 0} onClick={() => onChoose(false)}>
-            Only the {num(complete)} complete
+            Only the other {num(complete)}
           </Button>
           <Button type="button" onClick={() => onChoose(true)}>
             Approve all {num(t.picked.length)}
@@ -634,6 +664,7 @@ function GoingLive({ config }: { config: DiscConfig }) {
   const what = `${num(n)} approved perfume${n === 1 ? '' : 's'}`
   let text: string
   if (mode === 'manual') text = `${what} waiting: restart the app to put them on the site.`
+  else if (config.live.waiting_for_run) text = `${what} go live as soon as the research run that is going finishes (a deploy now would stop it).`
   else if (left !== null && left > 0)
     text = `${what} go live in about ${left < 60 ? `${left} s` : `${Math.ceil(left / 60)} min`}${mode === 'self_restart' ? ' (the site restarts to load them and is offline for about half a minute)' : ''}. Approving more resets the wait, so a batch goes live together.`
   else text = `${what} going live now: the site is reloading its catalogue. This page updates by itself.`
@@ -642,5 +673,27 @@ function GoingLive({ config }: { config: DiscConfig }) {
       <TriangleAlert className="mt-0.5 size-4 shrink-0 text-warning" />
       <span className="min-w-0">{text}</span>
     </p>
+  )
+}
+
+function AutoApprove({ on, onChanged }: { on: boolean; onChanged: () => void }) {
+  const [busy, setBusy] = useState(false)
+  const flip = async (v: boolean) => {
+    setBusy(true)
+    try {
+      await admin.post('/discovery/settings', { auto_approve: v })
+      toast.success(v ? 'Auto-approve is on: complete, confirmed perfumes with a checked image go live after each run.' : 'Auto-approve is off: every perfume waits for you.')
+      onChanged()
+    } catch (e) {
+      toast.error(errorText(e, 'That did not work.'))
+    } finally {
+      setBusy(false)
+    }
+  }
+  return (
+    <label className="flex cursor-pointer items-center gap-2 rounded-md border bg-background px-2.5 py-1.5 text-sm" title="After each run, publish candidates that are complete, not possible duplicates, confirmed by the brand's own page or two independent sources, and whose bottle image passed the image check.">
+      <Switch checked={on} disabled={busy} onCheckedChange={(v) => void flip(v)} aria-label="Auto-approve" />
+      Auto-approve
+    </label>
   )
 }
