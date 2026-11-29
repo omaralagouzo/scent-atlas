@@ -48,6 +48,7 @@ const MATCH: Record<string, [string, boolean]> = {
   hint: ['Hand-picked article', false],
   exact: ['Matched by name', false],
   base: ['Matched without the qualifier', true],
+  relative: ['Related species: check', true],
 }
 const PAGE = 40
 type Tab = 'review' | 'check' | 'keep' | 'reject' | 'all'

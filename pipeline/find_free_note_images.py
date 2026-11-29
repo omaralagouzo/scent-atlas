@@ -59,7 +59,7 @@ ORIGINS = {"italian", "sicilian", "calabrian", "calabria", "bulgarian", "turkish
            "scottish", "irish", "british", "german", "bavarian", "tuscan", "provencal", "provence", "corsican",
            "andalusian", "damascena", "damask", "taif", "cambodian", "laotian", "hainan", "papuan", "new", "caledonian",
            "yunnan", "kashmiri", "kashmir", "anatolian", "balkan", "mediterranean", "alpine", "nordic", "jamaican",
-           "caribbean", "wild", "sweet", "bitter", "black", "white", "red", "pink", "green", "yellow", "blue", "golden",
+           "caribbean", "amalfi", "sorrento", "capri", "ligurian", "sardinian", "sicily", "wild", "sweet", "bitter", "black", "white", "red", "pink", "green", "yellow", "blue", "golden",
            "dark", "fresh", "dried", "dry", "roasted", "toasted", "smoked", "smoky", "candied", "sugared", "crushed",
            "ripe", "juicy", "creamy", "iced", "frozen", "warm", "hot", "cold", "soft", "young", "aged", "old", "mature",
            "organic", "natural", "pure", "noble", "precious", "rare", "royal", "sacred", "holy", "true", "common",
@@ -71,7 +71,7 @@ ABSTRACT = {"fresh", "sweet", "warm", "woody", "floral", "florals", "fruity", "s
             "oriental", "chypre", "fougere", "aldehydic", "aldehydes", "aldehyde", "skin", "cashmere", "suede", "velvet",
             "silk", "musk", "musks", "white musk", "warm notes", "notes", "accord", "accords", "nutty", "sugary",
             "amber woods", "ambery", "woods", "spices", "fruits", "flowers", "florals", "resins", "mystika", "nirvanolide",
-            "symphonide", "ambrofix", "ambroxan", "ambrox", "ambroxide", "iso e super", "hedione", "cetalox", "javanol",
+            "symphonide", "woodsy", "watery", "amberwood", "ambery woods", "ambrofix", "ambroxan", "ambrox", "ambroxide", "iso e super", "hedione", "cetalox", "javanol",
             "sandalore", "galaxolide", "habanolide", "helvetolide", "ethylene brassylate", "calone", "dihydromyrcenol",
             "norlimbanol", "akigalawood", "clearwood", "georgywood", "cashmeran", "karanal", "timbersilk", "safraleine",
             "ambrocenide", "amber xtreme", "orcanox", "paradisone", "romandolide", "serenolide", "pomarose", "aurelione"}
@@ -81,6 +81,9 @@ FILE_HINTS = {"oud": "File:Agarwood.jpg", "agarwood": "File:Agarwood.jpg", "agar
 # Hand-picked Wikipedia articles: the term's own title is ambiguous ("Oud" is the instrument, "Cedar" a disambiguation)
 # or a more specific article has the better photo. Checked before anything else ("hint").
 HINTS = {
+    "vanille": "Vanilla", "jasmine sambac": "Jasminum sambac", "sambac": "Jasminum sambac", "palisander": "Dalbergia",
+    "palisander rosewood": "Dalbergia", "cypriol or nagarmotha": "Cyperus scariosus", "elemi": "Canarium luzonicum",
+    "petitgrain": "Petitgrain", "amalfi lemon": "Lemon",
     "oud": "Agarwood", "agarwood": "Agarwood", "cedar": "Cedrus", "cedarwood": "Cedrus", "bergamot": "Bergamot orange",
     "orange": "Orange (fruit)", "sweet orange": "Orange (fruit)", "bitter orange": "Bitter orange", "lavender": "Lavandula",
     "mint": "Mentha", "peppermint": "Peppermint", "spearmint": "Spearmint", "citrus": "Citrus", "citruses": "Citrus",
@@ -304,6 +307,21 @@ def items_by_article(titles: list[str]) -> dict[str, list[dict]]:
     return out
 
 
+def related_species(parents: list[str]) -> dict[str, list[tuple[str, str]]]:
+    """item -> [(child taxon, File:...)] for taxa whose parent taxon (P171) is the item, best known first."""
+    out: dict[str, list[tuple[str, str]]] = {}
+    for i in range(0, len(parents), 80):
+        vals = " ".join(f"wd:{p}" for p in parents[i:i + 80])
+        rows = sparql(f"""SELECT ?parent ?child ?img ?links WHERE {{
+  VALUES ?parent {{ {vals} }}
+  ?child wdt:P171 ?parent ; wdt:P18 ?img ; wikibase:sitelinks ?links .
+}} ORDER BY DESC(?links) LIMIT 2000""")
+        for r in rows:
+            f = "File:" + urllib.parse.unquote(r["img"].rsplit("/", 1)[-1]).replace("_", " ")
+            out.setdefault(r["parent"].rsplit("/", 1)[-1], []).append((r["child"].rsplit("/", 1)[-1], f))
+    return out
+
+
 def rank_items(rows: list[dict]) -> list[tuple[str, list[str]]]:
     """[(item, [file, ...])] best first: preferred classes, then the most Wikipedia languages; blocked classes dropped."""
     items: dict[str, dict] = {}
@@ -427,6 +445,23 @@ def main():
             break
         print(f"licence check, round {depth + 1}: {len(want)} files", file=sys.stderr)
         fi.update(file_info(want))
+
+    # 4. still nothing usable but we know the plant: a closely related species' photo (Lavandula -> Lavandula
+    #    angustifolia, Betula -> Betula pendula), marked "relative" so the review checks it
+    stuck = {slug: [it for _, _, it in c if it] for slug, c in chosen.items()
+             if c and not any(usable(fi.get(f)) is None for f, _, _ in c)}
+    parents = sorted({it for its in stuck.values() for it in its[:2]})
+    kids = related_species(parents)
+    extra = {}
+    for slug, its in stuck.items():
+        for it in its[:2]:
+            extra.setdefault(slug, [])
+            extra[slug] += [(f, "relative", child) for child, f in kids.get(it, [])[:3] if not NON_PHOTO.search(f)]
+    want = sorted({f for c in extra.values() for f, _, _ in c} - set(fi))
+    print(f"related species for {len(stuck)} notes: {len(want)} files", file=sys.stderr)
+    fi.update(file_info(want))
+    for slug, c in extra.items():
+        chosen[slug] = chosen[slug] + c
 
     report = []
     for n in notes:
