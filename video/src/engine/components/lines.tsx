@@ -89,7 +89,7 @@ function Big({ s, at, size, frame }: { s: Seg; at: number; size: number; frame: 
     <span style={{ position: 'relative', display: 'inline-block', opacity: p, filter: p < 1 ? `blur(${(1 - p) * 16}px)` : undefined,
       transform: `scale(${1.16 - 0.16 * p}) translateY(${(1 - p) * 10}px)`, transformOrigin: '50% 70%' }}>
       {s.hl && (
-        <span style={{ position: 'absolute', left: '-0.08em', right: '-0.08em', bottom: '-0.1em', height: '0.52em', background: s.hl, borderRadius: '0.06em',
+        <span style={{ position: 'absolute', left: '-0.08em', right: '-0.08em', bottom: '-0.15em', height: '0.6em', background: s.hl, borderRadius: '0.06em',
           transform: `scaleX(${h})`, transformOrigin: '0 50%' }} />
       )}
       <span style={{ position: 'relative', fontFamily: font.sans, fontWeight: 800, fontSize: size, letterSpacing: '-0.05em', lineHeight: 0.98, color: sand[950],

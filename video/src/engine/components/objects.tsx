@@ -38,20 +38,20 @@ export interface Ranked { accord: string; pct: number }
  * values and the rows slide into B's order (the ones leaving the top 6 sink and fade). `rings` = accord -> frame to
  * draw the ember focus ring around that row.
  */
-export function AccordTubes({ a, b, at, colors, yearA, yearB, x = 70, y = 640, width = 940, rows = 6, rowH = 118, max = 15, rings = {} }: {
+export function AccordTubes({ a, b, at, colors, yearA, yearB, x = 70, y = 640, width = 940, rows = 6, rowH = 118, max = 15, rings = [] }: {
   a: Ranked[]; b: Ranked[]; at: number; colors: Record<string, string>; yearA: number; yearB: number
-  x?: number; y?: number; width?: number; rows?: number; rowH?: number; max?: number; rings?: Record<string, number>
+  x?: number; y?: number; width?: number; rows?: number; rowH?: number; max?: number; rings?: { accord: string; at: number; out?: number }[]
 }) {
   const frame = useCurrentFrame()
   const topA = a.slice(0, rows).map((r) => r.accord)
   const topB = b.slice(0, rows).map((r) => r.accord)
   const all = [...new Set([...topA, ...topB])]
   const val = (list: Ranked[], k: string) => list.find((r) => r.accord === k)?.pct ?? 0
-  const t = inOut(interpolate(frame, [at, at + 36], [0, 1], clamp))
+  const t = inOut(interpolate(frame, [at, at + 22], [0, 1], clamp))
   const labelW = 270
   const tubeX = labelW
   const tubeW = width - labelW - 150
-  const yearT = interpolate(frame, [at, at + 30], [yearA, yearB], { ...clamp, easing: inOut })
+  const yearT = interpolate(frame, [at, at + 22], [yearA, yearB], { ...clamp, easing: inOut })
   return (
     <div style={{ position: 'absolute', left: x, top: y, width }}>
       <div style={{ display: 'flex', alignItems: 'baseline', gap: 18, marginBottom: 26 }}>
@@ -64,7 +64,7 @@ export function AccordTubes({ a, b, at, colors, yearA, yearB, x = 70, y = 640, w
           const pb = topB.indexOf(k)
           const ya = (pa < 0 ? rows + 0.4 : pa) * rowH
           const yb = (pb < 0 ? rows + 0.4 : pb) * rowH
-          const stagger = inOut(interpolate(frame, [at + i * 2, at + 34 + i * 2], [0, 1], clamp))
+          const stagger = inOut(interpolate(frame, [at + i, at + 22 + i], [0, 1], clamp))
           const yy = ya + (yb - ya) * stagger
           const op = (pa < 0 ? t : 1) * (pb < 0 ? 1 - t : 1)
           const enter = out3(interpolate(frame, [4 + i * 3, 20 + i * 3], [0, 1], clamp))
@@ -89,10 +89,11 @@ export function AccordTubes({ a, b, at, colors, yearA, yearB, x = 70, y = 640, w
             </div>
           )
         })}
-        {Object.entries(rings).map(([k, f]) => {
-          const pos = (frame < at + 20 ? topA : topB).indexOf(k)
+        {rings.map(({ accord: k, at: f, out }, i) => {
+          // a ring belongs to the order shown when it lands (before the pour: year A, after: year B)
+          const pos = (f < at + 20 ? topA : topB).indexOf(k)
           if (pos < 0) return null
-          return <FocusRing key={k} x={-14} y={pos * rowH - 12} w={width + 10} h={rowH - 2} at={f} r={30} />
+          return <FocusRing key={i} x={-14} y={pos * rowH - 12} w={width + 10} h={rowH - 2} at={f} out={out} r={30} />
         })}
       </div>
     </div>

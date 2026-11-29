@@ -78,10 +78,10 @@ function Others() {
   const cEl2 = useCue('Elixir', 141, { nth: 2 })
   const cV2 = useCue('vanilla', 166, { nth: 2 })
   const slide = ramp(frame, 0, 22)
-  const d1 = useDrop(cEl1 + 2, 560)
-  const d2 = useDrop(cEl2 + 2, 560)
-  const gone1 = ramp(frame, cEl1 - 6, cEl1 + 8)
-  const gone2 = ramp(frame, cEl2 - 6, cEl2 + 8)
+  const d1 = useDrop(cEl1 + 2, 760, 10)
+  const d2 = useDrop(cEl2 + 2, 760, 10)
+  const gone1 = ramp(frame, cEl1 - 14, cEl1 - 3)
+  const gone2 = ramp(frame, cEl2 - 14, cEl2 - 3)
   const in1 = ramp(frame, cOne - 10, cOne + 4, out3)
   const in2 = ramp(frame, cLe - 10, cLe + 4, out3)
   return (
@@ -91,12 +91,12 @@ function Others() {
       <Bottle id={INV_EL.id} x={540 - slide * 340} floor={FLOOR} h={720 - slide * 200} reflection={0.22} />
       <AccordTag name="vanilla" color={C.vanilla} at={-20} x={540 - slide * 340} y={FLOOR + 40} />
       {/* 1 Million: the original shows up, then lifts away as its Elixir lands */}
-      {gone1 < 1 && <Bottle id={ONE_M.id} x={540} floor={FLOOR} h={480} lift={gone1 * 300} blur={gone1 * 10} opacity={in1 * (1 - gone1)} />}
+      {gone1 < 1 && <Bottle id={ONE_M.id} x={540} floor={FLOOR - gone1 * 60} h={480 * (1 - gone1 * 0.25)} blur={gone1 * 14} opacity={in1 * (1 - gone1)} />}
       <AccordTag name={ONE_M.lead!} color={C[ONE_M.lead!]} at={cOne + 2} out={cEl1 - 4} x={540} y={FLOOR + 40} />
       {d1.visible && <Bottle id={ONE_M_EL.id} x={540} floor={FLOOR} h={520} lift={d1.lift} scaleY={d1.scaleY} />}
       <AccordTag name="vanilla" color={C.vanilla} at={cV1 + 2} x={540} y={FLOOR + 40} />
       {/* Le Male */}
-      {gone2 < 1 && <Bottle id={LE_MALE.id} x={870} floor={FLOOR} h={500} lift={gone2 * 300} blur={gone2 * 10} opacity={in2 * (1 - gone2)} />}
+      {gone2 < 1 && <Bottle id={LE_MALE.id} x={870} floor={FLOOR - gone2 * 60} h={500 * (1 - gone2 * 0.25)} blur={gone2 * 14} opacity={in2 * (1 - gone2)} />}
       <AccordTag name={LE_MALE.lead!} color={C[LE_MALE.lead!]} at={cLe + 2} out={cEl2 - 4} x={870} y={FLOOR + 40} />
       {d2.visible && <Bottle id={LE_MALE_EL.id} x={870} floor={FLOOR} h={540} lift={d2.lift} scaleY={d2.scaleY} />}
       <AccordTag name="vanilla" color={C.vanilla} at={cV2 + 2} x={870} y={FLOOR + 40} />
@@ -194,8 +194,8 @@ function Lead() {
   const cVan = useCue('vanilla', 176)
   return (
     <Stage from="neutral">
-      <AccordTubes a={data.ranking['2015']} b={data.ranking['2025']} at={cNow - 4} colors={C} yearA={2015} yearB={2025} y={620}
-        rings={{ woody: cWoody, sweet: cSweet + 4, vanilla: cVan + 4 }} />
+      <AccordTubes a={data.ranking['2015']} b={data.ranking['2025']} at={cNow - 10} colors={C} yearA={2015} yearB={2025} y={620}
+        rings={[{ accord: 'woody', at: cWoody, out: cNow - 6 }, { accord: 'sweet', at: Math.max(cSweet + 4, cNow + 24) }, { accord: 'woody', at: cWoody2 + 6 }, { accord: 'vanilla', at: cVan + 4 }]} />
       <Lines cards={[
         { segs: [{ t: 'Ten years ago, the most common lead accord was', cue: 'Ten', size: 40 }, { t: 'woody.', big: true, hl: HL.woody, cue: 'woody', br: true }], size: 120 },
         { segs: [{ t: "Now it's", cue: 'Now' }, { t: 'sweet,', big: true, hl: HL.sweet, cue: 'sweet' }, { t: 'and woody has fallen behind', cue: 'and', br: true }, { t: 'vanilla.', big: true, hl: HL.vanilla, cue: 'vanilla' }], size: 110 },
@@ -228,7 +228,7 @@ function Men() {
       </div>
       <FillGrid n={50} cols={10} x={90} y={760} w={900} start={6} fills={[{ at: cMoved + 4, count: n15 }, { at: cTrip, count: n25 }]} />
       <Lines cards={[
-        { segs: [{ t: "And men's perfume" }, { t: 'moved the most.', big: true, hl: HL.twist, cue: 'moved', br: true }], size: 116 },
+        { segs: [{ t: "And men's perfume" }, { t: 'moved the most.', big: true, hl: HL.twist, cue: 'moved', br: true }], size: 100 },
         { segs: [{ t: "Men's launches that lead with sweet or vanilla", cue: "Men's", nth: 2 }, { t: 'more than tripled.', big: true, hl: HL.caramel, cue: 'more', br: true }], size: 100 },
       ]} />
       <Watermark />
@@ -254,7 +254,7 @@ function Why() {
       <Lines cards={[
         { segs: [{ t: 'It makes', cue: 'It' }, { t: 'sense.', big: true, cue: 'sense' }], size: 110 },
         { segs: [{ t: 'A perfume gets bought in the', cue: 'A' }, { t: 'first 10 seconds,', big: true, hl: HL.num, cue: 'first', br: true }, { t: 'on a paper strip.', cue: 'on', br: true }], size: 104 },
-        { segs: [{ t: 'And sweet is the', cue: 'And' }, { t: 'easiest thing to love', big: true, hl: HL.sweet, cue: 'easiest', br: true }, { t: 'in ten seconds.', cue: 'in', nth: 2, br: true }], size: 88 },
+        { segs: [{ t: 'And sweet is the', cue: 'And' }, { t: 'easiest thing to love', big: true, hl: HL.sweet, cue: 'easiest', br: true }, { t: 'in ten seconds.', cue: 'in', nth: 2, br: true }], size: 82 },
       ]} />
       <Watermark />
       <Sfx at={cPaper} src="perfume-spray" volume={0.5} />
