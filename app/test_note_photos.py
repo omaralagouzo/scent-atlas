@@ -52,3 +52,9 @@ def test_validation(c):
     assert c.post("/api/admin/note-photos/rose", headers=H, json={"verdict": "keep", "file": "File:Other.jpg"}).status_code == 422
     assert c.post("/api/admin/note-photos/rose", headers=H, json={"verdict": "maybe"}).status_code == 422
     assert c.post("/api/admin/note-photos/nope", headers=H, json={"verdict": "reject"}).status_code == 404
+
+
+def test_csp_allows_wikimedia_thumbnails(c):
+    # Commons hands out thumbnails from thumb.wikimedia.org (not only upload.wikimedia.org): the page must allow both
+    csp = c.get("/api/status").headers.get("content-security-policy", "")
+    assert "https://thumb.wikimedia.org" in csp and "https://upload.wikimedia.org" in csp

@@ -43,7 +43,7 @@ DATA_DIR = ROOT / "data"
 
 CSP = (
     "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
-    "img-src 'self' data: https://fimgs.net https://upload.wikimedia.org; "
+    "img-src 'self' data: https://fimgs.net https://upload.wikimedia.org https://thumb.wikimedia.org; "
     "connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; "
     "form-action 'self'; frame-ancestors 'none'"
 )
@@ -52,7 +52,7 @@ GOOGLE_CSP = (
     "default-src 'self'; "
     "script-src 'self' https://*.googleapis.com https://*.gstatic.com *.google.com https://*.ggpht.com *.googleusercontent.com blob:; "
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-    "img-src 'self' data: blob: https://fimgs.net https://upload.wikimedia.org https://*.googleapis.com https://*.gstatic.com "
+    "img-src 'self' data: blob: https://fimgs.net https://upload.wikimedia.org https://thumb.wikimedia.org https://*.googleapis.com https://*.gstatic.com "
     "*.google.com *.googleusercontent.com; "
     "connect-src 'self' https://*.googleapis.com *.google.com https://*.gstatic.com data: blob:; "
     "font-src 'self' https://fonts.gstatic.com; frame-src *.google.com; worker-src blob:; object-src 'none'; "
