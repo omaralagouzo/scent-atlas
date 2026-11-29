@@ -1,7 +1,7 @@
 // Speeds a finished video up (or down) without changing the voice's pitch: picture via timestamps (30 fps kept),
 // sound via rubberband (time-stretch with pitch and formants preserved - speech stays natural).
 //   node scripts/pace.mjs <in.mp4> <out.mp4> [speed=1.2]
-// render.mjs applies it to every MP4 (house pace 1.2x, owner 2026-11-29); --speed 1 turns it off.
+// Not the house pace (the owner heard the stretch on the voice): only for one-offs via render.mjs --speed.
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 

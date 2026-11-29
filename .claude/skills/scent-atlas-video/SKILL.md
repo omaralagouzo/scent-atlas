@@ -148,10 +148,13 @@ small, consistent nuances, and use them every time:
 - Generate a new effect only when nothing fits: `sfx_library.mts add <id> "<prompt>"`. It refuses duplicates,
   normalises the level, and rejects near-silent results. **Never generate the same sound twice.**
 - The synth kit (`tick`, `ticks`, `hit`…) comes from `scripts/sfx.py` and is free.
-- **House pace: 1.2x.** Every finished video is sped up 1.2x: picture via timestamps, voice and effects via
-  rubberband (pitch and formants preserved). `render.mjs` does it by default (`scripts/pace.mjs`; `--speed 1` turns
-  it off). Plan for it: a script read at natural speed loses about 17% of its length, so about 80s of voice ships as
-  about 67s.
+- **House pace: the voice runs at 1.2x, the video is built on it.**
+  - Speed up the voice lines only, with ffmpeg `atempo` (light, like a player's speed button): `voice.tempo: 1.2` in
+    script.ts, or `scripts/retempo.py <story@take> <story@take-1.2> 1.2` for an existing take.
+  - Then render on that take. Scenes follow the faster voice; keep scene minimum `dur` low so they don't hold dead
+    air.
+  - Never stretch the finished mix (`render.mjs --speed`, rubberband): the owner heard it ruin the voice.
+  - eleven_v4 ignores the `speed` voice setting.
 - **No background music.** The owner never wanted the bed. Renders have none by default; `--bed` exists only on
   request.
 
@@ -213,7 +216,10 @@ small, consistent nuances, and use them every time:
 
 ## 9. Lessons log (newest first, add an entry every time)
 
-- **2026-11-29. Owner watched at 1.25x and found the pacing much better; 1.2x is the house pace from now on.**
+- **2026-11-29. The owner watched at 1.25x and found the pacing much better; 1.2x is the house pace.**
+  - First attempt: stretching the finished video with rubberband. It ruined the voice and was rejected.
+  - Fix: speed up the voice only, with atempo, and rebuild the video on it.
+  - Dust titles must land after their scene's transition (`story.tsx` enforces it).
 
 - **2026-11-29. Asher is the house narrator. Background music removed for good** (the owner never wanted it).
 

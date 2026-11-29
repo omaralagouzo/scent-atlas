@@ -51,8 +51,9 @@ await renderMedia({
     if (p !== last) { last = p; console.log(`render ${p * 10}%`) }
   },
 })
-// House pace: the finished video plays 1.2x faster (pitch-preserving), owner's choice 2026-11-29. --speed 1 = off.
-const speed = Number(opt('--speed') ?? 1.2)
+// Optional speed-up of the whole finished video (off by default). The owner rejected it for the house pace: the
+// time-stretch coloured the voice. Pace comes from the voice instead (scripts/retempo.py / voice.tempo in script.ts).
+const speed = Number(opt('--speed') ?? 1)
 if (speed !== 1) {
   const sped = outputLocation.replace(/\.mp4$/, '.paced.mp4')
   pace(outputLocation, sped, speed)

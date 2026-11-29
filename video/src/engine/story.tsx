@@ -77,7 +77,10 @@ export function Story({ beats, bed, bedVolume = 0.18, voFolder, cues = {} }: { b
       {beats.some((b) => b.title !== undefined) && (
         <DustTitles items={beats.filter((b) => b.title !== undefined).map((b) => {
           const w = b.titleCue ? (cues[b.id] ?? []).find((x) => x.w.toLowerCase().replace(/[^a-z0-9]/g, '').startsWith(b.titleCue!.toLowerCase())) : undefined
-          return { at: starts[b.id] + (w ? VO_OFFSET + Math.round(w.start * 30) : 10), text: b.title ?? null }
+          // never before the beat's own transition has finished (+ the morph time), or the next section's title
+          // would start forming over the previous scene
+          const earliest = starts[b.id] + tDur(b) + 22
+          return { at: Math.max(earliest, starts[b.id] + (w ? VO_OFFSET + Math.round(w.start * 30) : 10)), text: b.title ?? null }
         })} />
       )}
       {bed && <Bed src={bed} volume={bedVolume} />}

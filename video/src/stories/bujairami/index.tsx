@@ -284,7 +284,7 @@ function Today() {
           pins={[...STORES.map(([lat, lon], i) => ({ lat, lon, at: cEight + i * step, hot: i === 0 })), { lat: DXB[0], lon: DXB[1], at: cDubai, hot: true }]}
           arcs={WORLD.map((to, i) => ({ from: DXB, to, at: cWorld - 4 + i * 4, dur: 22 }))} />
       </div>
-      <div style={{ position: 'absolute', top: 1340, left: 72, right: 72, display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center' }}>
+      <div style={{ position: 'absolute', top: 1280, left: 72, right: 72, display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center' }}>
         <Pill at={cEight} size={36}>8 stores · 4 states</Pill>
         <Pill at={cDubai} size={36}>Factory · Dubai</Pill>
         <Pill at={cWorld} size={36} accent>Ships worldwide</Pill>
@@ -390,13 +390,13 @@ function Cta() {
 }
 
 export const beats: Beat[] = [
-  { id: 'hook', dur: 230, Comp: Hook, vo: script.hook, title: 'Bujairami', titleCue: 'Bujairami' },
-  { id: 'origin', dur: 390, Comp: Origin, enter: 'dust', vo: script.origin, title: 'The origin' },
-  { id: 'formula', dur: 300, Comp: Formula, enter: 'fade', vo: script.formula, title: 'The formula', titleCue: 'formula' },
-  { id: 'top3', dur: 330, Comp: Top3, enter: 'fade', vo: script.top3, title: 'Our top 3', titleCue: 'top' },
-  { id: 'melbourne', dur: 280, Comp: Viral, enter: 'dust', vo: script.melbourne, title: 'Going viral', titleCue: 'TikTok' },
-  { id: 'now', dur: 210, Comp: Today, enter: 'fade', vo: script.now, title: 'Today', titleCue: 'Today' },
-  { id: 'originals', dur: 260, Comp: Originals, enter: 'fade', vo: script.originals, title: 'Loved everywhere', titleCue: 'People' },
-  { id: 'payoff', dur: 150, Comp: Payoff, enter: 'fade', vo: script.payoff, title: null },
-  { id: 'cta', dur: 130, Comp: Cta, enter: 'dust', vo: script.cta },
+  { id: 'hook', dur: 120, Comp: Hook, vo: script.hook, title: 'Bujairami', titleCue: 'Bujairami' },
+  { id: 'origin', dur: 200, Comp: Origin, enter: 'dust', vo: script.origin, title: 'The origin' },
+  { id: 'formula', dur: 200, Comp: Formula, enter: 'fade', vo: script.formula, title: 'The formula', titleCue: 'formula' },
+  { id: 'top3', dur: 200, Comp: Top3, enter: 'fade', vo: script.top3, title: 'Our top 3', titleCue: 'top' },
+  { id: 'melbourne', dur: 200, Comp: Viral, enter: 'dust', vo: script.melbourne, title: 'Going viral', titleCue: 'TikTok' },
+  { id: 'now', dur: 150, Comp: Today, enter: 'fade', vo: script.now, title: 'Today', titleCue: 'Today' },
+  { id: 'originals', dur: 180, Comp: Originals, enter: 'fade', vo: script.originals, title: 'Loved everywhere', titleCue: 'People' },
+  { id: 'payoff', dur: 120, Comp: Payoff, enter: 'fade', vo: script.payoff, title: null },
+  { id: 'cta', dur: 120, Comp: Cta, enter: 'dust', vo: script.cta },
 ]
