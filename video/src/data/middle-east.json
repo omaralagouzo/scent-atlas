@@ -1,0 +1,763 @@
+{
+ "generated": "2026-11-28",
+ "totals": {
+  "perfumes": 140297,
+  "notes": 2592,
+  "dupe_links": 4992,
+  "me_brands": 109
+ },
+ "by_year": [
+  {
+   "year": 2014,
+   "releases": 3668,
+   "me_releases": 195,
+   "vote_share": 3.4
+  },
+  {
+   "year": 2015,
+   "releases": 4288,
+   "me_releases": 140,
+   "vote_share": 5.7
+  },
+  {
+   "year": 2016,
+   "releases": 4420,
+   "me_releases": 146,
+   "vote_share": 4.3
+  },
+  {
+   "year": 2017,
+   "releases": 4883,
+   "me_releases": 143,
+   "vote_share": 3.2
+  },
+  {
+   "year": 2018,
+   "releases": 5375,
+   "me_releases": 225,
+   "vote_share": 5.5
+  },
+  {
+   "year": 2019,
+   "releases": 5884,
+   "me_releases": 205,
+   "vote_share": 3.4
+  },
+  {
+   "year": 2020,
+   "releases": 7217,
+   "me_releases": 434,
+   "vote_share": 11.5
+  },
+  {
+   "year": 2021,
+   "releases": 6559,
+   "me_releases": 403,
+   "vote_share": 9.8
+  },
+  {
+   "year": 2022,
+   "releases": 7335,
+   "me_releases": 738,
+   "vote_share": 18.8
+  },
+  {
+   "year": 2023,
+   "releases": 8487,
+   "me_releases": 855,
+   "vote_share": 19.4
+  },
+  {
+   "year": 2024,
+   "releases": 11079,
+   "me_releases": 1145,
+   "vote_share": 24.8
+  },
+  {
+   "year": 2025,
+   "releases": 12866,
+   "me_releases": 1149,
+   "vote_share": 28.9
+  }
+ ],
+ "top_since_2020": [
+  {
+   "id": 75805,
+   "name": "Khamrah",
+   "brand": "Lattafa Perfumes",
+   "year": 2022,
+   "votes": 30398,
+   "rating": 4.21,
+   "img": "img/p/75805.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 61856,
+   "name": "Le Male Le Parfum",
+   "brand": "Jean Paul Gaultier",
+   "year": 2020,
+   "votes": 28689,
+   "rating": 4.59,
+   "img": "img/p/61856.jpg",
+   "tags": [
+    "designer"
+   ]
+  },
+  {
+   "id": 81642,
+   "name": "Le Male Elixir",
+   "brand": "Jean Paul Gaultier",
+   "year": 2023,
+   "votes": 26052,
+   "rating": 4.5,
+   "img": "img/p/81642.jpg",
+   "tags": [
+    "designer"
+   ]
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "year": 2020,
+   "votes": 23723,
+   "rating": 4.35,
+   "img": "img/p/62615.jpg",
+   "tags": [
+    "niche"
+   ]
+  },
+  {
+   "id": 68415,
+   "name": "Sauvage Elixir",
+   "brand": "Dior",
+   "year": 2021,
+   "votes": 19236,
+   "rating": 4.3,
+   "img": "img/p/68415.jpg",
+   "tags": [
+    "designer"
+   ]
+  }
+ ],
+ "khamrah": {
+  "id": 75805,
+  "name": "Khamrah",
+  "brand": "Lattafa Perfumes",
+  "year": 2022,
+  "rating": 4.21,
+  "votes": 30398,
+  "country": "UAE",
+  "tags": [
+   "dupe",
+   "middle_eastern",
+   "middle_eastern_dupe"
+  ],
+  "accords": [
+   {
+    "name": "sweet",
+    "strength": 1.0,
+    "color": "#d9467f"
+   },
+   {
+    "name": "warm spicy",
+    "strength": 0.75,
+    "color": "#b8452c"
+   },
+   {
+    "name": "vanilla",
+    "strength": 0.72,
+    "color": "#f0d9a0"
+   },
+   {
+    "name": "amber",
+    "strength": 0.66,
+    "color": "#c27a2c"
+   },
+   {
+    "name": "cinnamon",
+    "strength": 0.55,
+    "color": "#a8472a"
+   },
+   {
+    "name": "woody",
+    "strength": 0.27,
+    "color": "#8b5a2b"
+   }
+  ],
+  "img": "img/p/75805.jpg",
+  "pyramid": {
+   "top": [
+    {
+     "slug": "cinnamon",
+     "name": "Cinnamon",
+     "color": "#c4492f",
+     "img": "img/n/cinnamon.jpg"
+    },
+    {
+     "slug": "nutmeg",
+     "name": "Nutmeg",
+     "color": "#c4492f",
+     "img": "img/n/nutmeg.jpg"
+    },
+    {
+     "slug": "bergamot",
+     "name": "Bergamot",
+     "color": "#f2c94c",
+     "img": "img/n/bergamot.jpg"
+    }
+   ],
+   "middle": [
+    {
+     "slug": "dates",
+     "name": "Dates",
+     "color": "#ef7b45",
+     "img": "img/n/dates.jpg"
+    },
+    {
+     "slug": "praline",
+     "name": "Praline",
+     "color": "#b36a3c",
+     "img": "img/n/praline.jpg"
+    },
+    {
+     "slug": "tuberose",
+     "name": "Tuberose",
+     "color": "#e57fa3",
+     "img": "img/n/tuberose.jpg"
+    },
+    {
+     "slug": "mahonial",
+     "name": "Mahonial",
+     "color": "#e57fa3",
+     "img": "img/n/mahonial.jpg"
+    }
+   ],
+   "base": [
+    {
+     "slug": "vanilla",
+     "name": "Vanilla",
+     "color": "#b36a3c",
+     "img": "img/n/vanilla.jpg"
+    },
+    {
+     "slug": "tonka-bean",
+     "name": "Tonka Bean",
+     "color": "#b36a3c",
+     "img": "img/n/tonka-bean.jpg"
+    },
+    {
+     "slug": "amberwood",
+     "name": "Amberwood",
+     "color": "#9a6b3f",
+     "img": "img/n/amberwood.jpg"
+    },
+    {
+     "slug": "myrrh",
+     "name": "Myrrh",
+     "color": "#c98a3b",
+     "img": "img/n/myrrh.jpg"
+    },
+    {
+     "slug": "benzoin",
+     "name": "Benzoin",
+     "color": "#c98a3b",
+     "img": "img/n/benzoin.jpg"
+    },
+    {
+     "slug": "akigalawood",
+     "name": "Akigalawood",
+     "color": "#9a6b3f",
+     "img": "img/n/akigalawood.jpg"
+    }
+   ]
+  }
+ },
+ "angels_share": {
+  "id": 62615,
+  "name": "Angels' Share",
+  "brand": "By Kilian",
+  "year": 2020,
+  "votes": 23723,
+  "rating": 4.35,
+  "img": "img/p/62615.jpg",
+  "tags": [
+   "niche"
+  ]
+ },
+ "khamrah_vs_angels": {
+  "shared": [
+   {
+    "slug": "cinnamon",
+    "name": "Cinnamon",
+    "color": "#c4492f",
+    "img": "img/n/cinnamon.jpg"
+   },
+   {
+    "slug": "praline",
+    "name": "Praline",
+    "color": "#b36a3c",
+    "img": "img/n/praline.jpg"
+   },
+   {
+    "slug": "tonka-bean",
+    "name": "Tonka Bean",
+    "color": "#b36a3c",
+    "img": "img/n/tonka-bean.jpg"
+   },
+   {
+    "slug": "vanilla",
+    "name": "Vanilla",
+    "color": "#b36a3c",
+    "img": "img/n/vanilla.jpg"
+   }
+  ],
+  "accord_similarity": 0.867,
+  "basis": "community votes"
+ },
+ "aventus": {
+  "id": 9828,
+  "name": "Aventus",
+  "brand": "Creed",
+  "year": 2010,
+  "votes": 28444,
+  "rating": 4.32,
+  "img": "img/p/9828.jpg",
+  "tags": [
+   "niche"
+  ]
+ },
+ "aventus_me_dupes_total": 34,
+ "aventus_me_dupes": [
+  {
+   "id": 34696,
+   "name": "Club de Nuit Intense Man",
+   "brand": "Armaf",
+   "year": 2015,
+   "votes": 29183,
+   "rating": 4.07,
+   "img": "img/p/34696.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 72842,
+   "name": "Club de Nuit Intense Man Parfum",
+   "brand": "Armaf",
+   "year": 2022,
+   "votes": 3524,
+   "rating": 4.28,
+   "img": "img/p/72842.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 40405,
+   "name": "L'Aventure",
+   "brand": "Al Haramain Perfumes",
+   "year": 2016,
+   "votes": 2816,
+   "rating": 4.16,
+   "img": "img/p/40405.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 27352,
+   "name": "Supremacy Silver",
+   "brand": "Afnan",
+   "year": 2013,
+   "votes": 2548,
+   "rating": 4.04,
+   "img": "img/p/27352.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 45687,
+   "name": "Rumz Al Rasasi 9325 Pour Lui",
+   "brand": "Rasasi",
+   "year": 2013,
+   "votes": 834,
+   "rating": 4.21,
+   "img": "img/p/45687.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 25890,
+   "name": "Al Dur Al Maknoon Silver",
+   "brand": "Lattafa Perfumes",
+   "year": null,
+   "votes": 554,
+   "rating": 3.86,
+   "img": "img/p/25890.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 68271,
+   "name": "Supremacy Not Only Intense",
+   "brand": "Afnan",
+   "year": 2021,
+   "votes": 5166,
+   "rating": 4.34,
+   "img": "img/p/68271.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 82815,
+   "name": "Shaheen Silver",
+   "brand": "Lattafa Perfumes",
+   "year": 2022,
+   "votes": 499,
+   "rating": 3.99,
+   "img": "img/p/82815.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 58870,
+   "name": "L'Aventure Intense",
+   "brand": "Al Haramain Perfumes",
+   "year": 2019,
+   "votes": 482,
+   "rating": 4.26,
+   "img": "img/p/58870.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 26800,
+   "name": "Avenue",
+   "brand": "ALREHAB PERFUMES",
+   "year": 2014,
+   "votes": 253,
+   "rating": 4.03,
+   "img": "img/p/26800.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 92621,
+   "name": "Avant",
+   "brand": "Maison Alhambra",
+   "year": 2022,
+   "votes": 222,
+   "rating": 3.09,
+   "img": "img/p/92621.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  },
+  {
+   "id": 73022,
+   "name": "Nitro Black",
+   "brand": "Dumont",
+   "year": 2020,
+   "votes": 174,
+   "rating": 4.16,
+   "img": "img/p/73022.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ]
+  }
+ ],
+ "br540_me_dupes_total": 26,
+ "most_duped": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "n": 34
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "n": 26
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "n": 22
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "n": 21
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "n": 20
+  }
+ ],
+ "cdnim": {
+  "id": 34696,
+  "name": "Club de Nuit Intense Man",
+  "brand": "Armaf",
+  "year": 2015,
+  "votes": 29183,
+  "rating": 4.07,
+  "img": "img/p/34696.jpg",
+  "tags": [
+   "dupe",
+   "middle_eastern",
+   "middle_eastern_dupe"
+  ]
+ },
+ "cdnim_vs_aventus": {
+  "shared": [
+   {
+    "slug": "apple",
+    "name": "Apple",
+    "color": "#ef7b45",
+    "img": "img/n/apple.jpg"
+   },
+   {
+    "slug": "bergamot",
+    "name": "Bergamot",
+    "color": "#f2c94c",
+    "img": "img/n/bergamot.jpg"
+   },
+   {
+    "slug": "birch",
+    "name": "Birch",
+    "color": "#9a6b3f",
+    "img": "img/n/birch.jpg"
+   },
+   {
+    "slug": "black-currant",
+    "name": "Black Currant",
+    "color": "#ef7b45",
+    "img": "img/n/black-currant.jpg"
+   },
+   {
+    "slug": "lemon",
+    "name": "Lemon",
+    "color": "#f2c94c",
+    "img": "img/n/lemon.jpg"
+   },
+   {
+    "slug": "musk",
+    "name": "Musk",
+    "color": "#b59bb3",
+    "img": "img/n/musk.jpg"
+   },
+   {
+    "slug": "patchouli",
+    "name": "Patchouli",
+    "color": "#9a6b3f",
+    "img": "img/n/patchouli.jpg"
+   },
+   {
+    "slug": "pineapple",
+    "name": "Pineapple",
+    "color": "#ef7b45",
+    "img": "img/n/pineapple.jpg"
+   }
+  ],
+  "accord_similarity": 0.812,
+  "note_score": 0.5029
+ },
+ "accords_2024_25": [
+  {
+   "name": "sweet",
+   "me": 30.4,
+   "rest": 24.2
+  },
+  {
+   "name": "vanilla",
+   "me": 21.8,
+   "rest": 15.4
+  },
+  {
+   "name": "amber",
+   "me": 20.9,
+   "rest": 17.5
+  },
+  {
+   "name": "warm spicy",
+   "me": 19.4,
+   "rest": 15.8
+  }
+ ],
+ "similar_to_khamrah": [
+  {
+   "id": 126412,
+   "name": "Hayat",
+   "brand": "Al Wataniah",
+   "year": 2026,
+   "votes": 28,
+   "rating": 4.29,
+   "img": "img/p/126412.jpg",
+   "tags": [
+    "dupe",
+    "middle_eastern",
+    "middle_eastern_dupe"
+   ],
+   "score": 0.994
+  },
+  {
+   "id": 108650,
+   "name": "Rutbah",
+   "brand": "Adyan by Anfar",
+   "year": 2022,
+   "votes": 7,
+   "rating": 5.0,
+   "img": "img/p/108650.jpg",
+   "tags": [
+    "middle_eastern",
+    "middle_eastern_original"
+   ],
+   "score": 0.987
+  },
+  {
+   "id": 137816,
+   "name": "Khumar",
+   "brand": "Wadi Al Khaleej",
+   "year": 2026,
+   "votes": 4,
+   "rating": 4.5,
+   "img": "img/p/137816.jpg",
+   "tags": [
+    "dupe"
+   ],
+   "score": 0.981
+  },
+  {
+   "id": 131106,
+   "name": "Dahab",
+   "brand": "Modyafa",
+   "year": null,
+   "votes": 1,
+   "rating": 5.0,
+   "img": "img/p/131106.jpg",
+   "tags": [],
+   "score": 0.981
+  },
+  {
+   "id": 140266,
+   "name": "Tobacco Honey",
+   "brand": "Opal Perfumes",
+   "year": null,
+   "votes": null,
+   "rating": null,
+   "img": "img/p/140266.jpg",
+   "tags": [],
+   "score": 0.981
+  },
+  {
+   "id": 109374,
+   "name": "Vibe",
+   "brand": "KSV",
+   "year": 2024,
+   "votes": 4,
+   "rating": 5.0,
+   "img": "img/p/109374.jpg",
+   "tags": [],
+   "score": 0.934
+  }
+ ],
+ "layers_with_khamrah": [
+  {
+   "id": 96233,
+   "name": "The Hedonist Extrait de Parfum",
+   "brand": "Ex Nihilo",
+   "year": 2024,
+   "votes": 1107,
+   "rating": 4.42,
+   "img": "img/p/96233.jpg",
+   "tags": [
+    "niche"
+   ],
+   "verdict": "Exceptional pairing",
+   "why": "Classic pairing: woody + warm spice"
+  },
+  {
+   "id": 49912,
+   "name": "Bleu de Chanel Parfum",
+   "brand": "Chanel",
+   "year": 2018,
+   "votes": 11095,
+   "rating": 4.45,
+   "img": "img/p/49912.jpg",
+   "tags": [
+    "designer"
+   ],
+   "verdict": "Exceptional pairing",
+   "why": "Classic pairing: woody + warm spice"
+  },
+  {
+   "id": 1687,
+   "name": "Acqua di Parma Blu Mediterraneo - Fico di Amalfi",
+   "brand": "Acqua di Parma",
+   "year": 2006,
+   "votes": 9110,
+   "rating": 4.32,
+   "img": "img/p/1687.jpg",
+   "tags": [
+    "designer"
+   ],
+   "verdict": "Exceptional pairing",
+   "why": "Classic pairing: woody + warm spice"
+  },
+  {
+   "id": 17,
+   "name": "Terre d'Hermès",
+   "brand": "Hermès",
+   "year": 2006,
+   "votes": 29017,
+   "rating": 4.28,
+   "img": "img/p/17.jpg",
+   "tags": [
+    "designer"
+   ],
+   "verdict": "Exceptional pairing",
+   "why": "Classic pairing: woody + warm spice"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+out/
+# re-fetched by scripts/fetch_assets.py (bottle / note photos are not ours to redistribute)
+public/img/
+public/screens/
+public/sfx/
+public/rec/
+public/clips/

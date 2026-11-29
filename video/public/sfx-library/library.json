@@ -1,0 +1,115 @@
+[
+ {
+  "id": "card-swipe",
+  "prompt": "Quick paper card slide swipe across a table, short",
+  "seconds": 0.6,
+  "influence": 0.6,
+  "tags": [
+   "transition",
+   "ui"
+  ],
+  "file": "card-swipe.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ },
+ {
+  "id": "counter-run",
+  "prompt": "Rapid digital counter ticking up then stopping, soft clicks, slot machine numbers settling",
+  "seconds": 1.5,
+  "influence": 0.6,
+  "tags": [
+   "counter"
+  ],
+  "file": "counter-run.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ },
+ {
+  "id": "glass-set-down",
+  "prompt": "Heavy glass perfume bottle placed down on a marble surface, single elegant clink",
+  "seconds": 1,
+  "influence": 0.7,
+  "tags": [
+   "bottle",
+   "pop"
+  ],
+  "file": "glass-set-down.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ },
+ {
+  "id": "impact-deep",
+  "prompt": "Deep cinematic sub boom impact, clean, short tail, no music",
+  "seconds": 1.5,
+  "influence": 0.6,
+  "tags": [
+   "hook",
+   "reveal"
+  ],
+  "file": "impact-deep.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ },
+ {
+  "id": "perfume-spray",
+  "prompt": "Perfume atomizer spray, two quick pumps of fine mist, close up, clean",
+  "seconds": 1.2,
+  "influence": 0.7,
+  "tags": [
+   "brand",
+   "cta"
+  ],
+  "file": "perfume-spray.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ },
+ {
+  "id": "riser-soft",
+  "prompt": "Short soft tension riser swelling up, airy, ends cleanly, no drums",
+  "seconds": 1.6,
+  "influence": 0.6,
+  "tags": [
+   "build"
+  ],
+  "file": "riser-soft.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ },
+ {
+  "id": "sparkle-chime",
+  "prompt": "Delicate magical sparkle chime, light glass bells shimmer, short",
+  "seconds": 1.5,
+  "influence": 0.6,
+  "tags": [
+   "logo",
+   "reward"
+  ],
+  "file": "sparkle-chime.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ },
+ {
+  "id": "stamp-thud",
+  "prompt": "Rubber stamp slammed onto paper, punchy thud, verdict stamp",
+  "seconds": 0.7,
+  "influence": 0.7,
+  "tags": [
+   "verdict"
+  ],
+  "file": "stamp-thud.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ },
+ {
+  "id": "whoosh-air",
+  "prompt": "Fast airy whoosh swish transition, smooth, modern, no impact",
+  "seconds": 0.8,
+  "influence": 0.6,
+  "tags": [
+   "transition"
+  ],
+  "file": "whoosh-air.mp3",
+  "source": "elevenlabs",
+  "created": "2026-11-28"
+ }
+]

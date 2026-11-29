@@ -1,0 +1,67 @@
+{
+ "generated": "2026-11-28",
+ "catalog_count": 188,
+ "by_year": [
+  {
+   "year": 2020,
+   "n": 4
+  },
+  {
+   "year": 2021,
+   "n": 4
+  },
+  {
+   "year": 2022,
+   "n": 4
+  },
+  {
+   "year": 2023,
+   "n": 6
+  },
+  {
+   "year": 2024,
+   "n": 15
+  },
+  {
+   "year": 2025,
+   "n": 76
+  },
+  {
+   "year": 2026,
+   "n": 64
+  }
+ ],
+ "hectic": {
+  "rating": 4.45,
+  "votes": 1016
+ },
+ "originals": {
+  "hectic": {
+   "id": 67370,
+   "name": "Imagination",
+   "brand": "Louis Vuitton",
+   "year": 2021,
+   "rating": 4.5332,
+   "votes": 14061,
+   "img": "img/p/67370.jpg"
+  },
+  "too-damn-good": {
+   "id": 108421,
+   "name": "Bal d'Afrique Absolu",
+   "brand": "Byredo",
+   "year": 2025,
+   "rating": 4.487,
+   "votes": 2573,
+   "img": "img/p/108421.jpg"
+  },
+  "boss-life": {
+   "id": 97924,
+   "name": "Outlands",
+   "brand": "Amouage",
+   "year": 2024,
+   "rating": 4.3277,
+   "votes": 3100,
+   "img": "img/p/97924.jpg"
+  }
+ }
+}

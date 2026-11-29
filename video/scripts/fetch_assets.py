@@ -1,0 +1,313 @@
+"""Build the data + image assets a video story needs, from our own catalog.
+
+Every number shown in a video comes from here (the catalog DB and the app's API), never typed by hand,
+so a re-run against a newer catalog refreshes the video's facts.
+
+    python3 video/scripts/fetch_assets.py --story middle-east \
+        --db /path/to/catalog.db --api http://localhost:8765
+
+Writes video/src/data/<story>.json and downloads bottle / note images to video/public/img/{p,n}/.
+Images are not committed (see video/.gitignore); this script re-fetches what is missing.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sqlite3
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+DATA = ROOT / "src" / "data"
+IMG = ROOT / "public" / "img"
+ME = "(select brand from brand_tags where tags like '%middle_eastern%')"
+UA = {"User-Agent": "scent-atlas-video/0.1"}
+
+
+def get_json(api: str, path: str):
+    with urllib.request.urlopen(urllib.request.Request(api + path, headers=UA), timeout=60) as r:
+        return json.load(r)
+
+
+def download(url: str | None, dest: Path) -> str | None:
+    """Returns the public path ('img/p/1.jpg') or None if there is no image."""
+    if not url:
+        return None
+    if not dest.exists():
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                    dest.write_bytes(r.read())
+                break
+            except Exception as e:  # noqa: BLE001 - a missing image is not fatal
+                if attempt == 2:
+                    print(f"  ! {url}: {e}", file=sys.stderr)
+                    return None
+                time.sleep(1 + attempt)
+    return str(dest.relative_to(ROOT / "public")).replace("\\", "/")
+
+
+def perfume(api: str, pid: int, cache: dict) -> dict:
+    if pid in cache:
+        return cache[pid]
+    d = get_json(api, f"/api/perfumes/{pid}")
+    out = {
+        "id": d["id"], "name": d["name"], "brand": d["brand"], "year": d.get("year"),
+        "rating": d.get("rating"), "votes": d.get("rating_count"), "country": d.get("country"),
+        "tags": d.get("brand_tags") or [],
+        "accords": [{"name": a["name"], "strength": a["strength"], "color": a["color"]} for a in (d.get("accords") or [])[:6]],
+        "img": download(d.get("image"), IMG / "p" / f"{d['id']}.jpg"),
+        "pyramid": {
+            layer: [note(n) for n in notes]
+            for layer, notes in (d.get("pyramid") or {}).items() if notes
+        },
+    }
+    cache[pid] = out
+    return out
+
+
+def note(n: dict) -> dict:
+    return {"slug": n["slug"], "name": n["name"], "color": n.get("color"),
+            "img": download(n.get("image"), IMG / "n" / f"{n['slug']}.jpg")}
+
+
+def short(p: dict) -> dict:
+    return {k: p[k] for k in ("id", "name", "brand", "year", "votes", "rating", "img", "tags")}
+
+
+# --------------------------------------------------------------------------- stories
+def story_middle_east(db: sqlite3.Connection, api: str) -> dict:
+    cache: dict = {}
+    by_year = []
+    for y in range(2014, 2026):
+        tot, votes = db.execute("select count(*), coalesce(sum(rating_count),0) from perfumes where year=?", (y,)).fetchone()
+        me, me_votes = db.execute(f"select count(*), coalesce(sum(rating_count),0) from perfumes where year=? and brand in {ME}", (y,)).fetchone()
+        by_year.append({"year": y, "releases": tot, "me_releases": me, "vote_share": round(100 * me_votes / max(votes, 1), 1)})
+
+    top_since_2020 = [r[0] for r in db.execute("select id from perfumes where year>=2020 order by rating_count desc limit 5")]
+
+    def me_dupes_of(pid: int, n: int):
+        rows = db.execute(f"""select p.id from perfume_dupes d join perfumes p on p.id=d.perfume_id
+            where d.target_id=? and p.brand in {ME} order by (d.confidence='high') desc, p.rating_count desc""", (pid,)).fetchall()
+        picked, per_brand = [], {}
+        for (pid_,) in rows:  # variety on screen: at most two per house
+            b = db.execute("select brand from perfumes where id=?", (pid_,)).fetchone()[0]
+            if per_brand.get(b, 0) < 2 and len(picked) < n:
+                picked.append(pid_)
+                per_brand[b] = per_brand.get(b, 0) + 1
+        return len(rows), picked
+
+    aventus_n, aventus_ids = me_dupes_of(9828, 12)
+    br_n, _ = me_dupes_of(33519, 0)
+    most_duped = [{"id": r[0], "name": r[1], "brand": r[2], "n": r[3]} for r in db.execute(f"""
+        select t.id, t.name, t.brand, count(*) from perfume_dupes d join perfumes p on p.id=d.perfume_id
+        join perfumes t on t.id=d.target_id where p.brand in {ME} group by t.id order by 4 desc limit 5""")]
+
+    def accord_share(where: str):
+        cnt, n = {}, 0
+        for (a,) in db.execute(f"select accords from perfumes where {where}"):
+            if not a:
+                continue
+            n += 1
+            for x in json.loads(a)[:3]:
+                cnt[x["name"]] = cnt.get(x["name"], 0) + 1
+        return {k: round(100 * v / n, 1) for k, v in cnt.items()}
+
+    me_acc = accord_share(f"year in (2024,2025) and brand in {ME}")
+    rest_acc = accord_share(f"year in (2024,2025) and brand not in {ME}")
+    accords = [{"name": k, "me": me_acc.get(k, 0), "rest": rest_acc.get(k, 0)} for k in ("sweet", "vanilla", "amber", "warm spicy")]
+
+    khamrah = perfume(api, 75805, cache)
+    cmp_k = get_json(api, "/api/perfumes/75805/compare/62615")
+    cmp_a = get_json(api, "/api/perfumes/34696/compare/9828")
+    similar = get_json(api, "/api/perfumes/75805/similar?limit=6")["results"]
+    layering = get_json(api, "/api/layering/75805?limit=4")["catalog"]["items"]
+
+    totals = {
+        "perfumes": db.execute("select count(*) from perfumes").fetchone()[0],
+        "notes": db.execute("select count(*) from notes where perfume_count>0").fetchone()[0],
+        "dupe_links": db.execute("select count(*) from perfume_dupes").fetchone()[0],
+        "me_brands": db.execute("select count(*) from brand_tags where tags like '%middle_eastern%'").fetchone()[0],
+    }
+
+    def notes_of(p, slugs):
+        out = {}
+        for layer in p["pyramid"].values():
+            for n in layer:
+                out[n["slug"]] = n
+        return [out[s] for s in slugs if s in out]
+
+    angels = perfume(api, 62615, cache)
+    aventus = perfume(api, 9828, cache)
+    cdnim = perfume(api, 34696, cache)
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "totals": totals,
+        "by_year": by_year,
+        "top_since_2020": [short(perfume(api, i, cache)) for i in top_since_2020],
+        "khamrah": khamrah,
+        "angels_share": short(angels),
+        "khamrah_vs_angels": {"shared": notes_of(khamrah, cmp_k["shared"]) or notes_of(angels, cmp_k["shared"]),
+                              "accord_similarity": cmp_k["accord_similarity"], "basis": cmp_k["link"]["basis_label"]},
+        "aventus": short(aventus),
+        "aventus_me_dupes_total": aventus_n,
+        "aventus_me_dupes": [short(perfume(api, i, cache)) for i in aventus_ids],
+        "br540_me_dupes_total": br_n,
+        "most_duped": most_duped,
+        "cdnim": short(cdnim),
+        "cdnim_vs_aventus": {"shared": notes_of(cdnim, cmp_a["shared"]) or notes_of(aventus, cmp_a["shared"]),
+                             "accord_similarity": cmp_a["accord_similarity"], "note_score": cmp_a["note_score"]},
+        "accords_2024_25": accords,
+        "similar_to_khamrah": [dict(short(perfume(api, s["id"], cache)), score=round(s["score"], 3)) for s in similar[:6]],
+        "layers_with_khamrah": [dict(short(perfume(api, s["id"], cache)), verdict=s["pair"]["verdict_label"],
+                                     why=(s["pair"].get("why") or [{}])[0].get("title")) for s in layering[:4]],
+    }
+
+
+def story_dupe_myth(db: sqlite3.Connection, api: str) -> dict:
+    """How alike are dupes, really? Note match vs accord match over every known dupe link."""
+    from concurrent.futures import ThreadPoolExecutor
+    from statistics import median
+
+    cache: dict = {}
+    rows = db.execute("select perfume_id, target_id, confidence from perfume_dupes").fetchall()
+
+    def cmp(r):
+        try:
+            d = get_json(api, f"/api/perfumes/{r[0]}/compare/{r[1]}")
+            return {"conf": r[2], "notes": d["note_score"], "accords": d["accord_similarity"], "shared": len(d["shared"])}
+        except Exception:  # noqa: BLE001 - a pair the API cannot compare is skipped
+            return None
+
+    with ThreadPoolExecutor(8) as ex:
+        pairs = [x for x in ex.map(cmp, rows) if x]
+    high = [x for x in pairs if x["conf"] == "high"]
+
+    def hist(vals, bins=10):
+        h = [0] * bins
+        for v in vals:
+            h[min(bins - 1, int(v * bins))] += 1
+        return h
+
+    def stats(ps):
+        return {
+            "n": len(ps),
+            "note_median": round(median(p["notes"] for p in ps), 3),
+            "accord_median": round(median(p["accords"] for p in ps), 3),
+            "half_notes_or_more": round(sum(p["notes"] >= 0.5 for p in ps) / len(ps), 3),
+            "accord_90_plus": round(sum(p["accords"] >= 0.9 for p in ps) / len(ps), 3),
+            "two_notes_or_fewer": round(sum(p["shared"] <= 2 for p in ps) / len(ps), 3),
+            "shared_median": median(p["shared"] for p in ps),
+            "note_hist": hist([p["notes"] for p in ps]),
+            "accord_hist": hist([p["accords"] for p in ps]),
+        }
+
+    def pair(a: int, b: int):
+        d = get_json(api, f"/api/perfumes/{a}/compare/{b}")
+        pa, pb = perfume(api, a, cache), perfume(api, b, cache)
+        notes = {n["slug"]: n for p in (pa, pb) for layer in p["pyramid"].values() for n in layer}
+        return {"a": short(pa), "b": short(pb), "score": d["score"], "note_score": d["note_score"], "accord_similarity": d["accord_similarity"],
+                "shared": [notes[s] for s in d["shared"] if s in notes], "only_a": d["only_a"], "only_b": d["only_b"]}
+
+    aventus = get_json(api, "/api/perfumes/9828")
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "totals": {"dupe_links": len(rows), "compared": len(pairs), "perfumes": db.execute("select count(*) from perfumes").fetchone()[0]},
+        "high": stats(high),
+        "all": stats(pairs),
+        "aventus_alternatives": aventus.get("dupes_total"),
+        "aventus_counts": aventus.get("dupes_counts"),
+        "cdnim_vs_aventus": pair(34696, 9828),
+        "khamrah_vs_angels": pair(75805, 62615),
+    }
+
+
+def post_json(api: str, path: str, body: dict):
+    req = urllib.request.Request(api + path, data=json.dumps(body).encode(), headers={**UA, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+# the experiment: each round is three signature notes, in the layers the original lists them in
+THREE_NOTES_ROUNDS = [
+    {"id": "aventus", "target": 9828, "notes": [("black-currant", "top"), ("pineapple", "middle"), ("birch", "base")]},
+    {"id": "br540", "target": 33519, "notes": [("saffron", "top"), ("jasmine", "top"), ("amberwood", "middle")]},
+]
+THREE_NOTES_MIN_VOTES = 1000  # only perfumes people know (the same filter is preset in the recording)
+
+
+def story_three_notes(db: sqlite3.Connection, api: str) -> dict:
+    """Experiment: can three notes find a perfume among the whole catalog?"""
+    cache: dict = {}
+    rounds = []
+    for r in THREE_NOTES_ROUNDS:
+        res = post_json(api, "/api/similar", {"notes": [{"slug": s, "layer": l} for s, l in r["notes"]],
+                                              "filters": {"votes_min": THREE_NOTES_MIN_VOTES}, "offset": 0, "limit": 60})
+        ids = [x["id"] for x in res["results"]]
+        target = perfume(api, r["target"], cache)
+        notes = {n["slug"]: n for layer in target["pyramid"].values() for n in layer}
+        def all_notes(p):
+            return [n["name"] for layer in ("top", "middle", "base", "general") for n in p["pyramid"].get(layer, [])]
+
+        top = [dict(short(perfume(api, x["id"], cache)), score=round(x["score"], 3),
+                    notes=all_notes(perfume(api, x["id"], cache))) for x in res["results"][:3]]
+        rounds.append({
+            "id": r["id"],
+            "notes": [dict(notes[s], layer=l) if s in notes else {"slug": s, "name": s, "layer": l} for s, l in r["notes"]],
+            "target": dict(short(target), notes=all_notes(target)),
+            "target_rank": ids.index(r["target"]) + 1 if r["target"] in ids else None,
+            "candidates": res["total"],
+            "top": top,
+        })
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "totals": {"perfumes": db.execute("select count(*) from perfumes").fetchone()[0],
+                   "known": db.execute("select count(*) from perfumes where rating_count >= ?", (THREE_NOTES_MIN_VOTES,)).fetchone()[0]},
+        "min_votes": THREE_NOTES_MIN_VOTES,
+        "rounds": rounds,
+    }
+
+
+def story_bujairami(db: sqlite3.Connection, api: str) -> dict:
+    """Bujairami feature. Catalog facts (launches by year, top ratings); brand facts are cited in the story's script.ts."""
+    by_year = [{"year": y, "n": n} for y, n in db.execute(
+        "select year, count(*) from perfumes where brand='Bujairami' and year between 2020 and 2026 group by year order by year")]
+    hectic = db.execute("select id, name, rating, rating_count from perfumes where brand='Bujairami' and name='Hectic'").fetchone()
+
+    def bottle(pid: int) -> dict:
+        r = db.execute("select id, name, brand, year, rating, rating_count from perfumes where id=?", (pid,)).fetchone()
+        img = download(f"https://fimgs.net/mdimg/perfume/375x500.{r[0]}.jpg", IMG / "p" / f"{r[0]}.jpg")
+        return {"id": r[0], "name": r[1], "brand": r[2], "year": r[3], "rating": r[4], "votes": r[5], "img": img}
+
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": db.execute("select count(*) from perfumes where brand='Bujairami'").fetchone()[0],
+        "by_year": by_year,
+        "hectic": {"rating": round(hectic[2], 2), "votes": hectic[3]},
+        "originals": {"hectic": bottle(67370), "too-damn-good": bottle(108421), "boss-life": bottle(97924)},
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami}
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--story", required=True, choices=sorted(STORIES))
+    ap.add_argument("--db", required=True, help="catalog SQLite (gunzip data/deploy/catalog.db.gz)")
+    ap.add_argument("--api", default="http://localhost:8765", help="a running Scent Atlas server")
+    a = ap.parse_args()
+    db = sqlite3.connect(f"file:{a.db}?mode=ro", uri=True)
+    data = STORIES[a.story](db, a.api.rstrip("/"))
+    DATA.mkdir(parents=True, exist_ok=True)
+    out = DATA / f"{a.story}.json"
+    out.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"wrote {out}")
+
+
+if __name__ == "__main__":
+    main()

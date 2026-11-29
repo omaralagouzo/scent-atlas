@@ -1,0 +1,9 @@
+{
+  "_doc": "How the narrator should SAY names (voice only; on-screen text keeps the real spelling). Keys match whole words, any case; possessive 's is kept. Each entry: 'say' = phonetic respelling for older models (dashes, CAPS = stress, one token), 'ipa' = exact sounds in slashes for eleven_v4 (preferred; the owner approves by ear). Word timings map back to the real word. See .claude/skills/scent-atlas-video/SKILL.md.",
+  "words": {
+    "Bujairami": {
+      "say": "Boo-JAIR-ah-mee",
+      "ipa": "/buːˈdʒɛəɹəmi/"
+    }
+  }
+}
