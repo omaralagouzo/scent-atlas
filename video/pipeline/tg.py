@@ -211,8 +211,19 @@ def poll(wait: float = 0, quiet: bool = False) -> list[dict]:
     wait > 0 long-polls: returns as soon as the owner sends something, or after `wait` seconds.
     Updates are confirmed to Telegram only by the *next* poll's offset, after this one's tracker was saved."""
     deadline = time.time() + wait
+    fails = 0
     while True:
-        events = _poll_once(min(50, max(0, deadline - time.time())))
+        try:
+            # 25 s long-polls: the session's proxy resets connections held open much longer
+            events = _poll_once(min(25, max(0, deadline - time.time())))
+            fails = 0
+        except (OSError, urllib.error.URLError) as e:   # connection reset / timeout: retry while waiting
+            fails += 1
+            if not wait or fails > 20:
+                raise
+            print(f"  (network: {e!r}; retrying)", file=sys.stderr)
+            time.sleep(min(30, 2 ** fails))
+            events = []
         if events or time.time() >= deadline:
             break
     for e in events:
