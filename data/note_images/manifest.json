@@ -124,6 +124,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"aged-patchouli": {
+"subject": "a small pile of dried patchouli leaves, dark olive-brown and crinkled with aged edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "aged-vanilla": {
 "subject": "a split vanilla bean, dark brown and wrinkled with dried seed sheen",
 "model": "gpt-image-2.6-flare",
@@ -329,8 +334,18 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"amber-crystals": {
+"subject": "a few translucent golden resin crystals with a glassy, irregular sparkle",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "amber-from-tunis": {
 "subject": "a glistening lump of golden amber resin with translucent edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amber-leather": {
+"subject": "a neatly folded piece of warm amber-brown leather with a smooth matte grain",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -741,6 +756,11 @@
 },
 "arabian-spices": {
 "subject": "a small heap of mixed whole spices with warm brown, red, and gold tones",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"arabica-coffee": {
+"subject": "a handful of roasted Arabica coffee beans, deep brown and glossy with oily highlights",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -2669,6 +2689,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cashmere-accord": {
+"subject": "a soft tuft of fine beige wool fibres, airy and cloudlike",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cashmere-musk": {
 "subject": "a soft, airy tuft of pale white cashmere wool fibers",
 "model": "gpt-image-2.6-flare",
@@ -3539,6 +3564,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cocoa-absolute": {
+"subject": "a spoonful of dark cocoa paste, thick and nearly black with a rich matte sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cocoa-butter": {
 "subject": "a pale ivory slab of cocoa butter with a smooth waxy sheen",
 "model": "gpt-image-2.6-flare",
@@ -3871,6 +3901,11 @@
 },
 "costus": {
 "subject": "a handful of dried costus root slices with tan fibrous edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cotton": {
+"subject": "a small fluff of clean white cotton bolls and fibres, soft and airy",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -4719,6 +4754,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"english-berries-accord": {
+"subject": "a mixed cluster of redcurrants, blackcurrants, and raspberries on a stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "english-rose": {
 "subject": "one full English garden rose with layered soft pink petals and a few green sepals",
 "model": "gpt-image-2.6-flare",
@@ -5344,6 +5384,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"gabardine-accord": {
+"subject": "a swatch of tightly woven taupe gabardine cloth with a crisp diagonal twill texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "gaharu-buaya": {
 "subject": "a few dark resinous agarwood chips with glossy black streaks",
 "model": "gpt-image-2.6-flare",
@@ -5726,6 +5771,11 @@
 },
 "gray-musk": {
 "subject": "a soft tuft of pale gray cashmere fibers, airy and slightly powdery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gray-oud": {
+"subject": "a few dense gray-brown agarwood chips streaked with dark resin",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -6154,6 +6204,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"hazelnut-cream": {
+"subject": "a spoonful of pale beige hazelnut cream with a smooth glossy swirl",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "hazelnut-milk": {
 "subject": "a small bowl of creamy beige hazelnut milk with a smooth, nutty sheen",
 "model": "gpt-image-2.6-flare",
@@ -6514,6 +6569,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"icing-sugar": {
+"subject": "a mound of fine white powdered sugar, soft and powdery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "immortelle": {
 "subject": "a small cluster of dried golden immortelle flower heads",
 "model": "gpt-image-2.6-flare",
@@ -6611,6 +6671,11 @@
 },
 "indian-vanilla": {
 "subject": "a few long, dark-brown vanilla beans with glossy wrinkled skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"indian-vetiver": {
+"subject": "a small bundle of dried vetiver roots, tan and wiry with fibrous ends",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -6751,6 +6816,11 @@
 },
 "iris-petals": {
 "subject": "a handful of pale violet iris petals, silky and softly curled",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"iris-root": {
+"subject": "a cleaned pale beige orris root rhizome with a rough, woody texture",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -6981,6 +7051,11 @@
 },
 "jasmine": {
 "subject": "a small cluster of white jasmine blossoms with yellow centers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"jasmine-absolute": {
+"subject": "a cluster of creamy white jasmine blossoms with star-shaped petals",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -8551,6 +8626,11 @@
 },
 "mimusops-elengi": {
 "subject": "a single cream-colored champaca-like flower with waxy petals and a golden center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"mineral": {
+"subject": "a smooth pale stone pebble with a cool matte surface",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -10204,6 +10284,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"pink-peppercorn": {
+"subject": "a small heap of pink peppercorns, round and papery with rosy-red skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "pink-pineapple": {
 "subject": "one ripe pineapple with a rosy pink skin and spiky crown",
 "model": "gpt-image-2.6-flare",
@@ -11359,6 +11444,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"rum-co2": {
+"subject": "a small glass of dark amber rum concentrate with a rich syrupy glint",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "rumenian-tagetes": {
 "subject": "a sprig of tagetes marigold with feathery green leaves and orange-gold flower heads",
 "model": "gpt-image-2.6-flare",
@@ -11411,6 +11501,11 @@
 },
 "safraleine": {
 "subject": "a few saffron threads with vivid red-orange strands and papery tips",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"safranal": {
+"subject": "a few vivid red saffron threads, thin and curled",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -11476,6 +11571,11 @@
 },
 "salted-egg-yolk": {
 "subject": "a halved salted egg yolk with a dense, glossy orange center and fine grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"salty-mineral-accord": {
+"subject": "a crusted cluster of salt crystals and pale mineral rock",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -12159,6 +12259,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"somali-incense": {
+"subject": "a few pale golden frankincense tears, translucent and resinous",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "somalian-opoponax": {
 "subject": "a few glossy dark amber resin tears of opoponax",
 "model": "gpt-image-2.6-flare",
@@ -12206,6 +12311,11 @@
 },
 "sour-milk": {
 "subject": "a small glass of curdled milk with pale white clumps and thin whey",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"sour-raspberry": {
+"subject": "a handful of bright red raspberries with tart-looking, bumpy drupelets",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -12636,6 +12746,11 @@
 },
 "suntan-lotion": {
 "subject": "a dollop of creamy beige lotion with a sun-warmed sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"supreme-oud": {
+"subject": "a few heavy black agarwood pieces, resin-soaked and deeply marbled",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -13589,6 +13704,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"vegetal-accord": {
+"subject": "a small mix of green stems, leaves, and a sliced cucumber piece",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "vegetal-notes": {
 "subject": "a mixed handful of fresh green leaves and tender stems",
 "model": "gpt-image-2.6-flare",
@@ -13681,6 +13801,11 @@
 },
 "viche-liqueur": {
 "subject": "a small glass of clear sugarcane spirit with a faint milky haze",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"viennese-chocolate": {
+"subject": "a neat square of dark chocolate dusted with cocoa powder",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -13801,6 +13926,11 @@
 },
 "warm-milk": {
 "subject": "a steaming cup of creamy milk with a soft pale froth",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"warm-milk-accord": {
+"subject": "a small bowl of steamed milk with a soft creamy froth",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -14044,6 +14174,11 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"white-cedarwood": {
+"subject": "a few pale cedarwood shavings, dry and cleanly grained",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "white-champaca": {
 "subject": "a creamy white champaca blossom with waxy petals and a few glossy green leaves",
 "model": "gpt-image-2.6-flare",
@@ -14091,6 +14226,11 @@
 },
 "white-flowers": {
 "subject": "a tight cluster of assorted white blossoms with soft petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"white-freesia": {
+"subject": "a single white freesia bloom with delicate trumpet-shaped petals",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -14206,6 +14346,11 @@
 },
 "white-oud": {
 "subject": "a pale agarwood chip with light resin streaks and soft beige tones",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"white-oud-wood": {
+"subject": "a pale agarwood chip with faint gray resin streaks",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
