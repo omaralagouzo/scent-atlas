@@ -33,8 +33,8 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 - **Pace:** voice sped up 1.2x with atempo (light, like a player's speed button), video built on it. Never stretch the
   finished mix (rubberband was rejected: it ruined the sound).
 - **No background music.** Sound effects only, landing with their motion.
-- **Numbers:** Geist with tabular figures; no Geist Mono (the slashed zero was rejected). The app still uses Geist Mono:
-  a separate task was suggested to change it (the design system is being reworked in another session).
+- **Numbers:** Geist with tabular figures; no Geist Mono (the slashed zero was rejected). The app made the same change
+  (PR #31 on dev, #32 on main): every `font-mono` number is Geist with tabular figures; verified live 2026-11-30.
 - **Clips from socials:** allowed, short (2-6 s), muted, always credited on screen. Brand's own clips first.
 - **Facts:** every number from the catalog/API or a cited source; single-source claims are attributed ("they say").
 - **Review flow:** each video goes to the owner on Telegram (video file + caption + hashtags + tags + comment
