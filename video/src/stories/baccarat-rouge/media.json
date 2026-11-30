@@ -1,0 +1,15 @@
+{
+  "_doc": "Third-party media for this story: re-fetched by scripts/fetch_media.py (files are not committed). Clips: muted, 2-4 s, credited on screen with the creator's handle. Segments checked frame by frame: no negative / dupe-shaming / competitor overlays.",
+  "clips": [
+    {"id": "mfk-edp-hero", "url": "https://www.tiktok.com/@maisonfranciskurkdjian/video/7543668570799050006", "start": 0.0, "dur": 2.5, "credit": "@maisonfranciskurkdjian"},
+    {"id": "mfk-fire-gold", "url": "https://www.tiktok.com/@maisonfranciskurkdjian/video/7543668570799050006", "start": 8.0, "dur": 4.0, "credit": "@maisonfranciskurkdjian"},
+    {"id": "red-crystal-furnace", "url": "https://www.tiktok.com/@maisonfranciskurkdjian/video/7585243755368762646", "start": 7.0, "dur": 3.5, "credit": "@maisonfranciskurkdjian"},
+    {"id": "red-crystal-flame", "url": "https://www.tiktok.com/@maisonfranciskurkdjian/video/7585243755368762646", "start": 17.0, "dur": 2.2, "credit": "@maisonfranciskurkdjian"},
+    {"id": "red-flacons-desk", "url": "https://www.tiktok.com/@maisonfranciskurkdjian/video/7585243755368762646", "start": 2.0, "dur": 2.5, "credit": "@maisonfranciskurkdjian"},
+    {"id": "br-unbox-gift", "url": "https://www.tiktok.com/@jess.judith/video/7453177243846806830", "start": 73.6, "dur": 2.6, "credit": "@jess.judith"},
+    {"id": "br-instore-extrait", "url": "https://www.tiktok.com/@itsfragrancedave/video/7186713423705558318", "start": 11.2, "dur": 3.0, "credit": "@itsfragrancedave"},
+    {"id": "br-collection-shelf", "url": "https://www.tiktok.com/@claracarral/video/7255085372084849926", "start": 2.0, "dur": 2.5, "credit": "@claracarral"},
+    {"id": "br-unbox-edp", "url": "https://www.tiktok.com/@briannaancheta/video/7085771284222627118", "start": 9.5, "dur": 3.5, "credit": "@briannaancheta"}
+  ],
+  "images": []
+}

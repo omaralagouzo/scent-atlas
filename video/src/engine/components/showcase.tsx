@@ -279,3 +279,137 @@ export function FollowButton({ x, y, at, tap }: { x: number; y: number; at: numb
     </div>
   )
 }
+
+// ------------------------------------------------------------------------------------------------ gauge
+/**
+ * A furnace thermometer dial on the light stage: a 240-degree arc that fills from cool sand to ember to crystal red as
+ * the number counts up from `from` to `to` (Geist, tabular) between `at` and `at + dur`. (cx, cy) = the dial centre.
+ */
+export function Gauge({ cx, cy, r = 220, from = 20, to, at, dur = 40, unit = '°C', label }: { cx: number; cy: number; r?: number; from?: number; to: number; at: number; dur?: number; unit?: string; label?: string }) {
+  const frame = useCurrentFrame()
+  const appear = out3(interpolate(frame, [at - 18, at - 4], [0, 1], clamp))
+  const p = inOut(interpolate(frame, [at, at + dur], [0, 1], clamp))
+  const v = Math.round(from + (to - from) * p)
+  const a0 = 150
+  const sweep = 240
+  const pt = (deg: number, rr: number) => [cx + Math.cos((deg * Math.PI) / 180) * rr, cy + Math.sin((deg * Math.PI) / 180) * rr]
+  const arc = (d0: number, d1: number, rr: number) => {
+    const [x0, y0] = pt(d0, rr)
+    const [x1, y1] = pt(d1, rr)
+    return `M${x0} ${y0} A ${rr} ${rr} 0 ${d1 - d0 > 180 ? 1 : 0} 1 ${x1} ${y1}`
+  }
+  const [nx, ny] = pt(a0 + sweep * p, r * 0.78)
+  return (
+    <div style={{ position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, opacity: appear, transform: `translateY(${(1 - appear) * 40}px)` }}>
+      {/* the dial face */}
+      <div style={{ position: 'absolute', left: cx - r - 30, top: cy - r - 30, width: (r + 30) * 2, height: (r + 30) * 2, borderRadius: '50%',
+        background: 'radial-gradient(closest-side, #ffffff 0%, #f8f3ec 80%, #ece3d6 100%)', boxShadow: '0 40px 60px -30px rgba(60,40,20,.4), inset 0 0 0 2px rgba(255,255,255,.8)' }} />
+      <svg width={1080} height={1920} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
+        <defs>
+          <linearGradient id="gauge-heat" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stopColor={ember[200]} /><stop offset="0.55" stopColor={ember[500]} /><stop offset="1" stopColor="#b3122b" />
+          </linearGradient>
+        </defs>
+        <path d={arc(a0, a0 + sweep, r)} fill="none" stroke={sand[200]} strokeWidth={26} strokeLinecap="round" />
+        {p > 0.002 && <path d={arc(a0, a0 + sweep * p, r)} fill="none" stroke="url(#gauge-heat)" strokeWidth={26} strokeLinecap="round" />}
+        {Array.from({ length: 13 }, (_, i) => {
+          const d = a0 + (sweep * i) / 12
+          const [x0, y0] = pt(d, r - 34)
+          const [x1, y1] = pt(d, r - (i % 3 ? 46 : 56))
+          return <line key={i} x1={x0} y1={y0} x2={x1} y2={y1} stroke={sand[400]} strokeWidth={i % 3 ? 2 : 4} strokeLinecap="round" />
+        })}
+        <line x1={cx} y1={cy} x2={nx} y2={ny} stroke={sand[900]} strokeWidth={8} strokeLinecap="round" />
+        <circle cx={cx} cy={cy} r={18} fill={sand[900]} />
+      </svg>
+      <div style={{ position: 'absolute', left: cx - 200, width: 400, top: cy + r * 0.3, textAlign: 'center', fontFamily: font.sans, fontWeight: 750, fontSize: r * 0.5,
+        letterSpacing: '-0.05em', color: p > 0.98 ? '#a3122a' : sand[900], fontVariantNumeric: 'tabular-nums' }}>{v}<span style={{ fontSize: r * 0.22, marginLeft: 6, color: sand[600] }}>{unit}</span></div>
+      {label && <div style={{ position: 'absolute', left: cx - 200, width: 400, top: cy + r * 0.3 + r * 0.56, textAlign: 'center', fontFamily: font.sans, fontWeight: 600, fontSize: 28, color: sand[500] }}>{label}</div>}
+    </div>
+  )
+}
+
+// ------------------------------------------------------------------------------------------------ gift box
+/**
+ * A gift box standing on the floor: a white box with a ribbon; its lid lifts off and tips away at `open` (the scene
+ * lifts a Bottle out of it). (x, floor) = the middle of its base; appears on `at`.
+ */
+export function GiftBox({ x, floor, w = 420, h = 300, at, open, ribbon = '#b3122b' }: { x: number; floor: number; w?: number; h?: number; at: number; open: number; ribbon?: string }) {
+  const frame = useCurrentFrame()
+  const p = out3(interpolate(frame, [at - 14, at], [0, 1], clamp))
+  const lid = inOut(interpolate(frame, [open, open + 16], [0, 1], clamp))
+  const lidH = h * 0.24
+  const face = 'linear-gradient(90deg, #f1ebe3 0%, #fffdf9 40%, #f6f0e8 75%, #e6ddd1 100%)'
+  return (
+    <div style={{ position: 'absolute', left: x - w / 2, top: floor - h, width: w, height: h, opacity: p, transform: `translateY(${(1 - p) * -200}px)` }}>
+      <div style={{ position: 'absolute', left: -20, right: -20, top: h - 14, height: 34, borderRadius: '50%', background: 'radial-gradient(closest-side, rgba(58,44,30,.38), rgba(58,44,30,0))', filter: 'blur(6px)' }} />
+      {/* box body */}
+      <div style={{ position: 'absolute', left: 0, right: 0, top: lidH * 0.6, bottom: 0, borderRadius: 8, background: face, boxShadow: 'inset 0 -24px 30px -24px rgba(90,70,50,.3)' }}>
+        <div style={{ position: 'absolute', left: w / 2 - 22, width: 44, top: 0, bottom: 0, background: `linear-gradient(90deg, ${ribbon}, #d9344d 50%, ${ribbon})` }} />
+      </div>
+      {/* lid */}
+      <div style={{ position: 'absolute', left: -12, right: -12, top: 0, height: lidH, borderRadius: 8, background: face, boxShadow: '0 10px 16px -10px rgba(60,40,20,.4)', transformOrigin: '100% 100%',
+        transform: `translate(${lid * w * 0.55}px, ${-lid * h * 0.55}px) rotate(${lid * 28}deg)`, opacity: 1 - lid * 0.15 }}>
+        <div style={{ position: 'absolute', left: w / 2 - 10, width: 44, top: 0, bottom: 0, background: `linear-gradient(90deg, ${ribbon}, #d9344d 50%, ${ribbon})` }} />
+        {/* the bow */}
+        <svg viewBox="0 0 120 60" width={150} height={75} style={{ position: 'absolute', left: w / 2 + 12 - 75, top: -62 }}>
+          <path d="M60 50 C 30 0, 0 10, 10 40 C 18 58, 46 54, 60 50 Z" fill={ribbon} />
+          <path d="M60 50 C 90 0, 120 10, 110 40 C 102 58, 74 54, 60 50 Z" fill="#c81f3a" />
+          <circle cx="60" cy="48" r="9" fill="#8f0e22" />
+        </svg>
+      </div>
+    </div>
+  )
+}
+
+// ------------------------------------------------------------------------------------------------ price tag
+/** A hanging paper price tag on a string (`text`), swinging slightly; lands on `at`. (x, y) = where the string starts. */
+export function PriceTag({ x, y, text, at, rot = 8, size = 40 }: { x: number; y: number; text: string; at: number; rot?: number; size?: number }) {
+  const frame = useCurrentFrame()
+  const p = out3(interpolate(frame, [at - 8, at + 4], [0, 1], clamp))
+  if (p <= 0) return null
+  const swing = Math.sin(frame * 0.18) * 3 * p + (1 - p) * 30
+  return (
+    <div style={{ position: 'absolute', left: x, top: y, transform: `rotate(${rot + swing}deg)`, transformOrigin: '0 0', opacity: p }}>
+      <svg width={4} height={70} style={{ position: 'absolute', left: 30, top: 0 }}><line x1="2" y1="0" x2="2" y2="70" stroke={sand[400]} strokeWidth="2" /></svg>
+      <div style={{ position: 'absolute', top: 70, padding: '16px 28px 16px 40px', borderRadius: '10px 10px 10px 10px', background: '#fffdf8', boxShadow: '0 16px 26px -16px rgba(60,40,20,.45)',
+        fontFamily: font.sans, fontWeight: 700, fontSize: size, color: sand[900], whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums', letterSpacing: '-0.02em' }}>
+        <i style={{ position: 'absolute', left: 14, top: '50%', marginTop: -7, width: 14, height: 14, borderRadius: 99, background: sand[200], boxShadow: 'inset 0 1px 2px rgba(0,0,0,.2)' }} />
+        {text}
+      </div>
+    </div>
+  )
+}
+
+// ------------------------------------------------------------------------------------------------ ranked bars
+/**
+ * A short ranking as horizontal bars that grow from `at` (one row after another). `hidden` rows keep their name behind
+ * a frosted blur (a mystery the viewer can guess in the comments); `hot` marks the row the story is about.
+ */
+export function RankBars({ rows, at, x = 90, y = 800, w = 900, rowH = 130, max }: {
+  rows: { label: string; sub?: string; value: number; hot?: boolean; hidden?: boolean; img?: string }[]; at: number; x?: number; y?: number; w?: number; rowH?: number; max?: number
+}) {
+  const frame = useCurrentFrame()
+  const top = max ?? Math.max(...rows.map((r) => r.value))
+  return (
+    <>
+      {rows.map((r, i) => {
+        const t0 = at + i * 7
+        const a = out3(interpolate(frame, [t0 - 8, t0 + 4], [0, 1], clamp))
+        const g = inOut(interpolate(frame, [t0, t0 + 24], [0, 1], clamp))
+        const bw = (w - 260) * (r.value / top) * g
+        return (
+          <div key={i} style={{ position: 'absolute', left: x, top: y + i * rowH, width: w, height: rowH - 24, opacity: a, transform: `translateX(${(1 - a) * -40}px)` }}>
+            <div style={{ position: 'absolute', left: 0, top: 0, width: 66, height: 66, borderRadius: 99, background: i === 0 ? '#d9a52c' : i === 1 ? '#9aa3b0' : '#c47f4a', color: '#fff',
+              fontFamily: font.sans, fontWeight: 750, fontSize: 34, display: 'flex', alignItems: 'center', justifyContent: 'center', fontVariantNumeric: 'tabular-nums' }}>{i + 1}</div>
+            <div style={{ position: 'absolute', left: 90, top: -4, fontFamily: font.sans, fontWeight: 700, fontSize: 38, color: sand[900], letterSpacing: '-0.02em', whiteSpace: 'nowrap',
+              filter: r.hidden ? 'blur(14px)' : undefined }}>{r.label}{r.sub && <span style={{ fontWeight: 500, fontSize: 26, color: sand[500], marginLeft: 12 }}>{r.sub}</span>}</div>
+            {r.hidden && <div style={{ position: 'absolute', left: 90, top: -8, fontFamily: font.sans, fontWeight: 750, fontSize: 44, color: sand[700] }}>?</div>}
+            <div style={{ position: 'absolute', left: 90, top: 50, height: 34, width: Math.max(bw, 6), borderRadius: 8, background: r.hot ? `linear-gradient(90deg, ${ember[300]}, #b3122b)` : sand[300] }} />
+            <div style={{ position: 'absolute', left: 90 + bw + 16, top: 44, fontFamily: font.sans, fontWeight: 750, fontSize: 40, color: r.hot ? '#a3122a' : sand[700], fontVariantNumeric: 'tabular-nums',
+              opacity: g }}>{Math.round(r.value * g)}</div>
+          </div>
+        )
+      })}
+    </>
+  )
+}

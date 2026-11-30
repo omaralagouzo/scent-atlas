@@ -189,3 +189,78 @@ export function Note({ x, y, w = 440, rot = -3, at, quote, by, accent = ember[50
 
 /** Eased 0..1 between two frames (scenes use it for camera moves). */
 export const ease = (f: number, a: number, b: number) => inOut(interpolate(f, [a, b], [0, 1], clamp))
+
+// ------------------------------------------------------------------------------------------------ kintsugi bowl
+/**
+ * A cream ceramic bowl standing on the floor whose cracks are mended in gold: the seams draw themselves on from `at`
+ * (Kintsugi, the art of golden repair). (x, floor) = the middle of its foot on the floor; w = rim width.
+ */
+export function KintsugiBowl({ x, floor, w = 520, at }: { x: number; floor: number; w?: number; at: number }) {
+  const frame = useCurrentFrame()
+  const h = w * 0.5
+  const appear = out3(interpolate(frame, [at - 24, at - 8], [0, 1], clamp))
+  // seams in the bowl's own 200 x 100 box
+  const seams = [
+    'M38 22 L52 40 L47 55 L62 70 L58 92',
+    'M118 18 L110 34 L124 46 L117 62',
+    'M150 30 L138 44 L146 58 L134 72 L140 86',
+    'M52 40 L78 44 L92 58',
+    'M124 46 L140 50',
+  ]
+  return (
+    <div style={{ position: 'absolute', left: x - w / 2, top: floor - h, width: w, height: h, opacity: appear, transform: `translateY(${(1 - appear) * 40}px)` }}>
+      <div style={{ position: 'absolute', left: w * 0.08, right: w * 0.08, top: h * 0.94, height: h * 0.12, borderRadius: '50%', background: 'radial-gradient(closest-side, rgba(58,44,30,.4), rgba(58,44,30,0))', filter: 'blur(5px)' }} />
+      <svg viewBox="0 0 200 100" width={w} height={h} style={{ position: 'absolute', inset: 0, overflow: 'visible' }}>
+        <defs>
+          <linearGradient id="kb-body" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stopColor="#e7ddcf" /><stop offset="0.35" stopColor="#fbf7f1" /><stop offset="0.7" stopColor="#f2ebe1" /><stop offset="1" stopColor="#d9ccba" />
+          </linearGradient>
+          <linearGradient id="kb-gold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#f5d889" /><stop offset="0.5" stopColor="#c9962f" /><stop offset="1" stopColor="#f0cf78" />
+          </linearGradient>
+          <clipPath id="kb-clip"><path d="M4 14 Q 8 92 100 96 Q 192 92 196 14 Z" /></clipPath>
+        </defs>
+        <path d="M4 14 Q 8 92 100 96 Q 192 92 196 14 Z" fill="url(#kb-body)" />
+        <ellipse cx="100" cy="14" rx="96" ry="12" fill="#efe6da" />
+        <ellipse cx="100" cy="15" rx="88" ry="9" fill="#e2d5c3" />
+        <g clipPath="url(#kb-clip)">
+          {seams.map((d, i) => {
+            const p = interpolate(frame, [at + i * 6, at + i * 6 + 20], [0, 1], clamp)
+            return <path key={i} d={d} fill="none" stroke="url(#kb-gold)" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" pathLength={1} style={{ strokeDasharray: `${p} 1` }} />
+          })}
+        </g>
+        <path d="M88 96 L 112 96 L 108 100 L 92 100 Z" fill="#d6c8b4" />
+      </svg>
+    </div>
+  )
+}
+
+// ------------------------------------------------------------------------------------------------ guitar
+/** An electric guitar lying at an angle, sunburst body, drawn in SVG; rises in at `at`. (cx, cy) = body centre. */
+export function Guitar({ cx, cy, size = 620, at, rot = -32 }: { cx: number; cy: number; size?: number; at: number; rot?: number }) {
+  const frame = useCurrentFrame()
+  const p = out3(interpolate(frame, [at - 12, at + 4], [0, 1], clamp))
+  if (p <= 0) return null
+  const sway = Math.sin(frame * 0.06) * 1.5
+  return (
+    <svg viewBox="-150 -360 300 520" width={size * 0.58} height={size} style={{ position: 'absolute', left: cx - size * 0.29, top: cy - size * 0.69, overflow: 'visible', opacity: p,
+      transform: `translateY(${(1 - p) * 80}px) rotate(${rot + sway + (1 - p) * 10}deg)`, transformOrigin: '50% 69%', filter: 'drop-shadow(0 30px 24px rgba(60,40,20,.3))' }}>
+      <defs>
+        <radialGradient id="gt-burst" cx="0.45" cy="0.45" r="0.6"><stop offset="0" stopColor="#f2c46b" /><stop offset="0.55" stopColor="#d27a2c" /><stop offset="1" stopColor="#6e2a12" /></radialGradient>
+      </defs>
+      {/* neck + headstock */}
+      <rect x="-13" y="-330" width="26" height="300" rx="4" fill="#c79b63" />
+      <rect x="-11" y="-330" width="22" height="300" rx="3" fill="#7a4a2a" />
+      <path d="M-18 -330 L 18 -330 L 22 -372 L -16 -380 Z" fill="#2b2420" />
+      {Array.from({ length: 14 }, (_, i) => <line key={i} x1="-11" x2="11" y1={-320 + i * 20} y2={-320 + i * 20} stroke="#d8d0c4" strokeWidth="1.5" />)}
+      {/* body */}
+      <path d="M-30 -60 C -60 -112, -112 -96, -102 -40 C -96 -8, -122 12, -116 62 C -110 132, -60 170, 0 166 C 70 170, 120 130, 112 62 C 108 22, 90 2, 95 -28 C 110 -102, 60 -116, 30 -70 C 15 -50, -15 -50, -30 -60 Z" fill="url(#gt-burst)" />
+      <path d="M-14 -48 C -50 -70, -84 -60, -80 -30 C -78 0, -96 20, -88 64 C -70 110, -20 120, 10 100 L 40 40 L 20 -40 Z" fill="#f7efe3" opacity="0.92" />
+      <rect x="-30" y="0" width="60" height="16" rx="4" fill="#2b2420" />
+      <rect x="-30" y="40" width="60" height="16" rx="4" fill="#2b2420" />
+      <rect x="-26" y="92" width="52" height="10" rx="3" fill="#bdb5aa" />
+      {[-7, -4, -1, 2, 5, 8].map((sx) => <line key={sx} x1={sx} x2={sx} y1="-372" y2="98" stroke="#efe9df" strokeWidth="0.8" />)}
+      <circle cx="78" cy="96" r="7" fill="#efe3cf" /><circle cx="70" cy="122" r="7" fill="#efe3cf" />
+    </svg>
+  )
+}

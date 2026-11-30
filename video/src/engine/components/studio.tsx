@@ -62,11 +62,11 @@ export const aspect = (id: string | number) => {
 /**
  * A bottle standing on the floor as an object. (x, floor) = the middle of its base on the floor line; h = its height.
  * lift = how far it floats above the floor (its shadow softens and fades with height); blur = depth of field;
- * tint = colour wash masked to the bottle's own shape (amount 0..1). Never put it in a card.
+ * tint = colour wash masked to the bottle's own shape (amount 0..1; tintBlend 'multiply' stains clear glass). Never put it in a card.
  */
-export function Bottle({ id, x, floor, h, lift = 0, blur = 0, opacity = 1, tilt = 0, scaleY = 1, tint, tintAmount = 0, reflection = 0.2, shadow = 1, style }: {
+export function Bottle({ id, x, floor, h, lift = 0, blur = 0, opacity = 1, tilt = 0, scaleY = 1, tint, tintAmount = 0, tintBlend = 'color', reflection = 0.2, shadow = 1, style }: {
   id: number | string; x: number; floor: number; h: number; lift?: number; blur?: number; opacity?: number; tilt?: number; scaleY?: number
-  tint?: string; tintAmount?: number; reflection?: number; shadow?: number; style?: CSSProperties
+  tint?: string; tintAmount?: number; tintBlend?: CSSProperties['mixBlendMode']; reflection?: number; shadow?: number; style?: CSSProperties
 }) {
   const w = h * aspect(id)
   const src = staticFile(`img/cut/${id}.png`)
@@ -89,7 +89,7 @@ export function Bottle({ id, x, floor, h, lift = 0, blur = 0, opacity = 1, tilt 
       )}
       <div style={{ position: 'absolute', inset: 0, transform: `translateY(${-lift}px) rotate(${tilt}deg) scaleY(${scaleY})`, transformOrigin: '50% 100%' }}>
         <Img src={src} style={{ width: w, height: h, display: 'block' }} />
-        {tint && tintAmount > 0 && <div style={{ position: 'absolute', inset: 0, background: tint, mixBlendMode: 'color', opacity: tintAmount, ...mask }} />}
+        {tint && tintAmount > 0 && <div style={{ position: 'absolute', inset: 0, background: tint, mixBlendMode: tintBlend, opacity: tintAmount, ...mask }} />}
       </div>
     </div>
   )
@@ -110,11 +110,13 @@ export function useDrop(at: number, height = 520, lead = 14) {
 }
 
 // ------------------------------------------------------------------------------------------------ particles
-export type ParticleKind = 'sugar' | 'mist' | 'vanilla'
+const emberTone = (t: number) => mixHex('#ffb983', '#b94e18', t)
+export type ParticleKind = 'sugar' | 'mist' | 'vanilla' | 'notes'
 
 /**
  * Floating matter, deterministic from the frame. sugar = translucent crystals tumbling slowly; vanilla = dark seed
- * specks; mist = fine sea spray drifting up. Depth: far particles are smaller, slower and softer.
+ * specks; mist = fine sea spray drifting up; notes = ember music notes rising (music, a "symphony"). Depth: far particles
+ * are smaller, slower and softer.
  */
 export function Particles({ kind, count = 60, seed = 1, start = 0, fadeIn = 20, end, fadeOut = 12, area = [0, 300, 1080, 1500], rise = 1, opacity = 1 }: {
   kind: ParticleKind; count?: number; seed?: number; start?: number; fadeIn?: number; end?: number; fadeOut?: number; area?: [number, number, number, number]; rise?: number; opacity?: number
@@ -135,7 +137,7 @@ export function Particles({ kind, count = 60, seed = 1, start = 0, fadeIn = 20, 
     const sz = r()
     const born = r() * 10
     const k = Math.min(1, Math.max(0, (t - born) / 14))
-    const vy = (kind === 'mist' ? -0.9 : kind === 'sugar' ? -0.45 : -0.3) * rise * depth
+    const vy = (kind === 'mist' || kind === 'notes' ? -0.9 : kind === 'sugar' ? -0.45 : -0.3) * rise * depth
     const y = ((py + t * vy - y0) % (y1 - y0) + (y1 - y0)) % (y1 - y0) + y0
     const x = px + Math.sin(t * 0.025 * (0.6 + depth) + ph) * 26 * depth
     const a = k * fade * opacity
@@ -147,6 +149,11 @@ export function Particles({ kind, count = 60, seed = 1, start = 0, fadeIn = 20, 
           background: 'linear-gradient(135deg, #ffffff 0%, #f6efe4 45%, #dcc8ab 100%)',
           boxShadow: '0 1px 2px rgba(120,90,50,.25), inset 0 0 0 1px rgba(255,255,255,.7)', filter: depth < 0.45 ? 'blur(1.2px)' : undefined }} />
       )
+    }
+    if (kind === 'notes') {
+      const s = (26 + sz * 34) * depth
+      return <div key={i} style={{ position: 'absolute', left: x, top: y, fontSize: s, lineHeight: 1, color: emberTone(sz), opacity: a * (0.45 + depth * 0.5), fontFamily: 'serif',
+        transform: `rotate(${Math.sin(t * 0.04 + ph) * 14}deg)`, filter: depth < 0.45 ? 'blur(1.2px)' : undefined }}>{sz > 0.5 ? '♪' : '♫'}</div>
     }
     if (kind === 'vanilla') {
       const s = (2 + sz * 4) * depth

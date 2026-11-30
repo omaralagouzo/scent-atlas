@@ -43,15 +43,26 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
 
 **Shape and sound**
 
-11. **Always end on the app and a real call to action.**
+11. **The hook is about fragrance, in the first words and the first frame** (owner, 2026-11-30).
+    - Open on a perfume, a bottle, a note or a fragrance fact: the thing the fragrance community stops for.
+    - Never open on geography, history or a date that isn't fragrance yet. Velixir opened on "In 1667, the Dutch gave
+      up Manhattan…" and under-performed; the sugar-era video opened on Invictus, put the bottle in everyone's face,
+      then let the story progress, and did much better.
+    - History, maps and people come in later, as peaks, once the viewer is already holding a perfume.
+12. **The modern story arc: start at 70, stack peaks** (owner, 2026-11-30; section 3).
+    - The first 5 seconds feel like we dropped in halfway through a story that already started.
+    - Within the next 5-10 seconds, spike to 90: a contrast, a contrarian take, a shocking stat, one hit of dopamine.
+    - Let it breathe for 20-30 seconds at most, then the next peak. Peak, release, peak, release, to the end.
+    - The climax is not in the middle: small peaks stacked one after another, rehooking for as long as we can.
+13. **Always end on the app and a real call to action.**
     - A feature people want, shown in the real app and tied to the topic: the display wall/shelf, friends,
       smells-like, layering, the pyramid builder, notes.
     - Then: "Comment the word X and we'll send you the link. And follow for the next one."
-12. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
-13. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a curious storyteller, never
+14. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
+15. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a curious storyteller, never
     hyped. The voice runs at **1.2x** (atempo on the voice only).
-14. **No background music.** Sound effects only, landing on the frame where their motion lands.
-15. **Numbers in Geist with tabular figures, never Geist Mono** (the slashed zero was rejected).
+16. **No background music.** Sound effects only, landing on the frame where their motion lands.
+17. **Numbers in Geist with tabular figures, never Geist Mono** (the slashed zero was rejected).
 
 ## 2. The workflow, step by step
 
@@ -111,22 +122,23 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
 
 ## 3. How we write the script
 
-**The house structure.** It grew from the competitor study (`video/research/explainer-style-study.md`) and the owner's
-9-part test.
+**The house structure: the modern story arc** (owner, 2026-11-30; rules 11-12). It replaces the older
+hook -> super hook -> body 1-3 -> payoff build (competitor study, `video/research/explainer-style-study.md`), whose
+bridges and payoff callbacks it keeps. The story does not start at zero: it starts at 70 out of 100.
 
-| # | Part | Job | Notes |
-|---|---|---|---|
-| 1 | **Hook** (0-3s) | the feeling that stops the thumb | a named thing + a surprising, true claim or fact. Never the series name. |
-| 2 | **Super hook** | earn the right to tell it | the bigger fact, the stakes, or our data |
-| 3 | **Bridge / series line** | commit them to the story | series episodes say their promise line here, over the series opener (section 4) |
-| 4 | **Body 1** | real value | one idea, one number or one named thing, one strong visual |
-| 5 | **Bridge** | make the next part inevitable | "Then came launch day." / "But the queue didn't stay in Jakarta." |
-| 6 | **Body 2** | real value | |
-| 7 | **Bridge** | | |
-| 8 | **Body 3** | the part people don't know | the surprising turn, kept positive |
-| 9 | **Payoff** | close the loop from the hook, better than promised | callbacks land hardest ("…Indonesia's scent is sailing back out") |
-| 10 | **App beat** | a real feature tied to the topic | display wall, friends, smells-like, layering… |
-| 11 | **CTA** | comment word + follow | "Comment the word X and we'll send you the link. And follow for the next one." |
+| # | Part | Time | Job | Notes |
+|---|---|---|---|---|
+| 1 | **Drop-in hook** | 0-5s | start at 70, mid-story | fragrance in the first words and on screen from frame 0 (rule 11). "One of the most copied perfumes on earth… was only meant to exist in 250 bottles." Never the series name. |
+| 2 | **Peak 1** | 5-15s | spike to 90 | a contrast, a contrarian take, a shocking stat ("Three thousand euros each." / "The cap is cracked. On purpose.") |
+| 3 | **Release** | short | breathe, set the next peak | a bridge with a real narrative turn ("Then TikTok found it."); series episodes say their promise line here, over `SeriesCard` |
+| 4 | **Peak 2 … N** | every ~10-20s | rehook | one idea, one number or one named thing per peak, each with one strong visual; the part people don't know goes here too, kept positive |
+| 5 | **Releases between peaks** | | make the next peak inevitable | "But the unboxing didn't stay in Malaysia." Never "okay, one more" |
+| 6 | **Payoff** | | the last peak: a callback to the hook | "…it went back into crystal: 54 bottles a year" / "Nobody's nobody." |
+| 7 | **App beat** | | a real feature tied to the topic | display wall, friends, smells-like, the pyramid builder, layering… |
+| 8 | **CTA** | | comment word + follow | "Comment the word X and we'll send you the link. And follow for the next one." |
+
+Check a script against the arc before recording: list its peaks with their times (from ~2.7 words a second at 1.2x).
+No stretch longer than ~20s without a new number, contrast or reveal; no peak saved for the middle.
 
 **Rules of the pen**
 
@@ -164,7 +176,10 @@ Every episode of a series:
 - `Stage`: the seamless light sweep in cool / warm / neutral light, cross-faded or split.
 - `Bottle`: a cut-out object with contact shadow, reflection, depth blur and a masked tint. Drop it in with `useDrop`
   from ~340px, fade it in over the first frames, and put the glass sound on the landing.
-- `Particles`: sugar / vanilla seeds / mist.
+- `Particles`: sugar / vanilla seeds / mist / notes (ember music notes rising).
+- `Bottle` `tint` + `tintBlend="multiply"` stains clear glass (a clear crystal flacon turning red).
+- Brand objects that aren't bottles (a foam case, a box) are cut out like bottles (`cutout.py`) and stand on the floor
+  as objects with `useDrop`.
 - `AccordTag`: a small accord label.
 
 **Text and transitions**
@@ -197,10 +212,15 @@ Every episode of a series:
 - `Treaty`: parchment with an ember wax seal.
 - `FlipDate`: a desk calendar flip.
 - `CommentBox` and `FollowButton`: the CTA.
+- `Gauge`: a furnace dial that counts up and turns ember-to-red ("540 °C").
+- `GiftBox`: a white box with a red ribbon whose lid lifts off (lift a `Bottle` out of it).
+- `PriceTag`: a hanging paper tag ("€3,000").
+- `RankBars`: a short ranking as growing bars; `hidden` rows stay frosted (a mystery for the comments), `hot` = ours.
 
 **Set pieces** (`props.tsx`)
 - `Plinth` (marble, engraved), `Laurel`, `Queue` (people at a door), `Reel` (a slot reel of real names landing on
   one), `Pane` (frosted plaque), `Note` (paper quote).
+- `KintsugiBowl` (a cream bowl whose cracks are mended in gold, drawn on), `Guitar` (a sunburst electric guitar).
 
 **Signature** (`dust.tsx`, `dusttext.tsx`)
 - `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
@@ -241,6 +261,10 @@ Every episode of a series:
   - Years before "…" get clipped; a year needs ~0.6s.
 - **Names to watch:** Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit, Le Male (IPA `/mal/`),
   Bujairami (IPA in the file).
+  - Kurkdjian: the plain spelling reads "koor-jahn" (close to the French); two IPA tries were worse. Whisper only
+    hears it with `initial_prompt`. "So Francis" blended into "Sir Francis": put a word before the name.
+  - Asher is non-rhotic: "flaw" is heard as "floor" (use "imperfection").
+  - Spell a brand by letters as "N, B, D, Y." (commas): it reads each letter.
 
 ## 8. Sound
 
@@ -265,7 +289,10 @@ Every episode of a series:
   - Local server: `CATALOG_DB=… IMAGE_MODE=remote COOKIE_SECURE=0 DATABASE_URL=sqlite:////tmp/users-scratch.db
     python3 -m uvicorn app.server:app --port 8765`.
   - Demo accounts via the API: the friend request needs `Content-Type: application/json` and a body.
-  - Full-page phone captures at 430 css px, 2.5x (`capture_velixir.cjs` is the template).
+  - Full-page phone captures at 430 css px, 2.5x (`capture_velixir.cjs` is the template; `capture_like.cjs <prefix>
+    <id>` shoots a perfume page and its smells-like page, no account needed).
+  - A brand not in the catalogue yet: put its real notes in the pyramid builder
+    (`#/pyramid?top=…&middle=…&base=…`) and show what smells closest.
   - Wait for every bottle image before shooting.
 - **Screen recordings:** `record_app.cjs` (scrolls at real speed; never pan or zoom while it scrolls; hold the result
   ≥1.5s).
@@ -298,6 +325,24 @@ Every episode of a series:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-11-30. #7 NBDY and #8 Baccarat Rouge 540, the first two on the modern story arc** (rules 11-12).
+  - Owner feedback in their words: the Velixir video "didn't perform well because the hook at the very beginning
+    wasn't fragrance-related… it was like an old date and something happened related to Indonesia… so it didn't
+    capture the fragrance community. The video that started with talking about Invictus and put the perfume right
+    then and there in the face of everyone, and then the story progressed, did much better." Then the arc: "It
+    doesn't start at zero. It starts at 70 out of 100… peak, release, peak, release, all the way to the end."
+  - Both open on the product from frame 0 (a bottle, the foam case) and stack peaks every 5-10s.
+  - Research corrected the brief: the "smells like money" quote has no source ("smell rich" does); LVMH, not Estée
+    Lauder, owns MFK. NBDY's Beautyworld Dubai results have no source, so presence only is said; ask the owner for
+    proof before claiming more.
+  - The catalogue gave the best peak: BR540 has 54 known twins, second only to Aventus (82). The answer stays off
+    screen as a comment hook and becomes NUMBERS-07.
+  - NBDY isn't in the catalogue yet (review queue), so the app beat used the pyramid builder on its real notes.
+  - `useCue` start-matching again: 'B' matched "brand", 'On' matched "one", 'It' matched "it" and 'The' matched
+    "the". Cue single letters and short words with `nth`, or on a longer word.
+  - Bottle rows: NBDY cutouts are wide (aspect ~0.7); 6 in a row need h ≤ 230.
+  - `cutout.py` now merges `cuts.json` instead of rewriting it (a fresh container only has the current story's PNGs).
 
 - **2026-11-30. Playbook consolidated** (this file). The series system (`SERIES.md`, `SeriesCard`) and the idea bank
   with a posting schedule were added. Close the loop after every video (section 2, step 10).

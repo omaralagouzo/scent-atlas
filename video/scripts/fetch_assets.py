@@ -391,7 +391,35 @@ def story_velixir(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir}
+def story_baccarat_rouge(db: sqlite3.Connection, api: str) -> dict:
+    """Baccarat Rouge 540 (MFK). Its known twins in the catalogue (perfume_dupes: perfumes listed as dupes /
+    alternatives of the EDP), how it ranks among the most-twinned perfumes, and its 'smells like' top 5 (needs a
+    running app, --api). Brand facts are cited in script.ts."""
+    br = 33519
+    count = lambda q, *a: db.execute(q, a).fetchone()[0]
+    ranking = [{"id": r[0], "name": r[1], "brand": r[2], "twins": r[3]} for r in db.execute(
+        "select d.target_id, p.name, p.brand, count(distinct d.perfume_id) n from perfume_dupes d join perfumes p on p.id=d.target_id "
+        "group by d.target_id order by n desc limit 5")]
+    twins = [{"id": r[0], "name": r[1], "brand": r[2], "country": r[3]} for r in db.execute(
+        "select p.id, p.name, p.brand, p.country from perfume_dupes d join perfumes p on p.id=d.perfume_id where d.target_id=? "
+        "order by coalesce(p.rating_count,0) desc", (br,))]
+    for pid in [br, 46066, 29224] + [t["id"] for t in twins[:14]]:
+        download(f"https://fimgs.net/mdimg/perfume/o.{pid}.jpg", IMG / "p" / f"{pid}.jpg")
+    sim = get_json(api, f"/api/perfumes/{br}/similar?limit=5&exclude_brand=1")
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": count("select count(*) from perfumes"),
+        "twins": len(twins),
+        "twin_houses": len({t["brand"] for t in twins}),
+        "twin_countries": len({t["country"] for t in twins if t["country"]}),
+        "rank": next(i + 1 for i, r in enumerate(ranking) if r["id"] == br),
+        "ranking": ranking,
+        "twin_list": twins[:20],
+        "similar": [{"id": r["id"], "name": r["name"], "brand": r["brand"], "score": round(r["score"], 3)} for r in sim["results"]],
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge}
 
 
 def main() -> None:

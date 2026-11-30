@@ -32,5 +32,8 @@ for pid in sys.argv[1:]:
     print(pid, rgba.size)
 # sizes of every cutout, so scenes can lay bottles out at the right aspect without loading them first
 import json
-sizes = {p.stem: list(Image.open(p).size) for p in sorted(OUT.glob("*.png"))}
-(ROOT / "src/data/cuts.json").write_text(json.dumps(sizes, indent=0))
+# merged with the committed sizes: cutouts are not committed, so a fresh container only has this story's PNGs
+cj = ROOT / "src/data/cuts.json"
+sizes = json.loads(cj.read_text()) if cj.exists() else {}
+sizes.update({p.stem: list(Image.open(p).size) for p in sorted(OUT.glob("*.png"))})
+cj.write_text(json.dumps(dict(sorted(sizes.items())), indent=0))

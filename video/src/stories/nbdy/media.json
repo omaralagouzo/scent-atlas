@@ -1,0 +1,27 @@
+{
+  "_doc": "Third-party media for this story: re-fetched by scripts/fetch_media.py (files are not committed). Clips: muted, 2-4 s, credited on screen with the handle. Mostly the founder's (@pakdinsty) and the brand's (@nbdyworld) own clips, plus @qawiyaro. Avoid: @nbdyworld 7702406546306698517 audio (refund complaints), @acapkayyyy vlogs (competitor). Landscape (L) clips need a crop.",
+  "clips": [
+    {"id": "anthology-bag", "url": "https://www.tiktok.com/@pakdinsty/video/7662705734836145416", "start": 5, "dur": 3, "credit": "@pakdinsty"},
+    {"id": "anthology-tape", "url": "https://www.tiktok.com/@pakdinsty/video/7662705734836145416", "start": 20, "dur": 3, "credit": "@pakdinsty"},
+    {"id": "anthology-open", "url": "https://www.tiktok.com/@pakdinsty/video/7662705734836145416", "start": 51, "dur": 3, "credit": "@pakdinsty"},
+    {"id": "anthology-bottle", "url": "https://www.tiktok.com/@pakdinsty/video/7662705734836145416", "start": 60, "dur": 4, "credit": "@pakdinsty"},
+    {"id": "qawiyaro-sleeve", "url": "https://www.tiktok.com/@qawiyaro/video/7691226908981447957", "start": 24, "dur": 4, "credit": "@qawiyaro"},
+    {"id": "qawiyaro-lid", "url": "https://www.tiktok.com/@qawiyaro/video/7691226908981447957", "start": 44, "dur": 3, "credit": "@qawiyaro"},
+    {"id": "vol2-bag", "url": "https://www.tiktok.com/@pakdinsty/video/7691916246866005256", "start": 8, "dur": 3, "credit": "@pakdinsty"},
+    {"id": "vol2-open", "url": "https://www.tiktok.com/@pakdinsty/video/7691916246866005256", "start": 39, "dur": 3, "credit": "@pakdinsty"},
+    {"id": "vol2-cube", "url": "https://www.tiktok.com/@pakdinsty/video/7691916246866005256", "start": 64, "dur": 3, "credit": "@pakdinsty"},
+    {"id": "cap-macro", "url": "https://www.tiktok.com/@nbdyworld/video/7702406546306698517", "start": 49, "dur": 4, "credit": "@nbdyworld"},
+    {"id": "shipper-open", "url": "https://www.tiktok.com/@scentcapital/video/7675222389864533266", "start": 10, "dur": 4, "credit": "@scentcapital"},
+    {"id": "launch-blocks", "url": "https://www.tiktok.com/@nbdyworld/video/7691144791383362836", "start": 2, "dur": 3, "credit": "@nbdyworld"},
+    {"id": "launch-crowd", "url": "https://www.tiktok.com/@nbdyworld/video/7691144791383362836", "start": 6, "dur": 3, "credit": "@nbdyworld"},
+    {"id": "booth-crowd", "url": "https://www.tiktok.com/@nbdyworld/video/7692053620736396562", "start": 16, "dur": 4, "credit": "@nbdyworld"}
+  ],
+  "images": [
+    {"id": "block-open", "url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/NBDY_Blocks_1.jpg?v=1782487312&width=1200"},
+    {"id": "block-closed", "url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/NBDY_Blocks_3.jpg?v=1782487313&width=1200"},
+    {"id": "block-carry", "url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/NBDY_Blocks_4.jpg?v=1782487313&width=1200"},
+    {"id": "symphony-closed", "url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/NBDY-BLOCK-SYMPHONY-1.jpg?v=1790669253&width=1200"},
+    {"id": "symphony-open", "url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/NBDY-BLOCK-SYMPHONY-2.jpg?v=1790669253&width=1200"},
+    {"id": "symphony-leap", "url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/NBDY-BLOCK-SYMPHONY-MODEL-1.jpg?v=1790669253&width=1200"}
+  ]
+}

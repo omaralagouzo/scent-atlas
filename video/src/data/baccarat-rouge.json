@@ -1,0 +1,194 @@
+{
+ "generated": "2026-11-30",
+ "catalog_count": 140297,
+ "twins": 54,
+ "twin_houses": 38,
+ "twin_countries": 11,
+ "rank": 2,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 78476,
+   "name": "Club de Nuit Untold",
+   "brand": "Armaf",
+   "country": "UAE"
+  },
+  {
+   "id": 63264,
+   "name": "Red Temptation For Her",
+   "brand": "Zara",
+   "country": "Spain"
+  },
+  {
+   "id": 63062,
+   "name": "Ana Abiyedh Rouge",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE"
+  },
+  {
+   "id": 67940,
+   "name": "Opulent Musk",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE"
+  },
+  {
+   "id": 66100,
+   "name": "Amber Oud Rouge",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE"
+  },
+  {
+   "id": 69364,
+   "name": "Amber Rouge",
+   "brand": "Orientica Premium",
+   "country": "UAE"
+  },
+  {
+   "id": 99496,
+   "name": "Ambery Saffron",
+   "brand": "Dossier",
+   "country": "USA"
+  },
+  {
+   "id": 50024,
+   "name": "Aristocrat for Her",
+   "brand": "Ajmal",
+   "country": "UAE"
+  },
+  {
+   "id": 93433,
+   "name": "Elegant Woman",
+   "brand": "La Rive",
+   "country": "Poland"
+  },
+  {
+   "id": 91431,
+   "name": "The New Rouge",
+   "brand": "Fine'ry.",
+   "country": null
+  },
+  {
+   "id": 70461,
+   "name": "Violet Bouquet",
+   "brand": "Afnan",
+   "country": "UAE"
+  },
+  {
+   "id": 89849,
+   "name": "Baroque Rouge 540",
+   "brand": "Maison Alhambra",
+   "country": "UAE"
+  },
+  {
+   "id": 66850,
+   "name": "Adwaa Al Sharq",
+   "brand": "Afnan",
+   "country": "UAE"
+  },
+  {
+   "id": 87584,
+   "name": "Red",
+   "brand": "We Pink",
+   "country": "Brazil"
+  },
+  {
+   "id": 93072,
+   "name": "Sweven",
+   "brand": "Oakcha",
+   "country": "USA"
+  },
+  {
+   "id": 71870,
+   "name": "Qasamat Bareeq",
+   "brand": "Rasasi",
+   "country": "UAE"
+  },
+  {
+   "id": 86958,
+   "name": "Crystal",
+   "brand": "ALT. Fragrances",
+   "country": "USA"
+  },
+  {
+   "id": 62365,
+   "name": "Night Pour Homme V",
+   "brand": "Zara",
+   "country": "Spain"
+  },
+  {
+   "id": 57362,
+   "name": "Manege Rouge",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE"
+  },
+  {
+   "id": 44056,
+   "name": "Casino Royale",
+   "brand": "The Dua Brand",
+   "country": "USA"
+  }
+ ],
+ "similar": [
+  {
+   "id": 100397,
+   "name": "Cristal Rouge",
+   "brand": "Maison Viegas",
+   "score": 0.984
+  },
+  {
+   "id": 125163,
+   "name": "Haan Amber",
+   "brand": "Ray-dashnees",
+   "score": 0.978
+  },
+  {
+   "id": 108403,
+   "name": "Aquila",
+   "brand": "Guillab",
+   "score": 0.978
+  },
+  {
+   "id": 136454,
+   "name": "Firedance M5",
+   "brand": "D&P Perfumum",
+   "score": 0.978
+  },
+  {
+   "id": 126040,
+   "name": "#5",
+   "brand": "The Cleany",
+   "score": 0.978
+  }
+ ]
+}

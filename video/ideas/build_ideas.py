@@ -171,6 +171,7 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ("Ex Nihilo", "Draft after research: a Paris house built on custom perfume.", "The bespoke concept, Blue Talisman."),
         ("Alexandria Fragrances", "Draft after research: the house loved for its takes on niche icons.", "Origin, community, range."),
         ("Bujairami (made, pilot)", "Bujairami put out only four fragrances in twenty twenty.", "Pilot episode, already made."),
+        ("NBDY (made)", "This perfume comes in a block of foam, taped shut, inside a giant green bag... and you open it wearing gloves.", "Made 2026-11-30 on the owner's brief (modern story arc): the cracked cap (Kintsugi), 'Nobody' had no TikTok in March, six Extraits by June, Volume II by a Dubai master perfumer who was a touring guitarist, Beautyworld Dubai."),
     ],
     "icon": [
         ("Chanel No 5", "The most famous perfume in the world was the fifth sample on a tray.", "Ernest Beaux, aldehydes, the number."),
@@ -180,7 +181,7 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ("Cool Water", "One blue bottle in nineteen eighty-eight made the whole world smell like the sea.", "The aquatic wave."),
         ("Acqua di Giò", "A summer on an Italian island became one of the best-known men's perfumes.", "Pantelleria, 1996, the fresh era."),
         ("Le Male", "A perfume that came in a tin can became a pop icon.", "The torso bottle, the tin, 1995."),
-        ("Baccarat Rouge 540", "A perfume made for a crystal maker's anniversary became the scent of a decade.", "Baccarat's 250th, Kurkdjian, the BR540 effect."),
+        ("Baccarat Rouge 540 (made)", "One of the most copied perfumes on earth... was only meant to exist in two hundred and fifty bottles.", "Made 2026-11-30 (modern story arc): 250 crystal bottles, 540 = a temperature, the Neiman Marcus gift, TikTok, 54 twins (only Aventus has more), back into crystal at $28,000."),
         ("Aventus", "Draft after research: the most talked-about men's perfume of the 2010s.", "Its rise, its style, its family of twins (positive)."),
         ("Sauvage", "Draft after research: the blue bottle you've probably smelled today.", "The launch, the scale (reported), the family."),
         ("La Vie Est Belle", "Draft after research: the smile-shaped bottle.", "Its rise, the gourmand-iris idea."),
@@ -330,7 +331,7 @@ def main() -> None:
             out.append({
                 "id": iid, "series": key, "series_name": s["name"], "episode": n, "title": title.replace(" (made)", "").replace(" (made, pilot)", ""),
                 "hook": hook, "angle": angle, "app": s["app"], "cta_word": s["cta"],
-                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era"}.get(title.split(" (")[0])),
+                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge"}.get(title.split(" (")[0])),
                 "priority": PRIORITY.index(key) + 1, "notes": prev.get("notes", ""), "added_by": "claude", "added": prev.get("added", "2026-11-30"),
             })
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

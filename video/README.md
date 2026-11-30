@@ -24,8 +24,9 @@ video/
     spoken.ts          numbers for the narrator (words(), about()): never raw digit groups in voiceover lines
     components/        studio look (2026-11-29 on): studio (Stage, Bottle, useDrop, Particles, blur transition),
                        lines (kinetic captions), globe (LightGlobe), map (CountryMap), showcase (PhoneMock,
-                       Turntable, MiniStacks, Droplets, Flow, Treaty, FlipDate, CommentBox, FollowButton),
-                       props (Plinth, Laurel, Queue, Reel, Pane, Note), objects (AccordTubes, FillGrid, Blotter,
+                       Turntable, MiniStacks, Droplets, Flow, Treaty, FlipDate, CommentBox, FollowButton, Gauge, GiftBox, PriceTag,
+                       RankBars),
+                       props (Plinth, Laurel, Queue, Reel, Pane, Note, KintsugiBowl, Guitar), objects (AccordTubes, FillGrid, Blotter,
                        FocusRing), sugar3d, series (SeriesCard: the series opener); see the skill, section 5
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
   src/data/            story data JSON (generated, committed so the composition builds)
@@ -33,6 +34,7 @@ video/
     fetch_assets.py    builds src/data/<story>.json + downloads bottle/note images (catalog DB + app API)
     record_app.cjs     scripted screen recording of the app -> public/rec/<flow>/ frames + taps
     capture_screens.cjs full-page phone captures for the Phone component -> public/screens/
+    capture_like.cjs   a perfume page + its smells-like page as phone captures (capture_velixir.cjs: accounts, walls)
     sfx.py             synthesises the free kit (tick, ticks, ...) + the music bed -> public/sfx/ (not committed)
     sfx_library.mts    the ElevenLabs sound library -> public/sfx-library/ (committed; never generate a sound twice)
     voiceover.mts      ElevenLabs narration, one clip per beat -> public/vo/<story>/ (committed, + durations)

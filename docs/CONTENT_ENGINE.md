@@ -27,7 +27,8 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 - **Order of work:** script → voiceover → video built on the voice (animations land on spoken words via `useCue`).
 - **Standing rules:** the playbook skill, section 1, is the single list of the owner's rules (positive about brands,
   no deity/myth framing, light only, real products, no text-only scenes, bridges, our signature, no source lines,
-  creator clips credited, app + comment CTA at the end, every video better than the last).
+  creator clips credited, a fragrance-first hook, the modern story arc (start at 70, stacked peaks), app + comment CTA
+  at the end, every video better than the last).
 - **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a delivery tag on every line,
   pronunciations as IPA (`video/pronunciations.json`), numbers as words, years as words.
 - **Pace:** voice sped up 1.2x with atempo (light, like a player's speed button), video built on it. Never stretch the
@@ -54,6 +55,8 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 | `bujairami` | Brand feature × 3D + dust + clips | **final**: Asher take `bujairami@asher-1.2`, 68.8 s. Caption drafted in chat. Tag @bujairamiperfumes |
 | `sugar-era` | Hot take with receipts × studio 3D | **approved** by the owner (v2, 2026-11-29) (Asher 1.2x, ~63 s): first video in the studio look (light stage, cut-out bottles, 3D sugar) |
 | `velixir` | Brand story × studio 3D (light globe, maps, real bottles, creator clips) | v2 rendered 2026-11-30 (~75 s) on the owner's standing rules (skill 0b); v1 rejected |
+| `nbdy` | Brand story × studio objects (cut-out foam case, green bag, Kintsugi bowl, dust NBDY→NOBODY, globe route to Dubai, creator/brand clips, pyramid builder) | v1 rendered 2026-11-30 (~82 s): first on the **modern story arc** + fragrance-first hook (owner, skill rules 11-12) |
+| `baccarat-rouge` | Icon story × studio (250 crystal flacons, furnace gauge, gift box, twins ranking from the catalogue, smells-like) | v1 rendered 2026-11-30 (~74 s), modern story arc; its "only one perfume has more" → NUMBERS-07 (Aventus) |
 | `dust-demo`, `lab` | samplers / scratch bench | not posts |
 
 The first three are not being re-rendered; new videos use the current look.
