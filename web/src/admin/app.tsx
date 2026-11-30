@@ -1,6 +1,6 @@
 // Admin shell: boots from /api/admin/me, then shows sign-in or the dashboard (hash routes, so it works at / and /admin).
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react'
-import { Activity, BarChart3, ImageIcon, LogOut, Moon, ShieldCheck, Sparkles, Sun, Users } from 'lucide-react'
+import { Activity, BarChart3, LogOut, Moon, ShieldCheck, Sparkles, Sun, Users } from 'lucide-react'
 import { ApiError } from '@/lib/api'
 import { useTheme } from '@/lib/theme'
 import { cn } from '@/lib/utils'
@@ -15,14 +15,12 @@ import { People } from './people'
 import { ActivityFeed } from './activity'
 import { Security } from './security'
 import { Discovery, useCompleteCount } from './discovery'
-import { NotePhotos } from './note-photos'
 
 const TABS = [
   { key: 'overview', label: 'Overview', icon: BarChart3 },
   { key: 'people', label: 'People', icon: Users },
   { key: 'activity', label: 'Activity', icon: Activity },
   { key: 'discovery', label: 'New releases', icon: Sparkles },
-  { key: 'photos', label: 'Note photos', icon: ImageIcon },
   { key: 'security', label: 'Security', icon: ShieldCheck },
 ] as const
 type Tab = (typeof TABS)[number]['key']
@@ -197,7 +195,6 @@ function Dashboard({ me, onSignOut }: { me: Me; onSignOut: () => void }) {
         {tab === 'people' && <People />}
         {tab === 'activity' && <ActivityFeed />}
         {tab === 'discovery' && <Discovery />}
-        {tab === 'photos' && <NotePhotos />}
         {tab === 'security' && <Security twoFactor={me.two_factor} />}
       </main>
     </>
