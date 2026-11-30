@@ -349,7 +349,49 @@ def story_sugar_era(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era}
+def story_velixir(db: sqlite3.Connection, api: str) -> dict:
+    """Velixir (Indonesian 'inspired by' house, Greek-god names). For every pairing the brand's own catalogue prints
+    ("inspired by ..."), where the original ranks in our 'smells like' list for the Velixir perfume (all houses but
+    Velixir, whole catalogue), and its score. Needs a running app (--api). Brand facts are cited in script.ts."""
+    import urllib.parse
+    pairs = [  # Velixir id -> original id (Velixir catalogue PDF, Feb 2026; LV pairings via retailer listings)
+        (127589, 84224), (127600, 81642), (127606, 51016), (127608, 73344), (127609, 93785), (127597, 0),
+        (127607, 53947), (127604, 62251), (127601, 60388), (127593, 50757), (127596, 88836), (127598, 84109),
+        (127599, 78740), (127605, 67370), (127603, 68357), (127595, 43871),
+    ]
+    pairs = [(v, o) for v, o in pairs if o]
+
+    def bottle(pid: int) -> dict:
+        r = db.execute("select id, name, brand, year, rating, rating_count from perfumes where id=?", (pid,)).fetchone()
+        img = download(f"https://fimgs.net/mdimg/perfume/o.{r[0]}.jpg", IMG / "p" / f"{r[0]}.jpg")
+        return {"id": r[0], "name": r[1], "brand": r[2], "year": r[3], "rating": r[4], "votes": r[5], "img": img}
+
+    checks = []
+    for v, o in pairs:
+        d = get_json(api, f"/api/perfumes/{v}/similar?limit=200&exclude_brand=1")
+        ids = [r["id"] for r in d["results"]]
+        top = d["results"][0]
+        hit = next((r for r in d["results"] if r["id"] == o), None)
+        checks.append({"velixir": bottle(v), "original": bottle(o), "rank": ids.index(o) + 1 if o in ids else None,
+                       "score": round(hit["score"], 3) if hit else None,
+                       "top": {"id": top["id"], "name": top["name"], "brand": top["brand"], "score": round(top["score"], 3)}})
+    icarus = get_json(api, "/api/perfumes/127589/similar?limit=5&exclude_brand=1")
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": db.execute("select count(*) from perfumes").fetchone()[0],
+        "velixir_count": db.execute("select count(*) from perfumes where brand='Velixir'").fetchone()[0],
+        "checks": checks,
+        "checked": len(checks),
+        "top5": sum(1 for c in checks if c["rank"] and c["rank"] <= 5),
+        "outside200": sum(1 for c in checks if not c["rank"]),
+        # real catalogue names for the "searching 140,000 perfumes" reel (popular ones, so they read as real)
+        "reel": [f"{n} · {b}" for n, b in db.execute(
+            "select name, brand from perfumes where rating_count >= 3000 order by (id * 7919) % 10007 limit 60")],
+        "icarus_list": [{"id": r["id"], "name": r["name"], "brand": r["brand"], "score": round(r["score"], 3)} for r in icarus["results"][:5]],
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir}
 
 
 def main() -> None:

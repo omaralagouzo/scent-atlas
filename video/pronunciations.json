@@ -8,6 +8,14 @@
     "Male": {
       "say": "MAHL",
       "ipa": "/mal/"
+    },
+    "Velixir": {
+      "say": "veh-LIX-er",
+      "ipa": "/vəˈlɪksɚ/"
+    },
+    "Asteria": {
+      "say": "ah-STEER-ee-uh",
+      "ipa": "/æˈstɪəriə/"
     }
   }
 }

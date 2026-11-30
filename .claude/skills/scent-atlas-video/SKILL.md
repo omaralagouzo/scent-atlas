@@ -34,7 +34,7 @@ system, or the user corrects a video (add an entry to the log at the bottom).
   × a visual style (what you see). Prefer cells we haven't used yet and cells that are open in the niche.
 - Done so far: Story × motion graphics (#1 middle-east), Myth vs truth × screen recording (#2 dupe-myth),
   Experiment × split screen (#3 three-notes), Brand feature × 3D + dust (#4 bujairami),
-  Hot take with receipts × studio 3D (#5 sugar-era).
+  Hot take with receipts × studio 3D (#5 sugar-era), Brand investigation × studio + engine receipts (#6 velixir).
 - The radar's rule applies to us: never invent numbers. A matrix without measured views is a hypothesis; say so.
 
 ## 2. Story structure (every video)
@@ -76,6 +76,21 @@ The owner studied seven top videos from a faceless explainer account (90-140k vi
   - A marker highlight wipes in behind them. Its colour means something: the accord's own colour when the word
     is an accord, ember-soft for the twist, sand for numbers.
   - The card leaves with blur + drift when the next one starts.
+
+## 2c. The 9-part retention structure (owner test, 2026-11-30, #6 velixir)
+
+1. Hook: the feeling that stops them
+2. Super hook: earn the right to teach ("we ran the whole brand through our engine")
+3. Open loop: commit them to the end. On screen it is three glass panes; the third stays locked until the second rehook.
+4. Body 1
+5. Rehook ("Okay. But are they actually close?")
+6. Body 2
+7. Rehook ("Okay, one more.")
+8. Body 3: the part nobody talks about (the honest twist)
+9. Payoff / CTA: close the loop, better than promised, with a judgment question
+
+It works for brand stories when the super hook is our own data (the engine as the judge). It runs longer, about 80s.
+Measure it against the ~60s skeleton in section 2b before making it the default.
 
 ## 3. Design system in video (mirrors docs/DESIGN.md)
 
@@ -268,6 +283,20 @@ small, consistent nuances, and use them every time:
   stories.
 
 ## 9. Lessons log (newest first, add an entry every time)
+
+- **2026-11-30. #6 "Velixir: is the hype real?"**
+  - The owner approved #5 and every studio-look update; they are now the house look.
+  - Research first. Two research agents covered brand facts and community sentiment. The brand was Indonesian, not
+    what we assumed.
+  - Say brand and retailer numbers as claims ("they say"). Reddit and Fragrantica block fetching: quotes from search
+    snippets must be checked on the page before posting.
+  - The engine as the judge: for every "inspired by" pairing the brand prints, where the original ranks in the copy's
+    "smells like" list (`fetch_assets.py --story velixir`). This gives honest receipts, including the misses.
+  - **`useCue` matches word starts:** `'The'` also matches "Their". Cue on a distinctive word ('exact'), or use `nth`.
+  - New props (`components/props.tsx`): `Plinth`, `Laurel`, `Queue`, `Reel`, `Pane`, `Note`.
+  - The first queue drawing read as grey blobs. Fewer, larger figures with clothing colours, heads and legs read as
+    people.
+  - Asher reads "Velixir" non-rhotic ("ve-LIK-sa"), like British "elixir". The owner should listen.
 
 - **2026-11-29. #5 "The sugar era" (perfume turned into dessert): first video in the studio look.**
   - Built on the competitor study (section 2b) and the owner's new rules (section 3d).

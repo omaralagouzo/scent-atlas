@@ -1,0 +1,524 @@
+{
+ "generated": "2026-11-30",
+ "catalog_count": 140297,
+ "velixir_count": 24,
+ "checks": [
+  {
+   "velixir": {
+    "id": 127589,
+    "name": "Icarus",
+    "brand": "Velixir",
+    "year": 2024,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127589.jpg"
+   },
+   "original": {
+    "id": 84224,
+    "name": "Blue Talisman",
+    "brand": "Ex Nihilo",
+    "year": 2023,
+    "rating": 4.1655,
+    "votes": 6168,
+    "img": "img/p/84224.jpg"
+   },
+   "rank": 1,
+   "score": 0.849,
+   "top": {
+    "id": 84224,
+    "name": "Blue Talisman",
+    "brand": "Ex Nihilo",
+    "score": 0.849
+   }
+  },
+  {
+   "velixir": {
+    "id": 127600,
+    "name": "Adonis",
+    "brand": "Velixir",
+    "year": 2024,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127600.jpg"
+   },
+   "original": {
+    "id": 81642,
+    "name": "Le Male Elixir",
+    "brand": "Jean Paul Gaultier",
+    "year": 2023,
+    "rating": 4.5028,
+    "votes": 26052,
+    "img": "img/p/81642.jpg"
+   },
+   "rank": 5,
+   "score": 0.874,
+   "top": {
+    "id": 107149,
+    "name": "Honey Gourmand",
+    "brand": "Scentido",
+    "score": 0.878
+   }
+  },
+  {
+   "velixir": {
+    "id": 127606,
+    "name": "Aphrodite",
+    "brand": "Velixir",
+    "year": 2026,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127606.jpg"
+   },
+   "original": {
+    "id": 51016,
+    "name": "Attrape-Rêves",
+    "brand": "Louis Vuitton",
+    "year": 2018,
+    "rating": 4.3499,
+    "votes": 2684,
+    "img": "img/p/51016.jpg"
+   },
+   "rank": 4,
+   "score": 0.849,
+   "top": {
+    "id": 124581,
+    "name": "Boujee",
+    "brand": "Bujairami",
+    "score": 0.989
+   }
+  },
+  {
+   "velixir": {
+    "id": 127608,
+    "name": "Asteria",
+    "brand": "Velixir",
+    "year": 2026,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127608.jpg"
+   },
+   "original": {
+    "id": 73344,
+    "name": "City Of Stars",
+    "brand": "Louis Vuitton",
+    "year": 2022,
+    "rating": 4.368,
+    "votes": 2538,
+    "img": "img/p/73344.jpg"
+   },
+   "rank": 3,
+   "score": 0.698,
+   "top": {
+    "id": 137194,
+    "name": "Game of Spades All-In",
+    "brand": "Jo Milano Paris",
+    "score": 0.781
+   }
+  },
+  {
+   "velixir": {
+    "id": 127609,
+    "name": "Himeros",
+    "brand": "Velixir",
+    "year": 2026,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127609.jpg"
+   },
+   "original": {
+    "id": 93785,
+    "name": "LV Lovers",
+    "brand": "Louis Vuitton",
+    "year": 2024,
+    "rating": 4.154,
+    "votes": 1656,
+    "img": "img/p/93785.jpg"
+   },
+   "rank": 2,
+   "score": 0.757,
+   "top": {
+    "id": 134140,
+    "name": "Oneness",
+    "brand": "Birra Fragrances",
+    "score": 0.771
+   }
+  },
+  {
+   "velixir": {
+    "id": 127607,
+    "name": "Poseidon",
+    "brand": "Velixir",
+    "year": 2025,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127607.jpg"
+   },
+   "original": {
+    "id": 53947,
+    "name": "Afternoon Swim",
+    "brand": "Louis Vuitton",
+    "year": 2019,
+    "rating": 4.4381,
+    "votes": 5601,
+    "img": "img/p/53947.jpg"
+   },
+   "rank": null,
+   "score": null,
+   "top": {
+    "id": 104452,
+    "name": "Fantasy Him",
+    "brand": "Risala Elite",
+    "score": 0.825
+   }
+  },
+  {
+   "velixir": {
+    "id": 127604,
+    "name": "Uranus",
+    "brand": "Velixir",
+    "year": 2026,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127604.jpg"
+   },
+   "original": {
+    "id": 62251,
+    "name": "Météore",
+    "brand": "Louis Vuitton",
+    "year": 2020,
+    "rating": 4.2806,
+    "votes": 3304,
+    "img": "img/p/62251.jpg"
+   },
+   "rank": null,
+   "score": null,
+   "top": {
+    "id": 119252,
+    "name": "Shiyaaka Snow",
+    "brand": "Khadlaj Perfumes",
+    "score": 0.675
+   }
+  },
+  {
+   "velixir": {
+    "id": 127601,
+    "name": "Persephone",
+    "brand": "Velixir",
+    "year": 2026,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127601.jpg"
+   },
+   "original": {
+    "id": 60388,
+    "name": "California Dream",
+    "brand": "Louis Vuitton",
+    "year": 2020,
+    "rating": 4.2063,
+    "votes": 1823,
+    "img": "img/p/60388.jpg"
+   },
+   "rank": null,
+   "score": null,
+   "top": {
+    "id": 114431,
+    "name": "Moroccan Dream",
+    "brand": "Volaré",
+    "score": 0.873
+   }
+  },
+  {
+   "velixir": {
+    "id": 127593,
+    "name": "Apollo",
+    "brand": "Velixir",
+    "year": 2024,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127593.jpg"
+   },
+   "original": {
+    "id": 50757,
+    "name": "Y Eau de Parfum",
+    "brand": "Yves Saint Laurent",
+    "year": 2018,
+    "rating": 4.4149,
+    "votes": 28789,
+    "img": "img/p/50757.jpg"
+   },
+   "rank": 7,
+   "score": 0.754,
+   "top": {
+    "id": 105907,
+    "name": "Move On",
+    "brand": "La Rive",
+    "score": 0.794
+   }
+  },
+  {
+   "velixir": {
+    "id": 127596,
+    "name": "Helios",
+    "brand": "Velixir",
+    "year": 2025,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127596.jpg"
+   },
+   "original": {
+    "id": 88836,
+    "name": "Le Beau Paradise Garden",
+    "brand": "Jean Paul Gaultier",
+    "year": 2024,
+    "rating": 4.3151,
+    "votes": 12674,
+    "img": "img/p/88836.jpg"
+   },
+   "rank": 5,
+   "score": 0.574,
+   "top": {
+    "id": 138744,
+    "name": "Coco Extreme",
+    "brand": "Estrvs",
+    "score": 0.583
+   }
+  },
+  {
+   "velixir": {
+    "id": 127598,
+    "name": "Orion",
+    "brand": "Velixir",
+    "year": 2025,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127598.jpg"
+   },
+   "original": {
+    "id": 84109,
+    "name": "Althaïr",
+    "brand": "Parfums de Marly",
+    "year": 2023,
+    "rating": 4.3954,
+    "votes": 11692,
+    "img": "img/p/84109.jpg"
+   },
+   "rank": 18,
+   "score": 0.49,
+   "top": {
+    "id": 96991,
+    "name": "Sensual Vanilla",
+    "brand": "Mahdi Perfumes",
+    "score": 0.579
+   }
+  },
+  {
+   "velixir": {
+    "id": 127599,
+    "name": "Paladin",
+    "brand": "Velixir",
+    "year": 2025,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127599.jpg"
+   },
+   "original": {
+    "id": 78740,
+    "name": "Valentino Uomo Born In Roma Intense",
+    "brand": "Valentino",
+    "year": 2023,
+    "rating": 4.5038,
+    "votes": 11882,
+    "img": "img/p/78740.jpg"
+   },
+   "rank": 4,
+   "score": 0.755,
+   "top": {
+    "id": 142690,
+    "name": "Artistic Perfumery VT",
+    "brand": "Armaf",
+    "score": 0.756
+   }
+  },
+  {
+   "velixir": {
+    "id": 127605,
+    "name": "Morpheus",
+    "brand": "Velixir",
+    "year": 2026,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127605.jpg"
+   },
+   "original": {
+    "id": 67370,
+    "name": "Imagination",
+    "brand": "Louis Vuitton",
+    "year": 2021,
+    "rating": 4.5332,
+    "votes": 14061,
+    "img": "img/p/67370.jpg"
+   },
+   "rank": 91,
+   "score": 0.439,
+   "top": {
+    "id": 136465,
+    "name": "Valor L1",
+    "brand": "D&P Perfumum",
+    "score": 0.809
+   }
+  },
+  {
+   "velixir": {
+    "id": 127603,
+    "name": "Concordia",
+    "brand": "Velixir",
+    "year": 2026,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127603.jpg"
+   },
+   "original": {
+    "id": 68357,
+    "name": "Symphony",
+    "brand": "Louis Vuitton",
+    "year": 2021,
+    "rating": 4.4661,
+    "votes": 3317,
+    "img": "img/p/68357.jpg"
+   },
+   "rank": 33,
+   "score": 0.467,
+   "top": {
+    "id": 136783,
+    "name": "Symphonies",
+    "brand": "YAMM Genève",
+    "score": 0.736
+   }
+  },
+  {
+   "velixir": {
+    "id": 127595,
+    "name": "Athena",
+    "brand": "Velixir",
+    "year": 2025,
+    "rating": null,
+    "votes": null,
+    "img": "img/p/127595.jpg"
+   },
+   "original": {
+    "id": 43871,
+    "name": "Delina",
+    "brand": "Parfums de Marly",
+    "year": 2017,
+    "rating": 3.9516,
+    "votes": 14192,
+    "img": "img/p/43871.jpg"
+   },
+   "rank": null,
+   "score": null,
+   "top": {
+    "id": 134298,
+    "name": "Lychee Blossom",
+    "brand": "Twins & Icons",
+    "score": 0.508
+   }
+  }
+ ],
+ "checked": 15,
+ "top5": 7,
+ "outside200": 4,
+ "reel": [
+  "Soleil de Capri · Montale",
+  "Acqua di Parma Blu Mediterraneo - Fico di Amalfi · Acqua di Parma",
+  "Luna Rossa Carbon Eau de Toilette · Prada",
+  "Viva La Juicy Noir · Juicy Couture",
+  "Sunset Hour · Goldfield & Banks Australia",
+  "Cool Water · Davidoff",
+  "XJ 1861 Naxos · Xerjoff",
+  "Coach for Men · Coach",
+  "Vanilla Candy Rock Sugar | 42 · Kayali Fragrances",
+  "Mon Guerlain Eau de Parfum Intense · Guerlain",
+  "Uomo Salvatore Ferragamo Signature · Salvatore Ferragamo",
+  "L'Interdit Eau de Parfum Intense · Givenchy",
+  "The One for Men · Dolce&Gabbana",
+  "Toy Boy · Moschino",
+  "Royal Oud · Creed",
+  "Dior Homme 2005 · Dior",
+  "Black Phantom · By Kilian",
+  "Dolce&Gabbana · Dolce&Gabbana",
+  "Wanted · Azzaro",
+  "Narcotic Delight · Initio Parfums Prives",
+  "SpongeBob · SpongeBob Squarepants",
+  "Father Figure · Phlur",
+  "L'Homme Idéal Cologne · Guerlain",
+  "Invictus Victory Elixir · Rabanne",
+  "I Want Choo · Jimmy Choo",
+  "Le Beau Paradise Garden · Jean Paul Gaultier",
+  "Daarej pour Homme · Rasasi",
+  "La Nuit de l'Homme · Yves Saint Laurent",
+  "Daisy · Marc Jacobs",
+  "Idôle Nectar · Lancôme",
+  "Absolute Aphrodisiac · Initio Parfums Prives",
+  "Cherry Punk · Room 1015",
+  "Milk · Commodity",
+  "Jour d'Hermes · Hermès",
+  "Black Perfecto by La Petite Robe Noire · Guerlain",
+  "Azzaro pour Homme · Azzaro",
+  "Pardon · Nasomatto",
+  "Instant Crush · Mancera",
+  "Epic Man · Amouage",
+  "212 Men · Carolina Herrera",
+  "La Belle · Jean Paul Gaultier",
+  "Polo Blue · Ralph Lauren",
+  "Lovefest Burning Cherry | 48 Eau de Parfum · Kayali Fragrances",
+  "Valentino Uomo Born In Roma Yellow Dream · Valentino",
+  "Acqua di Giò Parfum · Giorgio Armani",
+  "Armani Code · Giorgio Armani",
+  "Squid · Zoologist Perfumes",
+  "Un Jardin en Méditerranée · Hermès",
+  "Oud Maracujá · Maison Crivelli",
+  "Reflection Man · Amouage",
+  "Signature · Montblanc",
+  "Jazz Club · Maison Martin Margiela",
+  "Fierce · Abercrombie & Fitch",
+  "Symphony · Louis Vuitton",
+  "Intense Oud · Gucci",
+  "Dreamer The Original Edition · Versace",
+  "Obsession for Men · Calvin Klein",
+  "Black Opium · Yves Saint Laurent",
+  "Gucci by Gucci Eau de Parfum · Gucci",
+  "Covet · Sarah Jessica Parker"
+ ],
+ "icarus_list": [
+  {
+   "id": 84224,
+   "name": "Blue Talisman",
+   "brand": "Ex Nihilo",
+   "score": 0.849
+  },
+  {
+   "id": 136096,
+   "name": "Talis of the Skies",
+   "brand": "SAHARÉ",
+   "score": 0.848
+  },
+  {
+   "id": 127989,
+   "name": "Imperium Prestige",
+   "brand": "Brandy Designs",
+   "score": 0.847
+  },
+  {
+   "id": 136467,
+   "name": "Midnight Reverie U-E6",
+   "brand": "D&P Perfumum",
+   "score": 0.847
+  },
+  {
+   "id": 128728,
+   "name": "Voyage Sea Silk",
+   "brand": "Le Chameau",
+   "score": 0.847
+  }
+ ]
+}

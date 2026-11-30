@@ -9,6 +9,7 @@ import { beats as dustDemo } from './stories/dust-demo'
 import { beats as middleEast } from './stories/middle-east'
 import { beats as threeNotes } from './stories/three-notes'
 import { beats as sugarEra } from './stories/sugar-era'
+import { beats as velixir } from './stories/velixir'
 
 type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]>; voTag?: string }
 
@@ -59,6 +60,7 @@ export function Root() {
       {storyComposition('bujairami', bujairami)}
       {storyComposition('lab', lab)}
       {storyComposition('sugar-era', sugarEra)}
+      {storyComposition('velixir', velixir)}
     </>
   )
 }
