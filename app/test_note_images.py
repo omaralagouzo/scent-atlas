@@ -34,3 +34,13 @@ def test_generated_image_wins(tmp_path, tiny_db, monkeypatch, mode):
     r = c.get("/img/note/peach")
     assert r.status_code == 200 and r.headers["content-type"].startswith("image/svg")
     assert "rose" not in c.get("/api/credits").json()["note_images"]
+
+
+def test_stand_in_for_a_new_note():
+    """A note without its own image borrows a close note's: 'gray-oud' shows 'oud', qualifiers like 'accord' are dropped."""
+    import catalog
+    have = {"oud", "mineral", "freesia", "white-musk", "musk"}
+    assert catalog.note_image_stand_in("gray-oud", have) == "oud"
+    assert catalog.note_image_stand_in("salty-mineral-accord", have) == "mineral"
+    assert catalog.note_image_stand_in("soft-white-musk", have) == "white-musk"
+    assert catalog.note_image_stand_in("jasmine-absolute", have) is None

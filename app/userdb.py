@@ -254,8 +254,8 @@ discovery_images = sa.Table(
     sa.Column("fetched_at", sa.BigInteger, nullable=False),
 )
 
-# Note photo review (admin -> Note photos): the owner's keep / reject decision per note for a freely licensed
-# replacement photo (candidates come from pipeline/find_free_note_images.py, shipped as data/note_photos/candidates.json).
+# No longer used: the retired admin "Note photos" review (note images are now generated, see data/note_images). The table
+# stays defined because migration v9 creates it, so existing databases and fresh ones keep the same schema history.
 note_photo_reviews = sa.Table(
     "note_photo_reviews", metadata,
     sa.Column("slug", sa.String(160), primary_key=True),
@@ -399,22 +399,6 @@ class UserStore:
 
     def dispose(self):
         self.eng.dispose()
-
-    # ------------------------------------------------------------------ note photo review
-    def note_photo_decisions(self) -> dict[str, dict]:
-        with self.eng.connect() as c:
-            rows = c.execute(sa.select(note_photo_reviews)).mappings()
-            return {r["slug"]: {"verdict": r["verdict"], "file": r["file"], "decided_at": r["decided_at"]} for r in rows}
-
-    def set_note_photo_decision(self, slug: str, verdict: str | None, file: str | None = None):
-        """verdict keep | reject records the decision; None clears it."""
-        with self.eng.begin() as c:
-            if verdict is None:
-                c.execute(note_photo_reviews.delete().where(note_photo_reviews.c.slug == slug))
-                return
-            stmt = self._insert(note_photo_reviews).values(slug=slug, verdict=verdict, file=file, decided_at=_now())
-            c.execute(stmt.on_conflict_do_update(index_elements=["slug"], set_={
-                "verdict": stmt.excluded.verdict, "file": stmt.excluded.file, "decided_at": stmt.excluded.decided_at}))
 
     # ------------------------------------------------------------------ meta
     def get_meta(self, key: str):
