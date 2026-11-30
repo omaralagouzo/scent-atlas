@@ -190,7 +190,5 @@ data/sources/instagram/
 
 ## 9. Branch
 
-Everything (the video engine, the playbook skill, the idea bank, videos #5 and #6) is on
-**`claude/charming-heisenberg-76pnaf`** until it is merged into `main` (it already contains the older
-`claude/affectionate-hawking-4w3366`). Sessions must check it out, or the branch it was merged into; `main` alone does
-not have `video/`, the skill or the idea bank. The discovery trigger endpoint is already on `dev`.
+Everything (the video engine, the playbook skill, the idea bank, videos #5 and #6) is on **`main`** (PR #41,
+2026-11-30). Start content sessions from `main`. The discovery trigger endpoint is on `dev` and `main`.
