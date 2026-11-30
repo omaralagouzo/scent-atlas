@@ -25,11 +25,21 @@ import unicodedata
 from array import array
 from pathlib import Path
 
+import os
+
 import numpy as np
 
 import palette
 import remote_images
 import similarity as sim
+
+# Generated note images (pipeline/generate_note_images.py), shipped with the code: one studio photo per note on white.
+# A note that has one is always shown with it, served by the app, ahead of any older local or hotlinked photo.
+def note_images_dir() -> Path:
+    return Path(os.environ.get("NOTE_IMAGES_DIR") or Path(__file__).resolve().parent.parent / "data" / "note_images")
+
+
+NOTE_IMAGES_VERSION = "g1"   # bump when the set is regenerated, so browsers drop their cached copies
 
 GENDERS = {"women": 1, "men": 2, "unisex": 3}
 GENDER_NAMES = {0: None, 1: "women", 2: "men", 3: "unisex"}
@@ -366,7 +376,11 @@ class Catalog:
         for i, (s, nm) in enumerate(zip(self.note_slug, self.note_norm)):
             self.note_alt[nm] = i
             self.note_alt[s.replace("-", " ")] = i
-        self._note_credits = {r[1]: (r[7] or remote_images.note_credit(r[6])) for r in nrows if r[7] or remote_images.note_credit(r[6])}
+        self.note_images_dir = note_images_dir()
+        gen = {q.stem for q in self.note_images_dir.glob("*.webp")} if self.note_images_dir.is_dir() else set()
+        self.note_generated = [s in gen for s in self.note_slug]
+        self._note_credits = {r[1]: (r[7] or remote_images.note_credit(r[6])) for r in nrows
+                              if r[1] not in gen and (r[7] or remote_images.note_credit(r[6]))}
 
     def _load_pyramids(self, con):
         n, nn = self.n_perf, self.n_notes
@@ -566,6 +580,8 @@ class Catalog:
 
     # ------------------------------------------------------------------ presentation helpers
     def note_image(self, j: int) -> str:
+        if self.note_generated[j]:
+            return f"/img/note/{self.note_slug[j]}?v={NOTE_IMAGES_VERSION}"
         if self.image_mode == "remote" and self.note_image_remote[j]:
             return self.note_image_remote[j]
         return f"/img/note/{self.note_slug[j]}"
