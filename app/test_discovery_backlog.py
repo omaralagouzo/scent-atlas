@@ -175,6 +175,14 @@ def test_auto_approval_needs_confirmation_and_a_checked_image(app):
     assert r["state"] == "published" and r["approved_by"] == "auto" and r["perfume_id"] == dz.ID_BASE + ok
     assert dz.auto_approve_on(st) is True
 
+    # a batch imported from a research file (data/discovery/*.json) always waits for the owner
+    imp = dz.ingest(st, app.state.cat, [cand(name="Imported One")], origin="import:brand.json")["ids"][0]
+    with st.eng.begin() as c:
+        c.execute(dz.discovery_items.update().where(dz.discovery_items.c.id == imp).values(image_check="ok"))
+    assert dz.fetch_image(st, imp) and row(app, imp)["state"] == "complete"
+    assert dz.auto_approvable(row(app, imp)) == (False, "imported for the owner to review")
+    assert dz.auto_approve(st) == []
+
 
 # ---------------------------------------------------------------------------- admin
 def test_admin_approves_with_gaps_but_not_duplicates(app, admin):
