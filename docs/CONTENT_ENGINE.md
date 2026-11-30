@@ -50,7 +50,7 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 | `three-notes` | Experiment × split screen | first engine version |
 | `bujairami` | Brand feature × 3D + dust + clips | **final**: Asher take `bujairami@asher-1.2`, 68.8 s. Caption drafted in chat. Tag @bujairamiperfumes |
 | `sugar-era` | Hot take with receipts × studio 3D | **approved** by the owner (v2, 2026-11-29) (Asher 1.2x, ~63 s): first video in the studio look (light stage, cut-out bottles, 3D sugar) |
-| `velixir` | Brand investigation × studio + engine receipts | v1 rendered 2026-11-30 (~82 s, 9-part retention structure test) |
+| `velixir` | Brand story × studio 3D (light globe, maps, real bottles, creator clips) | v2 rendered 2026-11-30 (~75 s) on the owner's standing rules (skill 0b); v1 rejected |
 | `dust-demo`, `lab` | samplers / scratch bench | not posts |
 
 The first three are not being re-rendered; new videos use the current look.

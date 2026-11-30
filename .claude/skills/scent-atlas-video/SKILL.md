@@ -28,6 +28,34 @@ system, or the user corrects a video (add an entry to the log at the bottom).
 - Bottles as heroes.
 - A product moment that proves the point.
 
+## 0b. Owner's standing rules (2026-11-30): read these first, they override anything below
+
+1. **Never religious or mythological framing.** Don't talk about gods, deities or myths, and never build a concept
+   on them, even when a brand's perfumes carry such names. Talk about the perfumes themselves. Where a product's
+   name is a deity or myth name, call it "their bestseller", "this one"; don't say or caption the name.
+2. **Positive about every brand.** No "is it hype?", "is it honest?", "is it a scam?" framing and no insinuation. It
+   is an open market and the brands are doing great work. Brand features tell the story, the rise, the fascinating
+   fact. Don't talk about how a perfume is reviewed (good or bad) unless the owner asks.
+3. **No text-only scenes.** Every beat is a visual: maps (`IndonesiaMap`/`Globe3D`), flows, diagrams, objects,
+   3D, real clips. The kinetic line sits on top of a visual, never alone.
+4. **Real products, never generic drawings.** Stacks, grids and isotypes use the brand's actual bottle cutouts
+   (shrunk), not bottles drawn in code.
+5. **Bridges, not filler.** Never "okay, one more". Each section must hand over to the next with a real narrative
+   bridge, a line that makes the next part feel inevitable ("But the queue didn't stay in Jakarta."). It is a
+   story, not a list of facts.
+6. **The signature in every video:** at least one moment in our own colours that says "this is us": ember dust,
+   ember particles, a 3D object in the brand palette.
+7. **No source lines at the bottom of scenes. Never.** The only on-screen attribution is the creator's handle on
+   third-party clips (`@handle · TikTok`). Sources live in script.ts comments and the posting notes.
+8. **Social proof as media.** Use real clips or images where they help, e.g. a 2-3s stack of iPhone mockups playing
+   TikTok creators showing the brand, each credited with its handle.
+9. **Always end on the app and a real call to action.**
+   - Show a feature people want, in the real app, tied to the video's topic: the display wall / shelf ("put your
+     Velixir collection on your wall"), friends ("see which ones your friends own"), sign-up, smells-like, layering.
+   - Then the ask: "Comment VELIXIR and we'll send you the link", plus a follow.
+10. **Every new video must look markedly better than the last.** Raise the bar each time: new set pieces, richer 3D,
+    real media. Nothing simple.
+
 ## 1. Pick the format before the topic
 
 - Use the Content Format Radar method (`video/CONTENT_RADAR.md`). Each video is one cell: a content style (what it does)
@@ -109,8 +137,7 @@ Measure it against the ~60s skeleton in section 2b before making it the default.
 - **Mesh and grain:** `mesh-soft` at most once per video (the summary or payoff beat). Grain goes on the ember
   (brand) surface only. No glows.
 - **Safe area:** keep everything that matters between y 250 and y 1520, and x 72 to 1008. The platform UI covers the rest.
-- **Sources:** every stat carries a source line (`<Source>`). Say how a search was filtered (e.g. "perfumes with
-  1,000+ ratings").
+- **Sources:** no on-screen source lines (owner, 2026-11-30, rule 0b.7). Keep sources in script.ts comments and the posting notes.
 
 ## 3b. Signature: recognisable without the logo
 
@@ -283,6 +310,33 @@ small, consistent nuances, and use them every time:
   stories.
 
 ## 9. Lessons log (newest first, add an entry every time)
+
+- **2026-11-30. Owner feedback on Velixir v1 led to the standing rules in section 0b, and v2 was rebuilt on them.**
+  - v1 talked about gods and reviews, asked "is it hype?", used generic code-drawn bottles, ran a text-only rehook,
+    used source lines and had no app CTA. All of that is now banned.
+  - v2 arc: Manhattan traded for Run (1667) -> nutmeg -> 90% of the world's patchouli -> bottles signed elsewhere ->
+    two brothers in Jakarta -> launch day -> 200k bottles / 172 stores -> creators worldwide -> the route reversed ->
+    display wall + friends in the app -> "Comment the word Velixir".
+  - New engine pieces:
+    - `LightGlobe` (globe.tsx): an ivory lit globe with ember routes, a wake and labels. Use it instead of the
+      dark `Globe3D`.
+    - `CountryMap` (map.tsx): Natural Earth country, islands drawn on, pins, and an ember swarm that settles into a
+      counted grid.
+    - `showcase.tsx`: `PhoneMock` (light titanium, clip or app screen), `Turntable` (real bottles on a ring),
+      `MiniStacks` (real shrunk bottles), `Droplets`, `Flow`, `Treaty` (ember wax seal), `FlipDate`, `CommentBox`,
+      `FollowButton`.
+  - App captures: `scripts/capture_velixir.cjs` (local server, scratch users DB) for the display wall, friends and a
+    friend's wall.
+    - The friends leaderboard and podiums show product names. When names must stay off screen, use the walls, or
+      crop real UI pieces (`public/screens/vx-ui-*.png`) and float them beside the phone.
+    - The friend API needs `Content-Type: application/json` and a body.
+  - **Voice and brand names:**
+    - eleven_v4 read "Velixir" best with no pronunciation hint. IPA and respellings made it worse.
+    - Asher's British accent drops the final r ("ve-LIK-sa").
+    - "Velixir now…" was heard as "Valencia now", so rephrase around a name that keeps getting misread.
+    - "Got a Velixir" was heard as "God of Elixir". Read every line back with Whisper and re-take until it's clean
+      (`/tmp` retake loop: render, transcribe, check).
+  - Wikimedia rate-limits downloads (429). fimgs note photos at `o.<id>.jpg` are large and work for spices.
 
 - **2026-11-30. #6 "Velixir: is the hype real?"**
   - The owner approved #5 and every studio-look update; they are now the house look.

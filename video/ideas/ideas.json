@@ -74,11 +74,11 @@
  },
  {
   "id": "IDEA-006",
-  "title": "Velixir: is the hype real?",
-  "hook": "People queued outside a mall in Jakarta before it even opened... for a perfume named after a Greek god.",
-  "angle": "Indonesian 'inspired by' house with Greek-god names and its originals printed in its own catalogue; our engine checks every pairing: Icarus -> Blue Talisman #1 of 140,297, 7 of 15 in the top five, 4 outside the top 200. Ends on: is printing 'inspired by' honest, or just very good marketing?",
-  "format": "Brand investigation x studio + engine receipts (9-part retention structure)",
-  "data": "fetch_assets.py --story velixir (engine ranks of each printed pairing)",
+  "title": "Velixir: the scent route, reversed",
+  "hook": "In 1667, the Dutch gave up Manhattan... to keep one tiny island in Indonesia.",
+  "angle": "Positive brand story: the world sailed to Indonesia for scent (nutmeg, patchouli), the bottles were signed elsewhere, two brothers in Jakarta started Velixir; launch-day queue, 200k bottles in 9 months (their claim), 172 stores, creators worldwide; the route runs the other way. CTA: display wall + friends in the app, comment 'Velixir'.",
+  "format": "Brand story x studio 3D (light globe, maps, real bottles, creator clips)",
+  "data": "brand + retailer claims (script.ts), no engine data",
   "sources": [
    "https://velixirparfums.com/pages/about-us",
    "https://www.beautyhaul.com/blog/bikin-heboh-jakarta-exclusive-launch-velixir-di-beautyhaul-nyaris-sold-out-hitungan-menit",
@@ -86,7 +86,7 @@
   ],
   "status": "rendered",
   "time_sensitive": null,
-  "notes": "Owner idea; first test of the hook/super hook/open loop/3 bodies/payoff structure.",
+  "notes": "v2 rebuilt on the owner's rules (skill 0b). v1 (gods / 'is the hype real?') rejected.",
   "added_by": "owner",
   "added": "2026-11-30"
  }
