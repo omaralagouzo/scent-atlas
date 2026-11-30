@@ -7,7 +7,9 @@ video/pipeline.config.json (not secret). Review state lives in video/pipeline/tr
     python3 video/pipeline/tg.py say "text"              # plain message
     python3 video/pipeline/tg.py send <story> --video out/x.mp4 [--version 2] [--package <posting.json>]
                                                          [--reply-to <video key>] [--note "what changed"]
-    python3 video/pipeline/tg.py poll                    # read replies/buttons into tracker.json, print what's new
+    python3 video/pipeline/tg.py poll [--wait 3600]      # read replies/buttons into tracker.json, print what's new
+                                                         # (--wait: block until the owner writes, max N s)
+    python3 video/pipeline/tg.py typing [--action upload_video]   # "working on it" indicator in the chat
     python3 video/pipeline/tg.py status                  # the tracker, one line per video
 
 Only messages from the configured chat are read; anything else that reaches the bot is ignored.
@@ -32,7 +34,7 @@ VIDEO = Path(__file__).resolve().parent.parent
 CONFIG = VIDEO / "pipeline.config.json"
 TRACKER = VIDEO / "pipeline" / "tracker.json"
 MAX_UPLOAD = 49 * 1024 * 1024   # Bot API upload limit is 50 MB
-VERDICTS = {"ok": "approved", "posted": "posted"}
+VERDICTS = {"ok": "approved", "posted": "approved"}   # one button: approved = final, the owner posts it
 
 
 # ---------------------------------------------------------------------------------------------------------- storage
@@ -143,11 +145,10 @@ def package_html(pkg: dict) -> str:
 
 
 def buttons(key: str, state: str = "sent") -> dict:
-    if state == "posted":
-        return {"inline_keyboard": [[{"text": "📤 Posted", "callback_data": f"noop:{key}"}]]}
-    row = [{"text": "✅ Approved" if state == "approved" else "✅ Approve", "callback_data": f"ok:{key}"},
-           {"text": "📤 Mark posted", "callback_data": f"posted:{key}"}]
-    return {"inline_keyboard": [row]}
+    """One button. Approved means final: the owner posts it. Anything else is a reply with changes."""
+    if state == "approved":
+        return {"inline_keyboard": [[{"text": "✅ Approved", "callback_data": f"noop:{key}"}]]}
+    return {"inline_keyboard": [[{"text": "✅ Approve", "callback_data": f"ok:{key}"}]]}
 
 
 def send(story: str, video: Path, version: int | None, package: Path | None, reply_to: str | None, note: str | None):
@@ -169,7 +170,7 @@ def send(story: str, video: Path, version: int | None, package: Path | None, rep
     head = f"<b>{html.escape(title)}</b> · v{version} · {meta['duration']} s"
     if note:
         head += f"\n<i>{html.escape(note)}</i>"
-    head += "\nReply to this video with changes, or tap Approve."
+    head += "\nReply to this video with changes, or tap Approve when it's final."
     m1 = api("sendVideo", {"chat_id": cid, "caption": head, "parse_mode": "HTML", "supports_streaming": True,
                            "width": meta["width"], "height": meta["height"], "duration": meta["duration"],
                            "reply_parameters": {"message_id": reply_msg, "allow_sending_without_reply": True}
@@ -205,14 +206,29 @@ def key_of_message(t: dict, mid: int | None) -> str | None:
     return None
 
 
-def poll() -> list[dict]:
+def poll(wait: float = 0, quiet: bool = False) -> list[dict]:
     """Read new updates from the owner's chat into the tracker. Returns the new events.
+    wait > 0 long-polls: returns as soon as the owner sends something, or after `wait` seconds.
     Updates are confirmed to Telegram only by the *next* poll's offset, after this one's tracker was saved."""
+    deadline = time.time() + wait
+    while True:
+        events = _poll_once(min(50, max(0, deadline - time.time())))
+        if events or time.time() >= deadline:
+            break
+    for e in events:
+        print(json.dumps(e, ensure_ascii=False))
+    if not events and not quiet:
+        print("nothing new")
+    return events
+
+
+def _poll_once(timeout: float) -> list[dict]:
     t = tracker()
     cid = chat_id()
     seen = {e["update_id"] for e in t["inbox"]} | {f["update_id"] for v in t["videos"].values() for f in v["feedback"]}
-    ups = api("getUpdates", {"offset": t["offset"] or None, "timeout": 0,
-                             "allowed_updates": ["message", "edited_message", "callback_query"]})
+    ups = api("getUpdates", {"offset": t["offset"] or None, "timeout": int(timeout),
+                             "allowed_updates": ["message", "edited_message", "callback_query"]},
+              timeout=timeout + 30)
     events = []
     for u in ups:
         t["offset"] = max(t["offset"], u["update_id"] + 1)
@@ -231,12 +247,14 @@ def poll() -> list[dict]:
                 ev = {"update_id": u["update_id"], "video": key, "kind": v["state"], "at": now()}
                 t["inbox"].append(ev)
                 events.append(ev)
-                try:
-                    api("answerCallbackQuery", {"callback_query_id": q["id"], "text": f"{v['title']} v{v['version']}: {v['state']}"})
-                    api("editMessageReplyMarkup", {"chat_id": cid, "message_id": msg["message_id"],
-                                                   "reply_markup": buttons(key, v["state"])})
-                except RuntimeError as e:
-                    print("  (could not update the buttons:", e, ")")
+                for method, params in (("answerCallbackQuery", {"callback_query_id": q["id"],
+                                                                 "text": f"{v['title']} v{v['version']}: {v['state']}"}),
+                                       ("editMessageReplyMarkup", {"chat_id": cid, "message_id": msg["message_id"],
+                                                                   "reply_markup": buttons(key, v["state"])})):
+                    try:
+                        api(method, params)
+                    except RuntimeError as e:   # a tap answered late (> ~15 s) can't be acknowledged; harmless
+                        print(f"  ({method}: {e})")
             else:
                 try:
                     api("answerCallbackQuery", {"callback_query_id": q["id"]})
@@ -265,10 +283,6 @@ def poll() -> list[dict]:
             t["inbox"].append(ev)
         events.append(ev)
     save(TRACKER, t)
-    for e in events:
-        print(json.dumps(e, ensure_ascii=False))
-    if not events:
-        print("nothing new")
     return events
 
 
@@ -305,7 +319,12 @@ def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("chat-id")
-    sub.add_parser("poll")
+    s = sub.add_parser("poll")
+    s.add_argument("--wait", type=float, default=0, help="long-poll: return when the owner writes, or after N seconds")
+    s = sub.add_parser("typing")
+    s.add_argument("--action", default="typing", help="typing | upload_video | record_video")
+    s = sub.add_parser("rebutton")
+    s.add_argument("key")
     sub.add_parser("status")
     s = sub.add_parser("say")
     s.add_argument("text")
@@ -324,7 +343,13 @@ def main():
     elif a.cmd == "send":
         send(a.story, a.video, a.version, a.package, a.reply_to, a.note)
     elif a.cmd == "poll":
-        poll()
+        poll(a.wait)
+    elif a.cmd == "typing":
+        api("sendChatAction", {"chat_id": chat_id(), "action": a.action})
+    elif a.cmd == "rebutton":   # redraw a video's button (e.g. after the button set changed)
+        v = tracker()["videos"][a.key]
+        api("editMessageReplyMarkup", {"chat_id": chat_id(), "message_id": v["message_ids"][-1],
+                                       "reply_markup": buttons(a.key, v["state"])})
     elif a.cmd == "status":
         status()
 

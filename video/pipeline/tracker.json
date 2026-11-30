@@ -1,5 +1,5 @@
 {
- "offset": 716490750,
+ "offset": 716490751,
  "videos": {
   "bujairami-v1": {
    "story": "bujairami",
@@ -11,9 +11,10 @@
     5,
     6
    ],
-   "state": "sent",
+   "state": "approved",
    "feedback": [],
-   "note": "Test of the review loop: the current final (Asher take, 1.2x). Made before rule 9, so some scenes still carry a source line."
+   "note": "Test of the review loop: the current final (Asher take, 1.2x). Made before rule 9, so some scenes still carry a source line.",
+   "approved_at": "2026-11-30T18:26:21Z"
   }
  },
  "inbox": [
@@ -24,6 +25,12 @@
    "sent": "2026-11-30T18:23:35Z",
    "text": "Yo",
    "kind": "message"
+  },
+  {
+   "update_id": 716490750,
+   "video": "bujairami-v1",
+   "kind": "approved",
+   "at": "2026-11-30T18:26:21Z"
   }
  ]
 }
