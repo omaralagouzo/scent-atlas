@@ -147,6 +147,7 @@ function Loop() {
 
 // ------------------------------------------------------------------------------------------------ 4. body 1: the gods
 function Gods() {
+  const frame = useCurrentFrame()
   const cIndo = useCue('Indonesia', 90)
   const cIc = useCue('Icarus', 175)
   const cAd = useCue('Adonis', 196)
@@ -160,7 +161,7 @@ function Gods() {
       {trio.map((g, i) => (
         <div key={g.id}>
           <Plinth x={xs[i]} top={1150} w={250} h={250} name={g.name} at={cues[i] - 14} />
-          {drops[i].visible && <Bottle id={g.id} x={xs[i]} floor={1152} h={430} lift={drops[i].lift} scaleY={drops[i].scaleY} reflection={0} opacity={interpolate(useCurrentFrame(), [cues[i] - 8, cues[i] - 2], [0, 1], clamp)} />}
+          {drops[i].visible && <Bottle id={g.id} x={xs[i]} floor={1152} h={430} lift={drops[i].lift} scaleY={drops[i].scaleY} reflection={0} opacity={interpolate(frame, [cues[i] - 8, cues[i] - 2], [0, 1], clamp)} />}
         </div>
       ))}
       <AccordTag name="Jakarta, Indonesia · since 2024-25" color={ember[500]} at={cIndo + 2} out={cIc - 10} x={540} y={900} size={34} />
@@ -322,6 +323,7 @@ function Icarus() {
 
 // ------------------------------------------------------------------------------------------------ 9. body 2: top five
 function Top5() {
+  const frame = useCurrentFrame()
   const cues = [useCue('Adonis', 8), useCue('Aphrodite', 34), useCue('Asteria', 62)]
   const cAll = useCue('all', 96)
   const xs = [190, 540, 890]
@@ -332,9 +334,9 @@ function Top5() {
         return (
           <div key={c.velixir.id}>
             <Bottle id={c.original.id} x={xs[i] + 62} floor={FLOOR - 30} h={330} blur={1.5} opacity={0.9} reflection={0.12} />
-            {d.visible && <Bottle id={c.velixir.id} x={xs[i] - 52} floor={FLOOR} h={340} lift={d.lift} scaleY={d.scaleY} reflection={0.18} opacity={interpolate(useCurrentFrame(), [cues[i] - 6, cues[i]], [0, 1], clamp)} />}
+            {d.visible && <Bottle id={c.velixir.id} x={xs[i] - 52} floor={FLOOR} h={340} lift={d.lift} scaleY={d.scaleY} reflection={0.18} opacity={interpolate(frame, [cues[i] - 6, cues[i]], [0, 1], clamp)} />}
             <RankPill rank={c.rank} at={cAll + i * 4} x={xs[i]} y={850} size={40} />
-            <div style={{ position: 'absolute', left: xs[i] - 160, width: 320, top: FLOOR + 40, textAlign: 'center', opacity: interpolate(useCurrentFrame(), [cues[i], cues[i] + 10], [0, 1], clamp) }}>
+            <div style={{ position: 'absolute', left: xs[i] - 160, width: 320, top: FLOOR + 40, textAlign: 'center', opacity: interpolate(frame, [cues[i], cues[i] + 10], [0, 1], clamp) }}>
               <div style={{ fontFamily: font.serif, fontSize: 34, letterSpacing: '0.16em', color: sand[900] }}>{c.velixir.name.toUpperCase()}</div>
               <div style={{ fontFamily: font.sans, fontWeight: 500, fontSize: 24, color: sand[500] }}>for {c.original.name}</div>
             </div>
