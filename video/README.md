@@ -6,8 +6,8 @@ come from the catalog, bottles and notes from the catalog's images, and UI from 
 
 > Remotion is free for individuals and companies with up to 3 people. Larger teams need a company licence.
 
-**Rules, checklist and lessons learned:** `.claude/skills/scent-atlas-video/SKILL.md` (read it before making a video,
-update it when something changes).
+**The playbook (rules, workflow, script structure, series, visual kit, lessons):** `.claude/skills/scent-atlas-video/SKILL.md`.
+Read it before making a video and close the loop after (section 2, step 10). Ideas: `video/ideas/`.
 
 ## Layout
 
@@ -22,6 +22,11 @@ video/
                        ProgressRail, Source, Phone, Callout, Captions), screenrec (ScreenRec / RecWindow:
                        app recordings played as clips, scrolls at real speed, touch indicators)
     spoken.ts          numbers for the narrator (words(), about()): never raw digit groups in voiceover lines
+    components/        studio look (2026-11-29 on): studio (Stage, Bottle, useDrop, Particles, blur transition),
+                       lines (kinetic captions), globe (LightGlobe), map (CountryMap), showcase (PhoneMock,
+                       Turntable, MiniStacks, Droplets, Flow, Treaty, FlipDate, CommentBox, FollowButton),
+                       props (Plinth, Laurel, Queue, Reel, Pane, Note), objects (AccordTubes, FillGrid, Blotter,
+                       FocusRing), sugar3d, series (SeriesCard: the series opener); see the skill, section 5
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
   src/data/            story data JSON (generated, committed so the composition builds)
   scripts/

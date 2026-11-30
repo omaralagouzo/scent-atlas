@@ -1,0 +1,365 @@
+"""The idea bank, as data: every series (promise line, opener, template, app beat, CTA word) and its episodes.
+
+    python3 video/ideas/build_ideas.py        -> writes video/ideas/ideas.json and video/ideas/SERIES.md
+
+Edit THIS file to add series or episodes; re-run it. Statuses and story ids already in ideas.json are kept (a session
+that makes an episode sets status/story in ideas.json and bumps nothing here). Hooks are drafts: every fact is checked
+in the research step before it is scripted (playbook, section 2), and every episode follows the owner's rules
+(positive, no deity names, real products, app + comment CTA).
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+# ------------------------------------------------------------------------------------------------------------ series
+# key: (name, promise line said at the bridge, SeriesCard tagline, recurring set piece, episode template, app beat, CTA word)
+SERIES = {
+    "nose": dict(
+        name="Behind the Nose", tagline="the people behind the fragrance internet",
+        promise="This is Behind the Nose: the series on the people who made fragrance a conversation, and how they got here.",
+        set_piece="their real clips in a stack of PhoneMocks + a Turntable of their signature bottles (real cutouts)",
+        template="hook (a surprising moment from their story) -> super hook (how big they are now) -> series line -> where it started -> the turn that made them -> their signature scents -> payoff (callback to the hook) -> app -> CTA",
+        app="smells-like on their signature scent, or add it to your wishlist / display wall", cta="the creator's name",
+        notes="Positive only. Research their own interviews and videos first; credit every clip. Check the exact handle spelling.",
+    ),
+    "house": dict(
+        name="House Story", tagline="the houses that shaped perfume",
+        promise="This is House Story: how the great perfume houses were built, one house at a time.",
+        set_piece="LightGlobe pin on the house's city + a Plinth line-up of its icons + a FlipDate for the founding year",
+        template="hook (the founding fact nobody knows) -> super hook (what the house is today) -> series line -> the founder -> the breakthrough perfume -> the signature style -> payoff -> app -> CTA",
+        app="the house's perfumes in the app, with smells-like on its icon", cta="the house name",
+        notes="Use well-documented history; brand myths are said as 'the house says'.",
+    ),
+    "rising": dict(
+        name="Rising Houses", tagline="the new names everyone's talking about",
+        promise="This is Rising Houses: the newer perfume brands taking over, and how they did it.",
+        set_piece="CountryMap of the home country + MiniStacks of their real bottles + creator clips in PhoneMocks",
+        template="hook (the moment it blew up) -> super hook (the scale now) -> series line -> where they started -> what they did differently -> the launch / viral moment -> payoff -> app -> CTA",
+        app="add their bottles to your display wall; compare shelves with friends", cta="the brand name",
+        notes="Episode 1 = Velixir (made), Bujairami was the pilot. Their numbers are their claims ('they say'). Never 'hype'.",
+    ),
+    "icon": dict(
+        name="The Icon", tagline="one legendary bottle, the whole story",
+        promise="This is The Icon: one legendary perfume, and the story inside the bottle.",
+        set_piece="the hero bottle on a Plinth + its pyramid built from real note photos + a LightGlobe/FlipDate for its origin",
+        template="hook (the surprising origin) -> super hook (how big it became) -> series line -> how it was made -> what's inside (notes as real objects) -> why it worked -> payoff -> app -> CTA",
+        app="its page: pyramid, accords, smells-like, layering ideas", cta="the perfume's name",
+        notes="Catalogue numbers (ratings, launch year, notes) come from fetch_assets.",
+    ),
+    "inside": dict(
+        name="Inside the Bottle", tagline="how perfume is actually made",
+        promise="This is Inside the Bottle: how perfume is really made, step by step.",
+        set_piece="3D process diagrams (still, flask, field-to-bottle Flow) + real material photos as objects",
+        template="hook (the astonishing number or process) -> super hook (why it matters for what you wear) -> series line -> step 1 -> step 2 -> step 3 -> payoff -> app -> CTA",
+        app="the notes library: tap the material to see every perfume built on it", cta="the material",
+        notes="Process facts from reputable sources (perfumery houses, suppliers, encyclopedias).",
+    ),
+    "science": dict(
+        name="Scent Science", tagline="what science says about how perfume works",
+        promise="This is Scent Science: what's really happening between your perfume, your skin and your brain.",
+        set_piece="3D molecules (ember atoms) + the Blotter + a body/skin cross-section diagram",
+        template="hook (the myth or the everyday mystery) -> super hook (the surprising science) -> series line -> mechanism 1 -> mechanism 2 -> what to do about it -> payoff -> app -> CTA",
+        app="accords and the pyramid on any perfume page (what fades first, what stays)", cta="LAST (or the topic word)",
+        notes="Cite studies in script.ts comments; say 'research suggests' where it's not settled.",
+    ),
+    "numbers": dict(
+        name="The Numbers", tagline="what our data says about perfume",
+        promise="This is The Numbers: what over a hundred and forty thousand perfumes tell us about the industry.",
+        set_piece="3D data metaphors (sugar cubes, AccordTubes, FillGrid) built only from catalogue numbers",
+        template="hook (a named bottle + a counter-intuitive number) -> super hook (the trend) -> series line -> beat 1 -> beat 2 -> the twist -> payoff with a judgment question -> app -> CTA",
+        app="the matching search / filter in the app (accords, notes, years)", cta="DATA (or the topic word)",
+        notes="Episode 1 = The Sugar Era (made). Every number from fetch_assets; trends people argue about drive comments.",
+    ),
+    "note": dict(
+        name="One Note", tagline="one ingredient, everything about it",
+        promise="This is One Note: one ingredient, where it comes from, and the perfumes built on it.",
+        set_piece="the material as a real photo cutout + LightGlobe of where it grows + a Turntable of famous perfumes built on it",
+        template="hook (the surprising fact about the material) -> super hook (how many perfumes use it: catalogue count) -> series line -> where it grows -> how it becomes a note -> what it smells like / pairs with -> payoff -> app -> CTA",
+        app="the Notes library page for the note (every perfume built on it)", cta="the note's name",
+        notes="perfume_count per note from the catalogue; photos via fimgs sastojci o.<id>.jpg.",
+    ),
+    "perfumer": dict(
+        name="The Nose", tagline="the perfumers behind the bottles you know",
+        promise="This is The Nose: the perfumers behind the bottles you know, and their signature.",
+        set_piece="a Plinth gallery of their real bottles + a FlipDate timeline + their signature material as an object",
+        template="hook (a famous bottle + 'the same person made…') -> super hook (their catalogue count) -> series line -> how they started -> the breakthrough -> their signature style -> payoff -> app -> CTA",
+        app="smells-like / the perfumes they made", cta="the perfumer's name",
+        notes="Perfume counts from the catalogue's perfumers field.",
+    ),
+    "history": dict(
+        name="Scent History", tagline="the moments that changed how the world smells",
+        promise="This is Scent History: the moments that changed how the world smells.",
+        set_piece="LightGlobe + Treaty / FlipDate for the date + the bottle of the moment as an object",
+        template="hook (the moment) -> super hook (what it changed) -> series line -> before -> the moment -> after (what we wear because of it) -> payoff -> app -> CTA",
+        app="perfumes from that era / that family in the app", cta="the year or the name",
+        notes="Hook the Velixir v2 way: a historic fact people retell.",
+    ),
+    "twin": dict(
+        name="Twin Files", tagline="the bottles that smell closest",
+        promise="This is Twin Files: when two bottles smell close, and what our engine says about why.",
+        set_piece="the two bottles face to face (split warm/cool Stage) + the Reel landing on the match + ScoreRing",
+        template="hook (a loved bottle + 'what smells closest?') -> super hook (the engine searched 140k) -> series line -> the closest -> what they share (notes as objects) -> what's different -> payoff -> app -> CTA",
+        app="smells-like and dupes on the original's page", cta="the original's name",
+        notes="Positive about both houses: same mood, different bottle. Engine numbers only.",
+    ),
+    "layer": dict(
+        name="Layer Lab", tagline="two perfumes, one new scent",
+        promise="This is Layer Lab: two perfumes, one new scent, and why they work together.",
+        set_piece="two bottles pouring into one glass (Flow + FillGrid) + the pyramid merging",
+        template="hook (an unexpected pair) -> super hook (why layering works) -> series line -> bottle A -> bottle B -> what they make together -> payoff -> app -> CTA",
+        app="Layering in the app: verdict, how to, community votes", cta="LAYER",
+        notes="Pairs from the app's curated / community layering data.",
+    ),
+    "arabia": dict(
+        name="Scent of Arabia", tagline="the perfume culture of the Gulf and beyond",
+        promise="This is Scent of Arabia: the perfume culture of the Gulf, from oud to bakhoor.",
+        set_piece="CountryMap of the region + real material photos (oud chips, rose, saffron) + a Flow of smoke particles",
+        template="hook (the tradition or fact) -> super hook (how it shapes perfume worldwide) -> series line -> the tradition -> the material -> how it's worn today -> payoff -> app -> CTA",
+        app="the notes library (oud, saffron, rose) and Middle Eastern houses in the app", cta="the material or the tradition",
+        notes="Respectful and celebratory; cultural, not religious framing.",
+    ),
+}
+
+# ------------------------------------------------------------------------------------------------------------ episodes
+# (title, hook draft, angle) per series. Hooks are drafts: verify every fact before scripting.
+EP: dict[str, list[tuple[str, str, str]]] = {
+    "nose": [
+        ("Jeremy Fragrance", "One word turned a German fragrance reviewer into one of the most recognised faces online.", "From early reviews to the catchphrase era; his most-loved picks."),
+        ("Fragrance Flan (owner's pick, check spelling)", "Draft after research: the moment their channel took off.", "Origin story, style, signature recommendations."),
+        ("Calcolone (owner's pick, check spelling)", "Draft after research: the moment their channel took off.", "Origin story, style, signature recommendations."),
+        ("Demi Rawling", "Draft after research: from her first video to a household name in fragrance.", "Her path, her signature taste, her community."),
+        ("Gents Scents", "Draft after research: the reviewer many people learned fragrance from.", "Origin, teaching style, signature scents."),
+        ("Aaron Terence Hughes", "Draft after research: the long-form reviewer with a loyal following.", "His story, his style, his top picks."),
+        ("Chris Daceo", "Draft after research: how he became the go-to for new releases.", "New-release coverage, origin, favourites."),
+        ("Mike (Colognes & Kicks)", "Draft after research: from sneakers to scent.", "Crossing from sneaker culture into fragrance."),
+        ("TLTG Reviews", "Draft after research: the channel built on honest top lists.", "Origin, format, signature picks."),
+        ("Redolessence", "Draft after research: the niche explorer.", "Niche discoveries and the community he built."),
+        ("Fragrance Bros", "Draft after research: two friends, one camera, a whole community.", "Duo dynamic, origin, picks."),
+        ("The fragrance creators of the Middle East", "Draft after research: the Gulf creators shaping what the world wears.", "A group episode: three creators from the region."),
+    ],
+    "house": [
+        ("Chanel", "The world's most famous perfume is named after a sample number.", "Ernest Beaux's samples, No 5, the house's perfume dynasty."),
+        ("Guerlain", "One family has been making perfume in Paris since eighteen twenty-eight.", "Five generations, Jicky, Shalimar, the Guerlinade."),
+        ("Diptyque", "The cult perfume brand started as a fabric shop on a Paris boulevard.", "Three friends, 34 boulevard Saint-Germain, candles to perfume."),
+        ("Le Labo", "Every Le Labo name tells you how many ingredients are inside.", "The naming system, the lab-made-to-order idea, Santal 33's rise."),
+        ("Byredo", "One of perfume's coolest houses was started by a former basketball player.", "Ben Gorham's path, Stockholm, memories as perfumes."),
+        ("Kilian Paris", "A cognac family heir started one of luxury perfume's boldest houses.", "Kilian Hennessy, the lockable bottles, the cognac link."),
+        ("Maison Francis Kurkdjian", "He made a perfume icon at twenty-five, then built his own house.", "Le Male at 25, MFK, BR540."),
+        ("Amouage", "A perfume house founded in Oman in nineteen eighty-three set out to make the world's most luxurious perfume.", "Oman, frankincense, the house today (positive)."),
+        ("Parfums de Marly", "A modern perfume house named after the horse shows of Louis XV.", "The equestrian story, Layton, Delina."),
+        ("Xerjoff", "An Italian house that treats bottles like jewellery.", "Sergio Momo, Turin, craftsmanship."),
+        ("Nishane", "A perfume house from Istanbul went global in a decade.", "Turkey's perfume heritage, Hacivat, the rise."),
+        ("Jean Paul Gaultier", "A fashion rebel put perfume in a tin can.", "Le Male's tin, the torso bottle, the brand's playfulness."),
+        ("Dior", "Christian Dior launched his perfume the same year as his first collection.", "Miss Dior 1947, Sauvage, the house of fragrance."),
+        ("Hermès", "Hermès made perfume from the saddle workshop up.", "Craft, Terre d'Hermès, the in-house perfumers."),
+        ("Initio", "A house built on the idea that scent can be attraction.", "Founding story, the bestsellers, its niche rise."),
+    ],
+    "rising": [
+        ("Velixir (made)", "In sixteen sixty-seven, the Dutch gave up Manhattan to keep one tiny island in Indonesia.", "Episode 1, already made: the scent route reversed."),
+        ("Lattafa", "A brand from the UAE became one of the most-talked-about names in perfume.", "Origins, Khamrah, the TikTok wave, the scale now."),
+        ("French Avenue", "Draft after research: the fast-rising house with a French name.", "Origin, the hits, the community."),
+        ("Maison Alhambra", "Draft after research: the house everyone keeps recommending.", "Origin, range, the rise."),
+        ("Armaf", "One bottle from Armaf became one of the most famous in men's fragrance.", "Club de Nuit Intense, the house's range, growth."),
+        ("Afnan", "Draft after research: the 9pm phenomenon.", "Afnan's story, 9pm, the range."),
+        ("Rasasi", "Draft after research: the Dubai house since the seventies.", "Heritage, Hawas, global reach."),
+        ("Al Haramain", "Draft after research: from a small shop to a global name.", "Origin, Amber Oud, the range."),
+        ("Ajmal", "Draft after research: a family perfume house with deep roots.", "Family story, attars, modern lines."),
+        ("Kayali", "A perfume line started by a beauty creator became a bestseller.", "Mona Kattan, the numbered names, the gourmand wave."),
+        ("Ex Nihilo", "Draft after research: a Paris house built on custom perfume.", "The bespoke concept, Blue Talisman."),
+        ("Alexandria Fragrances", "Draft after research: the house loved for its takes on niche icons.", "Origin, community, range."),
+        ("Bujairami (made, pilot)", "Bujairami put out only four fragrances in twenty twenty.", "Pilot episode, already made."),
+    ],
+    "icon": [
+        ("Chanel No 5", "The most famous perfume in the world was the fifth sample on a tray.", "Ernest Beaux, aldehydes, the number."),
+        ("Shalimar", "A perfume inspired by a love story and a garden.", "Guerlain, 1925, vanilla."),
+        ("Angel (Mugler)", "In nineteen ninety-two, one perfume smelled like dessert, and changed everything.", "The first modern gourmand; links to The Sugar Era."),
+        ("CK One", "In nineteen ninety-four, one bottle said a perfume could be for everyone.", "Unisex before unisex was normal."),
+        ("Cool Water", "One blue bottle in nineteen eighty-eight made the whole world smell like the sea.", "The aquatic wave."),
+        ("Acqua di Giò", "A summer on an Italian island became one of the best-known men's perfumes.", "Pantelleria, 1996, the fresh era."),
+        ("Le Male", "A perfume that came in a tin can became a pop icon.", "The torso bottle, the tin, 1995."),
+        ("Baccarat Rouge 540", "A perfume made for a crystal maker's anniversary became the scent of a decade.", "Baccarat's 250th, Kurkdjian, the BR540 effect."),
+        ("Aventus", "Draft after research: the most talked-about men's perfume of the 2010s.", "Its rise, its style, its family of twins (positive)."),
+        ("Sauvage", "Draft after research: the blue bottle you've probably smelled today.", "The launch, the scale (reported), the family."),
+        ("La Vie Est Belle", "Draft after research: the smile-shaped bottle.", "Its rise, the gourmand-iris idea."),
+        ("Light Blue", "Draft after research: the summer bottle that never left.", "Its story, its lasting popularity (catalogue ratings)."),
+        ("Terre d'Hermès", "Draft after research: a perfume about the earth.", "Ellena, minimalism."),
+        ("Khamrah", "Draft after research: the bottle that made a whole generation look East.", "Lattafa, the gourmand spice, its rise."),
+        ("Santal 33", "Draft after research: the scent of a city's coffee shops.", "Le Labo, sandalwood, cult status."),
+        ("Oud Wood", "Draft after research: how oud entered Western designer perfume.", "Tom Ford, the oud wave."),
+        ("Tobacco Vanille", "Draft after research: the cosy icon.", "Tom Ford Private Blend."),
+        ("Delina", "Draft after research: the pink bottle with the horse.", "PdM, rose-lychee, its rise."),
+        ("Cloud (Ariana Grande)", "Draft after research: a pop star's perfume with a cult following.", "Celebrity perfume done right."),
+        ("Black Opium", "Draft after research: coffee in a perfume.", "YSL, the coffee note's moment."),
+    ],
+    "inside": [
+        ("How perfume is made, start to finish", "One bottle of perfume can hold over a hundred ingredients.", "Brief to formula to maceration to bottle."),
+        ("Rose: thousands of kilos for one", "It takes thousands of kilos of rose petals to make one kilo of rose oil.", "Harvest, distillation, rose otto vs absolute."),
+        ("Jasmine picked at dawn", "Jasmine is picked before sunrise, by hand, flower by flower.", "Grasse and India, enfleurage history, absolutes."),
+        ("Iris: the three-year root", "The most expensive note in perfume comes from a root that rests for years.", "Orris butter, ageing rhizomes, why iris is precious."),
+        ("Vanilla: pollinated by hand", "Almost every vanilla flower is pollinated by hand.", "Edmond Albius, curing, Madagascar."),
+        ("Ambergris: the ocean's treasure", "One of perfume's rarest ingredients floats in the sea.", "What it is, why it's prized, modern alternatives."),
+        ("Oud: wood that fights back", "Real oud only forms when a tree is infected.", "Our take: process in 3D, the accord."),
+        ("Steam distillation in 3D", "Most essential oils are made with steam.", "The still, explained visually."),
+        ("Synthetics: the molecules that made modern perfume", "Some of the most loved smells don't exist in nature.", "Coumarin, aldehydes, Iso E Super, ambroxan."),
+        ("EDT, EDP, Parfum, Extrait", "The word on your bottle tells you how much perfume is inside.", "Concentrations, what changes."),
+        ("Why perfumes get reformulated", "Your favourite bottle may not smell like it did ten years ago, and here's why.", "Regulation, materials, positive framing."),
+        ("Maceration: why new bottles change", "A new bottle can smell different after a few weeks.", "Maceration and air in the bottle."),
+    ],
+    "science": [
+        ("Sillage vs projection vs longevity", "Three words get mixed up all the time, and they're not the same thing.", "3D scent cloud: trail, bubble, hours."),
+        ("Why you stop smelling your own perfume", "Ten minutes after spraying, you can't smell it. Everyone else can.", "Olfactory adaptation."),
+        ("Why it smells different on you", "The same perfume can smell different on two people.", "Skin chemistry, oil, temperature."),
+        ("How to make perfume last longer", "Most people spray perfume on the wrong surface.", "Moisturised skin, clothes, hair, layering with unscented lotion."),
+        ("Don't rub your wrists", "Rubbing your wrists after spraying changes how it smells.", "Friction and the top notes."),
+        ("Where to keep your bottles", "The bathroom is the worst place for your perfume.", "Heat, light, humidity."),
+        ("The coffee-bean myth", "Coffee beans at the perfume counter might not do what you think.", "What the research says."),
+        ("Smell and memory", "A smell can bring back a memory faster than a photo.", "The olfactory bulb and the limbic system."),
+        ("Why some people can't smell some musks", "Some people can't smell certain musks at all.", "Specific anosmia."),
+        ("Why perfume is louder in summer", "The same spray can be twice as loud on a hot day.", "Heat and evaporation."),
+        ("Does perfume expire?", "Your perfume probably lasts longer than you think.", "Shelf life, signs it's turned."),
+        ("Top, heart, base: the timeline", "Every perfume is a story in three acts.", "Molecule weight and timing, our own visual spin."),
+    ],
+    "numbers": [
+        ("The Sugar Era (made)", "Invictus used to smell like the sea. Its newest Elixir? Vanilla.", "Episode 1, already made."),
+        ("The most-used note on earth", "One note appears in more perfumes than any other.", "Note perfume_count ranking (catalogue)."),
+        ("The rise of oud", "Oud went from rare to everywhere.", "Oud launches by year (catalogue)."),
+        ("The unisex takeover", "More new perfumes are now made for everyone than for men or women.", "Gender share by year (catalogue)."),
+        ("The Elixir explosion", "Count the perfumes with 'Elixir' in their name, year by year.", "Names by year (catalogue)."),
+        ("The year with the most launches", "Draft after data: more perfumes launched in one recent year than in whole decades.", "Launches per year (catalogue)."),
+        ("The most-copied perfumes", "One perfume has more twins than any other.", "Dupe links per original (catalogue)."),
+        ("Fresh vs sweet: who's winning", "Draft after data: the fresh perfume isn't dead.", "Lead accords over time."),
+        ("The most prolific perfumers", "One perfumer has signed more perfumes than anyone else in our catalogue.", "Perfumers field counts."),
+        ("How many notes in a perfume?", "Draft after data: perfumes are getting more complex, or simpler.", "Average notes per perfume by year."),
+        ("The pistachio moment", "Draft after data: a nut became the trend of the year.", "Pistachio launches by year."),
+        ("Cherry: the comeback", "Draft after data: cherry is back.", "Cherry note by year."),
+    ],
+    "note": [
+        ("Vanilla", "The world's favourite perfume note is pollinated by hand.", "Madagascar, curing, perfumes built on it."),
+        ("Rose", "Draft after research: the most loved flower in perfume.", "Taif, Bulgaria, Grasse; rose perfumes."),
+        ("Oud", "Draft after research: the note that crossed the world.", "Agarwood, the accord, famous oud perfumes."),
+        ("Iris", "Draft after research: the most expensive root in perfume.", "Orris, powdery, famous iris perfumes."),
+        ("Vetiver", "Draft after research: a grass root that smells like rain on earth.", "Haiti, Java, vetiver perfumes."),
+        ("Patchouli", "Nine in ten drops of the world's patchouli come from one country.", "Indonesia, the leaf, chypres."),
+        ("Sandalwood", "Draft after research: the creamy wood.", "Mysore, Australia, sandalwood perfumes."),
+        ("Bergamot", "Draft after research: the citrus in almost every perfume.", "Calabria, Earl Grey, fresh perfumes."),
+        ("Lavender", "Draft after research: the backbone of the barbershop scent.", "Provence, fougères."),
+        ("Tonka", "Draft after research: the bean behind the warm sweetness.", "Coumarin, gourmands."),
+        ("Saffron", "Draft after research: the most expensive spice, in perfume.", "Harvest by hand, saffron perfumes."),
+        ("Amber", "Amber in perfume isn't amber at all.", "The fantasy accord explained."),
+        ("Musk", "Draft after research: the note in more perfumes than any other.", "From history to clean musks."),
+        ("Leather", "Draft after research: how a perfume smells like leather.", "Birch tar, suede accords."),
+        ("Tobacco", "Draft after research: a cosy smell in a bottle.", "Tobacco absolute, famous tobacco perfumes."),
+        ("Coffee", "Draft after research: the morning in a bottle.", "Coffee perfumes."),
+        ("Pistachio", "Draft after research: the newest gourmand star.", "Trend + perfumes."),
+        ("Neroli", "Draft after research: the blossom of the bitter orange.", "Orange blossom vs neroli vs petitgrain."),
+        ("Incense", "Draft after research: the smoke that travelled the world.", "Frankincense, Oman, incense perfumes."),
+        ("Fig", "Draft after research: a fruit, a leaf and a tree in one note.", "Fig perfumes."),
+    ],
+    "perfumer": [
+        ("Francis Kurkdjian", "The man behind Le Male also made Baccarat Rouge five-forty.", "His path, MFK, signature."),
+        ("Alberto Morillas", "Draft after research: you've probably smelled his work today.", "Acqua di Giò, CK One, his style."),
+        ("Olivier Cresp", "Draft after research: the perfumer behind Angel.", "The gourmand breakthrough."),
+        ("Dominique Ropion", "Draft after research: a master of the big floral.", "Signature works."),
+        ("Jean-Claude Ellena", "Draft after research: the minimalist.", "Hermès, less is more."),
+        ("Ernest Beaux", "Draft after research: the perfumer of No 5.", "Aldehydes, Russia to Paris."),
+        ("Jacques Guerlain", "Draft after research: Shalimar's maker.", "Guerlain dynasty."),
+        ("Germaine Cellier", "Draft after research: the rule-breaker of the forties.", "Bandit, Fracas."),
+        ("Quentin Bisch", "Draft after research: the new generation.", "His recent hits."),
+        ("Christine Nagel", "Draft after research: Hermès' in-house perfumer.", "Signature works."),
+    ],
+    "history": [
+        ("1709: Eau de Cologne", "The word 'cologne' comes from a German city.", "Farina, Cologne, the first fresh perfume."),
+        ("1882: the first synthetic", "In eighteen eighty-two, a perfume used a molecule made in a lab.", "Fougère Royale, coumarin."),
+        ("1889: Jicky", "Draft after research: the first modern perfume.", "Guerlain, abstraction."),
+        ("1921: No 5 and the aldehydes", "Draft after research: the year perfume went abstract.", "Aldehydes, Chanel."),
+        ("1947: the New Look and Miss Dior", "Draft after research: fashion meets perfume.", "Dior's launch."),
+        ("1988-1994: the fresh decade", "Draft after research: the world decided to smell clean.", "Cool Water, Acqua di Giò, CK One."),
+        ("1992: dessert enters perfume", "Draft after research: Angel and the gourmand.", "Links to The Sugar Era."),
+        ("The spice routes", "Draft after research: the world traded empires for spices.", "Nutmeg, clove, pepper, trade routes (globe)."),
+        ("The TikTok era", "Draft after research: the app that changed how perfume is sold.", "Creators, Arabian houses, the new discovery."),
+        ("Grasse: the perfume capital", "Draft after research: a leather town became the world's perfume capital.", "Tanners, gloves, flowers."),
+    ],
+    "twin": [
+        ("Baccarat Rouge 540: what smells closest?", "We searched over a hundred and forty thousand perfumes for the closest thing to Baccarat Rouge.", "Engine ranking, shared notes."),
+        ("Aventus: what smells closest?", "Draft after data.", "Engine ranking."),
+        ("Santal 33: what smells closest?", "Draft after data.", "Engine ranking."),
+        ("Oud Wood: what smells closest?", "Draft after data.", "Engine ranking."),
+        ("Tobacco Vanille: what smells closest?", "Draft after data.", "Engine ranking."),
+        ("Erba Pura: what smells closest?", "Draft after data.", "Engine ranking."),
+        ("Delina: what smells closest?", "Draft after data.", "Engine ranking."),
+        ("Layton: what smells closest?", "Draft after data.", "Engine ranking."),
+        ("Lost Cherry: what smells closest?", "Draft after data.", "Engine ranking."),
+        ("Grand Soir: what smells closest?", "Draft after data.", "Engine ranking."),
+    ],
+    "layer": [
+        ("Vanilla + citrus", "Draft after data: two opposites that work.", "From the app's layering data."),
+        ("Oud + rose", "Draft after data: the classic Middle Eastern pair.", "From the app's layering data."),
+        ("The community's top pair", "Draft after data: the most upvoted layering combo in the app.", "Community votes."),
+        ("Fresh + woody for the office", "Draft after data.", "Layering data."),
+        ("Your two most-owned bottles", "Draft after data: the pair most people already have.", "Collection data (aggregate)."),
+        ("A designer + an Arabian house", "Draft after data.", "Layering data."),
+    ],
+    "arabia": [
+        ("Bakhoor: perfume you burn", "Draft after research: in the Gulf, homes are perfumed with smoke.", "Bakhoor, mabkhara, the ritual."),
+        ("Attar: perfume oil", "Draft after research: perfume without alcohol, older than the bottle.", "Attars, oils, how they're worn."),
+        ("Taif roses", "Draft after research: the roses harvested in the mountains of Arabia.", "Taif, the harvest, rose oil."),
+        ("Oud culture", "Draft after research: where oud means hospitality.", "Wood, oil, oud in daily life."),
+        ("Layering, Gulf style", "Draft after research: the region where layering was always normal.", "Oils + sprays + bakhoor."),
+        ("Frankincense: Oman's gift", "Draft after research: a resin that was worth its weight in trade.", "Oman, the trade, perfume today."),
+        ("Saffron and amber in Arabian perfumery", "Draft after research.", "Signature materials."),
+        ("The perfume souks", "Draft after research: the markets where perfume is made in front of you.", "Souks, custom blends."),
+    ],
+}
+
+PRIORITY = ["rising", "icon", "science", "numbers", "note", "house", "nose", "inside", "history", "twin", "perfumer", "layer", "arabia"]
+
+
+def main() -> None:
+    path = HERE / "ideas.json"
+    old = {i["id"]: i for i in json.loads(path.read_text())} if path.exists() else {}
+    out = [i for i in old.values() if not i.get("series")]  # the pre-series ideas (IDEA-001..006) stay as they are
+    for key, eps in EP.items():
+        s = SERIES[key]
+        for n, (title, hook, angle) in enumerate(eps, 1):
+            iid = f"{key.upper()}-{n:02d}"
+            prev = old.get(iid, {})
+            made = "(made" in title
+            out.append({
+                "id": iid, "series": key, "series_name": s["name"], "episode": n, "title": title.replace(" (made)", "").replace(" (made, pilot)", ""),
+                "hook": hook, "angle": angle, "app": s["app"], "cta_word": s["cta"],
+                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era"}.get(title.split(" (")[0])),
+                "priority": PRIORITY.index(key) + 1, "notes": prev.get("notes", ""), "added_by": "claude", "added": prev.get("added", "2026-11-30"),
+            })
+    path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    md = ["# Series and episodes\n",
+          "Generated by `video/ideas/build_ideas.py` (edit that file, then re-run). Episode statuses live in `ideas.json`.",
+          "How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-4). The series line is said at the",
+          "**bridge after the super hook, never first**, over `SeriesCard` (`video/src/engine/components/series.tsx`).\n"]
+    total = 0
+    for key in PRIORITY:
+        s = SERIES[key]
+        eps = EP[key]
+        total += len(eps)
+        md += [f"## {s['name']}  (`{key}`, {len(eps)} episodes)\n",
+               f"- **Promise line (at the bridge):** \"{s['promise']}\"",
+               f"- **SeriesCard tagline:** {s['tagline']}",
+               f"- **Recurring set piece:** {s['set_piece']}",
+               f"- **Template:** {s['template']}",
+               f"- **App beat:** {s['app']}",
+               f"- **CTA:** \"Comment the word {('[' + s['cta'][4:] + ']') if s['cta'].startswith('the ') else s['cta']} and we'll send you the link. And follow for episode N+1.\"",
+               f"- **Notes:** {s['notes']}\n",
+               "| # | Episode | Hook draft | Angle |", "|---|---|---|---|"]
+        for n, (title, hook, angle) in enumerate(eps, 1):
+            md.append(f"| {n} | {title} | {hook} | {angle} |")
+        md.append("")
+    md.insert(4, f"**{len(SERIES)} series, {total} episodes.** Every series is open-ended: new brands, creators, notes and perfumes extend it.\n")
+    (HERE / "SERIES.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    print(f"{len(SERIES)} series, {total} episodes -> ideas.json ({len(out)} ideas), SERIES.md")
+
+
+if __name__ == "__main__":
+    main()
