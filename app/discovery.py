@@ -805,6 +805,8 @@ def auto_approvable(row: dict) -> tuple[bool, str]:
     brand's own site or by two independent sites, confident notes, and a bottle image that passed the vision check."""
     if row["state"] != "complete":
         return False, "not complete"
+    if (row.get("origin") or "").startswith("import:"):
+        return False, "imported for the owner to review"     # a batch prepared on purpose (e.g. one brand) waits for you
     if row["duplicate_of"]:
         return False, "looks like a catalogue perfume"
     conf = _jl(row["confidence"], {})
