@@ -185,10 +185,12 @@ export function AccordTag({ name, color, at, x, y, size = 30, out }: { name: str
  */
 function BlurDissolve({ children, presentationDirection, presentationProgress: p }: TransitionPresentationComponentProps<Record<string, never>>) {
   const e = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2
+  // the outgoing scene stays opaque (it only goes soft and drifts); the incoming one fades in over it, so the frame
+  // never dips to the background between the two (two half-transparent scenes read as a grey flash)
   if (presentationDirection === 'exiting') {
-    return <AbsoluteFill style={{ opacity: 1 - e, filter: `blur(${e * 22}px)`, transform: `scale(${1 + e * 0.04}) translateY(${-e * 30}px)` }}>{children}</AbsoluteFill>
+    return <AbsoluteFill style={{ filter: `blur(${e * 22}px)`, transform: `scale(${1 + e * 0.04}) translateY(${-e * 30}px)` }}>{children}</AbsoluteFill>
   }
-  return <AbsoluteFill style={{ opacity: Math.min(1, e * 1.4), filter: `blur(${(1 - e) * 18}px)`, transform: `scale(${1.03 - e * 0.03})` }}>{children}</AbsoluteFill>
+  return <AbsoluteFill style={{ opacity: e, filter: `blur(${(1 - e) * 18}px)`, transform: `scale(${1.03 - e * 0.03})` }}>{children}</AbsoluteFill>
 }
 export function blurDissolve(): TransitionPresentation<Record<string, never>> {
   return { component: BlurDissolve, props: {} }

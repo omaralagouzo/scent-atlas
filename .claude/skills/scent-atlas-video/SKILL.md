@@ -297,6 +297,10 @@ small, consistent nuances, and use them every time:
   - The first queue drawing read as grey blobs. Fewer, larger figures with clothing colours, heads and legs read as
     people.
   - Asher reads "Velixir" non-rhotic ("ve-LIK-sa"), like British "elixir". The owner should listen.
+  - **The blur dissolve dipped to grey** for a few frames (in #5 too): both scenes were half transparent over the
+    composition's black. Fixed: the outgoing scene stays opaque, the incoming one fades in over it, and `Story` paints
+    a sand backdrop.
+  - Drops from high up crossed the captions. Drop from about 340px and fade the bottle in over the first frames.
 
 - **2026-11-29. #5 "The sugar era" (perfume turned into dessert): first video in the studio look.**
   - Built on the competitor study (section 2b) and the owner's new rules (section 3d).

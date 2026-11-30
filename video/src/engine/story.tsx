@@ -59,7 +59,7 @@ export function beatStarts(beats: Beat[]) {
 export function Story({ beats, bed, bedVolume = 0.18, voFolder, cues = {} }: { beats: Beat[]; bed?: string; bedVolume?: number; voFolder?: string; cues?: Record<string, VoWord[]> }) {
   const { starts } = beatStarts(beats)
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={{ background: '#fbf8f3' }}>
       <TransitionSeries>
         {beats.flatMap((b, i) => {
           const seq = (

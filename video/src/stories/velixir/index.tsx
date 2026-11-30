@@ -154,13 +154,13 @@ function Gods() {
   const trio = [ICARUS.velixir, PAIRS[0].velixir, PAIRS[1].velixir]
   const cues = [cIc, cAd, cAp]
   const xs = [220, 540, 860]
-  const drops = [useDrop(cIc + 2, 640, 11), useDrop(cAd + 2, 640, 11), useDrop(cAp + 2, 640, 11)]
+  const drops = [useDrop(cIc + 2, 360, 10), useDrop(cAd + 2, 360, 10), useDrop(cAp + 2, 360, 10)]
   return (
     <Stage from="neutral" to="warm" t={0.35}>
       {trio.map((g, i) => (
         <div key={g.id}>
           <Plinth x={xs[i]} top={1150} w={250} h={250} name={g.name} at={cues[i] - 14} />
-          {drops[i].visible && <Bottle id={g.id} x={xs[i]} floor={1152} h={430} lift={drops[i].lift} scaleY={drops[i].scaleY} reflection={0} />}
+          {drops[i].visible && <Bottle id={g.id} x={xs[i]} floor={1152} h={430} lift={drops[i].lift} scaleY={drops[i].scaleY} reflection={0} opacity={interpolate(useCurrentFrame(), [cues[i] - 8, cues[i] - 2], [0, 1], clamp)} />}
         </div>
       ))}
       <AccordTag name="Jakarta, Indonesia · since 2024-25" color={ember[500]} at={cIndo + 2} out={cIc - 10} x={540} y={900} size={34} />
@@ -328,11 +328,11 @@ function Top5() {
   return (
     <Stage from="neutral">
       {PAIRS.map((c, i) => {
-        const d = useDrop(cues[i] + 2, 600, 11) // eslint-disable-line react-hooks/rules-of-hooks
+        const d = useDrop(cues[i] + 2, 340, 10) // eslint-disable-line react-hooks/rules-of-hooks
         return (
           <div key={c.velixir.id}>
             <Bottle id={c.original.id} x={xs[i] + 62} floor={FLOOR - 30} h={330} blur={1.5} opacity={0.9} reflection={0.12} />
-            {d.visible && <Bottle id={c.velixir.id} x={xs[i] - 52} floor={FLOOR} h={340} lift={d.lift} scaleY={d.scaleY} reflection={0.18} />}
+            {d.visible && <Bottle id={c.velixir.id} x={xs[i] - 52} floor={FLOOR} h={340} lift={d.lift} scaleY={d.scaleY} reflection={0.18} opacity={interpolate(useCurrentFrame(), [cues[i] - 6, cues[i]], [0, 1], clamp)} />}
             <RankPill rank={c.rank} at={cAll + i * 4} x={xs[i]} y={850} size={40} />
             <div style={{ position: 'absolute', left: xs[i] - 160, width: 320, top: FLOOR + 40, textAlign: 'center', opacity: interpolate(useCurrentFrame(), [cues[i], cues[i] + 10], [0, 1], clamp) }}>
               <div style={{ fontFamily: font.serif, fontSize: 34, letterSpacing: '0.16em', color: sand[900] }}>{c.velixir.name.toUpperCase()}</div>
@@ -409,7 +409,7 @@ function Last() {
       <Note x={90} y={640} rot={-3} at={cWhole} quote="will easily last you the entire work day" by="Fragrantica review · Velixir Uranus" accent={status.success} />
       <Note x={500} y={980} rot={2.5} at={cTen} quote="only lasts 10 mins on me" by="Fragrantica review · Velixir Asteria" accent={status.destructive} w={460} />
       <Lines cards={[
-        { segs: [{ t: 'And reviewers say some last', cue: 'And' }, { t: 'the whole work day.', big: true, hl: HL.green, cue: 'whole', br: true }], size: 112 },
+        { segs: [{ t: 'And reviewers say some last', cue: 'And' }, { t: 'the whole work day.', big: true, hl: HL.green, cue: 'whole', br: true }], size: 92 },
         { segs: [{ t: 'Others,', cue: 'Others' }, { t: 'ten minutes.', big: true, hl: HL.twist, cue: 'ten' }], size: 140 },
       ]} />
       <Watermark />
