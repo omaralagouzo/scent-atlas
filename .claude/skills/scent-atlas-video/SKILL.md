@@ -1,0 +1,340 @@
+---
+name: scent-atlas-video
+description: Make or edit a Scent Atlas short-form video (Instagram Reel / TikTok / YouTube Short) with the code video engine in video/ - the owner's standing rules, the step-by-step workflow (research, script, voice, assets, scenes, render, QA, delivery, closing the loop), how we write scripts and series episodes, the studio visual kit, voice, sound, media and the lessons log. Use whenever asked to create, change, re-render or review a Scent Atlas video, pick the next idea, plan a series episode, add a voiceover or sound effect, or update the video rules.
+---
+
+# Scent Atlas videos: the playbook
+
+The engine lives in `video/` (Remotion + React + three.js); `video/README.md` documents the code. This file is the
+**playbook**. Read sections 1-3 before touching a video, and finish every video with section 2, step 10 (close the
+loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.json`, `SCHEDULE.md`).
+
+## 1. The owner's standing rules (they override everything else)
+
+**Content**
+
+1. **Positive about every brand, creator and perfume.** It is an open market; people are doing great work.
+   - Never "is it hype?", "is it honest?", "is it a scam?" and no insinuation.
+   - Don't talk about how a perfume is reviewed, good or bad, unless the owner asks.
+   - Tell the story, the rise, the fascinating fact.
+2. **Never religious or mythological framing.**
+   - No gods, deities or myths, and no concept built on them, even when products carry such names.
+   - Where a product's name is a deity or myth name, call it "their bestseller", "this one". Don't say or caption the name.
+3. **Facts are true or attributed.**
+   - Every number comes from our catalogue/API (`scripts/fetch_assets.py`) or a researched source.
+   - A brand's or retailer's own figure is said as a claim ("they say").
+   - Sources live in `script.ts` comments and the posting notes, never on screen.
+4. **A story, not a list.** Every section hands over to the next with a real narrative bridge ("But the queue didn't
+   stay in Jakarta."). Never "okay, one more".
+
+**Look**
+
+5. **Light only.** Never a dark background; every scene is a light studio `Stage`.
+6. **No text-only scenes.** Every beat is a visual (maps, globes, flows, objects, 3D, real clips, real app). The
+   kinetic line sits on top of a visual.
+7. **Real products.**
+   - Bottles are cut-out photos standing as objects on the floor, never in tiles or cards.
+   - Stacks and grids use real shrunk bottles, never bottles drawn in code.
+8. **Our signature every time:** at least one moment in our colours that says "this is us": ember dust, ember
+   particles, an ember route on the light globe, a 3D object in the brand palette.
+9. **No source lines at the bottom of scenes. Ever.** The only on-screen attribution is a creator's handle on their
+   clip (`@handle · TikTok`).
+10. **Every video looks markedly better than the last:** a new set piece, richer 3D, real media. Nothing simple.
+
+**Shape and sound**
+
+11. **Always end on the app and a real call to action.**
+    - A feature people want, shown in the real app and tied to the topic: the display wall/shelf, friends,
+      smells-like, layering, the pyramid builder, notes.
+    - Then: "Comment the word X and we'll send you the link. And follow for the next one."
+12. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
+13. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a curious storyteller, never
+    hyped. The voice runs at **1.2x** (atempo on the voice only).
+14. **No background music.** Sound effects only, landing on the frame where their motion lands.
+15. **Numbers in Geist with tabular figures, never Geist Mono** (the slashed zero was rejected).
+
+## 2. The workflow, step by step
+
+0. **Pick the idea.**
+   - Take the next `backlog` idea in `video/ideas/ideas.json` that the schedule needs (`SCHEDULE.md`), or the
+     owner's brief.
+   - For a series episode, read its series in `SERIES.md`: the promise line, the opener, the episode template.
+1. **Research** (for brands, people, history and science).
+   - Send two research agents in parallel: (a) facts and story with sources, (b) media and social (clips, creators,
+     press).
+   - Verify anything surprising.
+   - Brand/creator figures are claims ("they say"). Reddit and Fragrantica block fetching; snippet quotes must be
+     checked on the page before use.
+   - Look for the *fascinating* angle, the one people would retell (Manhattan traded for a nutmeg island).
+2. **Data.**
+   - Add a builder to `scripts/fetch_assets.py` (`STORIES`) for every catalogue number.
+   - Run the app locally when the engine is the judge (`similar`, rankings).
+3. **Script** (section 3). Write `src/stories/<id>/script.ts`:
+   - one voice line per beat
+   - sources in the header comment
+   - ~170-190 words → ~65-75s at 1.2x
+4. **Voice.**
+   - Record: `NODE_USE_ENV_PROXY=1 npx tsx scripts/voiceover.mts <id>`.
+   - **Read every line back with Whisper** (faster-whisper `medium.en` on the mp3s). Re-take any line where a name,
+     number or word comes out wrong.
+   - Rephrase around words the voice keeps blending (section 7).
+5. **Assets.**
+   - Bottles: fimgs `o.<fragrantica_id>.jpg`, then `scripts/cutout.py <ids>`. Check the cutouts on a contact sheet;
+     use a white flood-fill for gold/white bottles that rembg clips.
+   - Note photos: fimgs `sastojci/o.<id>.jpg`.
+   - Clips: `src/stories/<id>/media.json`, then `scripts/fetch_media.py <id>`.
+   - App captures: a `scripts/capture_*.cjs` against a local server with a scratch users DB
+     (`DATABASE_URL=sqlite:////tmp/...`).
+6. **Scenes** (section 5).
+   - Write `src/stories/<id>/index.tsx` and register it in `src/Root.tsx`.
+   - Land reveals with `useCue`. Every scene is visual and keeps the safe area.
+7. **Stills pass.**
+   - `node scripts/render.mjs <id> --vo --stills a,b,c` at ~75% into every beat, plus early frames of scenes that
+     build.
+   - Tile them and look: overflowing captions, objects crossing captions, empty frames, names on screen.
+8. **Render + QA** (section 10): full render, QA, a 1-fps contact sheet of the whole video, and a darkest-frame
+   check.
+9. **Deliver.**
+   - Send the MP4 and the posting package: caption (the script as prose plus the CTA), a pinned comment, exactly
+     **5 hashtags**, accounts to tag, clip and photo credits.
+   - When asked for the caption, give it ready to paste in a code block.
+10. **Close the loop.** Mandatory, the same session, before saying "done":
+    - **Lessons:** add an entry to the log (section 12): what changed, what broke, owner feedback in their words.
+    - **Rules:** an owner correction becomes a rule in section 1, and contradicting lines elsewhere get fixed.
+    - **Idea bank:** in `video/ideas/ideas.json`, set the idea's `status` (scripted / voiced / rendered / posted) and
+      `story` (folder id); add any follow-up ideas the episode suggested.
+    - **Series:** in `SERIES.md`, bump the episode counter and note the episode.
+    - **Content engine:** update the videos table in `docs/CONTENT_ENGINE.md`.
+    - **README:** list new engine pieces in `video/README.md` and section 5 here.
+    - **Commit and push** (code, data, voice clips, new library sounds; never renders or keys).
+    - **Owner feedback after delivery** means the same loop again: log it, promote it to a rule, re-render, re-send.
+
+## 3. How we write the script
+
+**The house structure.** It grew from the competitor study (`video/research/explainer-style-study.md`) and the owner's
+9-part test.
+
+| # | Part | Job | Notes |
+|---|---|---|---|
+| 1 | **Hook** (0-3s) | the feeling that stops the thumb | a named thing + a surprising, true claim or fact. Never the series name. |
+| 2 | **Super hook** | earn the right to tell it | the bigger fact, the stakes, or our data |
+| 3 | **Bridge / series line** | commit them to the story | series episodes say their promise line here, over the series opener (section 4) |
+| 4 | **Body 1** | real value | one idea, one number or one named thing, one strong visual |
+| 5 | **Bridge** | make the next part inevitable | "Then came launch day." / "But the queue didn't stay in Jakarta." |
+| 6 | **Body 2** | real value | |
+| 7 | **Bridge** | | |
+| 8 | **Body 3** | the part people don't know | the surprising turn, kept positive |
+| 9 | **Payoff** | close the loop from the hook, better than promised | callbacks land hardest ("…Indonesia's scent is sailing back out") |
+| 10 | **App beat** | a real feature tied to the topic | display wall, friends, smells-like, layering… |
+| 11 | **CTA** | comment word + follow | "Comment the word X and we'll send you the link. And follow for the next one." |
+
+**Rules of the pen**
+
+- **Length and pace:**
+  - ~170-190 words; voice lines of ~6s or less; a new caption card every ~3s; something new on screen every 0.5-1s.
+  - Slow on facts, light and quick on questions.
+- **Delivery tags** on every line: [curious], [intrigued], [measured], [thoughtful], [warm, storytelling],
+  [friendly]. Never [excited] hype.
+- **Write for the ear:**
+  - Years and numbers of 1,000+ in words (`spoken.ts`; `voiceover.mts` refuses digit groups).
+  - No "…" after a year.
+  - Spell names for the ear.
+- **Discussion videos** (trends, debates) end on a judgment question the audience already argues about.
+- **Brand and people features** end positive, with a pinned comment like "Which one is on your shelf?".
+- **Captions** (`Lines` cards) follow the voice phrase by phrase. They may shorten it, never contradict it.
+
+## 4. Series
+
+`video/ideas/SERIES.md` defines every series:
+- name
+- promise line (said at the bridge, never first)
+- opener visual
+- episode template
+- episode list
+
+Every episode of a series:
+- **opens like any video** (hook → super hook) and says the series line at step 3 over `SeriesCard`
+  (`components/series.tsx`): ember dust forming the series name and an "Episode N" pill, ~1.5s, the same every time
+- reuses the series' recurring set piece, so it feels like a show
+- ends with "Follow for episode N+1" folded into the CTA
+
+## 5. The studio visual kit
+
+**Stage and objects** (`components/studio.tsx`)
+- `Stage`: the seamless light sweep in cool / warm / neutral light, cross-faded or split.
+- `Bottle`: a cut-out object with contact shadow, reflection, depth blur and a masked tint. Drop it in with `useDrop`
+  from ~340px, fade it in over the first frames, and put the glass sound on the landing.
+- `Particles`: sugar / vanilla seeds / mist.
+- `AccordTag`: a small accord label.
+
+**Text and transitions**
+- `Lines` (`lines.tsx`): kinetic captions.
+  - A small lead-in, then big caps that snap into focus, and a marker highlight wipes in behind them.
+  - The highlight colour means something: the accord's own colour (app palette) for accords, ember-soft for the
+    twist, sand for numbers.
+- Transitions:
+  - `enter: 'blur'` is the house dissolve: the outgoing scene stays opaque and the incoming one fades in over it.
+  - `dust` is for the end card or one signature moment.
+
+**Maps, places and 3D**
+- `LightGlobe` (`globe.tsx`): an ivory, lit 3D globe with ember routes that draw themselves with a wake, pins and
+  labels. Use it for places and journeys. (`Globe3D` in `three.tsx` is the old dark one; don't use it.)
+- `CountryMap` (`map.tsx`): any country from Natural Earth, drawn island by island, with pins and an ember swarm
+  that settles into a counted grid.
+- `sugar3d.tsx`: `SugarGrid` / `SugarStacks` / `SugarMacro` (3D cubes with real shadows; the pattern for any 3D
+  isotype).
+
+**Objects for data** (`objects.tsx`)
+- `AccordTubes` (glass tubes that pour and re-sort), `FillGrid` (flacons filling), `Blotter` (paper strip, spray,
+  stain, 10s ring), `FocusRing`.
+
+**Show pieces** (`showcase.tsx`)
+- `PhoneMock`: light titanium; plays a clip or scrolls an app screen.
+- `Turntable`: real bottles on a turning marble ring.
+- `MiniStacks`: towers of real mini bottles.
+- `Droplets`: oil droplets filling ("9 in 10").
+- `Flow`: particles along a curve.
+- `Treaty`: parchment with an ember wax seal.
+- `FlipDate`: a desk calendar flip.
+- `CommentBox` and `FollowButton`: the CTA.
+
+**Set pieces** (`props.tsx`)
+- `Plinth` (marble, engraved), `Laurel`, `Queue` (people at a door), `Reel` (a slot reel of real names landing on
+  one), `Pane` (frosted plaque), `Note` (paper quote).
+
+**Signature** (`dust.tsx`, `dusttext.tsx`)
+- `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
+- Ember only, never glowing, 2-3 moments a video.
+
+**Rules for using the kit**
+- **Layout:**
+  - Keep what matters inside y 250-1520, x 72-1008.
+  - Captions sit at the top (~y 300-560), the visual in the middle, and nothing crosses a caption.
+  - Big caption words at 84-170px depending on length; check the stills for overflow.
+- **App on screen:**
+  - Show the real app in `PhoneMock` (scrolling screen captures).
+  - Real UI pieces can be cropped from captures and float beside the phone.
+  - Avoid screens that print names we must not say.
+- **New pieces:** add them to the engine (not the story) when they could serve another video, and list them here.
+
+## 6. Data and honesty
+
+- Run app searches the way a user would, with the original's real note layers. Never tune a query for a nicer result.
+- On-screen claims over a recording use the number the app shows.
+- Bottle and note photos, app screenshots, clips and renders are not committed; scripts re-fetch and re-make them.
+- The owner confirmed general web images of bottles are fine to use.
+
+## 7. Voice
+
+- **Model:**
+  - `eleven_v4` with delivery tags; CAPS stress a word, but never CAPS a brand name.
+  - `voice = { model: 'eleven_v4', tempo: 1.2 }` in `script.ts`.
+  - The key is a proxy-injected network secret (header `xi-api-key`); run node with `NODE_USE_ENV_PROXY=1`.
+- **Names:**
+  - Try the plain spelling first. Add `video/pronunciations.json` (`ipa` for v4) only if the plain read is wrong,
+    and check by reading back with Whisper.
+  - Asher is British and drops the final r ("Velixir" sounds like "ve-LIK-sa"), which is fine.
+  - Rephrase when a name blends with the next word ("Velixir now" → "Valencia now").
+  - Re-take when a line can be misheard badly ("Got a Velixir" → "God of Elixir").
+- **Lines:**
+  - One clip per beat in `public/vo/<id>/` (committed, paid once). Re-record one line with `--only <beat>`.
+  - Years before "…" get clipped; a year needs ~0.6s.
+- **Names to watch:** Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit, Le Male (IPA `/mal/`),
+  Bujairami (IPA in the file).
+
+## 8. Sound
+
+- **Library first:** `npx tsx scripts/sfx_library.mts list`. Generate a new effect only when nothing fits, and never
+  the same one twice.
+- The synth kit (`tick`, `ticks`, `pop`, `shimmer`, `whoosh`…) is free: `python3 scripts/sfx.py`.
+- Sounds land with their motion (`useLand`), not where it starts. With `--vo`, effects duck to 70%.
+- **House set:** glass set-down on bottle landings, stamp-thud on seals and stamps, whoosh-air on route draws,
+  perfume-spray and sparkle-chime on the end card.
+- **Never stretch the finished mix** (rubberband ruined the voice). The pace comes from the voice tempo.
+
+## 9. Media: clips, photos, app captures
+
+- **Clips:**
+  - Listed in `media.json` (URL, start, dur, credit) and cut by `fetch_media.py` (yt-dlp): muted, 2-4s.
+  - Show them in `PhoneMock` (or `ClipCard`), always credited with the handle.
+  - Pick segments without overlays that break our rules (deity names, negative claims).
+- **Photos:**
+  - Wikimedia rate-limits (429). fimgs note photos (`o.<id>.jpg`) are large and work.
+  - Credit CC photos in the caption, not on screen.
+- **App captures:**
+  - Local server: `CATALOG_DB=… IMAGE_MODE=remote COOKIE_SECURE=0 DATABASE_URL=sqlite:////tmp/users-scratch.db
+    python3 -m uvicorn app.server:app --port 8765`.
+  - Demo accounts via the API: the friend request needs `Content-Type: application/json` and a body.
+  - Full-page phone captures at 430 css px, 2.5x (`capture_velixir.cjs` is the template).
+  - Wait for every bottle image before shooting.
+- **Screen recordings:** `record_app.cjs` (scrolls at real speed; never pan or zoom while it scrolls; hold the result
+  ≥1.5s).
+
+## 10. Render + QA
+
+1. `node scripts/render.mjs <id> --vo --out out/<id>-vN.mp4`.
+   - It renders one frame at a time (never raise `--concurrency` for a final), masters audio to -14 LUFS and runs
+     `qa.py`.
+   - React hooks must never sit inside a conditional (React #310 kills the render mid-way).
+2. **QA flags.** Look at every flagged frame:
+   ```bash
+   ffmpeg -i out/<id>.mp4 -vf "select='between(n\,A\,B)',scale=216:384,tile=6x1" -frames:v 1 strip.jpg
+   ```
+   - Keyword snaps, reels, counters and flips are expected motion; anything else is a bug.
+3. **Contact sheet:** look at the whole video at 1 fps.
+   - every scene visual
+   - captions inside the frame
+   - no names we must not show
+   - bridges reading as a story
+4. **Darkest frame:** check the brightness of the darkest frame. A transition dipping below ~180 mean luma means a
+   grey flash.
+5. **Words on screen:** read every caption against the voice (numbers, names).
+
+## 11. Parked ideas (owner agreed, not built yet)
+
+- **Sonic signature:** a 2-second audio mark (spray + chime motif) at the start and end of every video.
+- **Telegram review loop and posting package delivery** (`docs/CONTENT_ENGINE.md`, workstream 1).
+- **Performance loop:** weekly views, 3s hold, watch %, saves, shares and follows feeding the idea bank.
+- **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
+
+## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-11-30. Playbook consolidated** (this file). The series system (`SERIES.md`, `SeriesCard`) and the idea bank
+  with a posting schedule were added. Close the loop after every video (section 2, step 10).
+- **2026-11-30. #6 Velixir v2 approved by the owner.**
+  - v1 broke what are now rules 1, 2, 4, 6, 7, 9 and 11: gods, "is it hype?", reviews, code-drawn bottles, a
+    text-only rehook, source lines, no app CTA. v2 was rebuilt.
+  - v2 arc: Manhattan for Run (1667) → nutmeg → 90% of the world's patchouli → bottles signed elsewhere → two brothers
+    in Jakarta → launch day → 200k bottles / 172 stores → creators worldwide → the route reversed → display wall +
+    friends → "Comment the word Velixir".
+  - New pieces: `LightGlobe`, `CountryMap`, `showcase.tsx`, `capture_velixir.cjs`, real UI crops.
+  - The friends leaderboard shows product names; walls don't.
+  - Re-take loop (render → Whisper → check) fixed misheard brand names.
+- **2026-11-30. Velixir v1 lessons that still apply:**
+  - `useCue` matches word starts (`'The'` matches "Their"; `'in'` matches "Indonesian"). Cue on a distinctive word
+    or use `nth`.
+  - The blur dissolve dipped to grey until the outgoing scene was made opaque over a sand backdrop.
+  - Bottles dropped from high up crossed the captions.
+  - The first queue read as blobs until figures got clothes, heads and legs.
+- **2026-11-29. #5 "The sugar era" approved.** It was the first video in the studio look.
+  - rembg clipped a gold bottle (flood-fill fix).
+  - Use fimgs `o.` photos for heroes.
+  - "Name? Vanilla." was heard as "elixirs?"; use a colon.
+- **2026-11-29. Competitor study** (`video/research/explainer-style-study.md`): skeleton, pacing, the
+  curious-storyteller voice. Comments come from topics people argue about, not from "comment below".
+- **2026-11-29. 1.2x is the house pace** (atempo on the voice; rubberband on the mix was rejected). Asher is the
+  narrator. No music, for good.
+- **2026-11-29. Bujairami feedback:**
+  - IPA fixed a name the v3 model read inconsistently.
+  - Sounds now land with their motion.
+  - Static scenes were rebuilt with 3D and metaphors.
+  - The slashed zero is gone (no Geist Mono).
+- **2026-11-28. Voice first; `useCue`; flicker fixes:**
+  - concurrency 1
+  - real-speed scrolls
+  - no panning during scrolls
+  - `qa.py`
+  - numbers through `spoken.ts`
+  - -14 LUFS master
+  - near-silent effects rejected
+  - on-screen numbers match the app

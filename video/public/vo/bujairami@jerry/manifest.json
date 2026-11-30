@@ -1,0 +1,942 @@
+{
+ "hook": {
+  "sec": 6.191,
+  "words": [
+   {
+    "w": "[excited]",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "w": "Bujairami",
+    "start": 0.08,
+    "end": 0.56
+   },
+   {
+    "w": "put",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "w": "out",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "w": "only",
+    "start": 1.16,
+    "end": 1.36
+   },
+   {
+    "w": "FOUR",
+    "start": 1.44,
+    "end": 1.68
+   },
+   {
+    "w": "fragrances",
+    "start": 1.76,
+    "end": 2.32
+   },
+   {
+    "w": "in",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "w": "2020...",
+    "start": 2.6,
+    "end": 3.24
+   },
+   {
+    "w": "in",
+    "start": 3.28,
+    "end": 3.44
+   },
+   {
+    "w": "2025??",
+    "start": 3.52,
+    "end": 4.84
+   },
+   {
+    "w": "SEVENTY-SIX!",
+    "start": 4.88,
+    "end": 6.24
+   }
+  ]
+ },
+ "origin": {
+  "sec": 12.199,
+  "words": [
+   {
+    "w": "[warm,",
+    "start": 0,
+    "end": 0.1
+   },
+   {
+    "w": "storytelling]",
+    "start": 0.11,
+    "end": 0.15
+   },
+   {
+    "w": "Founder",
+    "start": 0.16,
+    "end": 0.48
+   },
+   {
+    "w": "Adam",
+    "start": 0.64,
+    "end": 0.8
+   },
+   {
+    "w": "Bujairami",
+    "start": 0.88,
+    "end": 1.52
+   },
+   {
+    "w": "was",
+    "start": 1.64,
+    "end": 1.76
+   },
+   {
+    "w": "working",
+    "start": 1.92,
+    "end": 2.08
+   },
+   {
+    "w": "with",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "w": "refugees",
+    "start": 2.32,
+    "end": 2.88
+   },
+   {
+    "w": "when",
+    "start": 2.96,
+    "end": 3.04
+   },
+   {
+    "w": "COVID",
+    "start": 3.12,
+    "end": 3.44
+   },
+   {
+    "w": "hit,",
+    "start": 3.52,
+    "end": 4
+   },
+   {
+    "w": "so",
+    "start": 4.08,
+    "end": 4.32
+   },
+   {
+    "w": "he",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "w": "went",
+    "start": 4.6,
+    "end": 4.72
+   },
+   {
+    "w": "back",
+    "start": 4.8,
+    "end": 4.96
+   },
+   {
+    "w": "to",
+    "start": 5,
+    "end": 5.04
+   },
+   {
+    "w": "his",
+    "start": 5.12,
+    "end": 5.2
+   },
+   {
+    "w": "family's",
+    "start": 5.28,
+    "end": 5.68
+   },
+   {
+    "w": "roots:",
+    "start": 5.84,
+    "end": 6.4
+   },
+   {
+    "w": "his",
+    "start": 6.48,
+    "end": 6.56
+   },
+   {
+    "w": "grandfather",
+    "start": 6.72,
+    "end": 7.12
+   },
+   {
+    "w": "made",
+    "start": 7.2,
+    "end": 7.36
+   },
+   {
+    "w": "perfume.",
+    "start": 7.52,
+    "end": 8.24
+   },
+   {
+    "w": "[proud]",
+    "start": 8.256,
+    "end": 8.304
+   },
+   {
+    "w": "In",
+    "start": 8.32,
+    "end": 8.48
+   },
+   {
+    "w": "2020,",
+    "start": 8.6,
+    "end": 9.24
+   },
+   {
+    "w": "he",
+    "start": 9.28,
+    "end": 9.36
+   },
+   {
+    "w": "opened",
+    "start": 9.44,
+    "end": 9.84
+   },
+   {
+    "w": "one",
+    "start": 9.92,
+    "end": 10
+   },
+   {
+    "w": "small",
+    "start": 10.16,
+    "end": 10.48
+   },
+   {
+    "w": "box",
+    "start": 10.6,
+    "end": 10.72
+   },
+   {
+    "w": "store",
+    "start": 10.8,
+    "end": 11.04
+   },
+   {
+    "w": "in",
+    "start": 11.12,
+    "end": 11.2
+   },
+   {
+    "w": "Sydney's",
+    "start": 11.28,
+    "end": 11.6
+   },
+   {
+    "w": "west.",
+    "start": 11.68,
+    "end": 12.24
+   }
+  ]
+ },
+ "formula": {
+  "sec": 9.953,
+  "words": [
+   {
+    "w": "[playful]",
+    "start": 0,
+    "end": 0.133
+   },
+   {
+    "w": "The",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "w": "formula?",
+    "start": 0.4,
+    "end": 1.12
+   },
+   {
+    "w": "A",
+    "start": 1.36,
+    "end": 1.52
+   },
+   {
+    "w": "hundred",
+    "start": 1.56,
+    "end": 1.84
+   },
+   {
+    "w": "mils",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "w": "for",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "w": "about",
+    "start": 2.4,
+    "end": 2.72
+   },
+   {
+    "w": "fifty",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "w": "Aussie",
+    "start": 3.16,
+    "end": 3.36
+   },
+   {
+    "w": "dollars,",
+    "start": 3.44,
+    "end": 4
+   },
+   {
+    "w": "and",
+    "start": 4.12,
+    "end": 4.24
+   },
+   {
+    "w": "every",
+    "start": 4.32,
+    "end": 4.56
+   },
+   {
+    "w": "name",
+    "start": 4.64,
+    "end": 4.88
+   },
+   {
+    "w": "tells",
+    "start": 4.92,
+    "end": 5.12
+   },
+   {
+    "w": "you",
+    "start": 5.2,
+    "end": 5.36
+   },
+   {
+    "w": "EXACTLY",
+    "start": 5.56,
+    "end": 6.16
+   },
+   {
+    "w": "what",
+    "start": 6.2,
+    "end": 6.24
+   },
+   {
+    "w": "it's",
+    "start": 6.28,
+    "end": 6.4
+   },
+   {
+    "w": "inspired",
+    "start": 6.52,
+    "end": 6.88
+   },
+   {
+    "w": "by.",
+    "start": 6.96,
+    "end": 7.4
+   },
+   {
+    "w": "[impressed]",
+    "start": 7.6,
+    "end": 7.867
+   },
+   {
+    "w": "Over",
+    "start": 7.933,
+    "end": 8
+   },
+   {
+    "w": "nine",
+    "start": 8.16,
+    "end": 8.32
+   },
+   {
+    "w": "hundred",
+    "start": 8.48,
+    "end": 8.8
+   },
+   {
+    "w": "of",
+    "start": 8.88,
+    "end": 8.96
+   },
+   {
+    "w": "them,",
+    "start": 9.04,
+    "end": 9.2
+   },
+   {
+    "w": "they",
+    "start": 9.28,
+    "end": 9.44
+   },
+   {
+    "w": "say.",
+    "start": 9.56,
+    "end": 10
+   }
+  ]
+ },
+ "top3": {
+  "sec": 9.796,
+  "words": [
+   {
+    "w": "[enthusiastic]",
+    "start": 0,
+    "end": 0.07
+   },
+   {
+    "w": "Our",
+    "start": 0.08,
+    "end": 0.16
+   },
+   {
+    "w": "top",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "w": "three?",
+    "start": 0.48,
+    "end": 1
+   },
+   {
+    "w": "Hectic,",
+    "start": 1.2,
+    "end": 1.84
+   },
+   {
+    "w": "Louis",
+    "start": 2,
+    "end": 2.16
+   },
+   {
+    "w": "Vuitton's",
+    "start": 2.24,
+    "end": 2.64
+   },
+   {
+    "w": "Imagination.",
+    "start": 2.8,
+    "end": 3.8
+   },
+   {
+    "w": "Too",
+    "start": 4,
+    "end": 4.08
+   },
+   {
+    "w": "Damn",
+    "start": 4.24,
+    "end": 4.48
+   },
+   {
+    "w": "Good,",
+    "start": 4.64,
+    "end": 5.08
+   },
+   {
+    "w": "Byredo's",
+    "start": 5.2,
+    "end": 5.76
+   },
+   {
+    "w": "Bal",
+    "start": 5.84,
+    "end": 6
+   },
+   {
+    "w": "d'Afrique.",
+    "start": 6.08,
+    "end": 6.96
+   },
+   {
+    "w": "And",
+    "start": 7.08,
+    "end": 7.2
+   },
+   {
+    "w": "Boss",
+    "start": 7.44,
+    "end": 7.68
+   },
+   {
+    "w": "Life,",
+    "start": 7.76,
+    "end": 8.24
+   },
+   {
+    "w": "Amouage's",
+    "start": 8.32,
+    "end": 8.96
+   },
+   {
+    "w": "Outlands.",
+    "start": 9.04,
+    "end": 9.84
+   }
+  ]
+ },
+ "melbourne": {
+  "sec": 10.527,
+  "words": [
+   {
+    "w": "[amazed]",
+    "start": 0,
+    "end": 0.133
+   },
+   {
+    "w": "Then",
+    "start": 0.16,
+    "end": 0.4
+   },
+   {
+    "w": "TikTok",
+    "start": 0.56,
+    "end": 1.2
+   },
+   {
+    "w": "took",
+    "start": 1.32,
+    "end": 1.44
+   },
+   {
+    "w": "off.",
+    "start": 1.6,
+    "end": 2.12
+   },
+   {
+    "w": "Nearly",
+    "start": 2.32,
+    "end": 2.72
+   },
+   {
+    "w": "FIVE",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "w": "million",
+    "start": 3.28,
+    "end": 3.68
+   },
+   {
+    "w": "likes.",
+    "start": 3.76,
+    "end": 4.56
+   },
+   {
+    "w": "At",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "w": "their",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "w": "Melbourne",
+    "start": 4.96,
+    "end": 5.28
+   },
+   {
+    "w": "opening,",
+    "start": 5.36,
+    "end": 5.92
+   },
+   {
+    "w": "over",
+    "start": 6.04,
+    "end": 6.16
+   },
+   {
+    "w": "a",
+    "start": 6.28,
+    "end": 6.4
+   },
+   {
+    "w": "thousand",
+    "start": 6.48,
+    "end": 6.88
+   },
+   {
+    "w": "people",
+    "start": 6.96,
+    "end": 7.28
+   },
+   {
+    "w": "lined",
+    "start": 7.4,
+    "end": 7.52
+   },
+   {
+    "w": "up,",
+    "start": 7.6,
+    "end": 7.92
+   },
+   {
+    "w": "[laughs]",
+    "start": 7.96,
+    "end": 8.32
+   },
+   {
+    "w": "and",
+    "start": 8.4,
+    "end": 8.48
+   },
+   {
+    "w": "Jeremy",
+    "start": 8.56,
+    "end": 8.88
+   },
+   {
+    "w": "Fragrance",
+    "start": 9.04,
+    "end": 9.44
+   },
+   {
+    "w": "showed",
+    "start": 9.52,
+    "end": 9.68
+   },
+   {
+    "w": "up",
+    "start": 9.76,
+    "end": 9.84
+   },
+   {
+    "w": "too.",
+    "start": 9.92,
+    "end": 10.32
+   }
+  ]
+ },
+ "now": {
+  "sec": 6.609,
+  "words": [
+   {
+    "w": "[confident]",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "w": "Today?",
+    "start": 0.08,
+    "end": 0.64
+   },
+   {
+    "w": "Eight",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "w": "stores",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "w": "across",
+    "start": 1.52,
+    "end": 1.84
+   },
+   {
+    "w": "four",
+    "start": 1.92,
+    "end": 2.08
+   },
+   {
+    "w": "states,",
+    "start": 2.16,
+    "end": 2.72
+   },
+   {
+    "w": "a",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "w": "factory",
+    "start": 3.08,
+    "end": 3.28
+   },
+   {
+    "w": "in",
+    "start": 3.32,
+    "end": 3.36
+   },
+   {
+    "w": "Dubai,",
+    "start": 3.44,
+    "end": 4
+   },
+   {
+    "w": "and",
+    "start": 4.12,
+    "end": 4.24
+   },
+   {
+    "w": "worldwide",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "w": "shipping",
+    "start": 5,
+    "end": 5.2
+   },
+   {
+    "w": "from",
+    "start": 5.28,
+    "end": 5.36
+   },
+   {
+    "w": "their",
+    "start": 5.48,
+    "end": 5.6
+   },
+   {
+    "w": "UAE",
+    "start": 5.64,
+    "end": 6
+   },
+   {
+    "w": "store.",
+    "start": 6.08,
+    "end": 6.64
+   }
+  ]
+ },
+ "originals": {
+  "sec": 8.516,
+  "words": [
+   {
+    "w": "[warm]",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "w": "People",
+    "start": 0.08,
+    "end": 0.4
+   },
+   {
+    "w": "everywhere",
+    "start": 0.64,
+    "end": 1.2
+   },
+   {
+    "w": "love",
+    "start": 1.36,
+    "end": 1.6
+   },
+   {
+    "w": "them,",
+    "start": 1.72,
+    "end": 2
+   },
+   {
+    "w": "[intrigued]",
+    "start": 2.16,
+    "end": 2.227
+   },
+   {
+    "w": "and",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "w": "now",
+    "start": 2.48,
+    "end": 2.72
+   },
+   {
+    "w": "they're",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "w": "writing",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "w": "originals",
+    "start": 3.56,
+    "end": 3.92
+   },
+   {
+    "w": "too.",
+    "start": 4,
+    "end": 4.56
+   },
+   {
+    "w": "G'Day.",
+    "start": 4.8,
+    "end": 5.36
+   },
+   {
+    "w": "Gold",
+    "start": 5.6,
+    "end": 5.84
+   },
+   {
+    "w": "Coast",
+    "start": 5.92,
+    "end": 6.16
+   },
+   {
+    "w": "Shiraz.",
+    "start": 6.2,
+    "end": 6.96
+   },
+   {
+    "w": "Midnight",
+    "start": 7.2,
+    "end": 7.6
+   },
+   {
+    "w": "in",
+    "start": 7.68,
+    "end": 7.76
+   },
+   {
+    "w": "Melbourne.",
+    "start": 7.84,
+    "end": 8.56
+   }
+  ]
+ },
+ "payoff": {
+  "sec": 4.754,
+  "words": [
+   {
+    "w": "[building]",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "w": "From",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "w": "one",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "w": "box",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "w": "store...",
+    "start": 1.08,
+    "end": 1.68
+   },
+   {
+    "w": "to",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "w": "the",
+    "start": 1.92,
+    "end": 2
+   },
+   {
+    "w": "world.",
+    "start": 2.08,
+    "end": 2.72
+   },
+   {
+    "w": "[excited]",
+    "start": 2.88,
+    "end": 2.944
+   },
+   {
+    "w": "Bujairami,",
+    "start": 2.96,
+    "end": 3.84
+   },
+   {
+    "w": "baby!",
+    "start": 3.92,
+    "end": 4.72
+   }
+  ]
+ },
+ "cta": {
+  "sec": 3.004,
+  "words": [
+   {
+    "w": "[friendly]",
+    "start": 0,
+    "end": 0.128
+   },
+   {
+    "w": "Which",
+    "start": 0.16,
+    "end": 0.32
+   },
+   {
+    "w": "Bujairami",
+    "start": 0.4,
+    "end": 0.88
+   },
+   {
+    "w": "should",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "w": "we",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "w": "smell",
+    "start": 1.24,
+    "end": 1.44
+   },
+   {
+    "w": "next?",
+    "start": 1.52,
+    "end": 2.08
+   },
+   {
+    "w": "Comment",
+    "start": 2.24,
+    "end": 2.56
+   },
+   {
+    "w": "it.",
+    "start": 2.64,
+    "end": 3.04
+   }
+  ]
+ }
+}

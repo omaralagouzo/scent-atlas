@@ -1,0 +1,20 @@
+{
+  "_doc": "Third-party media for this story: re-fetched by scripts/fetch_media.py (files are not committed). Clips: muted, 2-6 s, always credited on screen.",
+  "clips": [
+    {"id": "interview-work", "url": "https://www.tiktok.com/@mikescolognesandkicks/video/7532407106545143058", "start": 28.0, "dur": 6.0, "credit": "@mikescolognesandkicks"},
+    {"id": "interview-2020", "url": "https://www.tiktok.com/@mikescolognesandkicks/video/7532407106545143058", "start": 64.0, "dur": 3.6, "credit": "@mikescolognesandkicks"},
+    {"id": "storefront", "url": "https://www.tiktok.com/@ksperfumeparadise/video/7386191827747097864", "start": 11.0, "dur": 3.6, "credit": "@ksperfumeparadise"},
+    {"id": "side-by-side", "url": "https://www.tiktok.com/@ksperfumeparadise/video/7386191827747097864", "start": 38.2, "dur": 3.4, "credit": "@ksperfumeparadise"},
+    {"id": "brand-tiktok", "url": "https://www.tiktok.com/@bujairamiperfumes/video/7626190613012057362", "start": 0.0, "dur": 4.0, "credit": "@bujairamiperfumes"},
+    {"id": "jeremy", "url": "https://www.tiktok.com/@jeremyfragrance/video/7632141416524827918", "start": 0.0, "dur": 3.2, "credit": "@jeremyfragrance"},
+    {"id": "brisbane-store", "url": "https://www.tiktok.com/@bujairamiperfumes/video/7574366746585353490", "start": 11.0, "dur": 4.0, "credit": "@bujairamiperfumes"}
+  ],
+  "images": [
+    {"id": "hectic", "url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Blue.jpg?v=1778731838&width=900"},
+    {"id": "too-damn-good", "url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Orange_ce3c888f-6874-4ab1-a4d5-c63a8c030026.jpg?v=1792987482&width=900"},
+    {"id": "boss-life", "url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Black_4c49b37d-a857-43e7-a8d8-a58dd31b46a8.jpg?v=1778732093&width=900"},
+    {"id": "gday", "url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Gday.jpg?v=1771443614&width=900"},
+    {"id": "gold-coast-shiraz", "url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Bujarami_still_life-Gold-Coast-Shiraz.jpg?v=1771443617&width=900"},
+    {"id": "midnight-in-melbourne", "url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/midnight-in-melbourne.jpg?v=1771443611&width=900"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "_doc": "Third-party media for this story: re-fetched by scripts/fetch_media.py (files are not committed). Clips: muted, 2-6 s, credited on screen with the creator's handle. No segments showing product-name overlays.",
+  "clips": [
+    {"id": "ecco-open", "url": "https://www.tiktok.com/@eccolognes0/video/7605397034681502994", "start": 4.0, "dur": 3.2, "credit": "@eccolognes0"},
+    {"id": "ecco-spray", "url": "https://www.tiktok.com/@eccolognes0/video/7605397034681502994", "start": 32.4, "dur": 3.2, "credit": "@eccolognes0"},
+    {"id": "toga-unbox", "url": "https://www.tiktok.com/@fragrantoga/video/7465678072868539655", "start": 40.4, "dur": 3.2, "credit": "@fragrantoga"},
+    {"id": "fragsonly-us", "url": "https://www.tiktok.com/@fragsonly/video/7647347507747392782", "start": 0.4, "dur": 3.2, "credit": "@fragsonly"}
+  ],
+  "images": []
+}

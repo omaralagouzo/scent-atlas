@@ -23,7 +23,9 @@ venv/
 .env
 .env.*
 *.log
-.claude/
+.claude/*
+# project skills are shared (e.g. .claude/skills/scent-atlas-video); local settings stay ignored
+!.claude/skills/
 
 # --- OS / editor ---
 .DS_Store

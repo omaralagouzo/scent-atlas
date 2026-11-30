@@ -1,0 +1,123 @@
+# Scent Atlas video engine
+
+Short-form videos (Reels / TikTok / Shorts, 1080×1920, 30 fps) made in code with [Remotion](https://www.remotion.dev)
+(React), using the app's own design tokens, logo, fonts and real data. Nothing on screen is typed by hand: numbers
+come from the catalog, bottles and notes from the catalog's images, and UI from captures of the running app.
+
+> Remotion is free for individuals and companies with up to 3 people. Larger teams need a company licence.
+
+**The playbook (rules, workflow, script structure, series, visual kit, lessons):** `.claude/skills/scent-atlas-video/SKILL.md`.
+Read it before making a video and close the loop after (section 2, step 10). Ideas: `video/ideas/`.
+
+## Layout
+
+```
+video/
+  src/engine/          the reusable kit
+    theme.ts           tokens mirrored from web/src/index.css (sand / ember / data colours, safe area)
+    fonts.ts motion.ts Geist + Geist Mono + Instrument Serif; easing, springs, enter/exit helpers
+    story.tsx          Story = beats joined by transitions + music bed + per-beat voiceover; <Sfx>
+    components/        brand (animated logo), canvas (light/dark/brand + grain), text (Kinetic, Counter),
+                       perfume (BottleTile, NoteBubble, ScoreRing, Rank, TagChip, Bar), chrome (Watermark,
+                       ProgressRail, Source, Phone, Callout, Captions), screenrec (ScreenRec / RecWindow:
+                       app recordings played as clips, scrolls at real speed, touch indicators)
+    spoken.ts          numbers for the narrator (words(), about()): never raw digit groups in voiceover lines
+    components/        studio look (2026-11-29 on): studio (Stage, Bottle, useDrop, Particles, blur transition),
+                       lines (kinetic captions), globe (LightGlobe), map (CountryMap), showcase (PhoneMock,
+                       Turntable, MiniStacks, Droplets, Flow, Treaty, FlipDate, CommentBox, FollowButton),
+                       props (Plinth, Laurel, Queue, Reel, Pane, Note), objects (AccordTubes, FillGrid, Blotter,
+                       FocusRing), sugar3d, series (SeriesCard: the series opener); see the skill, section 5
+  src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
+  src/data/            story data JSON (generated, committed so the composition builds)
+  scripts/
+    fetch_assets.py    builds src/data/<story>.json + downloads bottle/note images (catalog DB + app API)
+    record_app.cjs     scripted screen recording of the app -> public/rec/<flow>/ frames + taps
+    capture_screens.cjs full-page phone captures for the Phone component -> public/screens/
+    sfx.py             synthesises the free kit (tick, ticks, ...) + the music bed -> public/sfx/ (not committed)
+    sfx_library.mts    the ElevenLabs sound library -> public/sfx-library/ (committed; never generate a sound twice)
+    voiceover.mts      ElevenLabs narration, one clip per beat -> public/vo/<story>/ (committed, + durations)
+    render.mjs         renders MP4 (one frame at a time, audio mastered to -14 LUFS, then QA) or still frames
+    qa.py              blink / format / loudness checks on a render (runs after every render)
+    motion_check.py    per-frame motion of a region: checks that recorded scrolls play smoothly
+  CONTENT_RADAR.md     which formats to make next, and why
+```
+
+## Make a video
+
+```bash
+cd video && npm install
+```
+
+Run the app locally on a decompressed catalog (the asset scripts read its API):
+
+```bash
+gunzip -c ../data/deploy/catalog.db.gz > /tmp/catalog.db
+```
+
+```bash
+CATALOG_DB=/tmp/catalog.db IMAGE_MODE=remote COOKIE_SECURE=0 python -m uvicorn app.server:app --port 8765
+```
+
+From `video/`, build the data and images:
+
+```bash
+python3 scripts/fetch_assets.py --story dupe-myth --db /tmp/catalog.db
+```
+
+Record the screen flows and synthesise the sounds:
+
+```bash
+node scripts/record_app.cjs dupe-check && node scripts/capture_screens.cjs
+```
+
+```bash
+python3 scripts/sfx.py
+```
+
+Preview and edit live:
+
+```bash
+npm run studio
+```
+
+Render to `out/`:
+
+```bash
+node scripts/render.mjs dupe-myth
+```
+
+With a voiceover (needs an ElevenLabs key):
+
+```bash
+ELEVENLABS_API_KEY=... npx tsx scripts/voiceover.mts dupe-myth
+```
+
+```bash
+node scripts/render.mjs dupe-myth --vo
+```
+
+## Sound
+
+- **Library first.** `npx tsx scripts/sfx_library.mts list` shows every generated effect (id, length, tags, prompt).
+  Use one with `<Sfx at={frame} src="<id>" />`. Only when nothing fits:
+  `npx tsx scripts/sfx_library.mts add <id> "<prompt>" --seconds 1 --tags a,b`. It refuses duplicate ids and prompts
+  that look like an existing sound, normalises the new file to -1 dBFS peak, and rejects near-silent results.
+- **Synth kit** (`tick`, `ticks`, `hit`, `whoosh`, `pop`, `rise`, `shimmer`) and the music bed are free to regenerate.
+- **Voice**: one narrator for every video ("Brian", ElevenLabs `nPczCjzI2devNBz1zQrb`, set in `voiceover.mts`).
+  Lines live in `src/stories/<id>/script.ts`. Spell names for the ear ("five-forty"). Re-render one line with
+  `--only <beat>`. With `--vo`, each beat stretches to fit its line, and effects duck to 70%.
+
+## A new story
+
+1. Add a data builder in `scripts/fetch_assets.py` (`STORIES`) that writes every number the video shows.
+2. Create `src/stories/<id>/index.tsx`: a list of beats (`{ id, dur, Comp, enter }`). Each beat is a component that
+   animates on its own local frames, so it can be stretched to fit a voiceover line without edits.
+3. Add `src/stories/<id>/script.ts` (one voiceover line per beat id) and register the story in `src/Root.tsx`.
+
+House rules (from docs/DESIGN.md):
+- The bottle is the hero. It sits on the warm mat, multiplied, with no frame.
+- The canvas is sand. Ember is for the logo and the one call to action. Data colours are for small marks only.
+- Medals are for ranks 1-3. Scores go in Geist Mono.
+- No glows. Grain goes on brand surfaces only.
+- Keep content inside `SAFE` (y 250-1520): the platform UI covers the rest.
+- Every stat carries a source line.

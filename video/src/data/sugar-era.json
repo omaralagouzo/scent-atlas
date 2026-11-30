@@ -1,0 +1,957 @@
+{
+ "generated": "2026-11-29",
+ "min_ratings": 100,
+ "sweet_accords": [
+  "sweet",
+  "vanilla",
+  "caramel",
+  "chocolate",
+  "cacao",
+  "honey"
+ ],
+ "catalog_count": 140297,
+ "accord_colors": {
+  "citrus": "#f4e04d",
+  "fruity": "#f0643c",
+  "sweet": "#d9467f",
+  "floral": "#e98bb4",
+  "white floral": "#f1d3df",
+  "rose": "#d6476b",
+  "woody": "#8b5a2b",
+  "warm spicy": "#b8452c",
+  "fresh spicy": "#d9822b",
+  "aromatic": "#4f9d6b",
+  "green": "#5aa645",
+  "fresh": "#7fd0d9",
+  "aquatic": "#4aa3d6",
+  "vanilla": "#f0d9a0",
+  "amber": "#c27a2c",
+  "musky": "#d9c9d6",
+  "powdery": "#e6c8d8",
+  "leather": "#6b3e26",
+  "tobacco": "#7a4f2a",
+  "oud": "#4a2c1a",
+  "earthy": "#6d5a3c",
+  "balsamic": "#9a6a3a",
+  "gourmand": "#a0522d",
+  "coffee": "#5a3a2a",
+  "almond": "#d7b48a",
+  "smoky": "#6a6a72",
+  "tropical": "#f7a83a",
+  "yellow floral": "#f2d44c",
+  "iris": "#b7a4d6",
+  "lavender": "#9a86d1",
+  "patchouli": "#6b5b3a",
+  "mineral": "#9aa4ad",
+  "salty": "#a7cfd6",
+  "honey": "#e3a72f",
+  "animalic": "#7d5a4a",
+  "cherry": "#b0173a",
+  "coconut": "#efe6d2",
+  "sour": "#c6d94a",
+  "aldehydic": "#dfe6ea",
+  "cacao": "#5b3425",
+  "boozy": "#a8553a",
+  "metallic": "#aab4be",
+  "ozonic": "#bfe3ee",
+  "soapy": "#cfe9e4",
+  "caramel": "#c68a3c",
+  "chocolate": "#5b3425",
+  "marine": "#4aa3d6",
+  "terpenic": "#6fa67a",
+  "herbal": "#5fa88b",
+  "camphor": "#c9e3dc",
+  "lactonic": "#f3e6d0",
+  "rum": "#a8553a",
+  "tea": "#9bb06a",
+  "cinnamon": "#a8472a",
+  "spicy": "#c4492f",
+  "musk": "#d9c9d6"
+ },
+ "by_year": [
+  {
+   "year": 2005,
+   "n": 308,
+   "sweet": 23,
+   "pct": 7.5
+  },
+  {
+   "year": 2006,
+   "n": 433,
+   "sweet": 29,
+   "pct": 6.7
+  },
+  {
+   "year": 2007,
+   "n": 453,
+   "sweet": 34,
+   "pct": 7.5
+  },
+  {
+   "year": 2008,
+   "n": 565,
+   "sweet": 53,
+   "pct": 9.4
+  },
+  {
+   "year": 2009,
+   "n": 590,
+   "sweet": 59,
+   "pct": 10.0
+  },
+  {
+   "year": 2010,
+   "n": 723,
+   "sweet": 77,
+   "pct": 10.7
+  },
+  {
+   "year": 2011,
+   "n": 780,
+   "sweet": 77,
+   "pct": 9.9
+  },
+  {
+   "year": 2012,
+   "n": 953,
+   "sweet": 90,
+   "pct": 9.4
+  },
+  {
+   "year": 2013,
+   "n": 927,
+   "sweet": 101,
+   "pct": 10.9
+  },
+  {
+   "year": 2014,
+   "n": 1002,
+   "sweet": 107,
+   "pct": 10.7
+  },
+  {
+   "year": 2015,
+   "n": 1185,
+   "sweet": 135,
+   "pct": 11.4
+  },
+  {
+   "year": 2016,
+   "n": 1228,
+   "sweet": 140,
+   "pct": 11.4
+  },
+  {
+   "year": 2017,
+   "n": 1241,
+   "sweet": 137,
+   "pct": 11.0
+  },
+  {
+   "year": 2018,
+   "n": 1253,
+   "sweet": 149,
+   "pct": 11.9
+  },
+  {
+   "year": 2019,
+   "n": 1405,
+   "sweet": 174,
+   "pct": 12.4
+  },
+  {
+   "year": 2020,
+   "n": 1252,
+   "sweet": 165,
+   "pct": 13.2
+  },
+  {
+   "year": 2021,
+   "n": 1379,
+   "sweet": 191,
+   "pct": 13.9
+  },
+  {
+   "year": 2022,
+   "n": 1479,
+   "sweet": 200,
+   "pct": 13.5
+  },
+  {
+   "year": 2023,
+   "n": 1449,
+   "sweet": 221,
+   "pct": 15.3
+  },
+  {
+   "year": 2024,
+   "n": 1588,
+   "sweet": 344,
+   "pct": 21.7
+  },
+  {
+   "year": 2025,
+   "n": 1307,
+   "sweet": 326,
+   "pct": 24.9
+  }
+ ],
+ "men": {
+  "2015": {
+   "year": 2015,
+   "n": 184,
+   "sweet": 7,
+   "pct": 3.8
+  },
+  "2025": {
+   "year": 2025,
+   "n": 166,
+   "sweet": 20,
+   "pct": 12.0
+  }
+ },
+ "ranking": {
+  "2015": [
+   {
+    "accord": "woody",
+    "pct": 14.2
+   },
+   {
+    "accord": "citrus",
+    "pct": 12.1
+   },
+   {
+    "accord": "fruity",
+    "pct": 8.3
+   },
+   {
+    "accord": "white floral",
+    "pct": 8.1
+   },
+   {
+    "accord": "amber",
+    "pct": 6.5
+   },
+   {
+    "accord": "sweet",
+    "pct": 6.3
+   },
+   {
+    "accord": "floral",
+    "pct": 6.0
+   },
+   {
+    "accord": "warm spicy",
+    "pct": 5.5
+   },
+   {
+    "accord": "aromatic",
+    "pct": 5.0
+   },
+   {
+    "accord": "vanilla",
+    "pct": 4.5
+   }
+  ],
+  "2025": [
+   {
+    "accord": "sweet",
+    "pct": 14.2
+   },
+   {
+    "accord": "citrus",
+    "pct": 11.5
+   },
+   {
+    "accord": "vanilla",
+    "pct": 9.6
+   },
+   {
+    "accord": "woody",
+    "pct": 9.4
+   },
+   {
+    "accord": "fruity",
+    "pct": 8.4
+   },
+   {
+    "accord": "amber",
+    "pct": 6.6
+   },
+   {
+    "accord": "white floral",
+    "pct": 5.7
+   },
+   {
+    "accord": "warm spicy",
+    "pct": 5.0
+   },
+   {
+    "accord": "aromatic",
+    "pct": 4.8
+   },
+   {
+    "accord": "musky",
+    "pct": 2.9
+   }
+  ]
+ },
+ "pairs": [
+  {
+   "original": {
+    "id": 18471,
+    "name": "Invictus",
+    "brand": "Rabanne",
+    "year": 2013,
+    "gender": "men",
+    "votes": 15589,
+    "accords": [
+     {
+      "name": "citrus",
+      "strength": 1.0
+     },
+     {
+      "name": "marine",
+      "strength": 0.83
+     },
+     {
+      "name": "aromatic",
+      "strength": 0.78
+     },
+     {
+      "name": "fresh spicy",
+      "strength": 0.57
+     },
+     {
+      "name": "woody",
+      "strength": 0.43
+     },
+     {
+      "name": "salty",
+      "strength": 0.36
+     }
+    ],
+    "lead": "citrus",
+    "img": "img/p/18471.jpg"
+   },
+   "flanker": {
+    "id": 126365,
+    "name": "Invictus Elixir",
+    "brand": "Rabanne",
+    "year": 2026,
+    "gender": "men",
+    "votes": 603,
+    "accords": [
+     {
+      "name": "vanilla",
+      "strength": 1.0
+     },
+     {
+      "name": "woody",
+      "strength": 0.53
+     },
+     {
+      "name": "mineral",
+      "strength": 0.51
+     },
+     {
+      "name": "coconut",
+      "strength": 0.46
+     },
+     {
+      "name": "aromatic",
+      "strength": 0.42
+     },
+     {
+      "name": "lavender",
+      "strength": 0.34
+     }
+    ],
+    "lead": "vanilla",
+    "img": "img/p/126365.jpg"
+   }
+  },
+  {
+   "original": {
+    "id": 3747,
+    "name": "1 Million",
+    "brand": "Rabanne",
+    "year": 2008,
+    "gender": "men",
+    "votes": 24418,
+    "accords": [
+     {
+      "name": "warm spicy",
+      "strength": 1.0
+     },
+     {
+      "name": "cinnamon",
+      "strength": 0.73
+     },
+     {
+      "name": "citrus",
+      "strength": 0.62
+     },
+     {
+      "name": "amber",
+      "strength": 0.47
+     },
+     {
+      "name": "woody",
+      "strength": 0.45
+     },
+     {
+      "name": "leather",
+      "strength": 0.39
+     }
+    ],
+    "lead": "warm spicy",
+    "img": "img/p/3747.jpg"
+   },
+   "flanker": {
+    "id": 71708,
+    "name": "1 Million Elixir",
+    "brand": "Rabanne",
+    "year": 2022,
+    "gender": "men",
+    "votes": 6379,
+    "accords": [
+     {
+      "name": "vanilla",
+      "strength": 1.0
+     },
+     {
+      "name": "fruity",
+      "strength": 0.48
+     },
+     {
+      "name": "rose",
+      "strength": 0.36
+     },
+     {
+      "name": "sweet",
+      "strength": 0.35
+     },
+     {
+      "name": "woody",
+      "strength": 0.28
+     },
+     {
+      "name": "green",
+      "strength": 0.26
+     }
+    ],
+    "lead": "vanilla",
+    "img": "img/p/71708.jpg"
+   }
+  },
+  {
+   "original": {
+    "id": 430,
+    "name": "Le Male",
+    "brand": "Jean Paul Gaultier",
+    "year": 1995,
+    "gender": "men",
+    "votes": 25575,
+    "accords": [
+     {
+      "name": "aromatic",
+      "strength": 1.0
+     },
+     {
+      "name": "vanilla",
+      "strength": 0.94
+     },
+     {
+      "name": "fresh spicy",
+      "strength": 0.66
+     },
+     {
+      "name": "lavender",
+      "strength": 0.64
+     },
+     {
+      "name": "warm spicy",
+      "strength": 0.58
+     },
+     {
+      "name": "green",
+      "strength": 0.53
+     }
+    ],
+    "lead": "aromatic",
+    "img": "img/p/430.jpg"
+   },
+   "flanker": {
+    "id": 81642,
+    "name": "Le Male Elixir",
+    "brand": "Jean Paul Gaultier",
+    "year": 2023,
+    "gender": "men",
+    "votes": 26052,
+    "accords": [
+     {
+      "name": "vanilla",
+      "strength": 1.0
+     },
+     {
+      "name": "sweet",
+      "strength": 0.73
+     },
+     {
+      "name": "honey",
+      "strength": 0.58
+     },
+     {
+      "name": "aromatic",
+      "strength": 0.43
+     },
+     {
+      "name": "amber",
+      "strength": 0.42
+     },
+     {
+      "name": "lavender",
+      "strength": 0.35
+     }
+    ],
+    "lead": "vanilla",
+    "img": "img/p/81642.jpg"
+   }
+  }
+ ],
+ "sweet_wall": [
+  {
+   "id": 81642,
+   "name": "Le Male Elixir",
+   "brand": "Jean Paul Gaultier",
+   "year": 2023,
+   "gender": "men",
+   "votes": 26052,
+   "accords": [
+    {
+     "name": "vanilla",
+     "strength": 1.0
+    },
+    {
+     "name": "sweet",
+     "strength": 0.73
+    },
+    {
+     "name": "honey",
+     "strength": 0.58
+    },
+    {
+     "name": "aromatic",
+     "strength": 0.43
+    },
+    {
+     "name": "amber",
+     "strength": 0.42
+    },
+    {
+     "name": "lavender",
+     "strength": 0.35
+    }
+   ],
+   "lead": "vanilla",
+   "img": "img/p/81642.jpg"
+  },
+  {
+   "id": 83483,
+   "name": "Goddess",
+   "brand": "Burberry",
+   "year": 2023,
+   "gender": "women",
+   "votes": 14540,
+   "accords": [
+    {
+     "name": "vanilla",
+     "strength": 1.0
+    },
+    {
+     "name": "lavender",
+     "strength": 0.41
+    },
+    {
+     "name": "fresh spicy",
+     "strength": 0.29
+    },
+    {
+     "name": "cacao",
+     "strength": 0.22
+    },
+    {
+     "name": "sweet",
+     "strength": 0.19
+    },
+    {
+     "name": "powdery",
+     "strength": 0.19
+    }
+   ],
+   "lead": "vanilla",
+   "img": "img/p/83483.jpg"
+  },
+  {
+   "id": 94713,
+   "name": "Liquid Brun",
+   "brand": "French Avenue",
+   "year": 2024,
+   "gender": "men",
+   "votes": 14529,
+   "accords": [
+    {
+     "name": "sweet",
+     "strength": 1.0
+    },
+    {
+     "name": "warm spicy",
+     "strength": 0.97
+    },
+    {
+     "name": "vanilla",
+     "strength": 0.95
+    },
+    {
+     "name": "cinnamon",
+     "strength": 0.7
+    },
+    {
+     "name": "white floral",
+     "strength": 0.44
+    },
+    {
+     "name": "powdery",
+     "strength": 0.44
+    }
+   ],
+   "lead": "sweet",
+   "img": "img/p/94713.jpg"
+  },
+  {
+   "id": 84951,
+   "name": "Devotion",
+   "brand": "Dolce&Gabbana",
+   "year": 2023,
+   "gender": "women",
+   "votes": 12541,
+   "accords": [
+    {
+     "name": "vanilla",
+     "strength": 1.0
+    },
+    {
+     "name": "sweet",
+     "strength": 0.88
+    },
+    {
+     "name": "white floral",
+     "strength": 0.51
+    },
+    {
+     "name": "lactonic",
+     "strength": 0.31
+    },
+    {
+     "name": "powdery",
+     "strength": 0.3
+    },
+    {
+     "name": "rum",
+     "strength": 0.3
+    }
+   ],
+   "lead": "vanilla",
+   "img": "img/p/84951.jpg"
+  },
+  {
+   "id": 84109,
+   "name": "Althaïr",
+   "brand": "Parfums de Marly",
+   "year": 2023,
+   "gender": "men",
+   "votes": 11692,
+   "accords": [
+    {
+     "name": "sweet",
+     "strength": 1.0
+    },
+    {
+     "name": "vanilla",
+     "strength": 0.96
+    },
+    {
+     "name": "warm spicy",
+     "strength": 0.8
+    },
+    {
+     "name": "cinnamon",
+     "strength": 0.51
+    },
+    {
+     "name": "aromatic",
+     "strength": 0.45
+    },
+    {
+     "name": "powdery",
+     "strength": 0.42
+    }
+   ],
+   "lead": "sweet",
+   "img": "img/p/84109.jpg"
+  },
+  {
+   "id": 93628,
+   "name": "Eclaire",
+   "brand": "Lattafa Perfumes",
+   "year": 2024,
+   "gender": "women",
+   "votes": 9759,
+   "accords": [
+    {
+     "name": "sweet",
+     "strength": 1.0
+    },
+    {
+     "name": "vanilla",
+     "strength": 0.58
+    },
+    {
+     "name": "caramel",
+     "strength": 0.48
+    },
+    {
+     "name": "lactonic",
+     "strength": 0.43
+    },
+    {
+     "name": "honey",
+     "strength": 0.21
+    },
+    {
+     "name": "powdery",
+     "strength": 0.2
+    }
+   ],
+   "lead": "sweet",
+   "img": "img/p/93628.jpg"
+  },
+  {
+   "id": 84302,
+   "name": "Bade'e Al Oud Honor & Glory",
+   "brand": "Lattafa Perfumes",
+   "year": 2023,
+   "gender": "unisex",
+   "votes": 8081,
+   "accords": [
+    {
+     "name": "sweet",
+     "strength": 1.0
+    },
+    {
+     "name": "warm spicy",
+     "strength": 0.66
+    },
+    {
+     "name": "fruity",
+     "strength": 0.51
+    },
+    {
+     "name": "vanilla",
+     "strength": 0.45
+    },
+    {
+     "name": "woody",
+     "strength": 0.34
+    },
+    {
+     "name": "powdery",
+     "strength": 0.31
+    }
+   ],
+   "lead": "sweet",
+   "img": "img/p/84302.jpg"
+  },
+  {
+   "id": 79846,
+   "name": "Yum Pistachio Gelato | 33",
+   "brand": "Kayali Fragrances",
+   "year": 2023,
+   "gender": "unisex",
+   "votes": 7136,
+   "accords": [
+    {
+     "name": "sweet",
+     "strength": 1.0
+    },
+    {
+     "name": "woody",
+     "strength": 0.43
+    },
+    {
+     "name": "vanilla",
+     "strength": 0.38
+    },
+    {
+     "name": "nutty",
+     "strength": 0.27
+    },
+    {
+     "name": "powdery",
+     "strength": 0.23
+    },
+    {
+     "name": "warm spicy",
+     "strength": 0.22
+    }
+   ],
+   "lead": "sweet",
+   "img": "img/p/79846.jpg"
+  },
+  {
+   "id": 78575,
+   "name": "Invictus Victory Elixir",
+   "brand": "Rabanne",
+   "year": 2023,
+   "gender": "men",
+   "votes": 6645,
+   "accords": [
+    {
+     "name": "vanilla",
+     "strength": 1.0
+    },
+    {
+     "name": "warm spicy",
+     "strength": 0.58
+    },
+    {
+     "name": "amber",
+     "strength": 0.48
+    },
+    {
+     "name": "aromatic",
+     "strength": 0.39
+    },
+    {
+     "name": "sweet",
+     "strength": 0.34
+    },
+    {
+     "name": "balsamic",
+     "strength": 0.32
+    }
+   ],
+   "lead": "vanilla",
+   "img": "img/p/78575.jpg"
+  },
+  {
+   "id": 101124,
+   "name": "Asad Bourbon",
+   "brand": "Lattafa Perfumes",
+   "year": 2025,
+   "gender": "men",
+   "votes": 6463,
+   "accords": [
+    {
+     "name": "vanilla",
+     "strength": 1.0
+    },
+    {
+     "name": "cacao",
+     "strength": 0.87
+    },
+    {
+     "name": "sweet",
+     "strength": 0.66
+    },
+    {
+     "name": "lavender",
+     "strength": 0.65
+    },
+    {
+     "name": "fresh spicy",
+     "strength": 0.58
+    },
+    {
+     "name": "warm spicy",
+     "strength": 0.52
+    }
+   ],
+   "lead": "vanilla",
+   "img": "img/p/101124.jpg"
+  },
+  {
+   "id": 51816,
+   "name": "Amber Oud Gold Edition",
+   "brand": "Al Haramain Perfumes",
+   "year": 2024,
+   "gender": "unisex",
+   "votes": 5856,
+   "accords": [
+    {
+     "name": "sweet",
+     "strength": 1.0
+    },
+    {
+     "name": "fruity",
+     "strength": 0.88
+    },
+    {
+     "name": "ozonic",
+     "strength": 0.63
+    },
+    {
+     "name": "vanilla",
+     "strength": 0.59
+    },
+    {
+     "name": "powdery",
+     "strength": 0.58
+    },
+    {
+     "name": "musky",
+     "strength": 0.57
+    }
+   ],
+   "lead": "sweet",
+   "img": "img/p/51816.jpg"
+  },
+  {
+   "id": 96768,
+   "name": "Angham",
+   "brand": "Lattafa Perfumes",
+   "year": 2024,
+   "gender": "unisex",
+   "votes": 5729,
+   "accords": [
+    {
+     "name": "vanilla",
+     "strength": 1.0
+    },
+    {
+     "name": "sweet",
+     "strength": 0.87
+    },
+    {
+     "name": "lavender",
+     "strength": 0.77
+    },
+    {
+     "name": "fresh spicy",
+     "strength": 0.58
+    },
+    {
+     "name": "powdery",
+     "strength": 0.5
+    },
+    {
+     "name": "amber",
+     "strength": 0.4
+    }
+   ],
+   "lead": "vanilla",
+   "img": "img/p/96768.jpg"
+  }
+ ]
+}
