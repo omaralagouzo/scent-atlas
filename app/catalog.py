@@ -41,6 +41,23 @@ def note_images_dir() -> Path:
 
 NOTE_IMAGES_VERSION = "g1"   # bump when the set is regenerated, so browsers drop their cached copies
 
+# words that only qualify a note ("Jasmine Absolute", "Salty Mineral Accord"); dropped when looking for a stand-in image
+_NOTE_FILLER = {"accord", "accords", "note", "notes", "absolute", "essence", "extract", "oil", "co2", "tm", "r", "the", "of", "de"}
+
+
+def note_image_stand_in(slug: str, have: set[str]) -> str | None:
+    """The generated image a note without its own can borrow: its slug minus qualifiers, else the longest run of its
+    words that names a note we have, preferring the last words, where the noun usually is ("gray-oud" -> "oud",
+    "white-freesia" -> "freesia", "salty-mineral-accord" -> "mineral"). None when nothing fits."""
+    words = [w for w in slug.split("-") if w and w not in _NOTE_FILLER]
+    for n in range(len(words), 0, -1):
+        for start in range(len(words) - n, -1, -1):
+            cand = "-".join(words[start:start + n])
+            if cand in have:
+                return cand
+    return None
+
+
 GENDERS = {"women": 1, "men": 2, "unisex": 3}
 GENDER_NAMES = {0: None, 1: "women", 2: "men", 3: "unisex"}
 LAYER_ALIASES = {"top": 0, "middle": 1, "mid": 1, "heart": 1, "base": 2, "general": 3}
@@ -378,7 +395,9 @@ class Catalog:
             self.note_alt[s.replace("-", " ")] = i
         self.note_images_dir = note_images_dir()
         gen = {q.stem for q in self.note_images_dir.glob("*.webp")} if self.note_images_dir.is_dir() else set()
-        self.note_generated = [s in gen for s in self.note_slug]
+        # the generated image each note shows: its own, else a close note's until its own is made (None: no image)
+        self.note_image_slug = [s if s in gen else note_image_stand_in(s, gen) for s in self.note_slug]
+        self.note_generated = [x is not None for x in self.note_image_slug]
         self._note_credits = {r[1]: (r[7] or remote_images.note_credit(r[6])) for r in nrows
                               if r[1] not in gen and (r[7] or remote_images.note_credit(r[6]))}
 
@@ -581,7 +600,7 @@ class Catalog:
     # ------------------------------------------------------------------ presentation helpers
     def note_image(self, j: int) -> str:
         if self.note_generated[j]:
-            return f"/img/note/{self.note_slug[j]}?v={NOTE_IMAGES_VERSION}"
+            return f"/img/note/{self.note_image_slug[j]}?v={NOTE_IMAGES_VERSION}"
         if self.image_mode == "remote" and self.note_image_remote[j]:
             return self.note_image_remote[j]
         return f"/img/note/{self.note_slug[j]}"
