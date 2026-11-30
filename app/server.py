@@ -189,6 +189,9 @@ def create_app(db_path: str | Path | None = None, data_dir: str | Path | None = 
     else:
         published = discovery.published_rows(store)
     cat, used_db, db_kind = load_catalog(data_dir, db_path, settings, published=published)
+    for slug, d in store.note_image_decisions().items():   # stand-in images picked in Admin -> New notes
+        if d["verdict"] == "keep" and d["stand_in"]:
+            cat.set_note_stand_in(slug, d["stand_in"])
     remote = settings.image_mode == "remote"
     if fetch_images is None:
         fetch_images = os.environ.get("SCENT_NO_FETCH") != "1"
