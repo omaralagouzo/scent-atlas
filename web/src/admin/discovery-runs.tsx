@@ -16,10 +16,10 @@ import { Field } from './person'
 
 const KINDS: { value: DiscKind; title: string; hint: string }[] = [
   { value: 'discover', title: 'Find new releases', hint: 'Search the web for perfumes the catalogue lacks.' },
-  { value: 'complete', title: 'Complete the incomplete', hint: 'Fill the missing data of candidates under Incomplete.' },
-  { value: 'full', title: 'Both', hint: 'Find new ones, then complete what is missing.' },
+  { value: 'complete', title: 'Work the backlog', hint: 'Look for what candidates and live perfumes still miss (notes, image, perfumer…).' },
+  { value: 'full', title: 'Both', hint: 'Find new ones, then work the backlog.' },
 ]
-const KIND_LABEL: Record<DiscRun['kind'], string> = { discover: 'Find new', complete: 'Complete', full: 'Find + complete', import: 'Import' }
+const KIND_LABEL: Record<DiscRun['kind'], string> = { discover: 'Find new', complete: 'Backlog', full: 'Find + backlog', import: 'Import' }
 const MODEL_LABEL: Record<DiscModel, string> = { sonnet: 'Sonnet 5.5', haiku: 'Haiku 5.5' }
 
 const STATUS: Record<DiscRun['status'], { label: string; className: string }> = {
@@ -195,6 +195,9 @@ function ActiveRun({ run, config, onCancelled }: { run: DiscRun; config: DiscCon
         <Stat label="Requests" value={num(run.stats.requests ?? 0)} />
         <Stat label="New" value={num(run.stats.new ?? 0)} />
         <Stat label="Updated" value={num(run.stats.updated ?? 0)} />
+        {!!run.stats.live_filled && <Stat label="Filled on the site" value={num(run.stats.live_filled)} />}
+        {!!run.stats.auto_approved && <Stat label="Auto-approved" value={num(run.stats.auto_approved)} />}
+        {!!run.stats.set_aside && <Stat label="Already in catalogue" value={num(run.stats.set_aside)} />}
       </dl>
       {budget > 0 && (
         <div className="h-1.5 overflow-hidden rounded-full bg-muted" role="img" aria-label={`${Math.round(Math.min(100, (cost / budget) * 100))}% of the budget used`}>
@@ -258,7 +261,7 @@ function StartForm({ config, onStarted }: { config: DiscConfig; onStarted: (r: D
   const problem = !(budgetN > 0 && budgetN <= 200)
     ? 'The budget must be between $0.01 and $200.'
     : completes && !(Number.isInteger(maxN) && maxN >= 1 && maxN <= 500)
-      ? 'Max incomplete items must be a whole number from 1 to 500.'
+      ? 'Max backlog items must be a whole number from 1 to 500.'
       : finds && segments.length === 0
         ? 'Pick at least one segment.'
         : finds && !/^\d{4}-\d{2}-\d{2}$/.test(since)
@@ -339,7 +342,7 @@ function StartForm({ config, onStarted }: { config: DiscConfig; onStarted: (r: D
           <Input id="run-budget" type="number" inputMode="decimal" min={0.5} max={200} step={0.5} value={budget} onChange={(e) => setBudget(e.target.value)} className="font-mono" />
         </Field>
         {completes && (
-          <Field id="run-max" label="Max incomplete items">
+          <Field id="run-max" label="Max backlog items">
             <Input id="run-max" type="number" inputMode="numeric" min={1} max={500} step={1} value={maxItems} onChange={(e) => setMaxItems(e.target.value)} className="font-mono" />
           </Field>
         )}

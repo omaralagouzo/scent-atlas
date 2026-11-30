@@ -117,6 +117,29 @@ exists at all, submit it with identity confidence below 0.3 and explain in comme
 Candidates:
 {items}"""
 
+IMAGE_TASK = """These perfumes are published or in review, and all they lack is a bottle image. For each one, find a \
+direct link to a clean product photo of exactly this bottle (this brand, this name and concentration; not a sibling \
+flanker, gift set, collage, mood shot or a photo with people): the brand's own product page first, then a major \
+retailer. Put it in image_url, with image confidence and the page it came from in sources. Then submit each perfume \
+with submit_fragrances, setting item_id to its id and keeping every other field as given. Leave image_url null when \
+you can't find a photo you are sure of.
+
+Perfumes:
+{items}"""
+
+BACKLOG_NOTE = """Some of these are already published on the site ("published": true). For those, only report what \
+you could verify: a value you are unsure of is worse than an empty field."""
+
+IMAGE_CHECK_PROMPT = """This image was found for the perfume "{name}" by {brand}{conc}. Is it a clean product photo of \
+that perfume's bottle that a fragrance encyclopedia could show? Say no for: a different perfume or a sibling flanker \
+with another name on the label, several products or a gift set, a box only, a mood or lifestyle shot, people, heavy \
+text overlays or watermarks, a placeholder or logo, or an image too small or blurred to recognise. When the label is \
+not readable, judge by the bottle design you can see and whether it fits the brand."""
+IMAGE_CHECK_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["ok", "reason"],
+                      "properties": {"ok": {"type": "boolean"},
+                                     "reason": {"type": "string", "description": "One short sentence."}}}
+IMAGE_BATCH = 10
+
 _conf_props = {k: {"type": "number", "description": "0-1"} for k in dz.CONF_FIELDS}
 _nullable = lambda t, **kw: {"anyOf": [{"type": t, **kw}, {"type": "null"}]}  # noqa: E731
 ITEM_SCHEMA = {
@@ -197,7 +220,35 @@ class Engine:
         self._lock = threading.Lock()
         self._current: dict | None = None    # {"id", "cancel": Event}
         self._fallbacks_ok = True
+        self.on_live_change = None           # called (no arguments) when a run published or changed live perfumes
         self._mark_interrupted()
+
+    # ------------------------------------------------------------ the image check (vision)
+    def check_image(self, data: bytes, row: dict, cost=None) -> tuple[bool, str]:
+        """Ask Claude Haiku whether this WebP is a clean bottle photo of this perfume. cost(usd) is told the price."""
+        import base64
+        conc = f" ({row['concentration']})" if row.get("concentration") else ""
+        model = MODELS["haiku"]
+        resp = self._client().beta.messages.create(
+            model=model, max_tokens=1024, output_config={"effort": "low", "format": {
+                "type": "json_schema", "schema": IMAGE_CHECK_SCHEMA}},
+            messages=[{"role": "user", "content": [
+                {"type": "image", "source": {"type": "base64", "media_type": "image/webp",
+                                             "data": base64.standard_b64encode(data).decode()}},
+                {"type": "text", "text": IMAGE_CHECK_PROMPT.format(name=row["name"], brand=row["brand"], conc=conc)}]}])
+        if cost:
+            cost(cost_of(model, resp.usage)[0])
+        if resp.stop_reason == "refusal":
+            return False, "the check declined to answer"
+        text = next((b.text for b in resp.content if getattr(b, "type", None) == "text"), "")
+        verdict = json.loads(text)
+        return bool(verdict.get("ok")), str(verdict.get("reason") or "")[:250]
+
+    def verifier(self, cost=None):
+        """A verify(data, row) for discovery.fetch_image, or None without an API key (images then wait for review)."""
+        if not self.ready():
+            return None
+        return lambda data, row: self.check_image(data, row, cost)
 
     # ------------------------------------------------------------ state
     def ready(self) -> bool:
@@ -276,9 +327,21 @@ class Engine:
             log.exception("discovery run %s failed", rid)
             status, error = "failed", f"{type(e).__name__}: {e}"[:1000]
         finally:
+            try:     # whatever happened above: wait for the images, record the searches, publish what qualifies
+                run.finish_images()
+                run.record_searches()
+                run.auto_approve()
+            except Exception:   # noqa: BLE001
+                log.exception("discovery run %s: wrapping up failed", rid)
             run.flush(status=status, error=error, finished=True)
             with self._lock:
                 self._current = None
+            # one deploy for everything this run published or changed on live perfumes (never during the run)
+            if (run.live_changed or run.stats.get("auto_approved")) and self.on_live_change:
+                try:
+                    self.on_live_change()
+                except Exception:   # noqa: BLE001
+                    log.exception("could not schedule the deploy after discovery run %s", rid)
 
 
 class _Run:
@@ -286,9 +349,38 @@ class _Run:
         self.e, self.rid, self.p, self.cancel = engine, rid, params, cancel
         self.lock = threading.Lock()
         self.stats = {"cost_usd": 0.0, "requests": 0, "searches": 0, "input_tokens": 0, "output_tokens": 0,
-                      "new": 0, "updated": 0, "skipped": 0, "segments": {}}
+                      "new": 0, "updated": 0, "skipped": 0, "set_aside": 0, "live_filled": 0, "image_checks": 0,
+                      "auto_approved": 0, "segments": {}}
         self.lines: list[str] = []
         self.new_ids: list[int] = []
+        self.live_changed: set[int] = set()
+        self.image_threads: list[threading.Thread] = []
+        self.searched: list[tuple[int, list[str]]] = []    # (item id, fields looked for), recorded after the images
+
+    def record_searches(self):
+        for iid, fields in self.searched:
+            dz.note_search(self.e.store, iid, fields)
+
+    def add_cost(self, usd: float):
+        with self.lock:
+            self.stats["cost_usd"] = round(self.stats["cost_usd"] + usd, 4)
+            self.stats["image_checks"] += 1
+
+    def finish_images(self, timeout: float = 300):
+        """Wait for the background image downloads (and their checks) before deciding on auto-approval."""
+        deadline = time.time() + timeout
+        for t in self.image_threads:
+            t.join(max(0.0, deadline - time.time()))
+
+    def auto_approve(self):
+        if not dz.auto_approve_on(self.e.store):
+            return
+        ids = dz.auto_approve(self.e.store)
+        if ids:
+            with self.lock:
+                self.stats["auto_approved"] += len(ids)
+            self.say(f"[auto-approve] published {len(ids)} complete, confirmed candidates: "
+                     + ", ".join(f"#{i}" for i in ids[:30]))
 
     # ------------------------------------------------------------ bookkeeping
     def say(self, msg: str):
@@ -344,11 +436,14 @@ class _Run:
         with self.lock:
             for k in ("new", "updated", "skipped"):
                 self.stats[k] += res[k]
+            self.stats["set_aside"] += res["rejected"]
+            self.stats["live_filled"] += len(set(res["live_changed"]) - self.live_changed)
+            self.live_changed |= set(res["live_changed"])
             seg["submitted"] += len(items or [])
             seg["new"] += res["new"]
             seg["updated"] += res["updated"]
             self.new_ids.extend(res["ids"])
-        dz.fetch_images_async(self.e.store, res["ids"])
+        self.image_threads.append(dz.fetch_images_async(self.e.store, res["ids"], verify=self.e.verifier(self.add_cost)))
         summary = []
         with self.e.store.eng.connect() as c:
             for iid in res["ids"]:
@@ -440,36 +535,71 @@ class _Run:
         self.say(f"[{segment['key']}] {seg['status']}: {seg['new']} new, {seg['updated']} updated, ${seg['cost_usd']:.2f}")
 
     def complete(self):
+        """The backlog: every perfume (in review or already published) whose missing fields are due for a search.
+        Published ones first (they are on the site with holes), then the queue by confidence. Perfumes that only
+        lack an image get a focused image search; the others a full gap search. Each search is recorded per field
+        (discovery.note_search), so a field that can't be found waits longer each time and eventually stops."""
+        now = time.time()
         with self.e.store.eng.connect() as c:
             rows = [dict(r) for r in c.execute(
-                sa.select(discovery_items).where(discovery_items.c.state == "incomplete")
-                .order_by(discovery_items.c.attempts, discovery_items.c.overall.desc())
-                .limit(self.p["max_items"])).mappings()]
-        if not rows:
-            self.say("[complete] nothing incomplete to work on")
+                sa.select(discovery_items).where(discovery_items.c.state.in_(("published", "incomplete", "complete")))
+                .order_by((discovery_items.c.state != "published"), discovery_items.c.attempts,
+                          discovery_items.c.overall.desc())).mappings()]
+            with_img = {r.item_id for r in c.execute(sa.select(dz.discovery_images.c.item_id))}
+        work = []
+        for r in rows:
+            due = dz.due_gaps(r, r["id"] in with_img, now)
+            if due:
+                work.append((r, due))
+            if len(work) >= self.p["max_items"]:
+                break
+        if not work:
+            self.say("[backlog] nothing due")
             return
-        batches = [rows[i:i + COMPLETE_BATCH] for i in range(0, len(rows), COMPLETE_BATCH)]
-        self.say(f"[complete] {len(rows)} incomplete candidates in {len(batches)} batches")
+        only_image = [w for w in work if w[1] == ["image"]]
+        full = [w for w in work if w[1] != ["image"]]
+        batches = ([("image", only_image[i:i + IMAGE_BATCH]) for i in range(0, len(only_image), IMAGE_BATCH)]
+                   + [("gaps", full[i:i + COMPLETE_BATCH]) for i in range(0, len(full), COMPLETE_BATCH)])
+        live = sum(1 for r, _ in work if r["state"] == "published")
+        self.say(f"[backlog] {len(work)} perfumes with gaps due ({live} live; {len(only_image)} need only an image) "
+                 f"in {len(batches)} batches")
+
+        def listing(batch, image_only: bool) -> str:
+            out = []
+            for r, due in batch:
+                d = {"id": r["id"], "brand": r["brand"], "name": r["name"], "concentration": r["concentration"],
+                     "published": r["state"] == "published", "missing": due}
+                if not image_only:
+                    d["confidence"] = json.loads(r["confidence"] or "{}")
+                    d["known"] = {"gender": r["gender"], "release_date": r["release_date"],
+                                  "notes": json.loads(r["notes"] or "{}"), "perfumers": json.loads(r["perfumers"] or "[]"),
+                                  "image_url": r["image_url"], "official_url": r["official_url"]}
+                else:
+                    d["official_url"] = r["official_url"]
+                out.append(json.dumps(d, ensure_ascii=False))
+            return "\n".join(out)
 
         def one(k_batch):
-            k, batch = k_batch
-            seg = self.seg(f"complete-{k + 1}")
-            listing = "\n".join(json.dumps({
-                "id": r["id"], "brand": r["brand"], "name": r["name"], "concentration": r["concentration"],
-                "missing": json.loads(r["missing"] or "[]"), "confidence": json.loads(r["confidence"] or "{}"),
-                "known": {"gender": r["gender"], "release_date": r["release_date"], "notes": json.loads(r["notes"] or "{}"),
-                          "perfumers": json.loads(r["perfumers"] or "[]"), "image_url": r["image_url"],
-                          "official_url": r["official_url"]}}, ensure_ascii=False) for r in batch)
+            k, (kind, batch) = k_batch
+            seg = self.seg(f"{'image' if kind == 'image' else 'backlog'}-{k + 1}")
+            task = (IMAGE_TASK.format(items=listing(batch, True)) if kind == "image"
+                    else COMPLETE_TASK.format(items=listing(batch, False)))
+            if any(r["state"] == "published" for r, _ in batch):
+                task += "\n\n" + BACKLOG_NOTE
             try:
-                self.converse(self.p["complete_model"], COMPLETE_TASK.format(items=listing), seg)
+                self.converse(self.p["complete_model"], task, seg)
                 seg["status"] = "cancelled" if self.cancel.is_set() else "done"
             except Exception as e:
                 seg["status"] = "failed"
                 self.say(f"[{seg['key']}] failed: {type(e).__name__}: {str(e)[:300]}")
+            if seg["status"] == "failed" or self.cancel.is_set():
+                return                  # an interrupted search doesn't count against the fields
             with self.e.store.eng.begin() as c:   # count the attempt even when nothing new was found
-                c.execute(discovery_items.update().where(discovery_items.c.id.in_([r["id"] for r in batch]))
+                c.execute(discovery_items.update().where(discovery_items.c.id.in_([r["id"] for r, _ in batch]))
                           .where(discovery_items.c.last_run_id.is_distinct_from(self.rid))
                           .values(attempts=discovery_items.c.attempts + 1, last_run_id=self.rid))
+            with self.lock:
+                self.searched.extend((r["id"], due) for r, due in batch)
 
         with ThreadPoolExecutor(WORKERS) as ex:
             list(ex.map(one, enumerate(batches)))

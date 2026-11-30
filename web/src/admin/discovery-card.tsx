@@ -346,7 +346,21 @@ function RowMenu({ item, busy, onAction }: { item: DiscItem; busy: boolean; onAc
 /** The small one-line state hint under the name: missing data, duplicate, reject reason, live status. */
 function Hint({ item }: { item: DiscItem }) {
   const dup = item.duplicate_of
-  if (item.state === 'published') return item.live ? <span className={cn(pill, 'bg-success/10 text-success')}>Live</span> : <span className={cn(pill, 'bg-warning/15 text-foreground')}>Going live…</span>
+  if (item.state === 'published')
+    return (
+      <span className="inline-flex min-w-0 items-center gap-1.5">
+        {item.live ? <span className={cn(pill, 'bg-success/10 text-success')}>Live</span> : <span className={cn(pill, 'bg-warning/15 text-foreground')}>Going live…</span>}
+        {item.approved_by === 'auto' && <span className={cn(pill, 'bg-brand-soft text-brand-ink')} title="Published automatically: complete, confirmed, image checked">Auto</span>}
+        {item.missing.length > 0 && <span className="text-muted-foreground sm:truncate">still looking for: {missingList(item)}</span>}
+      </span>
+    )
+  if (item.image_check?.startsWith('no') && item.state !== 'rejected')
+    return (
+      <span className="inline-flex min-w-0 items-center gap-1 text-foreground" title={item.image_check}>
+        <span aria-hidden className="size-1.5 shrink-0 rounded-full bg-warning" />
+        <span className="sm:truncate">image check: {item.image_check.slice(4)}</span>
+      </span>
+    )
   if (item.state === 'approved') return <span className={cn(pill, 'bg-success/10 text-success')}>Approved</span>
   if (item.state === 'duplicate')
     return (

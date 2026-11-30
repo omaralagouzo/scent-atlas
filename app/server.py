@@ -615,6 +615,10 @@ def create_app(db_path: str | Path | None = None, data_dir: str | Path | None = 
         j = cat.note_index.get(slug)
         if j is None:
             raise HTTPException(404, "note not found")
+        if cat.note_generated[j]:
+            p = cat.note_images_dir / f"{cat.note_slug[j]}.webp"
+            if p.is_file():
+                return FileResponse(p, media_type="image/webp", headers={"Cache-Control": "public, max-age=2592000"})
         rel = None if remote else cat.note_image_local[j]
         if rel:
             p = (data_dir / rel).resolve()

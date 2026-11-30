@@ -1,0 +1,647 @@
+[
+ {
+  "brand": "NBDY",
+  "name": "Bhava",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Lychee",
+    "Pear",
+    "Grapefruit"
+   ],
+   "middle": [
+    "Magnolia",
+    "Rose",
+    "Vetiver"
+   ],
+   "base": [
+    "Vanilla",
+    "Tonka Bean",
+    "Moss"
+   ],
+   "general": []
+  },
+  "family": "Floral Rose",
+  "description": "A fruity rose scent that opens with cold lychee and settles into a creamy vanilla base, sweet and romantic without being cloying.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/bhava-ingredients.jpg",
+  "official_url": "https://nbdy.world/products/bhava",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/bhava",
+    "title": "NBDY official store: Bhava",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/NBDY/Bhava-143814.html",
+    "title": "Fragrantica: NBDY Bhava (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume I, 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); Fragrantica lists it as 2026. No perfumer named by the brand or found elsewhere. Image: the brand's own ingredients photo, cropped to the bottle (NBDY publishes no plain studio shot of Volume I)."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Zarya",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pineapple",
+    "Hyacinth"
+   ],
+   "middle": [
+    "Iris",
+    "Pink Pepper",
+    "Jasmine"
+   ],
+   "base": [
+    "Musk",
+    "Amber",
+    "Vetiver",
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": "Floral, Amber",
+  "description": "A soft fruity floral with a powdery iris heart and a warm amber and musk base, smooth and refined.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/zarya-ingredients.jpg",
+  "official_url": "https://nbdy.world/products/zarya",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/zarya",
+    "title": "NBDY official store: Zarya",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/NBDY/Zarya-143616.html",
+    "title": "Fragrantica: NBDY Zarya (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume I, 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); Fragrantica lists it as 2026. No perfumer named by the brand or found elsewhere. Image: the brand's own ingredients photo, cropped to the bottle (NBDY publishes no plain studio shot of Volume I)."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Qismet",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mandarin",
+    "Pear",
+    "Pink Pepper"
+   ],
+   "middle": [
+    "Magnolia",
+    "Lily Of The Valley",
+    "White Freesia"
+   ],
+   "base": [
+    "Cedarwood",
+    "Cashmere Wood",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A clean, airy floral musk that opens with mandarin and pear and dries down to a soft, skin-close musk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/qismet-ingredients.jpg",
+  "official_url": "https://nbdy.world/products/qismet",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/qismet",
+    "title": "NBDY official store: Qismet",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/NBDY/Qismet-143425.html",
+    "title": "Fragrantica: NBDY Qismet (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.8,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume I, 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); Fragrantica lists it as 2026. No perfumer named by the brand or found elsewhere. Gender: the brand's spec says Unisex, its story text calls it 'feminine'. Image: the brand's own ingredients photo, cropped to the bottle (NBDY publishes no plain studio shot of Volume I)."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Prima Facie",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mandarin",
+    "Orange",
+    "Nutmeg"
+   ],
+   "middle": [
+    "Jasmine Sambac",
+    "Saffron",
+    "Iris"
+   ],
+   "base": [
+    "Musk",
+    "Mineral",
+    "Amber",
+    "Moss"
+   ],
+   "general": []
+  },
+  "family": "Fresh",
+  "description": "A fresh citrus-aromatic with a mineral, slightly metallic edge that moves from juicy citrus to a clean, musky dry-down.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/prima-facie-ingredients.jpg",
+  "official_url": "https://nbdy.world/products/prima-facie",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/prima-facie",
+    "title": "NBDY official store: Prima Facie",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/NBDY/Prima-Facie-143426.html",
+    "title": "Fragrantica: NBDY Prima Facie (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume I, 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); Fragrantica lists it as 2026. No perfumer named by the brand or found elsewhere. Image: the brand's own ingredients photo, cropped to the bottle (NBDY publishes no plain studio shot of Volume I)."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Destino Oscura",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Saffron",
+    "Praline"
+   ],
+   "middle": [
+    "Rose",
+    "Red Apple",
+    "Cashmere Wood"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Ambergris"
+   ],
+   "general": []
+  },
+  "family": "Sweet, Vanilla",
+  "description": "A warm, sweet amber-vanilla scent with a touch of spice and a creamy rose-and-musk base, pitched as a night scent.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/destino-oscura-ingredients.jpg",
+  "official_url": "https://nbdy.world/products/destino-oscura",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/destino-oscura",
+    "title": "NBDY official store: Destino Oscura",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/NBDY/Destino-Oscura-143813.html",
+    "title": "Fragrantica: NBDY Destino Oscura (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.8,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume I, 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); Fragrantica lists it as 2026. No perfumer named by the brand or found elsewhere. Gender: the brand's spec says Unisex, its story text speaks of a 'deep masculine presence'. Image: the brand's own ingredients photo, cropped to the bottle (NBDY publishes no plain studio shot of Volume I)."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Carte Blanche",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pineapple",
+    "Melon",
+    "Bergamot",
+    "Pear"
+   ],
+   "middle": [
+    "Rose",
+    "Lily Of The Valley",
+    "Pink Peppercorn"
+   ],
+   "base": [
+    "Cedarwood",
+    "Amber",
+    "Moss",
+    "Sandalwood"
+   ],
+   "general": []
+  },
+  "family": "Aquatic, Citrus",
+  "description": "A bright, juicy fruity-citrus opening that turns into a light floral with a touch of spice, then dries down clean and woody.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/carte-blanche-ingredients.jpg",
+  "official_url": "https://nbdy.world/products/carte-blanche",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/carte-blanche",
+    "title": "NBDY official store: Carte Blanche",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/NBDY/Carte-Blanche-143424.html",
+    "title": "Fragrantica: NBDY Carte Blanche (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume I, 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); Fragrantica lists it as 2026. No perfumer named by the brand or found elsewhere. Image: the brand's own ingredients photo, cropped to the bottle (NBDY publishes no plain studio shot of Volume I)."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Altier Ego",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [
+   "Christian Provenzano"
+  ],
+  "notes": {
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Bergamot",
+    "Ginger"
+   ],
+   "middle": [
+    "Leather Accord",
+    "Icing Sugar",
+    "Rhubarb"
+   ],
+   "base": [
+    "Amber Crystals",
+    "Musk",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "family": "Citrus Amber",
+  "description": "A sparkling citrus opening over amber and a soft leather accord, drying down to musk and patchouli with the citrus still glowing underneath.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/altier-ego-studio.jpg",
+  "official_url": "https://nbdy.world/products/altier-ego",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/altier-ego",
+    "title": "NBDY official store: Altier Ego",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "perfumers",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/NBDY/Altier-Ego-143815.html",
+    "title": "Fragrantica: NBDY Altier Ego (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0.9,
+   "image": 0.9,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume II (\"Symphony Master\" collection), 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); Fragrantica lists it as 2026. Perfumer: the brand's page credits 'Master perfumer Christian Provenzano' (video on the product page). Image: the brand's own studio photo, cropped square."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Atlas Dore",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [
+   "Christian Provenzano"
+  ],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Pineapple",
+    "Basil",
+    "Cardamom"
+   ],
+   "middle": [
+    "Jasmine",
+    "Neroli",
+    "Cypress",
+    "Elemi"
+   ],
+   "base": [
+    "Patchouli",
+    "Vetiver",
+    "Cedarwood",
+    "Moss",
+    "Amber"
+   ],
+   "general": []
+  },
+  "family": "Citrus Chypre Woody",
+  "description": "A fruity citrus opening over deep woods and moss, with a green jasmine-neroli heart and a long-lasting earthy dry-down.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/atlas-dore-studio.jpg",
+  "official_url": "https://nbdy.world/products/atlas-dore",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/atlas-dore",
+    "title": "NBDY official store: Atlas Dore",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "perfumers",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/NBDY/Atlas-Dore-143816.html",
+    "title": "Fragrantica: NBDY Atlas Dore (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0.9,
+   "image": 0.9,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume II (\"Symphony Master\" collection), 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); Fragrantica lists it as 2026. Perfumer: the brand's page credits 'Master perfumer Christian Provenzano' (video on the product page). Image: the brand's own studio photo, cropped square."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Dahlea Regia",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [
+   "Christian Provenzano"
+  ],
+  "notes": {
+   "top": [
+    "Jasmine",
+    "Orange Blossom"
+   ],
+   "middle": [
+    "Heliotrope",
+    "Neroli",
+    "Clove"
+   ],
+   "base": [
+    "Vetiver",
+    "Cedarwood",
+    "Amber",
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": "Floral Amber",
+  "description": "An airy white floral that softens into a powdery, honeyed base of vetiver, cedarwood and amber.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/dahlea-regia-studio.jpg",
+  "official_url": "https://nbdy.world/products/dahlea-regia",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/dahlea-regia",
+    "title": "NBDY official store: Dahlea Regia",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "perfumers",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0.9,
+   "image": 0.9,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume II (\"Symphony Master\" collection), 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); no launch date published. Perfumer: the brand's page credits 'Master perfumer Christian Provenzano' (video on the product page). Image: the brand's own studio photo, cropped square."
+ },
+ {
+  "brand": "NBDY",
+  "name": "Amore Fati",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [
+   "Christian Provenzano"
+  ],
+  "notes": {
+   "top": [
+    "Rose",
+    "Saffron",
+    "Bitter Almond",
+    "Hazelnut"
+   ],
+   "middle": [
+    "Jasmine",
+    "Osmanthus",
+    "Peony"
+   ],
+   "base": [
+    "Amber",
+    "Vanilla",
+    "Olibanum",
+    "Sandalwood",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Floral Woody",
+  "description": "A creamy rose and saffron opening that becomes a rich floral heart, settling into a warm, velvety amber and vanilla base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0742/2561/4987/files/amore-fati-studio.jpg",
+  "official_url": "https://nbdy.world/products/amore-fati",
+  "sources": [
+   {
+    "url": "https://nbdy.world/products/amore-fati",
+    "title": "NBDY official store: Amore Fati",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "perfumers",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.95,
+   "perfumers": 0.9,
+   "image": 0.9,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "NBDY Volume II (\"Symphony Master\" collection), 50 ml Extrait de Parfum, Malaysian house (nbdy.world). Release year: on sale on the brand's store since 2026-09 (Shopify publish date); no launch date published. Perfumer: the brand's page credits 'Master perfumer Christian Provenzano' (video on the product page). Image: the brand's own studio photo, cropped square."
+ }
+]
