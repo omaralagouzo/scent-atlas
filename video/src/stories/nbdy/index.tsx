@@ -179,7 +179,7 @@ function Kintsugi() {
   return (
     <Stage from="neutral" to="warm" t={0.5}>
       <div style={{ transform: `translateX(${-slide * 230}px) scale(${1 - slide * 0.25})`, transformOrigin: '540px 1400px' }}>
-        <KintsugiBowl x={540} floor={1400} w={600} at={cGolden - 6} />
+        <KintsugiBowl x={540} floor={1400} w={600} at={cGolden - 6} show={-8} />
       </div>
       {slide > 0 && (
         <div style={{ position: 'absolute', left: 600, top: 700, opacity: slide, transform: `translateY(${(1 - slide) * 260}px) rotate(4deg)` }}>

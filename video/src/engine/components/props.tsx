@@ -193,12 +193,14 @@ export const ease = (f: number, a: number, b: number) => inOut(interpolate(f, [a
 // ------------------------------------------------------------------------------------------------ kintsugi bowl
 /**
  * A cream ceramic bowl standing on the floor whose cracks are mended in gold: the seams draw themselves on from `at`
- * (Kintsugi, the art of golden repair). (x, floor) = the middle of its foot on the floor; w = rim width.
+ * (Kintsugi, the art of golden repair). (x, floor) = the middle of its foot on the floor; w = rim width; `show` = when
+ * the bowl appears (default: just before `at`).
  */
-export function KintsugiBowl({ x, floor, w = 520, at }: { x: number; floor: number; w?: number; at: number }) {
+export function KintsugiBowl({ x, floor, w = 520, at, show }: { x: number; floor: number; w?: number; at: number; show?: number }) {
   const frame = useCurrentFrame()
   const h = w * 0.5
-  const appear = out3(interpolate(frame, [at - 24, at - 8], [0, 1], clamp))
+  const s0 = show ?? at - 24 // when the bowl itself appears (the seams draw on from `at`)
+  const appear = out3(interpolate(frame, [s0, s0 + 16], [0, 1], clamp))
   // seams in the bowl's own 200 x 100 box
   const seams = [
     'M38 22 L52 40 L47 55 L62 70 L58 92',

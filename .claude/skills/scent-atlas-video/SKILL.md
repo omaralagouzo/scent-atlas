@@ -343,6 +343,9 @@ Every episode of a series:
     "the". Cue single letters and short words with `nth`, or on a longer word.
   - Bottle rows: NBDY cutouts are wide (aspect ~0.7); 6 in a row need h ≤ 230.
   - `cutout.py` now merges `cuts.json` instead of rewriting it (a fresh container only has the current story's PNGs).
+  - QA: every blink flag (keyword snaps, FlipDate, counters, block drops) was expected motion. The 1-fps sheet found
+    what QA can't: an almost empty stage while a set piece waited for its cue (`KintsugiBowl` `show`), and a
+    counter sitting at "0" before it ran (fade numbers in as they start counting).
 
 - **2026-11-30. Playbook consolidated** (this file). The series system (`SERIES.md`, `SeriesCard`) and the idea bank
   with a posting schedule were added. Close the loop after every video (section 2, step 10).
