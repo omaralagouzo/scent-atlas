@@ -1,6 +1,101 @@
 {
+"abelia": {
+"subject": "a sprig of abelia with small bell-shaped white-pink flowers and glossy leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"absinthe": {
+"subject": "a green absinthe spirit in a small glass, with herbal emerald liquid",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"acacia": {
+"subject": "a small sprig of acacia blossoms with tiny creamy-yellow fluffy flower clusters and fresh green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"acai": {
+"subject": "a cluster of deep purple-black acai berries with a velvety sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"acai-berry": {
+"subject": "a small cluster of dark purple acai berries, smooth and glossy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"accord-eudora-r": {
+"subject": "a polished arrangement of creamy blossoms, soft woods, and warm amber resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"acerola": {
+"subject": "a small cluster of bright red acerola cherries with glossy skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"acerola-blossom": {
+"subject": "a delicate acerola blossom, tiny white flowers with pink-tinted buds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"acetylfuran": {
+"subject": "a small bowl of toasted caramelized sugar shards with a deep golden-brown gloss",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"achillea-olympus": {
+"subject": "a cluster of tiny yellow achillea flower heads on feathery green stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"acorn": {
+"subject": "a single brown acorn with its rough capped top",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"acronychia-pedunculata": {
+"subject": "a small twig with glossy green acronychia leaves and tiny pale blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"advocaat": {
+"subject": "a small glass of thick golden egg liqueur with a creamy custard-like texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"affogato": {
+"subject": "a scoop of vanilla gelato in a small cup with a dark espresso pour over it",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"african-freesia-petals": {
+"subject": "a few fresh freesia petals in pale yellow and cream with delicate curved edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"african-geranium": {
+"subject": "a sprig of geranium leaves and small pink blossoms, green and slightly fuzzy with serrated edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"african-ginger": {
+"subject": "a knobby fresh ginger rhizome with tan skin and pale yellow cut flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"african-marigold": {
+"subject": "a full African marigold bloom with dense ruffled orange-yellow petals and a green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "african-orange-flower": {
 "subject": "a few delicate white orange blossom petals with yellow stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"african-violet": {
+"subject": "a small rosette of African violet leaves with one velvety purple bloom",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -14,8 +109,118 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"agave": {
+"subject": "a thick agave leaf with pointed tip, blue-green skin, and serrated edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"agave-nectar": {
+"subject": "a small pool of golden agave nectar with a slow thick sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aged-paper": {
+"subject": "a sheet of yellowed paper with softened edges and foxed spots",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aged-vanilla": {
+"subject": "a split vanilla bean, dark brown and wrinkled with dried seed sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aged-whiskey": {
+"subject": "a shallow glass of amber whiskey with warm oak reflections",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aglaia": {
+"subject": "a sprig of aglaia blossoms with tiny creamy-yellow flowers and glossy leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"airy-note": {
+"subject": "a single translucent white feather floating against a plain background",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"akashic-acord": {
+"subject": "a clear crystal prism catching a faint iridescent glow",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"akebia-fruit": {
+"subject": "a split akebia fruit showing translucent white pulp and purple rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"akigalawood": {
+"subject": "a few rough dark brown wood shavings with spicy resinous streaks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"alba-rose": {
+"subject": "one ivory rose bloom with tightly layered petals and a fresh green calyx",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"albizia": {
+"subject": "a fluffy pink albizia blossom head with silky threadlike stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"alcantara-accord": {
+"subject": "a folded piece of soft matte micro-suede in warm taupe",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aldambre": {
+"subject": "a smooth amber-colored resin lump with a glossy, glassy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "aldehydes": {
 "subject": "a gleaming silver droplet of sparkling water-like liquid",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"alder": {
+"subject": "a few light brown alder wood twigs with smooth bark",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aldron": {
+"subject": "a smooth weathered gray stone with a faint metallic cast",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"algae": {
+"subject": "a tangle of wet green algae strands with slimy translucent texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"algerian-geranium": {
+"subject": "a sprig of geranium with rounded green leaves and small pink flower clusters",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"allspice": {
+"subject": "a handful of dark reddish-brown allspice berries with smooth round surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"allspice-leaf": {
+"subject": "a glossy green allspice leaf with a leathery surface and pointed tip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"almaciga": {
+"subject": "a lump of pale golden tree resin with a glassy, sticky surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"almdudler": {
+"subject": "a bunch of alpine herbs with bright green leaves and tiny white flowers",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -24,8 +229,98 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"almond-blossom": {
+"subject": "a spray of pale pink almond blossoms with delicate petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"almond-cream": {
+"subject": "a spoonful of smooth off-white almond cream with finely ground nut flecks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"almond-milk": {
+"subject": "a small white ceramic cup filled with creamy almond milk",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"almond-tree": {
+"subject": "a slender almond branch with pale pink blossoms and a few green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"almond-wood": {
+"subject": "a few light tan almond wood chips with fine grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aloe-vera": {
+"subject": "a cut aloe vera leaf showing thick translucent gel and green fleshy skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"alpinia": {
+"subject": "a fresh alpinia rhizome, pale beige and knobbly, with one green leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"alstroemeria": {
+"subject": "a single alstroemeria bloom with striped petals in soft pink and cream",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"althaea": {
+"subject": "a pale pink marshmallow root flower and beige root slices",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aluminum": {
+"subject": "a bright brushed aluminum sheet with cool silver reflections",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"alumroot": {
+"subject": "a low rosette of alumroot leaves with veined green surfaces and a slender flower stalk",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"alyssum": {
+"subject": "a tiny cluster of white alyssum blossoms, each with four delicate petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "amalfi-lemon": {
 "subject": "one Amalfi lemon, bright yellow with thick textured peel and a cut slice",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amaranth": {
+"subject": "a cluster of tiny amaranth seed heads with fine rust-red grains",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amaretto": {
+"subject": "a small pile of toasted almond kernels with warm brown skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amarula": {
+"subject": "a ripe amarula fruit, yellow-green and plum-shaped, with creamy flesh exposed",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amaryllis": {
+"subject": "a single amaryllis bloom with large trumpet-shaped red petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amazon-lily": {
+"subject": "a pristine white lily bloom with long petals and a green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amazon-moonflower": {
+"subject": "a single white moonflower blossom with a large trumpet shape and pale luminous petals",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -34,13 +329,88 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"amber-from-tunis": {
+"subject": "a glistening lump of golden amber resin with translucent edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amber-musk": {
+"subject": "a soft beige tuft of musk-like fibers with a warm amber tint",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amber-oil": {
+"subject": "a viscous golden-amber oil pooled in a dark glass dish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amber-wood": {
+"subject": "a polished piece of golden-brown wood with resinous glow",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amber-woods": {
+"subject": "a stack of warm brown wood chips with glowing resinous streaks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amber-xtreme": {
+"subject": "a dark golden amber resin shard with a hard glassy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amberever": {
+"subject": "a smooth pale amber resin lump with warm translucent glow",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "ambergris": {
 "subject": "a smooth, pale grey waxy lump of ambergris",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"amberketal": {
+"subject": "a translucent golden resin bead with a warm, polished glow",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambermax-tm": {
+"subject": "a smooth shard of pale honey-colored amber resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambertonic": {
+"subject": "a faceted golden syrup-like resin drop with a sparkling tint",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "amberwood": {
 "subject": "a smooth amber-brown wood block with a glowing polished grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambery-woods": {
+"subject": "a few amber-stained wood chips with dark resin veins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrarome": {
+"subject": "a smooth translucent amber-grey resin lump with a waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrein": {
+"subject": "a translucent, waxy grey-white ambergris-like lump with a polished surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambreine": {
+"subject": "a smooth, pale amber resin-like lump with a soft waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambretone": {
+"subject": "a soft beige ambrette seed pod and a few smooth seeds",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -54,8 +424,118 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"ambrette-seed": {
+"subject": "a handful of ridged, gray-brown ambrette seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrettolide": {
+"subject": "a smooth pale ivory musky crystal with a soft wax-like sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrexolide": {
+"subject": "a smooth pale gray waxy bead suggestive of ambergris, softly lustrous",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrinol": {
+"subject": "a smooth amber-colored resin droplet",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrocenide": {
+"subject": "a smooth translucent grey-white resin-like crystal with a clean glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrofix": {
+"subject": "a smooth, pale grey resin bead with a subtly translucent sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrofix-tm": {
+"subject": "a translucent pale grey resin-like crystal with a smooth waxy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambronova-tm": {
+"subject": "a polished amber-colored molecular crystal with a smooth translucent sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrostar-tm": {
+"subject": "a smooth grey-white mineral resin pebble with a soft waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrox": {
+"subject": "a smooth pale amber resin pebble with a waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrox-r-super": {
+"subject": "a smooth translucent pale grey resinous crystal",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambrox-super": {
+"subject": "a smooth pale grey ambergris-like pebble with a subtly waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "ambroxan": {
 "subject": "a smooth translucent pale grey resin-like crystal",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ambroxide": {
+"subject": "a translucent pale grey-white crystal with a clean, smooth surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amburana": {
+"subject": "a strip of warm brown amburana wood with fine grain and sweet spice tones",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amburana-bark": {
+"subject": "a few curled pieces of amburana bark with warm cinnamon-brown ridges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amburana-wood": {
+"subject": "a few pale golden amburana wood shavings with fine brown grain and tiny resin flecks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"american-apple": {
+"subject": "a ripe red apple with a glossy skin and a pale cream flesh cross-section",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amethyst-flower": {
+"subject": "a cluster of small violet blossoms with a jewel-like sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ammonia": {
+"subject": "a clear laboratory bottle of sharp colorless liquid",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ammophila": {
+"subject": "a tuft of fine dune grass with thin straw-colored blades and sandy roots",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ammophila-beach-grass": {
+"subject": "a tuft of pale straw-colored beach grass with long slender blades",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"amyl-salicylate": {
+"subject": "a small amber glass vial beside a glossy green leaf, suggesting sweet floral aroma",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -64,8 +544,58 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"ancient-grove-accord": {
+"subject": "a mossy bark fragment with lichen and dark aged wood texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ancient-woods-accord": {
+"subject": "a stack of weathered bark, dry moss, and old wood chips",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"andiroba": {
+"subject": "a round andiroba seed, dark brown and deeply ridged",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"anemona": {
+"subject": "one white anemone flower with a dark central disk",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"anemone": {
+"subject": "a single anemone flower with satiny petals and a dark center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "angelica": {
 "subject": "a pale green angelica stem and umbrella-shaped seed head",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"angelica-root": {
+"subject": "a knobby pale brown angelica root slice with fibrous edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"angelica-seed": {
+"subject": "a small pile of pale brown angelica seeds, ridged and dry",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"angels-trumpet": {
+"subject": "one large pale cream angel’s trumpet flower hanging downward like a trumpet",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"animal-notes": {
+"subject": "a soft off-white wool felt patch with a warm, musky texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"animalic-notes": {
+"subject": "a warm, tawny patch of castoreum-like resin on dark leather",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -74,8 +604,88 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"anthamber-tm": {
+"subject": "a translucent golden amber resin nugget with warm honeyed glow",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"anthurium": {
+"subject": "a glossy red anthurium spathe with a yellow spadix",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"antillone-tm": {
+"subject": "a smooth amber-tinted synthetic crystal with a polished, translucent finish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aperol": {
+"subject": "a stemmed glass with a shallow pool of bright orange aperitif and a citrus peel twist",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "apple": {
 "subject": "one glossy red apple with a fresh stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-blossom": {
+"subject": "a small cluster of white apple blossoms with blush pink buds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-juice": {
+"subject": "a clear glass of pale golden apple juice with a faint frothy rim",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-leaf": {
+"subject": "a few fresh apple leaves, bright green with serrated edges and a matte surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-licor": {
+"subject": "a slice of glossy green apple beside a small pool of clear licorice-flavored syrup",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-mint": {
+"subject": "a small sprig of apple mint with soft, bright green serrated leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-pie": {
+"subject": "a sliced apple pie wedge with golden crust and cinnamon-speckled filling",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-pulp": {
+"subject": "a spoonful of pale apple pulp with soft fibrous bits and moist sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-sherbet": {
+"subject": "a scoop of pale green apple sorbet with icy crystals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-shisha-accord": {
+"subject": "a sliced red apple beside a small coil of tan tobacco shisha, with a faint curl of aromatic smoke",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-tree": {
+"subject": "a twig of apple tree blossom with pale pink-white petals and a few green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apple-tree-blossom": {
+"subject": "a twig of apple blossom with pale pink-white petals and yellow stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"applejack": {
+"subject": "a slice of apple pie beside a small glass of apple brandy",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -84,8 +694,208 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"apricot-blossom": {
+"subject": "a single pale pink-white apricot blossom with delicate petals and a green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apricot-jam": {
+"subject": "a spoonful of glossy amber apricot jam",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"apricot-wood": {
+"subject": "a smooth apricot-wood shaving, pale honey with subtle grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aqua": {
+"subject": "a single splash of clear blue water frozen mid-air",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aquaflora-tm": {
+"subject": "a clear droplet resting on a fresh green leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aqual": {
+"subject": "a clear splash of blue-tinted water frozen in mid-air",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aqual-tm": {
+"subject": "a sheet of glassy blue water with crisp highlights",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aquatic-notes": {
+"subject": "a single splash of clear blue water frozen mid-air",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aquozone": {
+"subject": "a single clear water droplet suspended over a pale blue surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"arabian-spices": {
+"subject": "a small heap of mixed whole spices with warm brown, red, and gold tones",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"araucaria": {
+"subject": "a branch tip of araucaria with stiff dark green needle-like leaves in whorls",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"arbutus": {
+"subject": "a ripe arbutus berry, round and rough-textured, orange-red with tiny bumps",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"arbutus-madrona-bearberry-tree": {
+"subject": "a twig of arbutus with smooth red-brown bark and a few glossy oval leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"arctic-bramble": {
+"subject": "a small cluster of dark red arctic bramble berries",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"argan": {
+"subject": "a few argan nuts inside cracked pale shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"argan-tree": {
+"subject": "a rough argan wood branch with knotty beige bark and a few spiky green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"argentinian-lemon": {
+"subject": "one whole bright yellow lemon with a smooth rind and a leafy stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"arnica": {
+"subject": "a bright yellow arnica flower head with narrow ragged petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aromatic": {
+"subject": "a bundle of fresh green herbs with stems and leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aromatic-accords": {
+"subject": "a mixed bundle of rosemary, mint, and lavender sprigs",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aromatic-greens": {
+"subject": "a handful of crushed green herb leaves with dewy edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aromatic-notes": {
+"subject": "a small bundle of mixed fresh herb sprigs, green and fragrant-looking",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aromatic-spices": {
+"subject": "a small still life of whole spices: star anise, cloves, cardamom pods and peppercorns",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aromatic-spicy-notes": {
+"subject": "a small cluster of herbs with peppercorns and crushed seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aromatic-woods": {
+"subject": "a small stack of mixed pale and dark wood chips, lightly resinous and grainy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "artemisia": {
 "subject": "a small sprig of artemisia with silvery feathery leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"artichoke": {
+"subject": "a whole artichoke with tightly layered green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"arum-lily": {
+"subject": "a single white arum lily with a pale green spadix",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"asafoetida": {
+"subject": "a rough amber-brown resin lump with a pungent, crumbly texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ash": {
+"subject": "a small mound of soft grey wood ash with fine powdery texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ashberry": {
+"subject": "a small cluster of dark red ashberries with matte skins and thin stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ashoka-flower": {
+"subject": "a cluster of orange-red ashoka blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"asian-clintonia": {
+"subject": "a small cluster of glossy green clintonia leaves beside a few ripe blue-black berries",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"asian-lily": {
+"subject": "a single white Asian lily bloom with long stamens and smooth petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"asparagus": {
+"subject": "a few fresh green asparagus spears",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aspen": {
+"subject": "a pale white aspen twig with smooth bark and a small trembling leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"asphalt": {
+"subject": "a glossy black asphalt fragment with rough aggregate edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"aspic": {
+"subject": "a neat cube of clear savory jelly with suspended herb flecks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"assam-oud": {
+"subject": "a few dense dark brown agarwood chips streaked with resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"assam-tea": {
+"subject": "a small pile of dark broken Assam tea leaves with curled, matte surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"astragalus": {
+"subject": "a few beige astragalus roots, long and fibrous with rough wrinkles",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -94,8 +904,128 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"australian-blue-cypress": {
+"subject": "a few blue-green cypress sprigs with fine needlelike foliage and resinous bark",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"australian-cedar": {
+"subject": "a few warm reddish-brown cedar wood shavings with tight grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"australian-oud": {
+"subject": "a few dark agarwood chips, resin-streaked and dense, with rough fractured edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"australian-sandalwood": {
+"subject": "a few pale beige sandalwood chips with a fine dry grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"avocado": {
+"subject": "one halved avocado with dark green skin and creamy pale-green flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"azalea": {
+"subject": "a cluster of soft pink azalea blossoms with delicate open petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"azarbre": {
+"subject": "a small pile of dry brown bark strips with a faint reddish resin sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"azolla": {
+"subject": "a floating mat of tiny azolla fern fronds, bright green and feathery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"azteca-lily": {
+"subject": "one orange lily bloom with recurved petals and speckled stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baba-italian-dessert": {
+"subject": "a small yeasted baba cake soaked in glossy rum syrup, golden and spongy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"babys-breath": {
+"subject": "a cloudlike spray of tiny white baby's breath flowers on thin stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bacon": {
+"subject": "a few crisp bacon strips with rosy meat, browned edges, and glossy fat",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bagas-de-zimbro": {
+"subject": "a cluster of blue-gray juniper berries with a waxy bloom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baguette": {
+"subject": "a crusty golden-brown baguette with a crackled flour-dusted crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baie-rose": {
+"subject": "a small handful of pink peppercorns, round wrinkled berries with warm rosy-red shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baileys-irish-cream": {
+"subject": "a small glass bowl of beige cream liqueur with a silky glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baked-apple": {
+"subject": "a baked apple with wrinkled skin and caramelized golden edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baked-pear": {
+"subject": "a halved baked pear with caramelized amber skin and soft, juicy flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bakhoor": {
+"subject": "a few blackened incense chips coated with amber resin and warm smoky residue",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baking-spices": {
+"subject": "a small pile of cinnamon sticks, cloves, and star anise pods",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baklava": {
+"subject": "a square of baklava, glossy with syrup and layered with chopped nuts and flaky pastry",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"balm-of-gilead": {
+"subject": "a few sticky green poplar buds coated in amber resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "balsam-fir": {
 "subject": "a fir branch with dark green needles and sticky resin droplets",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"balsamic-notes": {
+"subject": "a spoonful of thick dark balsamic syrup with glossy reflections",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"balsamic-vinegar": {
+"subject": "a dark glossy pool of balsamic vinegar with a thick syrupy sheen",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -104,8 +1034,178 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"bamboo-leaf": {
+"subject": "a long slender bamboo leaf, bright green and smooth",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bamboo-water": {
+"subject": "a clear glass bowl of pale, still water with a single green bamboo culm segment",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"banana": {
+"subject": "one ripe banana partly peeled, bright yellow with soft pale flesh exposed",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"banana-bread": {
+"subject": "a sliced loaf of banana bread with a browned crust and moist speckled crumb",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"banana-flower": {
+"subject": "a purple banana blossom bud with tightly layered bracts and a tapered shape",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"banana-leaf": {
+"subject": "a broad fresh banana leaf, vivid green with long parallel veins and a waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"banana-peel": {
+"subject": "a curled banana peel, yellow with soft brown speckles and fibrous inner white",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"banksia-australian": {
+"subject": "a dried banksia cone, large and woody with tightly packed seed follicles",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"baobab": {
+"subject": "a single dried baobab fruit pod with a rough gray-brown shell and fibrous interior pulp",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"barberry": {
+"subject": "a spray of bright red barberries with small oval berries",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bark": {
+"subject": "a strip of rough brown tree bark with cracked ridges and flaky edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"barley": {
+"subject": "a handful of golden barley grains with husks attached",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"barnyard": {
+"subject": "a small bundle of dry straw with rough, earthy stalks and dust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"barrenwort": {
+"subject": "a spray of delicate heart-shaped green barrenwort leaves with thin red stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-agarwood-oud": {
+"subject": "a few pieces of dense agarwood, dark brown-black and streaked with glossy resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-amber": {
+"subject": "a smooth lump of golden amber resin with a translucent honey glow",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-birch": {
+"subject": "a thin strip of pale birch bark with dark peeling curls",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-cedar": {
+"subject": "a few reddish cedar wood splinters with straight grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-honey": {
+"subject": "a small pool of thick golden honey with a glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-musk": {
+"subject": "a soft tuft of clean white musk-like fiber",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-oakmoss": {
+"subject": "a clump of velvety olive-green oakmoss with fine branching fronds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-patchouli": {
+"subject": "a few crinkled dark green-brown patchouli leaves, dried and earthy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-pine-tree": {
+"subject": "a short pine twig with clustered needles and a glossy resin drop",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-sandalwood": {
+"subject": "a few pale sandalwood shavings, creamy beige with fine straight grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-tonka-bean": {
+"subject": "a few wrinkled, glossy dark-brown tonka beans",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-violet": {
+"subject": "a single deep purple violet blossom with soft petals and a green calyx",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-white-sandalwood": {
+"subject": "a smooth pale sandalwood carving, creamy beige with fine grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"base-white-woods": {
+"subject": "a small arrangement of pale blonde wood chips with a clean, dry grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"basi": {
+"subject": "a small pile of fresh basil leaves, bright green and slightly crinkled",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "basil": {
 "subject": "a fresh basil sprig with bright green rounded leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"basil-leaf": {
+"subject": "a few fresh basil leaves, bright green and slightly crinkled with smooth edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"batida": {
+"subject": "a chilled glass of opaque coconut-white cocktail with crushed ice and lime",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bavarian-iris-germanica-extract": {
+"subject": "a pale beige iris rhizome slice with powdery, fibrous cut edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bavarian-iris-pallida": {
+"subject": "a cleaned pale beige iris rhizome, slightly wrinkled and rooty",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bay-essence": {
+"subject": "a few glossy bay leaves with a dark green leathery surface",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -114,8 +1214,93 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"bbq": {
+"subject": "a charred strip of smoked meat with sticky dark glaze",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"beach-grass": {
+"subject": "a few tall blades of dry dune grass, pale green and straw-colored",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"beachheather": {
+"subject": "a sprig of coastal heather with tiny pink-lilac bell flowers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bearberry": {
+"subject": "a sprig of bearberry with tiny glossy red berries and small leathery leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"beech": {
+"subject": "a smooth pale beech wood branch section with fine grain and a few dry brown leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"beer": {
+"subject": "a chilled glass of amber beer with a creamy white foam head",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"beer-ale": {
+"subject": "a clear glass of amber ale with a frothy golden foam head",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "beeswax": {
 "subject": "a small golden beeswax block with a smooth, slightly translucent surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"beetroot": {
+"subject": "one whole beetroot with deep purple skin and a dusty root tail",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"begonia": {
+"subject": "a single begonia leaf, velvety green with a deep burgundy underside",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"behini-tree": {
+"subject": "a slender tree branch with rough brown bark and broad green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"belambra-tree": {
+"subject": "a small spray of dense green conifer needles on a slender woody twig",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"belanis": {
+"subject": "a smooth pale cream resin bead with a faint translucent sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bell-pepper-accord": {
+"subject": "a glossy green bell pepper cut open, showing crisp flesh and pale seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"belladonna": {
+"subject": "a dark purple-black belladonna berry cluster with glossy round fruits and a green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bellflower": {
+"subject": "a delicate blue bellflower bloom with a bell-shaped open corolla",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bellini": {
+"subject": "a flute of peach-colored sparkling cocktail with a peach slice",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bengal-pepper": {
+"subject": "a small pile of wrinkled red and black peppercorns",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -129,8 +1314,88 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"bergamot-blossom": {
+"subject": "a delicate cluster of small white citrus blossoms with pale yellow stamens and glossy green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bergamot-leaf": {
+"subject": "a fresh bergamot leaf, deep green and slightly glossy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"berries": {
+"subject": "a mixed handful of ripe berries in red, blue, and black",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"berry-fruits": {
+"subject": "a small cluster of mixed glossy red and dark berries",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"betel-leaf": {
+"subject": "a glossy heart-shaped betel leaf, deep green and veined",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"betel-pepper": {
+"subject": "a cluster of green betel peppercorns on the vine",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"big-strawberry": {
+"subject": "a large ripe strawberry, bright red with a seeded, glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bigarade": {
+"subject": "one whole bitter orange (bigarade), a round deep orange citrus fruit with pebbled rind and one cut half showing juicy pale segments",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bigarane-tm": {
+"subject": "a peeled orange segment with juicy, aromatic pulp and bright pith",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "birch": {
 "subject": "a thin strip of pale birch bark with silvery-white peeling layers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"birch-leaf": {
+"subject": "a fresh birch leaf, light green and triangular with serrated edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"birch-tar": {
+"subject": "a dark, oily smear of birch tar on rough bark",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bird-cherry": {
+"subject": "a small cluster of glossy dark red bird cherries on a thin stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"biryani": {
+"subject": "a shallow bowl of saffron rice with whole spices and browned onion threads",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bisabolene": {
+"subject": "a clear golden droplet of essential oil on glass",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"biscotti": {
+"subject": "two golden almond biscotti with crisp sliced edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"biscuit": {
+"subject": "a few golden baked biscuits with crisp edges and a sandy crumb surface",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -139,8 +1404,48 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"bitter-melon": {
+"subject": "a sliced bitter melon, pale green and ridged with white seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "bitter-orange": {
 "subject": "one bitter orange with rough deep orange rind and a halved face showing pithy segments",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bitter-orange-blossom": {
+"subject": "a branch of orange blossoms with white petals and green buds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-amber": {
+"subject": "a glossy lump of dark resin, nearly black with amber highlights",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-and-pink-pepper": {
+"subject": "a small pile of black peppercorns and pink pepper berries",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-basil": {
+"subject": "a few deep purple-black basil leaves with serrated edges and glossy veins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-cardamom": {
+"subject": "a few dark, smoky black cardamom pods with wrinkled husks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-cherry": {
+"subject": "a pair of dark black cherries with taut, shiny skins and stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-clover": {
+"subject": "a dark clover blossom, deep burgundy-purple with clustered round florets",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -149,8 +1454,128 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"black-currant-blossom": {
+"subject": "a delicate black currant blossom spray with tiny pink-green flowers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-currant-leaf": {
+"subject": "a cluster of blackcurrant leaves, deep green and slightly serrated",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-diamond": {
+"subject": "a faceted glossy black gemstone",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-elder": {
+"subject": "a small cluster of ripe black elderberries with matte deep-purple skins and a few green elder leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-fig": {
+"subject": "one cut black fig, deep purple skin and jammy ruby flesh with seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-freesia": {
+"subject": "a freesia stem with deep purple-black blossoms and slender green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-gardenia": {
+"subject": "a single deep burgundy gardenia bloom with velvety petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-hemlock-or-tsuga": {
+"subject": "a small sprig of black hemlock with feathery dark green needles",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-iris": {
+"subject": "a deep violet-black iris bloom with velvety petals and a pale beige rhizome",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-leather": {
+"subject": "a folded strip of black leather with a smooth, slightly waxed surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-lemon": {
+"subject": "a whole blackened lemon with a matte charred peel and one cut half showing pale pulp",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-licorice": {
+"subject": "a few twisted black licorice sticks with a shiny, sticky surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-locust": {
+"subject": "a small cluster of white black locust blossoms with yellow throats and fresh green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-locust-honey": {
+"subject": "a spoonful of pale amber honey with a thick viscous drip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-locust-leaf": {
+"subject": "a compound black locust leaf with many small oval green leaflets",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-musk": {
+"subject": "a soft black velvet pouch-like tuft of dark fibers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-narcissus": {
+"subject": "a dark purple-black narcissus bloom with velvety petals and a pale center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-orchid": {
+"subject": "a dark velvety orchid blossom in deep burgundy-black tones",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "black-pepper": {
 "subject": "a small pile of cracked black peppercorns",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-pomegranate": {
+"subject": "one split pomegranate with very dark ruby arils",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-rose": {
+"subject": "a dark burgundy rose bloom with velvety near-black petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-sapote": {
+"subject": "a halved black sapote, dark brown flesh like chocolate pudding",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-sesame": {
+"subject": "a small mound of matte black sesame seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-spruce": {
+"subject": "a small cluster of dark brown spruce bark and resinous black-green needles",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-sugar": {
+"subject": "a small mound of coarse dark muscovado sugar crystals, sticky and matte",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -159,8 +1584,98 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"black-truffle": {
+"subject": "a whole black truffle, knobbly and dark brown-black",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-vanilla-husk": {
+"subject": "a split black vanilla pod, dark wrinkled and oily with exposed seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-violet": {
+"subject": "a deep purple violet flower with velvety petals and nearly black shading",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"black-walnut": {
+"subject": "a cracked black walnut shell with a dark, ridged husk and glossy brown nutmeat",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "blackberry": {
 "subject": "a small cluster of ripe blackberries, dark purple-black and bumpy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blackberry-blossom": {
+"subject": "a small spray of pale pink blackberry blossoms with soft petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blackberry-leaf": {
+"subject": "a cluster of dark green blackberry leaves with serrated edges and matte veins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blackcurrant": {
+"subject": "a few ripe blackcurrants with deep purple-black skins and a dusty bloom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blackcurrant-bud": {
+"subject": "a small twig with sticky blackcurrant buds, resinous and dark",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blackcurrant-juice": {
+"subject": "a small glass pool of dark purple-black blackcurrant juice",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blackcurrant-syrup": {
+"subject": "a small pool of thick dark purple-black syrup with a glossy, viscous surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blackthorn": {
+"subject": "a small blackthorn twig with glossy blue-black sloes and a few thorny stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blackwood": {
+"subject": "a few dense black-brown wood chips with a polished grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blond-tobacco": {
+"subject": "a loose pile of pale blond tobacco leaves, dry and ribbon-like",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blonde-tobacco": {
+"subject": "a bundle of pale golden tobacco leaves, thin and papery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blonde-woods": {
+"subject": "a few pale honey-colored wood shavings with fine grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blood": {
+"subject": "a single glossy dark red smear of fresh blood on white gauze",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blood-grapefruit": {
+"subject": "one halved blood grapefruit with deep ruby flesh and a thick pink-orange rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blood-mandarin": {
+"subject": "a halved blood mandarin with deep red-orange flesh and glossy rind",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -169,8 +1684,258 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"bloody-mary-accord": {
+"subject": "a tall glass of tomato juice with celery stalk, black pepper, and ice",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-amber": {
+"subject": "a translucent blue-grey resin lump with a glassy amber sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-bugle": {
+"subject": "a low cluster of blue bugle flowers with glossy purple-blue petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-crystal": {
+"subject": "a faceted blue glass crystal with sharp edges and a translucent sparkle",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-curacao": {
+"subject": "a small glass of vivid blue orange liqueur with a curled strip of dried citrus peel",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-cypress": {
+"subject": "a few blue-green cypress needles on a slender woody twig",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-hyacinth": {
+"subject": "a fresh blue hyacinth spike with tightly packed bell-shaped blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-lavender": {
+"subject": "a fresh lavender sprig with violet-blue flower spikes and narrow grey-green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-lilies": {
+"subject": "a single blue lily bloom with velvety petals and a pale green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-lotus": {
+"subject": "one blue lotus flower with layered blue petals and a yellow center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-margarita": {
+"subject": "a salted cocktail glass with bright blue liquid and a lime wedge",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-pea-flower": {
+"subject": "a few vivid blue pea flowers with delicate papery petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-poppy": {
+"subject": "one blue poppy flower with papery cobalt petals and a dark center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-rose": {
+"subject": "a single blue-tinted rose with velvety petals and a natural bloom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blue-sage": {
+"subject": "a sprig of sage with silvery blue-green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bluebell": {
+"subject": "a cluster of drooping bluebell flowers with bell-shaped blue petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blueberry": {
+"subject": "a small pile of deep blue blueberries with dusty bloom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blueberry-jam": {
+"subject": "a spoonful of thick blueberry jam, deep indigo and glossy with visible fruit skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blueberry-leaf": {
+"subject": "a small sprig of matte green blueberry leaves with fine veins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"blush": {
+"subject": "a soft smear of pale pink powder on a clean makeup puff",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"boba": {
+"subject": "a clear cup of dark tapioca pearls glistening in syrup",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bog-cedar": {
+"subject": "a damp, dark cedar wood strip with mossy weathered edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bohea-wuyi-tea": {
+"subject": "a small heap of twisted dark oolong tea leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bois-dencens": {
+"subject": "a few charred frankincense tears and smoked incense ash",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"boisiris": {
+"subject": "a pale iris rhizome beside a strip of light wood grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"boletus-edulis": {
+"subject": "a sliced porcini mushroom with thick cream-colored flesh and brown cap",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bonbon": {
+"subject": "a shiny wrapped hard candy in translucent sugar colors",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"boozy-accord": {
+"subject": "a short tumbler of amber whiskey with ice cubes",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"boozy-notes": {
+"subject": "a small glass of amber liquor with a glossy surface and faint bubbles",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"borage": {
+"subject": "a fresh borage sprig with fuzzy green stems and a star-shaped blue flower",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"borneol": {
+"subject": "a small translucent white crystalline lump",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"boronia": {
+"subject": "a sprig of boronia flowers with tiny deep pink petals and fine green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bottlebrushes": {
+"subject": "a red bottlebrush flower spike with many fine bristles and green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bougainvillea": {
+"subject": "a sprig of bougainvillea bracts in vivid magenta, papery and thin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bourbon-geranium": {
+"subject": "a few bourbon geranium leaves with deep green velvety texture and reddish edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bourbon-pepper": {
+"subject": "a few dark peppercorns with wrinkled black-brown skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bourbon-rose": {
+"subject": "a deep pink bourbon rose bloom with full, velvety petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "bourbon-vanilla": {
 "subject": "a split Bourbon vanilla bean, dark glossy brown with sticky seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bourbon-vetiver": {
+"subject": "a bundle of vetiver roots, tan and wiry with earthy fibers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bourbon-whiskey": {
+"subject": "a small tumbler of amber whiskey with warm oak tones",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bourgeonal": {
+"subject": "a single crisp white lily-of-the-valley bell flower",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bouvardia": {
+"subject": "a cluster of tubular pink bouvardia blossoms with glossy leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"boxwood": {
+"subject": "a trimmed sprig of boxwood with tiny dense glossy green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"boysenberry": {
+"subject": "a cluster of deep maroon boysenberries with glossy, bumpy drupelets",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bramble-berries": {
+"subject": "a small cluster of blackberries and raspberries with thorny stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bran": {
+"subject": "a small mound of coarse golden-brown wheat bran flakes with dry, papery texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brandy": {
+"subject": "a small glass of amber brandy with warm translucent highlights",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brazil-nut": {
+"subject": "a few large curved brazil nuts with smooth tan shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brazilian-mandarin": {
+"subject": "one whole Brazilian mandarin with a smooth bright orange peel and a green leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brazilian-orange": {
+"subject": "a whole ripe orange with vivid orange skin and a slightly pebbled rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brazilian-redwood": {
+"subject": "a piece of deep reddish-brown redwood with fine straight grain",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -179,8 +1944,113 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"brazilian-spices": {
+"subject": "a small assortment of whole spices, including cinnamon bark, cloves, and peppercorns",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bread": {
+"subject": "a crusty loaf of bread with a flour-dusted golden-brown crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bread-flower": {
+"subject": "a warm golden bread roll shaped like a blossom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"breadnut": {
+"subject": "one cracked breadnut seed with cream-colored interior",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"breu-branco": {
+"subject": "a translucent lump of pale amber tree resin with a glassy, sticky surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brick": {
+"subject": "a single red clay brick with rough surfaces and pale mortar dust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brioche": {
+"subject": "a golden-brown brioche loaf with a shiny, egg-washed crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bromelia": {
+"subject": "a rosette of spiky bromeliad leaves with a red-tipped center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"broom": {
+"subject": "a spray of bright yellow broom blossoms on thin green stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brown-scotch-tape": {
+"subject": "a loop of brown adhesive tape with a glossy sticky surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "brown-sugar": {
 "subject": "a mound of moist brown sugar crystals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"brownie": {
+"subject": "a square of dense chocolate brownie with a crackled dark top and fudgy crumb",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bubbaloo": {
+"subject": "a pink bubblegum ball with a glossy, elastic surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bubble-gum": {
+"subject": "a bright pink glossy chewing gum piece, softly rounded and elastic-looking",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bubblegum": {
+"subject": "a glossy pink bubblegum sphere, smooth and shiny",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buchu-or-agathosma": {
+"subject": "a small bunch of buchu leaves, glossy dark green and oval with serrated edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buckwheat": {
+"subject": "a small pile of buckwheat groats, tan triangular seeds with a dry matte finish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buckwheat-tea": {
+"subject": "a small bowl of toasted buckwheat groats beside a cup of pale amber tea",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buddha-wood": {
+"subject": "a few pale fragrant wood chips with a dry sandy grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buddhas-hand": {
+"subject": "one yellow Buddha’s hand citron with finger-like segmented lobes and a bumpy rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buddleia": {
+"subject": "a drooping buddleia flower cone made of tiny purple blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bulgarian-light-tobacco": {
+"subject": "a few airy golden tobacco leaves, thin and papery",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -189,8 +2059,198 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"bulletwood-tree": {
+"subject": "a few dense reddish-brown wood chips with tight, straight grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bulrush": {
+"subject": "a few bulrush seed heads on slender green stems, with brown feathery spikelets",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"burdock": {
+"subject": "a burdock root with rough brown skin and pale cut flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buriti": {
+"subject": "a ripe buriti palm fruit, orange-brown and scaly with glossy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"burning-cherry": {
+"subject": "a charred cherry, deep red-black with wrinkled skin and a glossy split",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"burnt-match": {
+"subject": "a single burnt matchstick with a blackened charred tip and ashy wood shaft",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"burnt-sugar": {
+"subject": "a brittle shard of dark amber toffee with scorched edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"bushman-candle": {
+"subject": "a rough cream-colored wax candle with a charred wick and uneven handmade shape",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"butomus-umbellatus": {
+"subject": "a slender stem topped with an umbrella of small pink flowers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"butter": {
+"subject": "a curl of pale yellow butter with a glossy, creamy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"butter-cookie": {
+"subject": "a round golden butter cookie with a crumbly edge",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buttercream": {
+"subject": "a swirl of pale yellow buttercream frosting with a glossy piped texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buttercup": {
+"subject": "a bright yellow buttercup flower with five glossy petals and a green calyx",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buttered-rum": {
+"subject": "a small glass of amber rum with a melting pat of butter",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buttered-sweet-corn": {
+"subject": "a butter-glazed ear of sweet corn with glossy yellow kernels",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"butterfly-orchid": {
+"subject": "a white butterfly orchid flower with winglike petals and a slim central lip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"buttermilk": {
+"subject": "a glass bowl of pale off-white buttermilk with a thin, creamy surface sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"butterscotch": {
+"subject": "a glossy amber butterscotch candy piece",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cabbage": {
+"subject": "a cut wedge of pale green cabbage with tightly layered leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cabernet-grape": {
+"subject": "a small cluster of deep purple cabernet grapes with bloom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cabreuva": {
+"subject": "a few reddish-brown cabreuva wood chips with fine grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cacao": {
 "subject": "a split cacao pod with white pulp and several dark cacao beans",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cacao-absolute": {
+"subject": "a pile of dark brown cacao nibs with oily, rough surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cacao-blossom": {
+"subject": "a small cacao flower with pale pink-white petals and a waxy central cluster",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cacao-butter": {
+"subject": "a smooth ivory slab of cacao butter with a satin sheen and faint creamy cracks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cacao-chocolate": {
+"subject": "a split cacao pod showing glossy white pulp around dark brown beans",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cacao-pod": {
+"subject": "one split cacao pod with exposed white pulp and dark brown shell",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cachaca": {
+"subject": "a small glass of clear sugarcane spirit with a faintly golden tint",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cachalox": {
+"subject": "a smooth, pale grey-white lump of synthetic ambergris-like material",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cactus": {
+"subject": "a small green cactus pad with tiny spines and a waxy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cactus-blossom": {
+"subject": "a pale desert cactus flower with soft waxy petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cactus-flower": {
+"subject": "a single creamy cactus flower with layered petals and a waxy look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cactus-juice": {
+"subject": "a clear greenish juice with tiny cactus pulp specks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cade": {
+"subject": "a charred juniper wood fragment, blackened and resinous",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cade-oil": {
+"subject": "a dark, smoky pool of tarry cade oil in a shallow dish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cafe-expresso": {
+"subject": "a demitasse of dense dark espresso topped with crema",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caffe-latte": {
+"subject": "a cup of light brown latte with creamy milk foam and fine coffee crema",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caipirinha": {
+"subject": "a muddled lime wedge with crushed sugar crystals and ice shards",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cake": {
+"subject": "a wedge of golden sponge cake with soft crumb and a thin sugary crust",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -199,8 +2259,298 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"calabrian-mandarin": {
+"subject": "a ripe mandarin orange with a thin, slightly loose bright orange peel and one green leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calafate": {
+"subject": "a small cluster of dark purple calafate berries with a dusty bloom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calamansi": {
+"subject": "a few small round calamansi fruits, green to yellow, with glossy dimpled skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calamus": {
+"subject": "a clean-cut beige calamus rhizome piece with fibrous, ringed texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calendula": {
+"subject": "one calendula flower with bright orange petals and a golden center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"california-cedar": {
+"subject": "a few warm red-brown cedarwood chips with straight grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"california-orange": {
+"subject": "a whole navel orange with bright dimpled rind and one cut segment",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"california-redwood": {
+"subject": "a chunk of redwood bark and heartwood, reddish brown with straight fibrous grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"californian-fig": {
+"subject": "a ripe fig, purple-brown outside and ruby-red inside",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"californian-gardenia": {
+"subject": "a creamy white gardenia bloom with thick velvety petals and a glossy green leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"californian-lemon": {
+"subject": "one sunlit yellow lemon with a smooth bright rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calissons-daix": {
+"subject": "a few pale almond-shaped calissons with a glossy white icing top",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calla-lily": {
+"subject": "one white calla lily with a smooth trumpet spathe and yellow spadix",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calone": {
+"subject": "a clear droplet of seawater with a cool blue-green tint",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calvados-drink": {
+"subject": "a short glass of golden apple brandy with a ripe apple wedge",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calycanthus": {
+"subject": "a calycanthus blossom with dark burgundy, velvety petals and a spiced floral center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"calypsone": {
+"subject": "a smooth translucent pale-blue gel sphere with a glossy aquatic sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cambodian-oud": {
+"subject": "a few dense dark agarwood chips streaked with glossy resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"camellia": {
+"subject": "one camellia bloom with smooth layered petals and glossy leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"campari": {
+"subject": "a small glass of bright red bitter aperitif with an orange peel twist",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"camphor": {
+"subject": "a translucent white camphor crystal with sharp edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"campion-flower": {
+"subject": "a single bright pink campion flower with five notched petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"canada-balsam": {
+"subject": "a glass dish of pale golden, sticky balsam resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"canadian-balsam": {
+"subject": "a sticky droplet of pale golden resin with a glassy, viscous look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"canadian-fir": {
+"subject": "a short fir branch with sharp green needles and a resinous cut tip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"canadian-pine": {
+"subject": "a sprig of fresh pine needles beside a rough brown pine cone",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cananga": {
+"subject": "a cananga flower cluster with long narrow yellow-green petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candied-almond": {
+"subject": "a few sugar-coated almonds with glossy ivory shells and translucent candy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candied-date": {
+"subject": "a sticky candied date, deep amber-brown and glossy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candied-flowers": {
+"subject": "sugar-crusted edible flower petals in pastel pink and white",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candied-fruits": {
+"subject": "a few glossy cubes of candied fruit peel in jewel-bright orange, red and green",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candied-ginger": {
+"subject": "a few candied ginger slices, amber and sugar-crusted",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candied-lemon": {
+"subject": "a strip of candied lemon peel, translucent yellow and sugar-coated",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candied-orange": {
+"subject": "a candied orange slice coated in shiny syrup and sugar crystals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candies": {
+"subject": "a small pile of assorted hard candies in glossy bright wrappers removed, showing shiny sugar shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candle-wax": {
+"subject": "a smooth ivory pillar of candle wax with a soft satin surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candlenut": {
+"subject": "a few pale cream candlenuts, smooth and oily-looking",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candlestick": {
+"subject": "a slender white taper candle with a small melted wax pool",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"candy-apple": {
+"subject": "a red candy apple with a hard glossy sugar coating",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"canele": {
+"subject": "one dark caramelized canelé with a deeply ridged mahogany crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cangzhu": {
+"subject": "a small bundle of dried cangzhu rhizomes, beige-brown and knobbly with rough cut ends",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"canna-flower": {
+"subject": "one bright red canna flower with broad, velvety petals and a green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cannabis": {
+"subject": "a dense cluster of resinous green cannabis leaves and flower buds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cannele-accord": {
+"subject": "a single dark caramelized cannelé pastry with a glossy, ridged crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cannoli": {
+"subject": "one filled cannoli shell, golden and crisp, dusted with powdered sugar",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"canopy-accord": {
+"subject": "a close cluster of overlapping glossy green leaves forming a dense canopy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cantaloupe": {
+"subject": "one half cantaloupe melon showing orange flesh and netted rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"canvas": {
+"subject": "a folded piece of coarse off-white woven canvas fabric",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caoutchouc": {
+"subject": "a pliable strip of raw natural rubber, dull brown-black and slightly tacky",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caper": {
+"subject": "a small pile of olive-green caper buds with wrinkled, brined skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"capitiu": {
+"subject": "a few fresh green capitiú leaves with a soft, slightly waxy texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cappuccino": {
+"subject": "a cup of cappuccino with thick tan foam dusted lightly with cocoa",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carambola": {
+"subject": "one sliced starfruit showing translucent yellow-green star-shaped sections",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carambola-blossom": {
+"subject": "a small cluster of tiny white star-shaped carambola blossoms with yellow stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carambola-star-fruit": {
+"subject": "one sliced star fruit showing glossy yellow-green translucent star-shaped sections",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "caramel": {
 "subject": "a glossy pool of golden-brown caramel on a spoon",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caramelized-almond": {
+"subject": "a few roasted almonds coated in glossy amber caramel",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caramelized-corn": {
+"subject": "a small pile of browned corn kernels, glossy and sticky with caramelized sugar",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caramelized-sugar": {
+"subject": "a shard of amber-colored caramelized sugar with a glossy glassy surface",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -214,8 +2564,93 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cardamom-flower": {
+"subject": "a pale cream cardamom flower spike with tiny pink-tipped petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cardamon": {
+"subject": "a few green cardamom pods with ridged papery shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carissa": {
+"subject": "a ripe carissa fruit split open, showing creamy white flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "carnation": {
 "subject": "one red carnation bloom with fringed ruffled petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carnation-leaves": {
+"subject": "a few narrow blue-green carnation leaves with pointed tips and waxy stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carob": {
+"subject": "a few dark brown carob pods, long and slightly curved with matte ridges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carob-tree": {
+"subject": "a few long, dark brown carob pods with smooth, leathery shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carolina-reaper": {
+"subject": "a wrinkled bright red Carolina Reaper chili pepper",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carrot": {
+"subject": "a freshly pulled carrot with orange roots and feathery green tops",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carrot-seed": {
+"subject": "a small scatter of tan carrot seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carrot-seeds": {
+"subject": "a small pile of tiny brown carrot seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"carum": {
+"subject": "a small pile of tan carum seeds, tiny, ridged, and dry",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"casablanca-lily": {
+"subject": "one large white lily bloom with layered petals and yellow stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cascalone": {
+"subject": "a clear glass sphere with a watery blue tint and shimmering freshness",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cascarilla": {
+"subject": "a few curled strips of pale cinnamon-brown bark with rough outer texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cashalox": {
+"subject": "a smooth grey-white ambergris-like pebble with a waxy, sea-polished surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cashew": {
+"subject": "a pair of pale cream cashew nuts with curved kidney shapes and smooth matte surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cashew-flower": {
+"subject": "a delicate cashew blossom spray with tiny pale pink flowers and one red cashew apple",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -224,8 +2659,48 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cashmere": {
+"subject": "a soft folded swatch of creamy cashmere wool",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cashmere-musk": {
+"subject": "a soft, airy tuft of pale white cashmere wool fibers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cashmere-santal": {
+"subject": "a soft pile of pale beige sandalwood shavings with a cashmere-like brushed texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cashmere-wood": {
 "subject": "a smooth pale tan wood block with a soft, silky grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cashmere-woods": {
+"subject": "a pale beige wood block wrapped in a soft woolen texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cashmirwood": {
+"subject": "a smooth pale beige wood block with a soft powdery grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cassata-siciliana": {
+"subject": "a slice of ricotta cake with candied fruit and pistachio crumbs",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cassia": {
+"subject": "a few curled cassia bark quills, reddish-brown and woody",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cassia-bourbon": {
+"subject": "a few curled cinnamon bark quills with reddish-brown ridges and woody texture",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -234,8 +2709,33 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cassowary-fruit": {
+"subject": "one ripe cassowary fruit, round and orange-red with a smooth glossy skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "castoreum": {
 "subject": "a dark amber-brown resinous paste in a small smear of castoreum material",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"catnip": {
+"subject": "a loose sprig of catnip with fuzzy green leaves and tiny purple flowers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cauliflower": {
+"subject": "one white cauliflower head with tight curds and pale green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caviar": {
+"subject": "a spoonful of glossy black caviar pearls",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"caviar-accord": {
+"subject": "a spoonful of glossy black caviar pearls, tightly clustered and wet-looking",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -244,8 +2744,123 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cedar-essence": {
+"subject": "a few pale reddish cedarwood shavings with straight grain and dry aromatic splinters",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cedar-leaves": {
+"subject": "a few flat cedar sprays with fine scale-like green leaves and woody stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cedar-needles": {
+"subject": "a short sprig of cedar with fine blue-green needle-like foliage",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cedar-roots": {
+"subject": "a few pale brown cedar roots, gnarled and fibrous with rough bark",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cedarmoss": {
+"subject": "a clump of green-gray cedar moss with a dry, velvety texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cedarwood": {
 "subject": "a few rough cedarwood planks with reddish grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cedramber": {
+"subject": "a few dry, pale amber cedarwood shavings with a resinous sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"celery": {
+"subject": "a crisp celery stalk with pale green ribs and frilled leafy tops",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"celery-seeds": {
+"subject": "a small pile of tiny ribbed brown celery seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"celosia": {
+"subject": "a velvety red-orange celosia plume flower",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"centella-asiatica": {
+"subject": "a small cluster of centella leaves, round and glossy green",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cep": {
+"subject": "a cut cep mushroom with a pale beige stem and thick brown cap",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cepes": {
+"subject": "a few thick porcini mushrooms with brown caps and stout stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cereals": {
+"subject": "a small pile of golden cereal grains and oat flakes",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cetalox": {
+"subject": "a smooth translucent grey-white crystalline lump",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cetonal-r": {
+"subject": "a clear glass vial of colorless aroma liquid",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ceylon-cinnamon": {
+"subject": "a few curled cinnamon sticks with warm reddish-brown bark",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ceylon-spices": {
+"subject": "a small mixed pile of cinnamon sticks, cloves, and cardamom pods",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chai-hu": {
+"subject": "a cluster of dried chai hu root pieces, tan and woody with rough cut faces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chai-latte": {
+"subject": "a steaming cup of milk tea with visible cinnamon, clove and cardamom spices",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chai-spices": {
+"subject": "a small assortment of chai spices: cinnamon sticks, cloves, star anise, and cardamom pods",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chalk": {
+"subject": "a short white chalk stick with dusty matte powder at the tip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chalood-bark": {
+"subject": "a strip of coarse, dark brown bark with a fibrous, cracked surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chamallow": {
+"subject": "a soft pile of white marshmallows with a dusting of sugar",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -254,8 +2869,293 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"champaca": {
+"subject": "a champaca blossom with creamy yellow-orange petals and a waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"champagne": {
+"subject": "a tall flute of champagne with fine rising bubbles and a pale golden sparkle",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"champagne-cola": {
+"subject": "a glassful of dark caramel-colored soda with a ring of fine bubbles",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"champagne-rose": {
+"subject": "a pale blush rose with translucent petals, one bloom half-open beside a few dewy petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chanterelle-accord": {
+"subject": "a small cluster of golden chanterelle mushrooms, ridged and velvety",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chantilly-cream": {
+"subject": "a billow of whipped cream with soft peaked folds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chaparral": {
+"subject": "a sprig of dry, sun-bleached scrub leaves with tiny woody stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"charcoal": {
+"subject": "a few black charcoal chunks with rough porous surfaces and powdery edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"charred-pineapple": {
+"subject": "a thick slice of pineapple with blackened grill marks and caramelized edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"charred-wood": {
+"subject": "a few blackened wood sticks with cracked charcoal surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chayote": {
+"subject": "one whole chayote squash, pale green and pear-shaped with a wrinkled skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cheese": {
+"subject": "a wedge of aged cheese with a pale golden rind and crumbly ivory interior",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cheesecake": {
+"subject": "a slice of creamy cheesecake with a pale baked top and crumbly biscuit base",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chen-pi": {
+"subject": "a curled strip of dried tangerine peel, deep orange-brown and leathery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherimoya": {
+"subject": "a whole cherimoya fruit with pale green scaly skin and creamy white flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cherry": {
 "subject": "a small cluster of glossy dark-red cherries with stems and one cut open showing bright flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-blossom": {
+"subject": "a small sprig of pale pink cherry blossoms with delicate five-petaled flowers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-extract": {
+"subject": "a bowl of dark red cherry syrup with a glossy, concentrated sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-jam": {
+"subject": "a spoonful of thick glossy cherry jam with visible dark red fruit pieces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-leaf": {
+"subject": "a small spray of glossy green cherry leaves with serrated edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-liqueur": {
+"subject": "a glass bowl of dark red cherries soaking in glossy syrup",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-mead": {
+"subject": "a small glass of amber mead with floating red cherry halves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-milk": {
+"subject": "a bowl of pale pink milk with a few cherries beside it",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-puree": {
+"subject": "a spoonful of thick deep-red cherry purée with a glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-syrup": {
+"subject": "a spoonful of thick deep red cherry syrup with a glossy sticky shine",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cherry-tree": {
+"subject": "a sprig of cherry blossoms with pale pink petals and dark brown twig",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chestnut": {
+"subject": "a handful of roasted chestnuts, glossy brown with split shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chhaang": {
+"subject": "a rustic cup of cloudy pale-gold fermented barley drink with a frothy top",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chia-seed": {
+"subject": "a small pile of tiny black and white chia seeds with a matte speckled finish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chickpeas": {
+"subject": "a handful of beige chickpeas with matte, wrinkled skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chicory": {
+"subject": "a split chicory root, rough and tan-brown with pale interior",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chili-pepper": {
+"subject": "a slender red chili pepper with taut shiny skin and a pointed tip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chilled-tobacco": {
+"subject": "a few cured tobacco leaves, dark brown and cool-toned with a dry leathery texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chimonanthus-or-wintersweet": {
+"subject": "a pale yellow wintersweet blossom with waxy translucent petals on a bare twig",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"china-fruits": {
+"subject": "a small cluster of bright orange Chinese lantern fruits in papery husks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"china-rose": {
+"subject": "one china rose bloom with layered soft pink petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-apricot": {
+"subject": "one ripe Chinese apricot, golden-orange with a soft velvety skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-black-tea": {
+"subject": "a loose pile of dark twisted tea leaves with a dry matte finish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-cedar": {
+"subject": "a few reddish-brown cedar wood chips with straight grain and a dry matte surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-cinnamon-wood": {
+"subject": "a cinnamon bark stick with reddish-brown woody curls and rough edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-grapefruit": {
+"subject": "a large grapefruit with thick yellow-green rind and a juicy pink segment",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-jasmine": {
+"subject": "a small cluster of white jasmine blossoms, waxy and star-shaped",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-litchi": {
+"subject": "one peeled litchi with translucent white flesh and rough pink-red skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-magnolia": {
+"subject": "a white magnolia blossom with thick waxy petals and a creamy center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-medicinal-herbs": {
+"subject": "a bundle of dried medicinal roots and sliced herbs in muted browns",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-orange": {
+"subject": "a whole small orange mandarin with a smooth bright orange peel and one green leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-osmanthus": {
+"subject": "a small sprig of osmanthus with tiny apricot-orange blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-oud": {
+"subject": "a few dense dark agarwood chips streaked with resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-patchouli": {
+"subject": "a few dried patchouli leaves, deep olive-brown and crinkled",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-peony": {
+"subject": "a full pale pink peony bloom with layered silky petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-pink-peony": {
+"subject": "a lush pink peony bloom with layered ruffled petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-plum": {
+"subject": "a ripe Chinese plum with smooth deep purple skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-red-currant": {
+"subject": "a small bunch of translucent ruby red currants",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinese-tea": {
+"subject": "a small pile of curled dark tea leaves with a few pale stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinotto": {
+"subject": "a small chinotto citrus fruit with dark green bumpy rind and a cut half",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chinotto-blossom": {
+"subject": "a few white citrus blossoms with waxy petals and yellow stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chive": {
+"subject": "a bundle of thin green chive stalks with cut ends",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chlorophyll": {
+"subject": "a vivid green leaf cross-section with fresh wet veins",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -264,8 +3164,148 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"chocolate-flower": {
+"subject": "a single chocolate flower with dark maroon petals and a velvety center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chocolate-fudge": {
+"subject": "a square of glossy dark chocolate fudge with a dense soft edge",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chocolate-ganache": {
+"subject": "a glossy pool of dark chocolate ganache with a smooth, thick surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chocolate-sauce": {
+"subject": "a glossy ribbon of dark chocolate sauce in a shallow pool",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chocolate-truffle": {
+"subject": "a cocoa-dusted chocolate truffle with a dark, soft ganache center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"choux-pastry": {
+"subject": "a few golden-brown cream puff shells with crisp ridges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"choya-loban": {
+"subject": "a chunk of charred resinous wood with blackened bark and smoky cracks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"choya-nakh": {
+"subject": "a dried pear with wrinkled brown skin and smoky caramelized edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"choya-ral": {
+"subject": "a dark sticky resin lump with rough amber-black ridges and smoky crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"christmas-tree-or-flame-tree": {
+"subject": "a fresh evergreen branch with glossy green needles and a resinous cut stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chrysanthemum": {
+"subject": "one chrysanthemum bloom with layered yellow petals and a dense textured center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chuan-xiong": {
+"subject": "a sliced chuan xiong root, beige and fibrous with ringed cross-sections",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"churros": {
+"subject": "a spiral of sugared churros, deep golden and ridged",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chutney": {
+"subject": "a spoonful of glossy spiced chutney with chunky fruit pieces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chypre-accord": {
+"subject": "a still life of oakmoss, bergamot peel, and a small patch of vetiver root",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"chypre-notes": {
+"subject": "a mossy patch of oakmoss beside a strip of dry bergamot peel and a dark patch of bark",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cider-apple": {
+"subject": "a whole russet apple with a matte skin and a half showing pale flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cigarette": {
+"subject": "a single unlit cigarette with white paper and a tan tobacco tip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cilantro": {
+"subject": "a handful of fresh cilantro leaves with delicate serrated edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cinammon": {
+"subject": "a couple of curled cinnamon bark quills, warm reddish-brown and woody",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cinnamaldehyde": {
+"subject": "a small pile of cinnamon bark curls with warm reddish-brown fibrous texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cinnamon": {
 "subject": "a pair of curled cinnamon sticks with rough bark texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cinnamon-bark": {
+"subject": "a few rolled cinnamon bark sticks, warm brown and tightly curled",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cinnamon-flower": {
+"subject": "a small cinnamon blossom with reddish-brown petals and a warm woody look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cinnamon-leaf": {
+"subject": "a single cinnamon leaf, glossy olive-green with coppery veins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cinnamon-sugar": {
+"subject": "a small spoonful of fine sugar mixed with cinnamon, pale tan and granular",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ciolet": {
+"subject": "a single violet flower with deep purple petals and a soft velvety finish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cistus": {
+"subject": "a small rockrose cistus flower with crinkled white petals and sticky amber resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cistus-incanus": {
+"subject": "a small resinous sprig of cistus with sticky grey-green leaves and amber resin traces",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -274,8 +3314,78 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"citron-leaf": {
+"subject": "a single glossy citron leaf with a waxy bright-green surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus": {
+"subject": "a mixed pile of whole citrus fruits with textured peels",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-and-floral-notes": {
+"subject": "a small arrangement of citrus peels and soft white blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-blossom": {
+"subject": "a small cluster of creamy white citrus blossoms with five petals and glossy green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-fruit": {
+"subject": "a whole mixed citrus fruit, round and golden-orange with a dimpled rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-leaf": {
+"subject": "a single citrus leaf, deep green and waxy with a pointed tip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-leaves": {
+"subject": "a small spray of glossy citrus leaves, deep green with pointed tips and a waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-musk-phero-moan": {
+"subject": "a peeled white citrus rind curling around a soft white musk-like fiber ball",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-notes": {
+"subject": "a halved citrus fruit with bright peel and juicy segmented flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-peel": {
+"subject": "a curled strip of bright orange citrus peel with a pebbled outer skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-water": {
+"subject": "a clear glass of pale yellow citrus-infused water with a lemon slice",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citrus-zest": {
+"subject": "a tiny mound of finely grated lemon zest, bright yellow and fluffy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "citruses": {
 "subject": "a small assortment of citrus fruits, lemon, lime, and orange",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citruses-water": {
+"subject": "a shallow pool of clear water with floating citrus peel zest and tiny droplets",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"citruses-with-sugar": {
+"subject": "mixed citrus wedges dusted with sparkling white sugar crystals",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -284,8 +3394,73 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"civetta": {
+"subject": "a small lump of dark brown musk-like resin in a shallow dish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"civettone": {
+"subject": "a small mound of smooth beige musk pellets with a soft waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "clary-sage": {
 "subject": "a clary sage sprig with broad fuzzy green leaves and pale lilac flower spikes",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clarycet": {
+"subject": "a sprig of dried clary sage leaves, silvery-green and slightly fuzzy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clay": {
+"subject": "a small lump of matte reddish-brown clay with crumbly edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clean-musk": {
+"subject": "a fluffy white cotton wad with an airy, powder-clean look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clean-notes": {
+"subject": "a crisp white cotton cloth neatly folded, bright and freshly laundered",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clearwood": {
+"subject": "a pale blond wood chip with a clean, airy grain and satin finish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clematis": {
+"subject": "a clematis vine bloom with star-shaped pale petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clementine": {
+"subject": "one whole clementine and one peeled open showing bright orange segments",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cloudberry": {
+"subject": "a small cluster of amber-orange cloudberries with soft, seeded drupelets",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clove": {
+"subject": "a few dried clove buds, dark brown and nail-shaped with wrinkled heads",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clove-leaf": {
+"subject": "a few clove leaves, glossy dark green with pointed tips and spicy-looking veining",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"clover": {
+"subject": "a small clover sprig with three rounded green leaflets",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -294,8 +3469,88 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"co2-extracts": {
+"subject": "a small amber glass dish holding a concentrated botanical extract oil",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coal": {
+"subject": "a chunk of matte black coal with jagged surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coal-tar": {
+"subject": "a glossy black tar smear with a thick viscous shine",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coal-tar-pitch": {
+"subject": "a glossy black lump of tar pitch with a sticky, uneven surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coastal-marine-notes": {
+"subject": "a small glass dish of clear saltwater with a few wet sea stones",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cobblestone": {
+"subject": "a single worn grey cobblestone with rough pitted surface and damp seams",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coca": {
+"subject": "a few dried coca leaves, olive green and papery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coca-cola": {
+"subject": "a glass of dark caramel-colored soda with fine rising bubbles and ice cubes",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cocaine": {
+"subject": "a small pile of fine white crystalline powder on a dark surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cocktail-accord": {
+"subject": "a chilled coupe glass with clear liquid, a lime twist, and a single olive",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cocktail-fruits": {
+"subject": "a small mixed pile of cut tropical fruit pieces: pineapple, orange, lime and strawberry",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coco-de-mer": {
+"subject": "a halved coco de mer nut shell with smooth brown fibrous surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cocoa": {
 "subject": "a pile of cracked cocoa beans with brown shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cocoa-butter": {
+"subject": "a pale ivory slab of cocoa butter with a smooth waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cocoa-shell": {
+"subject": "a pile of cracked cocoa bean shells, dark brown and papery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cocoapulse-tm": {
+"subject": "a mound of cocoa powder with a few cracked cacao nibs",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cocobolo": {
+"subject": "a few polished cocobolo wood chips with dense orange-brown grain and dark streaks",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -304,8 +3559,93 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"coconut-blossom": {
+"subject": "a coconut palm flower spike with pale cream blossoms and unopened buds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-cream": {
+"subject": "a bowl of thick white coconut cream with a silky glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-flakes": {
+"subject": "a small pile of white coconut flakes, thin and dry with curled edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-leaf": {
+"subject": "a long fresh coconut palm leaf, glossy green with a central rib",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-milk": {
+"subject": "a halved coconut with thick white flesh and a small pool of creamy coconut milk",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-nectar": {
+"subject": "a halved coconut with creamy white flesh and a little pooled translucent coconut water",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-pie": {
+"subject": "a slice of coconut pie with a golden crust and snowy shredded coconut topping",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-powder": {
+"subject": "a small mound of fine white coconut powder with soft, dry flakes",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-rum": {
+"subject": "a small tumbler of pale rum with a splash of coconut milk and a few toasted coconut shards",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-tree": {
+"subject": "a green coconut husk and a split brown coconut shell",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coconut-water": {
+"subject": "a half coconut with clear water pooled inside, and white shell",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cocooning-musk": {
+"subject": "a soft mound of white cashmere wool fibers, airy and cocoon-like",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "coffee": {
 "subject": "a small mound of dark roasted coffee beans with oily surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coffee-blossom": {
+"subject": "a small cluster of white coffee flowers with yellow centers and glossy dark-green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coffee-co2": {
+"subject": "a mound of dark brown coffee grounds with an intense, oily roasted texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coffee-liqueur": {
+"subject": "a small dark glass of glossy coffee liqueur",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coffee-tincture": {
+"subject": "a small bottle of dark coffee extract beside a few roasted coffee beans",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coffee-tree": {
+"subject": "a branch with glossy coffee cherries and a few dark roasted coffee beans",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -314,8 +3654,218 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cognac-accord": {
+"subject": "a short glass of amber cognac with warm brown highlights",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cola": {
+"subject": "a splash of dark caramel cola with tiny rising bubbles",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cold-steel": {
+"subject": "a brushed steel blade or bar with a cool silvery-blue sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coleus": {
+"subject": "a single coleus leaf, variegated green with burgundy edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"colombian-pipilongo": {
+"subject": "a few slender dried pipilongo pepper spikes, dark brown and wrinkled",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"columbian-coffee": {
+"subject": "a small pile of dark roasted coffee beans with oily sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"concrete": {
+"subject": "a rough slab of pale beige waxy botanical concrete with crumbly edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"condensed-milk": {
+"subject": "a shallow dish of thick pale cream condensed milk, glossy and slowly flowing",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cone-waffle": {
+"subject": "a crisp wafer cone with a honey-gold grid pattern",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"confetti": {
+"subject": "a handful of tiny multicolored paper confetti pieces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"confetti-sugared-almonds": {
+"subject": "a handful of pastel confetti sugared almonds with crisp sugar shells",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"conifer": {
+"subject": "a short conifer sprig with dark green needle clusters and a small brown cone",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cookie": {
+"subject": "a golden-brown butter cookie with crumbly edges and small sugar crystals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cookie-dough": {
+"subject": "a rounded scoop of pale beige cookie dough with chocolate chips",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"copahu-balm": {
+"subject": "a small glass dish of golden balsam resin, thick and glossy like syrup",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"copaiba-balm": {
+"subject": "a bead of golden copaiba resin with a smooth oily sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"copal": {
+"subject": "a pale honey-colored copal resin lump, translucent and glossy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"copal-resin": {
+"subject": "a lump of pale golden copal resin with a translucent glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"copper": {
+"subject": "a sheet of burnished copper with warm reddish metallic sheen and green patina edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coral-amber": {
+"subject": "a translucent coral-colored amber resin pebble",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coral-limestone": {
+"subject": "a porous pale coral limestone fragment with tiny fossil holes",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coral-reef": {
+"subject": "a branching piece of pale coral with porous chalky texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coral-rose": {
+"subject": "a coral-pink rose bloom with layered velvety petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"corall-orchid": {
+"subject": "a coral-pink orchid bloom with smooth curved petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coranol": {
+"subject": "a clear, pale aroma oil in a small glass puddle",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "coriander": {
 "subject": "a few tan coriander seeds with fine ridged surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coriander-extract": {
+"subject": "a small pile of crushed coriander seeds, tan and ribbed, with tiny flakes",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coriander-flower": {
+"subject": "a delicate coriander flower umbrel with tiny white blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coriander-iandaldehydes": {
+"subject": "a few crushed coriander seeds with a bright green-tinged spicy impression",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coriander-leaf": {
+"subject": "a small bunch of fresh coriander leaves, bright green and feathery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"coriander-seed": {
+"subject": "a small pile of round tan coriander seeds with a ridged surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cork": {
+"subject": "a natural cork stopper with a granular tan surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"corn": {
+"subject": "a few golden corn kernels on a short section of cob, glossy and plump",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"corn-kernel": {
+"subject": "a few plump yellow corn kernels, glossy and smooth",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"corn-silk": {
+"subject": "a wispy tuft of pale golden corn silk threads",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cornflower-or-sultan-seeds": {
+"subject": "a small scatter of dried blue cornflower heads and pale seed fragments",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"corydalis": {
+"subject": "one delicate corydalis flower with pale pink, spurred petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cosmofruit-tm": {
+"subject": "a bright mixed bowl of tropical fruit pieces with jewel-like colors",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cosmofruit-tm-iff": {
+"subject": "one glossy exotic fruit with bright orange skin and a juicy sliced interior",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cosmone": {
+"subject": "a smooth translucent beige musk resin bead with a soft powdery look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cosmopolitan-cocktail": {
+"subject": "a pink cosmopolitan cocktail in a stemmed glass with a lime wedge",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cosmos-flower": {
+"subject": "one delicate pink cosmos bloom with a yellow center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"costus": {
+"subject": "a handful of dried costus root slices with tan fibrous edges",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -324,8 +3874,183 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cotton-flower": {
+"subject": "a fluffy white cotton boll with soft fibers and open husk",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cottonwood": {
+"subject": "a tuft of soft white cottony seed fluff from cottonwood",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cottonwood-poplar": {
+"subject": "a cluster of soft white cottonwood seed fluff caught on a thin brown twig",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "coumarin": {
 "subject": "a few dried tonka beans with a warm brown, wrinkled surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"counts-fruit": {
+"subject": "a small red berry-like fruit with a glossy skin and a few seeds visible",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cranberry": {
+"subject": "a small pile of glossy red cranberries with taut skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cream": {
+"subject": "a spoonful of thick cream with a smooth ivory sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cream-cheese-frosting": {
+"subject": "a swirl of thick white cream cheese frosting with a smooth piped texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cream-liqueur": {
+"subject": "a small pool of thick pale cream liqueur with a silky glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cream-soda": {
+"subject": "a chilled glass of creamy pale vanilla soda with bubbles",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creamsicle": {
+"subject": "a striped orange-and-white frozen ice lolly on a stick",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creamy-flowers": {
+"subject": "a cluster of soft white flower petals with a velvety, creamy texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creamy-mango-milk": {
+"subject": "a glass of pale orange mango milk, opaque and silky",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creamy-musk": {
+"subject": "a soft mound of white cotton-like fibers with a smooth powdery look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creamy-notes": {
+"subject": "a dollop of thick ivory cream with a glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creamy-sandalwood": {
+"subject": "a few pale beige sandalwood shavings, fine-grained and buttery smooth",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creamy-woods": {
+"subject": "a small stack of pale beige sandalwood chips with a smooth, creamy grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"credit-cards": {
+"subject": "a neat stack of blank plastic cards with metallic edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crema-catalana-accord": {
+"subject": "a shallow ceramic dish of caramelized custard with a crackled dark sugar top",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creme-brulee": {
+"subject": "a shallow ramekin of creme brulee with a crackled caramelized sugar top",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"creosote-bush": {
+"subject": "a twig of creosote bush with tiny dark green leaves coated in resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crimson-fruits": {
+"subject": "a few glossy crimson berries and sliced red fruits in a small cluster",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crinum-lily": {
+"subject": "a white crinum lily bloom with long narrow petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crispy-roll": {
+"subject": "a golden-brown rolled wafer biscuit with a brittle, flaky surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cristal-vanilla": {
+"subject": "a single clear vanilla bean pod with pale sugar crystals clinging to it",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crithmum": {
+"subject": "a sprig of sea fennel with fleshy blue-green leaves and tiny pale green flower clusters",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"croissant": {
+"subject": "a single buttery croissant with deep golden layers and flaky, crisp shards",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crushed-blackberry": {
+"subject": "a few crushed blackberries, deep purple-black with juice-stained skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crustaceans": {
+"subject": "a small pile of pink-orange crab shells and shrimp shells, glossy and curved",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crystal-amber": {
+"subject": "a translucent golden amber resin chunk with sharp facets and glassy edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"crystalfizz": {
+"subject": "a sparkling glass of clear soda with rising bubbles and a lemon twist",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cuban-cigar": {
+"subject": "a single dark brown cigar with a tightly wrapped tobacco leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cubeb-or-tailed-pepper": {
+"subject": "a few wrinkled cubeb pepper berries with short stem-like tails",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cucumber": {
+"subject": "a sliced cucumber with crisp pale green flesh and dark skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cucumber-flower": {
+"subject": "a pale yellow cucumber blossom with delicate folded petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"culantro": {
+"subject": "a long, serrated culantro leaf, deep green and leathery",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -334,8 +4059,68 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cupcake": {
+"subject": "a vanilla cupcake with swirled pale frosting and a soft golden cake base",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cupuacu-cupuassu-copoasu": {
+"subject": "a halved cupuaçu fruit showing thick brown rind and creamy pale pulp with seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"curacao": {
+"subject": "a peeled bitter orange with rough dimpled rind and bright orange peel strips",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"curcuma-turmeric": {
+"subject": "a knobby turmeric rhizome, bright orange inside with rough brown skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"currant-buds": {
+"subject": "a few swollen blackcurrant buds on thin woody stems, sticky and reddish-brown with fresh green tips",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"currant-leaf-and-bud": {
+"subject": "a blackcurrant twig with lobed green leaves and tight buds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"curry": {
+"subject": "a small heap of yellow-brown curry powder with visible spice flecks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"curry-tree": {
+"subject": "a sprig of curry tree leaves, narrow and glossy deep green",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"custard": {
+"subject": "a bowl of thick pale yellow custard with a glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cyclamen": {
 "subject": "a single cyclamen flower with reflexed pink petals and marbled heart-shaped leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cyclopidene": {
+"subject": "a smooth translucent amber-colored synthetic resin drop",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cyperus-esculentus": {
+"subject": "a few tan tiger nuts with wrinkled, oval skins and a dry earthy look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cyperus-scariosus": {
+"subject": "a bundle of dried cyperus roots, wiry and tan-brown",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -344,8 +4129,18 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"cypress-leaf": {
+"subject": "a sprig of cypress with slender dark green needle-like leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "cypriol": {
 "subject": "a bundle of dried cypriol root fibers and earthy rhizome pieces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"cypriol-oil": {
+"subject": "a small dish of dark amber cypriol root oil with a few rough, fibrous nagarmotha root chips",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -354,8 +4149,113 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"czech-christmas-cookies-linecke": {
+"subject": "a few round sandwich cookies dusted with powdered sugar and filled with red jam",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"daffodil": {
+"subject": "a single daffodil bloom with a yellow trumpet and pale petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dahlia": {
+"subject": "a single dahlia bloom with layered petals in rich color",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"daikon-radish": {
+"subject": "a long white daikon radish with smooth skin and green tops",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"daim": {
+"subject": "a few caramelized almond brittle shards with toffee-brown gloss and chopped nuts",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"daiquiri": {
+"subject": "a chilled glass with clear pale lime cocktail and a sugared rim",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"daisy": {
+"subject": "a simple white daisy with a yellow center and radiating petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"damascena-rose-petals": {
+"subject": "a small scatter of velvety pink rose petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"damascone": {
+"subject": "a few translucent rose-pink petals with a dewy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"damask-plum": {
+"subject": "a ripe dark purple plum with a dusty bloom, split open to show deep ruby flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "damask-rose": {
 "subject": "a velvety deep-pink Damask rose bloom with layered petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dames-rocket": {
+"subject": "a stem of pale lilac Dame's rocket flowers with four-petaled blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"damiana": {
+"subject": "a few dried damiana leaves, small and matte green-brown",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dammar-resins": {
+"subject": "a few pale honey-colored dammar resin tears, glossy and brittle",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"damp-earth": {
+"subject": "a clump of dark, moist soil with crumbly texture and root fibers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"damson": {
+"subject": "a few ripe damsons, deep bluish-purple with dusty skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dandelion": {
+"subject": "a single dandelion flower with bright yellow ray petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"danish-pastry": {
+"subject": "a flaky golden Danish pastry with visible buttery layers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"daphne": {
+"subject": "a small sprig of daphne with glossy oval leaves and a cluster of pale pink four-petaled blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"darjeeling-black-tea": {
+"subject": "a small mound of twisted dark Darjeeling black tea leaves with coppery highlights",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"darjeeling-tea": {
+"subject": "a loose pile of black Darjeeling tea leaves with twisted edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dark-cane-sugar": {
+"subject": "a few irregular dark brown sugar crystals, sticky and molasses-rich",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -364,8 +4264,383 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"dark-chocolate-liqueur": {
+"subject": "a small pool of deep brown chocolate liqueur with a satin sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dark-patchouli": {
+"subject": "a crumpled pile of dark, earthy patchouli leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dark-plum-wu-mei": {
+"subject": "a wrinkled dark purple-black dried plum",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dark-rum": {
+"subject": "a small pool of deep mahogany rum in a low glass",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dark-woods": {
+"subject": "a few dark stained wood slats with a dry, weathered grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dark-woodsy-notes": {
+"subject": "a few dark brown bark chips and rough wood splinters",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dartanol-r": {
+"subject": "a smooth, pale synthetic ingredient tablet with a faint waxy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"date": {
+"subject": "a cluster of wrinkled brown dates, sticky and glossy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dates": {
+"subject": "a small pile of glossy dark dates with wrinkled skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"datura": {
+"subject": "a single white datura trumpet flower with a flared, velvety bloom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "davana": {
 "subject": "a small sprig of davana with delicate feathery green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"daylily": {
+"subject": "a single orange daylily bloom with long curved petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"deadnettle": {
+"subject": "a sprig of deadnettle with small purple flowers and scalloped green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"decalepis-hamiltonii": {
+"subject": "a thin sliced Decalepis hamiltonii root with pale beige skin and fibrous interior",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"deer-hide": {
+"subject": "a folded strip of soft brown suede hide with a velvety nap",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"deer-musk": {
+"subject": "a small pouch of soft brown musk tincture crystals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"deer-tongue-grass": {
+"subject": "a narrow blade of fresh grass with a soft velvety surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"delonix": {
+"subject": "a vivid red-orange delonix flower cluster with delicate fern-like foliage",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"desert-rain-accord": {
+"subject": "a few clear water droplets on warm sand",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"desert-rose": {
+"subject": "a pink desert rose crystal cluster with layered, rose-like mineral blades",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"desert-sagebrush": {
+"subject": "a spray of silvery-green sagebrush leaves with fine dusty fuzz",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dew": {
+"subject": "a single clear dewdrop on a blade of green grass",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dew-drop": {
+"subject": "a single clear dew drop beaded on a green leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dew-kissed-rose": {
+"subject": "a pink rose blossom with tiny clear droplets on the petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dewberry": {
+"subject": "a cluster of dark purple-black dewberries with a glossy skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"diamond-orchid": {
+"subject": "a white orchid blossom with dewy faceted petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dianthus": {
+"subject": "a pink dianthus carnation bloom with frilled petals and a spicy clove look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dihydromyrcenol": {
+"subject": "a misty splash of clear water with bright sparkling highlights",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dill": {
+"subject": "a feathery sprig of fresh dill with fine threadlike green fronds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dirt": {
+"subject": "a small mound of dark soil with crumbly grains and tiny roots",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ditax-wood": {
+"subject": "a small stack of pale, finely cut woody chips with straight grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"divine-nectar": {
+"subject": "a golden pool of thick honey dripping from a wooden honey dipper",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"diving-suit": {
+"subject": "a folded black rubber diving suit with matte seams and thick texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"diviniris": {
+"subject": "a pale iris rhizome with violet petals beside it",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dodecanal": {
+"subject": "a clear oily droplet on a white glass dish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dogwood-blossom": {
+"subject": "a dogwood blossom with four white bracts and a green center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"donut-or-doughnut": {
+"subject": "a single glazed doughnut with golden fried dough and shiny sugar icing",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dorayaki": {
+"subject": "a split dorayaki pancake sandwich with glossy red bean filling",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"doremox-r": {
+"subject": "a translucent synthetic resin bead with a clean, airy sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dove-tree": {
+"subject": "a white dove tree bract, papery and folded like a flower",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dragee": {
+"subject": "a few small sugared dragees with hard pastel shells and glossy finish",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dragibus": {
+"subject": "a handful of glossy, round candy beads in bright colors",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dragon-blood-resin": {
+"subject": "a lump of deep red dragon blood resin with a glassy crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dragon-fruit": {
+"subject": "one cut dragon fruit half with white flesh and black seeds, beside a pink-scaled rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dreamwood": {
+"subject": "a few pale tan wooden shavings with a dry, clean-grain texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dried-apple-crisp": {
+"subject": "thin dried apple rings with wrinkled amber edges and a light sugar dusting",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dried-apricot": {
+"subject": "a wrinkled dried apricot half, deep orange and leathery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dried-fallen-leaves": {
+"subject": "a scatter of curled brown and ochre dried leaves with brittle edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dried-fruits": {
+"subject": "a small assortment of wrinkled dried apricots, figs, and raisins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dried-plum": {
+"subject": "a few wrinkled dried plums with dark mahogany skins and a sticky sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dried-rose": {
+"subject": "a dried rose bloom with curled, papery petals in dusty pink-brown",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"driftwood": {
+"subject": "a weathered piece of pale gray driftwood with cracked grain and sun-bleached texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dry-amber": {
+"subject": "a matte amber-colored resin chunk with a powdery surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dry-fruits": {
+"subject": "a small assortment of raisins, dried apricots, and figs with wrinkled surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dry-wood": {
+"subject": "a few pale dry wood splinters with cracked grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dry-woods": {
+"subject": "a small stack of dry grey-brown wood chips with rough splinters",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"duck-poo-oolong-ya-shi-xiang": {
+"subject": "a cup of dark roasted oolong tea leaves, twisted and glossy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ducke": {
+"subject": "a small duck feather, soft gray and downy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dulce-de-leche": {
+"subject": "a glossy swirl of thick caramel-colored milk sauce with creamy folds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"durian": {
+"subject": "a cut durian fruit showing spiky green husk and creamy pale-yellow custard flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dust": {
+"subject": "a thin layer of pale grey dust gathered on a matte surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"dyers-greenweed": {
+"subject": "a sprig of dyer’s greenweed with small bright yellow blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"earl-grey-tea": {
+"subject": "a small teacup of dark tea with a curled piece of bergamot peel beside it",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"earth-tincture": {
+"subject": "a dark glass vial beside a spoonful of damp brown earth",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"earthy-notes": {
+"subject": "a clump of dark brown soil with fine roots and damp crumbs",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"eau-de-vie": {
+"subject": "a clear glass of colorless fruit brandy",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ebony": {
+"subject": "a polished dark ebony wood block with a dense black grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ebony-tree": {
+"subject": "a dense polished ebony wood block, nearly black with subtle grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ebony-wood": {
+"subject": "a polished ebony wood block, nearly black with a dense fine grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"edelweiss": {
+"subject": "a small white edelweiss flower with fuzzy star-shaped bracts",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egg": {
+"subject": "a single white chicken egg with a smooth matte shell",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"eggnog": {
+"subject": "a glass bowl of thick pale cream eggnog with nutmeg specks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"eglantine-rose": {
+"subject": "a wild eglantine rose bloom with five soft pink petals and yellow stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egyptian-and-indian-jasmine": {
+"subject": "a cluster of white jasmine blossoms with waxy star-shaped petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egyptian-balsam": {
+"subject": "a dark amber resin drop with a glossy sticky surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egyptian-coffee": {
+"subject": "a cup of dark espresso with fine crema and scattered ground coffee",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -374,8 +4649,98 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"egyptian-musk": {
+"subject": "a soft tuft of off-white musk-like fibrous material with a clean powdery look",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egyptian-pelargonium": {
+"subject": "a small cluster of pelargonium leaves with velvety green surfaces and jagged edges beside tiny pale pink flowers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egyptian-rose": {
+"subject": "one velvety pink rose bloom with layered petals and a green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egyptian-rosewood": {
+"subject": "a polished piece of reddish-brown rosewood with tight grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egyptian-sage": {
+"subject": "a sprig of grey-green sage leaves with a velvety, aromatic surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"egyptian-tuberose": {
+"subject": "a creamy white tuberose spike with waxy starry blooms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"elderberry": {
+"subject": "a cluster of ripe dark purple-black elderberries on stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"elderflower": {
+"subject": "a flat cluster of tiny white elderflowers on thin branching stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "elemi": {
 "subject": "a small translucent pale yellow elemi resin tear",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"elemi-resin": {
+"subject": "a few translucent pale yellow elemi resin tears with a glossy, sticky surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"elm": {
+"subject": "a short section of elm wood with pale brown grain and subtle wavy lines",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ember": {
+"subject": "a glowing piece of charcoal with red-orange heat at the core",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"english-rose": {
+"subject": "one full English garden rose with layered soft pink petals and a few green sepals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"erigeron": {
+"subject": "a small daisy-like erigeron flower with thin white petals and a yellow center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"erigeron-fleabane": {
+"subject": "a cluster of tiny fleabane daisies with narrow white petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"espresso": {
+"subject": "a tiny cup of very dark espresso with a glossy crema on top",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"espresso-coffee": {
+"subject": "a shot of espresso with dark crema in a small cup",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ethyl-maltol": {
+"subject": "a small mound of fine white sugar crystals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ethylvanillin": {
+"subject": "a split vanilla bean with creamy vanilla powder",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -384,8 +4749,153 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"eucalyptus-blossom": {
+"subject": "a spray of eucalyptus blossoms with pale fluffy white stamens and grey-green buds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"eugenol": {
+"subject": "a clove bud and a few dried clove fragments",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"euphorbia": {
+"subject": "a cut euphorbia stem with pale latex and spiny green ridges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"eustoma": {
+"subject": "a single eustoma bloom with ruffled petals in soft lavender",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"evergreen": {
+"subject": "a fresh evergreen sprig with deep green needles and sticky resin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"everlasting-flower": {
+"subject": "a dried strawflower head, papery and golden",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"everlasting-resinoid": {
+"subject": "a glossy amber resin lump with a sticky, dense surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"evernyl": {
+"subject": "a pale green-grey lichen-like resin chip with dry, earthy texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"exaltolide-r": {
+"subject": "a smooth, pale ivory waxy musk bead",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"exotic-floral-notes": {
+"subject": "a mixed bouquet of unfamiliar tropical blossoms with vivid petals and glossy leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"exotic-fruits": {
+"subject": "a mixed pile of brightly colored tropical fruits with varied skins and cut surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"exotic-spices": {
+"subject": "a mixed pile of whole spices including cinnamon sticks, star anise, and cloves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"exotic-woods": {
+"subject": "a small stack of mixed dark tropical wood chips with varied grains and resin streaks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"eye-pencil": {
+"subject": "a sharpened black eye pencil with a creamy wax tip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fabric": {
+"subject": "a folded piece of soft woven cotton fabric in off-white",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"factor-x": {
+"subject": "a smooth abstract metallic orb with a polished silver surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"false-cypress": {
+"subject": "a sprig of false cypress with flat, feathery blue-green scales",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"false-jasmine": {
+"subject": "a white star-shaped flower with glossy petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fatty": {
+"subject": "a small pat of pale yellow butter with a slick, dense surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"feathers": {
+"subject": "a small cluster of soft white feathers with fine barbs and wispy tips",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"feijoa-fruit": {
+"subject": "one cut feijoa fruit with green skin and a jelly-like pale center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fennel": {
+"subject": "a fennel bulb with feathery green fronds and pale ribbed layers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fenugreek": {
+"subject": "a small spill of golden-brown fenugreek seeds, angular and ridged",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fermented-tea": {
+"subject": "a pile of dark, oxidized tea leaves with a damp sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fern": {
+"subject": "a curled fern frond unfurling, bright green and feathery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"field-scabious": {
+"subject": "a lilac field scabious flower head with frilled petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "fig": {
 "subject": "one ripe fig cut open, showing purple skin and pink seedy flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fig-blossom": {
+"subject": "a small cluster of tiny green fig flowers on a stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fig-branch": {
+"subject": "a short fig branch with broad green leaves and a green fig",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fig-honey": {
+"subject": "a cut fig oozing thick amber honey-like syrup",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -394,8 +4904,113 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"fig-milk": {
+"subject": "a halved ripe fig with milky white latex at the cut stem and pink seed-filled flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fig-nectar": {
+"subject": "a cut ripe fig oozing thick purple-red syrup",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fig-tree": {
+"subject": "a split ripe fig with dusky purple skin, pink flesh and a milky stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fig-wood-bark": {
+"subject": "a strip of fig tree bark with pale gray-brown fissures and milky sap stains",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"filbertone": {
+"subject": "a few roasted hazelnuts with warm brown skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"finger-lime": {
+"subject": "a cut finger lime showing tiny bead-like citrus pearls in a narrow green peel",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fior-di-latte": {
+"subject": "a scoop of plain white milk gelato with a soft glossy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "fir": {
 "subject": "a few fir sprigs with short, deep green needles and cones",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fir-balsam": {
+"subject": "a shallow pool of sticky golden fir resin with pine needles",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fir-needle": {
+"subject": "a small bundle of fresh fir needles, dark green and pointed",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fir-resin": {
+"subject": "a sticky golden drop of fir resin on rough bark",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fire": {
+"subject": "a small charred piece of blackened wood with glowing ember edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fire-lily": {
+"subject": "a vivid orange-red lily bloom with recurved petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"firwood": {
+"subject": "a few fresh-cut fir wood chips with pale resinous grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fish": {
+"subject": "a silvery fish fillet with moist pearly flesh and fine skin sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flamingo-flower": {
+"subject": "a single flamingo flower with a glossy red spathe and yellow spadix",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flamingo-flower-anthurium": {
+"subject": "a single anthurium bloom, waxy red and heart-shaped",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flax": {
+"subject": "a small bundle of pale blue flax stems with slender seed heads and fine fibers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flint": {
+"subject": "a sharp-edged piece of grey flint stone with a matte, chipped surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"floral": {
+"subject": "a mixed bouquet of fresh blossoms in soft pinks and whites",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"floral-bouquet": {
+"subject": "a hand-tied bouquet of mixed fresh flowers in soft colors",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"floral-fruity-notes": {
+"subject": "a mixed still life of ripe berries and small fresh blossoms",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -404,8 +5019,108 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"floralozone": {
+"subject": "a single clear water droplet hovering over a white flower petal",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"floratta-dna": {
+"subject": "a soft cluster of mixed fresh flower petals in pink and white",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"florida-grapefruit": {
+"subject": "a halved pink grapefruit with ruby flesh and a thick yellow rind",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flour": {
+"subject": "a loose mound of fine white flour with a soft powdery texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flour-accord": {
+"subject": "a small mound of fine white flour with a dusty, powdery surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flouve": {
+"subject": "a tuft of dried sweet grass with thin straw-colored blades",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flower-petals": {
+"subject": "a loose scatter of fresh mixed flower petals in soft pink, white, and yellow",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flower-prism": {
+"subject": "a cut crystal prism casting rainbow light over a single bloom",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flowering-gourd": {
+"subject": "a pale yellow gourd blossom with a trumpet shape",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"flowerpool": {
+"subject": "a shallow pool of water covered with floating flower petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "flowers": {
 "subject": "a mixed bouquet of assorted fresh blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fo-ti-ho-shou-wu": {
+"subject": "a knobby dried fo-ti root slice, dark brown and woody",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fog": {
+"subject": "a soft cloud of condensed water droplets hovering in cool gray air",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"forbidden-fruit-accord": {
+"subject": "a halved green citrus fruit with a dark glossy rind and juicy flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"forest-flowers-notes": {
+"subject": "a mixed handful of wild forest flowers in varied small blooms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"forest-foliage": {
+"subject": "a dense scatter of mixed green forest leaves, damp and layered",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"forest-fruits": {
+"subject": "a mixed handful of wild berries and brambles, red, blue and black fruits with natural stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"forget-me-not": {
+"subject": "a delicate sprig of forget-me-not flowers with tiny blue petals and yellow centers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fougassette": {
+"subject": "a small olive oil fougasse loaf with a crisp, flour-dusted crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fougere-accord": {
+"subject": "a small still life of lavender sprigs, fern fronds, and oakmoss",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fragonia": {
+"subject": "a fragonia flower spray with small white blossoms and pale green leaves",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -424,8 +5139,168 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"freesia-petals": {
+"subject": "a few freesia petals, soft butter-yellow and slightly translucent",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"french-hyacinth": {
+"subject": "a dense cluster of blue-purple hyacinth bells on a single stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"french-labdanum": {
+"subject": "a dark amber-brown lump of labdanum resin, sticky and leathery",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"french-narcissus": {
+"subject": "a single narcissus bloom with creamy white petals and a pale yellow trumpet, on a short green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"french-orange-flower": {
+"subject": "a delicate orange blossom sprig with white star-shaped flowers and glossy green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"french-pastries": {
+"subject": "a small assortment of flaky French pastries dusted with sugar",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"french-rose": {
+"subject": "one full pink garden rose with layered velvety petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"french-violet": {
+"subject": "a small violet bloom with deep purple petals and a velvety center",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fresh": {
+"subject": "a bead of clear water on a crisp green leaf",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fresh-almond": {
+"subject": "a few pale green almonds with fuzzy skins and one split shell",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fresh-citrus-notes": {
+"subject": "a pile of mixed citrus peels—lemon, bergamot, and orange—brightly colored with glossy, dimpled rinds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fresh-cream": {
+"subject": "a bowl of thick white cream with a smooth, glossy surface and soft peaks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fresh-evergreen": {
+"subject": "a fresh cut evergreen twig with bright green needles and a clean resinous sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fresh-note": {
+"subject": "a single clear ice cube with tiny condensed water droplets",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fresh-notes": {
+"subject": "a single clear glass of chilled water with a few tiny bubbles and condensation beads",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fresh-spices": {
+"subject": "a small cluster of green cardamom pods and pale ginger slices, crisp and aromatic",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fried-dough": {
+"subject": "a few golden-brown pieces of fried dough with blistered, oily surfaces and a dusting of sugar",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fringed-pink": {
+"subject": "a pale pink fringed dianthus bloom with serrated petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frosted-apple": {
+"subject": "a red apple coated in a thin frosty white glaze",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frosted-berries": {
+"subject": "a cluster of red berries coated in a thin layer of white frost crystals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frosted-mango": {
+"subject": "a ripe mango dusted with a thin frosted sugar crust",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frosted-melon": {
+"subject": "a chilled wedge of pale green melon with a frosty sugar glaze",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frosted-orange": {
+"subject": "a whole orange dusted with fine white sugar crystals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frosting": {
+"subject": "a swirl of thick white cake frosting with a glossy piped peak",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frosting-glace": {
+"subject": "a glossy mound of white cake frosting with a lightly whipped, sugary sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frostwood-tm": {
+"subject": "a weathered pale grey wooden block with a frosty white crystal crust on the grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"frothed-milk": {
+"subject": "a cup of frothed milk with a thick white foam cap",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fruit-salad": {
+"subject": "a mixed bowl of cut fruit pieces in bright colors",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fruit-tea": {
+"subject": "a glass cup of dried fruit pieces and tea leaves steeping",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "fruits": {
 "subject": "a mixed cluster of ripe apples, grapes, and berries",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fruity": {
+"subject": "a bowl of assorted ripe fruit—apple, pear, and peach—shining with smooth skins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fruity-accord": {
+"subject": "a small still life of sliced peach, red apple, and pear arranged together as mixed fruit",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fruity-and-spicy-notes": {
+"subject": "a small still life of mixed red berries beside cracked peppercorns",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -434,8 +5309,68 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"fruity-powder": {
+"subject": "a ripe peach half beside a light dusting of pale beige talc-like powder",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fuchsia": {
+"subject": "a hanging fuchsia flower with magenta sepals and purple petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fuji-apple": {
+"subject": "one round red-and-gold Fuji apple with smooth polished skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"funghi-mushroom": {
+"subject": "a few fresh white button mushrooms with smooth caps and earthy stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"fur": {
+"subject": "a tuft of soft pale fur with fine airy hairs",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gaharu-buaya": {
+"subject": "a few dark resinous agarwood chips with glossy black streaks",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gaiac": {
+"subject": "a smooth polished piece of dark amber-brown guaiac wood",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gajumaru-banyan": {
+"subject": "a tangle of thick banyan aerial roots with rough brown bark and pale young tips",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"galanga": {
+"subject": "a sliced galangal rhizome with pale beige skin and fibrous rings",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"galaxolide": {
+"subject": "a smooth translucent white glass-like pebble suggesting a clean musky scent",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "galbanum": {
 "subject": "a lump of sticky green galbanum resin with a sap-like sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"galbanum-leaf": {
+"subject": "a thick green galbanum leaf with a fresh milky sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"garden-dill": {
+"subject": "a feathery sprig of fresh dill with fine bright green fronds",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -444,8 +5379,113 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"gariguette-strawberry": {
+"subject": "a ripe gariguette strawberry, red and conical with a green calyx",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"garlic": {
+"subject": "a few garlic bulbs with papery white skins and intact cloves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"garlic-blossom": {
+"subject": "a white garlic flower head with starry petals and a slender green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gasoline": {
+"subject": "a clear glass vial of pale amber liquid with a sharp oily sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gelatin": {
+"subject": "a translucent, wobbling cube of clear gelatin with glossy, glass-like edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gelato": {
+"subject": "a small scoop of pale creamy gelato with a smooth dense surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"genepi": {
+"subject": "a sprig of silvery Artemisia leaves and tiny yellow-green buds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"genet": {
+"subject": "a sprig of yellow genet flowers with slender pea-like petals",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"genipapo": {
+"subject": "one whole genipapo fruit, oval and green-brown with a matte, slightly wrinkled skin",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"genmaicha": {
+"subject": "a small bowl of toasted green tea leaves mixed with puffed brown rice",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gentiana": {
+"subject": "a gentian blossom with deep blue trumpet-shaped petals and a small green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"georgian-apricot": {
+"subject": "a ripe apricot, velvety and golden-orange, split to show its soft stone fruit flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"georgywood": {
+"subject": "a few pale yellow-toned wood chips with a clean, straight grain",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"geosmin": {
+"subject": "a damp clod of dark garden soil with a moist earthy texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "geranium": {
 "subject": "a stem of geranium leaves with one pink flower head",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"geranium-macrorrhizum": {
+"subject": "a cluster of pink geranium blossoms with scalloped green leaves and hairy stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"geranium-macrorrhizum-zdravetz": {
+"subject": "a cluster of pink geranium flowers with broad, softly hairy green leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gerbera": {
+"subject": "a single bright gerbera daisy with a large green stem",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ghaf-tree": {
+"subject": "a few twisted, pale desert tree branches with rough bark and sparse thorny twigs",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ghost-pepper": {
+"subject": "a single wrinkled red ghost pepper, glossy and sharply tapered",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gianduia": {
+"subject": "a glossy swirl of chocolate and hazelnut praline",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gin": {
+"subject": "a clear glass of gin with juniper berries and a thin citrus peel",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
@@ -454,8 +5494,188 @@
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },
+"ginger-flower": {
+"subject": "a ginger flower spike with creamy white waxy petals and pink accents",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ginger-leaf": {
+"subject": "a fresh ginger leaf, long lance-shaped and glossy deep green",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ginger-zest": {
+"subject": "thin curls of fresh ginger peel with bright yellow flesh and fibrous edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gingerbread": {
+"subject": "a few gingerbread cookies shaped from dark brown spiced dough with sugar glaze",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gingergrass": {
+"subject": "a tuft of narrow, grasslike blades with a fresh green sheen",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ginkgo": {
+"subject": "a fan-shaped ginkgo leaf, yellow-green with soft veins and a slightly split tip",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"ginseng": {
+"subject": "a knobby tan ginseng root with fine hairlike rootlets",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"glace": {
+"subject": "a smooth pale sugar glaze coating a small pastry shell",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gladiolus": {
+"subject": "a tall gladiolus stem with several open ruffled blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"glass": {
+"subject": "a clear, faceted glass shard with sharp reflective edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"glazed-peony": {
+"subject": "a peony bloom coated with a thin translucent sugar glaze, petals glossy and pink",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"goat-hair": {
+"subject": "a small lock of coarse cream-colored goat hair with wiry, crimped fibers",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"goat-hair-tincture": {
+"subject": "a tuft of coarse off-white goat hair fibers laid in a small bundle",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"goats-milk": {
+"subject": "a small white ceramic bowl of goat’s milk with a creamy surface",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"goji-berries": {
+"subject": "a small handful of wrinkled orange-red goji berries",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gold": {
+"subject": "a few irregular polished gold nuggets with bright reflective surfaces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"golden-amber": {
+"subject": "a polished chunk of warm honey-gold amber resin with translucent depth",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"golden-fruits": {
+"subject": "a small arrangement of yellow-orange fruits—apricot, mango, and pear—sunlit and ripe",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"golden-honey": {
+"subject": "a glass dipper coated in thick, amber-gold honey, viscous and shining",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"golden-lily": {
+"subject": "one golden-yellow lily bloom with prominent stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"goldenberry": {
+"subject": "a husked goldenberry fruit, orange and lantern-like",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"goldenrod": {
+"subject": "a sprig of goldenrod with tiny clustered yellow flower heads",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"goldwasser": {
+"subject": "a clear liqueur splash with tiny floating gold leaf flakes",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gooseberry": {
+"subject": "a few gooseberries, pale green and translucent with fine veins",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gorse": {
+"subject": "a thorny gorse twig with bright yellow pea-like blossoms",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"gourmand-accord": {
+"subject": "a small assortment of vanilla bean, caramel candy, and toasted almond pieces",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"graham-crackers": {
+"subject": "a stack of square honey-brown graham crackers with coarse crumb texture",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"grains": {
+"subject": "a small mound of mixed whole grains, including wheat kernels and barley",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"grand-fir": {
+"subject": "a fresh fir branch with flat deep-green needles and a conical resinous bud",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"granny-smith-apple": {
+"subject": "one crisp green apple with a smooth, shiny skin and pale flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"grape": {
+"subject": "a tight cluster of purple grapes with bloom-dusted skins and green stems",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"grape-leaves": {
+"subject": "a few fresh grape leaves, green and veined with serrated edges",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"grape-seed": {
+"subject": "a small pile of glossy tan grape seeds",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"grapeflower": {
+"subject": "a cluster of tiny white grapefruit blossoms with bright yellow stamens",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
 "grapefruit": {
 "subject": "one whole grapefruit and a cut half with ruby pink flesh",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"grapefruit-blossom": {
+"subject": "a spray of small white grapefruit blossoms with yellow stamens and glossy leaves",
+"model": "gpt-image-2.6-flare",
+"created": "2026-11-30"
+},
+"grapefruit-leaf": {
+"subject": "a glossy green grapefruit leaf with a strong central vein",
 "model": "gpt-image-2.6-flare",
 "created": "2026-11-30"
 },

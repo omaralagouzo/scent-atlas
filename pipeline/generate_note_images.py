@@ -35,7 +35,12 @@ STYLE = ("Studio product photograph, centered, isolated on a pure white seamless
          "gentle contact shadow, photorealistic, sharp focus, square composition with generous white space around the "
          "subject. Nothing else in the frame: no props, no containers unless named, no text, no logos, no hands.")
 
+class OutOfCredits(Exception):
+    """The account has no API credit left: retrying cannot help, so the whole run stops."""
+
+
 lock = threading.Lock()
+stop = threading.Event()
 gate = threading.Semaphore(1)        # closed while a rate-limit pause is in force, so all workers wait together
 
 
@@ -58,6 +63,8 @@ def generate(slug: str, subject: str, tries: int = 8) -> bytes:
             return base64.b64decode(d["data"][0]["b64_json"])
         except urllib.error.HTTPError as e:
             msg = e.read()[:300].decode(errors="replace")
+            if "insufficient_quota" in msg or "credit_balance_exhausted" in msg:
+                raise OutOfCredits(msg)
             if e.code in (429, 500, 502, 503, 504):
                 ra = e.headers.get("retry-after")
                 pause = float(ra) if ra else wait
@@ -101,8 +108,15 @@ def main():
 
     def work(slug):
         nonlocal done, failed
+        if stop.is_set():
+            return
         try:
             save(slug, generate(slug, subjects[slug]))
+        except OutOfCredits:
+            if not stop.is_set():
+                print("  OpenAI says the account has no credits left; stopping (rerun after topping up)", file=sys.stderr)
+            stop.set()
+            return
         except Exception as e:  # noqa: BLE001  one failed note never stops the run
             with lock:
                 failed += 1
