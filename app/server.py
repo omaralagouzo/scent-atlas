@@ -43,7 +43,7 @@ DATA_DIR = ROOT / "data"
 
 CSP = (
     "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
-    "img-src 'self' data: https://fimgs.net https://upload.wikimedia.org; "
+    "img-src 'self' data: https://fimgs.net https://upload.wikimedia.org https://thumb.wikimedia.org; "
     "connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; "
     "form-action 'self'; frame-ancestors 'none'"
 )
@@ -52,7 +52,7 @@ GOOGLE_CSP = (
     "default-src 'self'; "
     "script-src 'self' https://*.googleapis.com https://*.gstatic.com *.google.com https://*.ggpht.com *.googleusercontent.com blob:; "
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-    "img-src 'self' data: blob: https://fimgs.net https://upload.wikimedia.org https://*.googleapis.com https://*.gstatic.com "
+    "img-src 'self' data: blob: https://fimgs.net https://upload.wikimedia.org https://thumb.wikimedia.org https://*.googleapis.com https://*.gstatic.com "
     "*.google.com *.googleusercontent.com; "
     "connect-src 'self' https://*.googleapis.com *.google.com https://*.gstatic.com data: blob:; "
     "font-src 'self' https://fonts.gstatic.com; frame-src *.google.com; worker-src blob:; object-src 'none'; "
@@ -632,6 +632,10 @@ def create_app(db_path: str | Path | None = None, data_dir: str | Path | None = 
         j = cat.note_index.get(slug)
         if j is None:
             raise HTTPException(404, "note not found")
+        if cat.note_generated[j]:
+            p = cat.note_images_dir / f"{cat.note_slug[j]}.webp"
+            if p.is_file():
+                return FileResponse(p, media_type="image/webp", headers={"Cache-Control": "public, max-age=2592000"})
         rel = None if remote else cat.note_image_local[j]
         if rel:
             p = (data_dir / rel).resolve()
