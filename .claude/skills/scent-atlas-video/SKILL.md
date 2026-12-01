@@ -246,7 +246,11 @@ Every episode of a series:
 - **Layout:**
   - Keep what matters inside y 250-1520, x 72-1008.
   - Captions sit at the top (~y 300-560), the visual in the middle, and nothing crosses a caption.
-  - Big caption words at 84-170px depending on length; check the stills for overflow.
+  - Big caption words at 84-170px depending on length. **Text never leaves the frame** (owner, 2026-12-01):
+    `Lines` fits every big phrase to 900 px with the measured widths of the caption face (`fitSize`,
+    `src/data/caps-widths.json` from `scripts/measure_caps.cjs`), so a card's `size` is a maximum, not a promise.
+    Any other big text drawn in a scene (counters, stamps, pills) must fit inside x 72-1008 the same way; check
+    the stills for it.
 - **App on screen:**
   - Show the real app in `PhoneMock` (scrolling screen captures).
   - Real UI pieces can be cropped from captures and float beside the phone.
@@ -346,6 +350,14 @@ Every episode of a series:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-01. Owner: "some of the text is practically outside the screen… fix it everywhere."**
+  - Cause: big caption phrases are one nowrap line; hand-picked sizes let 62 phrases across 6 videos run wider than
+    the caption box (the 1.16x snap-in pushed some off the frame).
+  - Fix in the engine, not per video: `Lines` measures each big phrase (`fitSize`, glyph table from
+    `scripts/measure_caps.cjs`) and shrinks it to 900 px. Nothing else in the scenes changes.
+  - Re-rendered nose-blind, most-copied, NBDY and Baccarat (v3). Sugar-era and Velixir get the fix on their next
+    render (their assets are not in this container).
+
 - **2026-12-01. #9 Nose-blind (Sauvage) and #10 The most-copied perfume (Aventus).**
   - Owner, after approving #7-#8 ("These videos were great"): sound effects for numbers and counting must match the
     length of their animation "rather than just playing the whole sound bite" -> rule in section 8, `Sfx dur`
@@ -365,7 +377,7 @@ Every episode of a series:
   - Bottles: a name a stills pass can't load kills the render (`77861` had no cutout); keep a story's bottle list to
     ids that `cutout.py` produced. Check a substitute's twin target before using it.
   - Phone scrolls: the last stop must be ≤ page height − ~925 css px, or the phone shows black below the page.
-  - Caption sizes: big caps need about `size ≤ 1900 / characters` to fit 960 px; check every long big line.
+  - Caption sizes: superseded the same day by the automatic fit (below).
   - The v1 contact sheets found empty stages again (a scene waiting 1-3 s for its first cue, a phone sliding in black
     before its clip starts). Every scene has an object on stage from its first frame (the previous hero, the bottle the
     next set piece replaces); a `PhoneMock` clip starts when the phone starts moving (`at` = its slide-in).

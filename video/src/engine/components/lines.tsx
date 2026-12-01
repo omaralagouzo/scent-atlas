@@ -8,6 +8,7 @@ import { interpolate, useCurrentFrame } from 'remotion'
 import { font } from '../fonts'
 import { useCue } from '../story'
 import { sand } from '../theme'
+import capsWidths from '../../data/caps-widths.json'
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const
 const expo = (t: number) => (t >= 1 ? 1 : 1 - Math.pow(2, -10 * t))
@@ -82,7 +83,26 @@ function Small({ s, at, frame }: { s: Seg; at: number; frame: number }) {
   )
 }
 
-function Big({ s, at, size, frame }: { s: Seg; at: number; size: number; frame: number }) {
+/**
+ * Big phrases never leave the frame (owner, 2026-12-01). Each big segment is set on one line (nowrap), so its size is
+ * capped to fit `FIT` px using the measured advance widths of the caption face (src/data/caps-widths.json, from
+ * scripts/measure_caps.cjs). FIT leaves room for the marker overhang and the 1.16x snap-in, so even the entrance stays
+ * inside 1080 px. The table slightly overestimates (no kerning), so the fit errs small.
+ */
+const FIT = 900
+const W = capsWidths as Record<string, number>
+export function capsWidth(text: string, size: number) {
+  let w = 0
+  for (const c of text.toUpperCase()) w += W[c] ?? 0.66
+  return (w + 0.16) * size // + the marker's 0.08em overhang on each side
+}
+export function fitSize(text: string, size: number, max = FIT) {
+  const w = capsWidth(text, size)
+  return w > max ? Math.floor((size * max) / w) : size
+}
+
+function Big({ s, at, size: wanted, frame }: { s: Seg; at: number; size: number; frame: number }) {
+  const size = fitSize(s.t, wanted)
   const p = expo(interpolate(frame, [at, at + 8], [0, 1], clamp))
   const h = interpolate(frame, [at + 4, at + 13], [0, 1], { ...clamp, easing: (t) => 1 - Math.pow(1 - t, 3) })
   return (
