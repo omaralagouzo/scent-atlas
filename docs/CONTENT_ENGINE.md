@@ -58,8 +58,8 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 | `velixir` | Brand story × studio 3D (light globe, maps, real bottles, creator clips) | v2 rendered 2026-11-30 (~75 s) on the owner's standing rules (skill 0b); v1 rejected |
 | `nbdy` | Brand story × studio objects (cut-out foam case, green bag, Kintsugi bowl, dust NBDY→NOBODY, globe route to Dubai, creator/brand clips, pyramid builder) | v2 rendered 2026-11-30 (82 s), sent for review: first on the **modern story arc** + fragrance-first hook (owner, skill rules 11-12) |
 | `baccarat-rouge` | Icon story × studio (250 crystal flacons, furnace gauge, gift box, twins ranking from the catalogue, smells-like) | v2 rendered 2026-11-30 (74 s), sent for review, modern story arc; its "only one perfume has more" → NUMBERS-07 (Aventus) |
-| `nose-blind` | Science × studio (a room of people, the 2-minute fade curve, coffee beans vs air, a gene helix, a two-week grid) | v1 rendered 2026-12-01 (diabolical Sauvage hook, mid-video "how many sprays?") |
-| `most-copied` | The Numbers × studio (82 twins wall, the revealed #1, globe of twin countries, batch sliders, share ring, twin-vs-original ratings, twins by year) | v1 rendered 2026-12-01; answers #8's cliffhanger |
+| `nose-blind` | Science × studio (a room of people, the 2-minute fade curve, coffee beans vs air, a gene helix, a two-week grid) | v2 rendered 2026-12-01 (73.5 s), sent for review: diabolical Sauvage hook, mid-video "how many sprays?" |
+| `most-copied` | The Numbers × studio (82 twins wall, the revealed #1, globe of twin countries, batch sliders, share ring, twin-vs-original ratings, twins by year) | v2 rendered 2026-12-01 (81 s), sent for review; answers #8's cliffhanger |
 | `dust-demo`, `lab` | samplers / scratch bench | not posts |
 
 The first three are not being re-rendered; new videos use the current look.
