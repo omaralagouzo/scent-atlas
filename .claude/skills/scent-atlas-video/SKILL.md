@@ -337,9 +337,10 @@ Every episode of a series:
    - captions inside the frame
    - no names we must not show
    - bridges reading as a story
-4. **Darkest frame:** check the brightness of the darkest frame. A transition dipping below ~180 mean luma means a
+4. **Text at the edges:** `qa.py` fails a render whose caption text touches the outer 40 px (text running off screen).
+5. **Darkest frame:** check the brightness of the darkest frame. A transition dipping below ~180 mean luma means a
    grey flash.
-5. **Words on screen:** read every caption against the voice (numbers, names).
+6. **Words on screen:** read every caption against the voice (numbers, names).
 
 ## 11. Parked ideas (owner agreed, not built yet)
 

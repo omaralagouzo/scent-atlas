@@ -47,6 +47,24 @@ def blinks(fr: np.ndarray, min_blocks: int = 32) -> list[tuple[int, int, str]]:
     return out
 
 
+def edge_text(path: str) -> list[int]:
+    """Frames where dark caption text touches the outer 40 px of the frame in the caption band (y 280-660): text
+    running off screen (owner, 2026-12-01). Half resolution; > 12 dark pixels in the edge strips counts."""
+    w, h = 540, 960
+    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-vf", f"scale={w}:{h},format=gray", "-f", "rawvideo", "-"],
+                            stdout=subprocess.PIPE)
+    hits, n = [], 0
+    while True:
+        b = proc.stdout.read(w * h)
+        if len(b) < w * h:
+            break
+        band = np.frombuffer(b, np.uint8).reshape(h, w)[140:330]
+        if (np.concatenate([band[:, :20], band[:, -20:]], axis=1) < 90).sum() > 12:
+            hits.append(n)
+        n += 1
+    return hits
+
+
 def probe(path: str) -> dict:
     j = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", path],
                                   capture_output=True, check=True).stdout)
@@ -95,13 +113,17 @@ def main() -> int:
     if len(hits) > 30:
         problems.append(f"... and {len(hits) - 30} more blink frames")
 
+    edges = edge_text(a.video)
+    if edges:
+        problems.append(f"text at the frame edge in {len(edges)} frames (first {edges[0]} = {edges[0] / 30:.2f}s): a caption runs off screen")
+
     print(f"QA {a.video}: {dur:.1f}s" + (f", {i} LUFS, peak {p} dBFS" if au else ""))
     for w in warnings:
         print("  warning:", w)
     for p_ in problems:
         print("  PROBLEM:", p_)
     if not problems:
-        print("  ok: no blinking frames, format correct")
+        print("  ok: no blinking frames, no text at the edges, format correct")
     return 1 if problems else 0
 
 
