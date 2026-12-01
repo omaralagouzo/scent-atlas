@@ -1,0 +1,14 @@
+{
+  "_doc": "Third-party media for this story: re-fetched by scripts/fetch_media.py (files are not committed). Clips: muted, 2-4 s, credited on screen with the handle. Segments checked: no negative overlays; @comedicscents in/out points are tight (other brands before 14.0 s and after ~19 s); @curlyfragrance not used (joke after 2.9 s).",
+  "clips": [
+    {"id": "sauvage-spray-mist", "url": "https://www.tiktok.com/@comedicscents/video/7291328165950115114", "start": 14.2, "dur": 4.0, "credit": "@comedicscents"},
+    {"id": "sauvage-closeup", "url": "https://www.tiktok.com/@6ixscentsofficial/video/7080563846104026374", "start": 3.4, "dur": 3.2, "credit": "@6ixscentsofficial"},
+    {"id": "sauvage-behind-ears", "url": "https://www.tiktok.com/@treybryantstyle/video/7034360708414459183", "start": 12.5, "dur": 3.0, "credit": "@treybryantstyle"},
+    {"id": "sauvage-how-many-sprays", "url": "https://www.tiktok.com/@gentsscents/video/7273449049276058922", "start": 4.0, "dur": 3.0, "credit": "@gentsscents"},
+    {"id": "sauvage-refill", "url": "https://www.tiktok.com/@mr_seasons/video/7548136924817411331", "start": 16.4, "dur": 2.0, "credit": "@mr_seasons"},
+    {"id": "coffee-jar-sniff", "url": "https://www.tiktok.com/@fragranceadventures/video/7331189100722015506", "start": 21.0, "dur": 3.5, "credit": "@fragranceadventures"},
+    {"id": "coffee-beans-glass", "url": "https://www.tiktok.com/@scentmethod/video/7409093010807409927", "start": 3.6, "dur": 3.0, "credit": "@scentmethod"},
+    {"id": "elbow-sniff", "url": "https://www.tiktok.com/@fragranceadventures/video/7331189100722015506", "start": 44.5, "dur": 2.5, "credit": "@fragranceadventures"}
+  ],
+  "images": []
+}

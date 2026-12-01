@@ -72,7 +72,7 @@ function Hook() {
       <Watermark />
       <Sfx at={2} src="glass-set-down" volume={0.35} />
       <Sfx at={cCopied + 4} src="whoosh-air" volume={0.25} />
-      <Sfx at={cTwo} src="ticks" volume={0.35} />
+      <Sfx at={cTwo - 4} src="ticks" volume={0.35} dur={38} />
     </Stage>
   )
 }
@@ -235,7 +235,7 @@ function Square() {
       <Watermark />
       <Sfx at={cPoured} src="whoosh-air" volume={0.25} />
       <Sfx at={cSquare + 4} src="glass-set-down" volume={0.5} />
-      <Sfx at={cSix} src="ticks" volume={0.3} />
+      <Sfx at={cSix - 6} src="ticks" volume={0.3} dur={25} />
       <Sfx at={cMonth} src="stamp-thud" volume={0.4} />
     </Stage>
   )
@@ -301,7 +301,7 @@ function Rich() {
       <Watermark />
       <Sfx at={cWay} src="card-swipe" volume={0.3} />
       <Sfx at={cRich - 6} src="card-swipe" volume={0.3} />
-      <Sfx at={cSix - 8} src="counter-run" volume={0.3} />
+      <Sfx at={cSix - 10} src="counter-run" volume={0.3} dur={44} />
     </Stage>
   )
 }
@@ -348,8 +348,8 @@ function Twins({ dur }: { dur: number }) {
       ]} />
       <Watermark />
       <Sfx at={cOwn} src="whoosh-air" volume={0.25} />
-      <Sfx at={cFifty} src="counter-run" volume={0.3} />
-      <Sfx at={cOnly + 6} src="ticks" volume={0.3} />
+      <Sfx at={cFifty - 6} src="counter-run" volume={0.3} dur={22} />
+      <Sfx at={cOnly} src="ticks" volume={0.3} dur={38} />
     </Stage>
   )
 }

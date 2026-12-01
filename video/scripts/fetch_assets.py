@@ -419,7 +419,66 @@ def story_baccarat_rouge(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge}
+def story_most_copied(db: sqlite3.Connection, api: str) -> dict:
+    """The most-copied perfume (NUMBERS-07, answers the BR540 cliffhanger): the top of the catalogue's twin ranking
+    (perfume_dupes: perfumes listed as dupes / alternatives of an original), Aventus' twins (houses, countries, years,
+    confidence), and its best-known twin's ratings next to the original's. Brand facts are cited in script.ts."""
+    av, cdn = 9828, 34696
+    one = lambda q, *a: db.execute(q, a).fetchone()[0]
+    ranking = [{"id": r[0], "name": r[1], "brand": r[2], "twins": r[3]} for r in db.execute(
+        "select d.target_id, p.name, p.brand, count(distinct d.perfume_id) n from perfume_dupes d join perfumes p on p.id=d.target_id "
+        "group by d.target_id order by n desc limit 6")]
+    twins = [{"id": r[0], "name": r[1], "brand": r[2], "country": r[3], "year": r[4], "votes": r[5], "confidence": r[6]} for r in db.execute(
+        "select p.id, p.name, p.brand, p.country, p.year, p.rating_count, d.confidence from perfume_dupes d join perfumes p on p.id=d.perfume_id "
+        "where d.target_id=? order by coalesce(p.rating_count,0) desc", (av,))]
+    by_country: dict = {}
+    for t in twins:
+        if t["country"]:
+            by_country[t["country"]] = by_country.get(t["country"], 0) + 1
+    years = sorted({t["year"] for t in twins if t["year"]})
+    per_year = {y: sum(1 for t in twins if t["year"] == y) for y in years}
+    rated = lambda pid: db.execute("select rating_count from perfumes where id=?", (pid,)).fetchone()[0]
+    for pid in [av, cdn] + [r["id"] for r in ranking] + [t["id"] for t in twins[:12]]:
+        download(f"https://fimgs.net/mdimg/perfume/o.{pid}.jpg", IMG / "p" / f"{pid}.jpg")
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": one("select count(*) from perfumes"),
+        "originals_with_twins": one("select count(distinct target_id) from perfume_dupes"),
+        "twins": len(twins),
+        "twin_houses": len({t["brand"] for t in twins}),
+        "twin_countries": len(by_country),
+        "by_country": dict(sorted(by_country.items(), key=lambda kv: -kv[1])),
+        "first_twin_year": years[0] if years else None,
+        "per_year": per_year,
+        "confidence": {c: sum(1 for t in twins if t["confidence"] == c) for c in ("high", "medium", "low")},
+        "ratings": {"aventus": rated(av), "club_de_nuit_intense_man": rated(cdn)},
+        "ranking": ranking,
+        "twin_list": twins[:20],
+    }
+
+
+def story_nose_blind(db: sqlite3.Connection, api: str) -> dict:
+    """Why you stop smelling your own perfume (SCIENCE-02), hooked on Sauvage: its rank among men's perfumes by
+    ratings, its Ambroxan base and how many catalogue perfumes list Ambroxan. Science facts are cited in script.ts."""
+    sv = 31861
+    one = lambda q, *a: db.execute(q, a).fetchone()[0]
+    men = [{"id": r[0], "name": r[1], "brand": r[2], "votes": r[3]} for r in db.execute(
+        "select id, name, brand, rating_count from perfumes where gender='men' order by rating_count desc limit 5")]
+    notes = [{"name": r[0], "layer": r[1]} for r in db.execute(
+        "select n.name, pn.layer from perfume_notes pn join notes n on n.id=pn.note_id where pn.perfume_id=? order by pn.layer, pn.position", (sv,))]
+    download(f"https://fimgs.net/mdimg/perfume/o.{sv}.jpg", IMG / "p" / f"{sv}.jpg")
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": one("select count(*) from perfumes"),
+        "sauvage_votes": one("select rating_count from perfumes where id=?", sv),
+        "men_rank": next(i + 1 for i, r in enumerate(men) if r["id"] == sv),
+        "men_top": men,
+        "notes": notes,
+        "ambroxan_perfumes": one("select count(distinct pn.perfume_id) from perfume_notes pn join notes n on n.id=pn.note_id where lower(n.name)='ambroxan'"),
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind}
 
 
 def main() -> None:

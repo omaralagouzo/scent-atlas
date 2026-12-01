@@ -266,3 +266,60 @@ export function Guitar({ cx, cy, size = 620, at, rot = -32 }: { cx: number; cy: 
     </svg>
   )
 }
+
+// ------------------------------------------------------------------------------------------------ bust
+/** A simple person (head and shoulders) standing in a room, in warm studio tones; `tone` 0..4 varies skin and clothes. */
+export function Bust({ x, floor, h = 300, tone = 0, at = 0, dim = 0 }: { x: number; floor: number; h?: number; tone?: number; at?: number; dim?: number }) {
+  const frame = useCurrentFrame()
+  const p = out3(interpolate(frame, [at - 10, at + 4], [0, 1], clamp))
+  const skins = ['#e8c4a8', '#c99877', '#8d5b3e', '#f0d2bb', '#a87554']
+  const cloth = ['#6f665d', '#b9a48b', '#3f4a55', '#c97c5b', '#8a9a86']
+  const w = h * 0.86
+  return (
+    <svg viewBox="0 0 86 100" width={w} height={h} style={{ position: 'absolute', left: x - w / 2, top: floor - h, opacity: p * (1 - dim * 0.6), transform: `translateY(${(1 - p) * 30}px)`,
+      filter: dim > 0 ? `blur(${dim * 3}px) saturate(${1 - dim * 0.6})` : undefined, overflow: 'visible' }}>
+      <ellipse cx="43" cy="99" rx="38" ry="3" fill="rgba(60,40,20,.18)" />
+      <path d="M6 100 C 6 72, 20 62, 43 62 C 66 62, 80 72, 80 100 Z" fill={cloth[tone % 5]} />
+      <rect x="36" y="50" width="14" height="16" rx="5" fill={skins[tone % 5]} filter="brightness(.92)" />
+      <ellipse cx="43" cy="36" rx="17" ry="20" fill={skins[tone % 5]} />
+      <path d="M26 32 C 26 14, 60 12, 61 30 C 55 22, 34 22, 26 32 Z" fill={['#3a2a20', '#1d1714', '#5a3b22', '#2b2420', '#6b4a2e'][tone % 5]} />
+    </svg>
+  )
+}
+
+// ------------------------------------------------------------------------------------------------ helix
+/** A DNA double helix in ember and sand, turning slowly; `mark` highlights one rung band (a gene) from `markAt`. */
+export function Helix({ cx, top, h = 700, w = 220, at = 0, markAt, mark = 0.55, label }: { cx: number; top: number; h?: number; w?: number; at?: number; markAt?: number; mark?: number; label?: string }) {
+  const frame = useCurrentFrame()
+  const p = out3(interpolate(frame, [at - 12, at + 10], [0, 1], clamp))
+  const m = markAt !== undefined ? out3(interpolate(frame, [markAt - 6, markAt + 8], [0, 1], clamp)) : 0
+  const n = 22
+  const ph = frame * 0.06
+  const rungs = Array.from({ length: n }, (_, i) => {
+    const t = i / (n - 1)
+    const a = t * Math.PI * 4 + ph
+    const y = top + t * h
+    const x1 = cx + Math.sin(a) * w / 2
+    const x2 = cx - Math.sin(a) * w / 2
+    const z = Math.cos(a)
+    const hot = Math.abs(t - mark) < 0.08 ? m : 0
+    return { y, x1, x2, z, hot, show: p > t * 0.9 }
+  })
+  return (
+    <svg width={1080} height={1920} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none' }}>
+      {rungs.filter((r) => r.show).map((r, i) => (
+        <g key={i}>
+          <line x1={r.x1} x2={r.x2} y1={r.y} y2={r.y} stroke={r.hot > 0 ? ember[500] : sand[300]} strokeWidth={6 + r.hot * 4} strokeLinecap="round" opacity={0.55 + r.hot * 0.45} />
+          <circle cx={r.x1} cy={r.y} r={11 + r.z * 3} fill={ember[400]} opacity={0.6 + r.z * 0.4} />
+          <circle cx={r.x2} cy={r.y} r={11 - r.z * 3} fill={sand[600]} opacity={0.6 - r.z * 0.3} />
+        </g>
+      ))}
+      {label && m > 0 && (
+        <g opacity={m}>
+          <rect x={cx + w / 2 + 30} y={top + mark * h - 30} width={label.length * 22 + 40} height={60} rx={30} fill="#fff" stroke={ember[300]} strokeWidth={2} />
+          <text x={cx + w / 2 + 50} y={top + mark * h + 11} fontFamily="Geist, sans-serif" fontWeight={700} fontSize={32} fill={ember[700]}>{label}</text>
+        </g>
+      )}
+    </svg>
+  )
+}

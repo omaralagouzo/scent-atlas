@@ -17,6 +17,9 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
    - Never "is it hype?", "is it honest?", "is it a scam?" and no insinuation.
    - Don't talk about how a perfume is reviewed, good or bad, unless the owner asks.
    - Tell the story, the rise, the fascinating fact.
+   - A cheeky, "diabolical" hook that judges one exact choice is allowed when the concept calls for it (owner,
+     2026-12-01: "If your signature scent is Sauvage… everyone in the room knows. Except you."). Roast the wearer's
+     habit (over-spraying, wearing it daily), never the perfume, and land the video positive.
 2. **Never religious or mythological framing.**
    - No gods, deities or myths, and no concept built on them, even when products carry such names.
    - Where a product's name is a deity or myth name, call it "their bestseller", "this one". Don't say or caption the name.
@@ -57,7 +60,12 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
 13. **Always end on the app and a real call to action.**
     - A feature people want, shown in the real app and tied to the topic: the display wall/shelf, friends,
       smells-like, layering, the pyramid builder, notes.
-    - Then: "Comment the word X and we'll send you the link. And follow for the next one."
+    - **The comment prompt fits the concept** (owner, 2026-12-01). "Comment the word X and we'll send you the link"
+      is one option, not the default. Others: "comment your favourite", "comment which one you own", "comment the
+      best-performing fragrance you have", "comment your signature scent", "comment the twin you think smells
+      closest". Then "And follow for the next one."
+    - **A comment prompt can sit mid-video** when it fits ("So be honest: how many sprays? Comment the number."),
+      followed straight away by a rehook ("Because those coffee beans…") so nobody leaves to type.
 14. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
 15. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a curious storyteller, never
     hyped. The voice runs at **1.2x** (atempo on the voice only).
@@ -135,7 +143,11 @@ bridges and payoff callbacks it keeps. The story does not start at zero: it star
 | 5 | **Releases between peaks** | | make the next peak inevitable | "But the unboxing didn't stay in Malaysia." Never "okay, one more" |
 | 6 | **Payoff** | | the last peak: a callback to the hook | "…it went back into crystal: 54 bottles a year" / "Nobody's nobody." |
 | 7 | **App beat** | | a real feature tied to the topic | display wall, friends, smells-like, the pyramid builder, layering… |
-| 8 | **CTA** | | comment word + follow | "Comment the word X and we'll send you the link. And follow for the next one." |
+| 8 | **CTA** | | a topic comment prompt + follow | "Comment your signature scent. And follow for the next one." (rule 13: the prompt fits the concept; the "comment X for the link" form is one option) |
+
+**Mid-video comment prompt** (optional, rule 13): a short beat right after a peak ("original, or twin? Comment which
+one is on your shelf.") with a `CommentBox` typing a real-sounding answer, then an instant rehook line that starts the
+next peak ("Because the copying never stopped.").
 
 Check a script against the arc before recording: list its peaks with their times (from ~2.7 words a second at 1.2x).
 No stretch longer than ~20s without a new number, contrast or reveal; no peak saved for the middle.
@@ -215,12 +227,16 @@ Every episode of a series:
 - `Gauge`: a furnace dial that counts up and turns ember-to-red ("540 °C").
 - `GiftBox`: a white box with a red ribbon whose lid lifts off (lift a `Bottle` out of it).
 - `PriceTag`: a hanging paper tag ("€3,000").
-- `RankBars`: a short ranking as growing bars; `hidden` rows stay frosted (a mystery for the comments), `hot` = ours.
+- `RankBars`: a short ranking as growing bars; `hidden` rows stay frosted (a mystery for the comments) until `revealAt`
+  (the answer sharpens in), `hot` = ours.
+- `IntensityCurve`: how strong a smell feels over time (a flat "everyone else" line, a fading "you" line, re-spray
+  `resets`); `Donut`: a share ring that fills ("38% of sales").
 
 **Set pieces** (`props.tsx`)
 - `Plinth` (marble, engraved), `Laurel`, `Queue` (people at a door), `Reel` (a slot reel of real names landing on
   one), `Pane` (frosted plaque), `Note` (paper quote).
 - `KintsugiBowl` (a cream bowl whose cracks are mended in gold, drawn on), `Guitar` (a sunburst electric guitar).
+- `Bust` (a simple person, head and shoulders, for a room of people), `Helix` (a DNA helix with a highlighted gene).
 
 **Signature** (`dust.tsx`, `dusttext.tsx`)
 - `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
@@ -272,6 +288,10 @@ Every episode of a series:
   the same one twice.
 - The synth kit (`tick`, `ticks`, `pop`, `shimmer`, `whoosh`…) is free: `python3 scripts/sfx.py`.
 - Sounds land with their motion (`useLand`), not where it starts. With `--vo`, effects duck to 70%.
+- **Counting, ticking and filling sounds last exactly as long as their animation** (owner, 2026-12-01): pass `dur`
+  (frames) to `<Sfx>` for `counter-run`, `ticks` and any sound tied to a counter, a grid filling or a bar growing. The
+  sound starts with the motion, ends with a short fade when the count lands, and loops if the motion is longer than
+  the clip. Never let a 1.5 s counter sound run under a 0.7 s count.
 - **House set:** glass set-down on bottle landings, stamp-thud on seals and stamps, whoosh-air on route draws,
   perfume-spray and sparkle-chime on the end card.
 - **Never stretch the finished mix** (rubberband ruined the voice). The pace comes from the voice tempo.
@@ -325,6 +345,27 @@ Every episode of a series:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-01. #9 Nose-blind (Sauvage) and #10 The most-copied perfume (Aventus).**
+  - Owner, after approving #7-#8 ("These videos were great"): sound effects for numbers and counting must match the
+    length of their animation "rather than just playing the whole sound bite" -> rule in section 8, `Sfx dur`
+    (engine), applied to #7-#8's counters too. Comment prompts "depending on the video concept… and it doesn't have to
+    be only at the very end… before hooking them back in straight away" -> rule 13. One hook "a bit diabolical,
+    judging a specific choice of fragrance" -> rule 1 (roast the habit, not the perfume).
+  - Both built on the modern arc with a mid-video comment prompt + instant rehook, and topic end prompts
+    ("your signature scent", "the twin you think smells closest").
+  - #10 answers #8's cliffhanger: the frosted #1 of the same `RankBars` sharpens into Aventus (series continuity).
+  - Research corrections: the coffee-bean study is in Perceptual and Motor Skills (not Chemosensory Perception);
+    "1 in 5 can't smell Ambroxan" has no source (the gene study says carriers find it less pleasant); Creed is
+    L'Oréal's since March 2026 and Kering's EUR 3.5bn was reported, not disclosed.
+  - Catalogue peaks again beat press: Sauvage is the most-rated men's perfume (34,238); Club de Nuit Intense Man
+    has more ratings than Aventus (29,183 vs 28,444); a new Aventus twin every year since 2013.
+  - Voice: "known twins" was heard as "gnome twins" (rephrased); "base, Ambroxan" blended into "base and Broxan"
+    (give the name its own sentence).
+  - Bottles: a name a stills pass can't load kills the render (`77861` had no cutout); keep a story's bottle list to
+    ids that `cutout.py` produced. Check a substitute's twin target before using it.
+  - Phone scrolls: the last stop must be ≤ page height − ~925 css px, or the phone shows black below the page.
+  - Caption sizes: big caps need about `size ≤ 1900 / characters` to fit 960 px; check every long big line.
 
 - **2026-11-30. #7 NBDY and #8 Baccarat Rouge 540, the first two on the modern story arc** (rules 11-12).
   - Owner feedback in their words: the Velixir video "didn't perform well because the hook at the very beginning

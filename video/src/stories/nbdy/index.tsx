@@ -162,7 +162,7 @@ function Crack() {
       <Watermark />
       <Sfx at={cBottle} src="glass-set-down" volume={0.4} />
       <Sfx at={cCracked + 2} src="tick" volume={0.45} />
-      <Sfx at={cEvery + 8} src="ticks" volume={0.3} />
+      <Sfx at={cEvery - 2} src="ticks" volume={0.3} dur={29} />
       <Sfx at={cPurpose} src="stamp-thud" volume={0.4} />
     </Stage>
   )
@@ -360,7 +360,7 @@ function Symphony() {
       <Watermark />
       <Sfx at={cThree + 2} src="card-swipe" volume={0.35} />
       <Sfx at={cVolume + 6} src="glass-set-down" volume={0.4} />
-      <Sfx at={cFifty - 4} src="counter-run" volume={0.3} />
+      <Sfx at={cFifty - 4} src="counter-run" volume={0.3} dur={30} />
       <Sfx at={cGuitar} src="riser-soft" volume={0.3} />
       <Sfx at={cSym + 2} src="impact-deep" volume={0.35} />
     </Stage>

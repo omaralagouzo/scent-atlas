@@ -27,8 +27,9 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 - **Order of work:** script → voiceover → video built on the voice (animations land on spoken words via `useCue`).
 - **Standing rules:** the playbook skill, section 1, is the single list of the owner's rules (positive about brands,
   no deity/myth framing, light only, real products, no text-only scenes, bridges, our signature, no source lines,
-  creator clips credited, a fragrance-first hook, the modern story arc (start at 70, stacked peaks), app + comment CTA
-  at the end, every video better than the last).
+  creator clips credited, a fragrance-first hook, the modern story arc (start at 70, stacked peaks), app + a comment
+  prompt that fits the concept (it may sit mid-video), counting sounds as long as their animation, every video
+  better than the last).
 - **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a delivery tag on every line,
   pronunciations as IPA (`video/pronunciations.json`), numbers as words, years as words.
 - **Pace:** voice sped up 1.2x with atempo (light, like a player's speed button), video built on it. Never stretch the
@@ -57,6 +58,8 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 | `velixir` | Brand story × studio 3D (light globe, maps, real bottles, creator clips) | v2 rendered 2026-11-30 (~75 s) on the owner's standing rules (skill 0b); v1 rejected |
 | `nbdy` | Brand story × studio objects (cut-out foam case, green bag, Kintsugi bowl, dust NBDY→NOBODY, globe route to Dubai, creator/brand clips, pyramid builder) | v2 rendered 2026-11-30 (82 s), sent for review: first on the **modern story arc** + fragrance-first hook (owner, skill rules 11-12) |
 | `baccarat-rouge` | Icon story × studio (250 crystal flacons, furnace gauge, gift box, twins ranking from the catalogue, smells-like) | v2 rendered 2026-11-30 (74 s), sent for review, modern story arc; its "only one perfume has more" → NUMBERS-07 (Aventus) |
+| `nose-blind` | Science × studio (a room of people, the 2-minute fade curve, coffee beans vs air, a gene helix, a two-week grid) | v1 rendered 2026-12-01 (diabolical Sauvage hook, mid-video "how many sprays?") |
+| `most-copied` | The Numbers × studio (82 twins wall, the revealed #1, globe of twin countries, batch sliders, share ring, twin-vs-original ratings, twins by year) | v1 rendered 2026-12-01; answers #8's cliffhanger |
 | `dust-demo`, `lab` | samplers / scratch bench | not posts |
 
 The first three are not being re-rendered; new videos use the current look.

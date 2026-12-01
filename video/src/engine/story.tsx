@@ -131,15 +131,37 @@ export const SfxGain = createContext(1)
 
 const LIB: Record<string, string> = Object.fromEntries(library.map((e) => [e.id, `sfx-library/${e.file}`]))
 
+/** Sound lengths in seconds: the library's own, plus the synth kit (scripts/sfx.py). */
+const LEN: Record<string, number> = {
+  ...Object.fromEntries(library.map((e) => [e.id, (e as { seconds?: number }).seconds ?? 1])),
+  hit: 0.9, pop: 0.35, rise: 1.4, shimmer: 1.6, tick: 0.06, ticks: 1.3, whoosh: 0.55,
+}
+
 /**
  * A one-shot sound effect at a local frame of the current beat. `src` is an id from the sound library
  * (public/sfx-library, scripts/sfx_library.mts) or a synthesised kit sound (public/sfx, scripts/sfx.py: tick, ticks...).
+ *
+ * `dur` (frames) ties the sound to its animation (owner, 2026-12-01): a counter that runs 24 frames gets 24 frames of
+ * counter-run, ending with the count (short fade-out), not the whole clip; an animation longer than the clip loops it.
+ * Always pass `dur` for counting / ticking / filling sounds (counter-run, ticks) - their length is the animation's.
  */
-export function Sfx({ at, src, volume = 0.6 }: { at: number; src: string; volume?: number }) {
+export function Sfx({ at, src, volume = 0.6, dur, fade = 5 }: { at: number; src: string; volume?: number; dur?: number; fade?: number }) {
   const gain = useContext(SfxGain)
+  const { fps } = useVideoConfig()
+  const file = staticFile(LIB[src] ?? `sfx/${src}.wav`)
+  if (dur === undefined) {
+    return (
+      <Sequence from={at} layout="none">
+        <Audio src={file} volume={volume * gain} />
+      </Sequence>
+    )
+  }
+  const d = Math.max(2, Math.round(dur))
+  const len = (LEN[src] ?? 1) * fps
+  const f = Math.min(fade, Math.floor(d / 2))
   return (
-    <Sequence from={at} layout="none">
-      <Audio src={staticFile(LIB[src] ?? `sfx/${src}.wav`)} volume={volume * gain} />
+    <Sequence from={at} durationInFrames={d} layout="none">
+      <Audio src={file} loop={d > len - 1} volume={(t) => volume * gain * interpolate(t, [d - f - 1, d - 1], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })} />
     </Sequence>
   )
 }

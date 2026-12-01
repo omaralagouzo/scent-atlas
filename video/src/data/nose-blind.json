@@ -1,0 +1,89 @@
+{
+ "generated": "2026-12-01",
+ "catalog_count": 140297,
+ "sauvage_votes": 34238,
+ "men_rank": 1,
+ "men_top": [
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "votes": 34238
+  },
+  {
+   "id": 16657,
+   "name": "Eros",
+   "brand": "Versace",
+   "votes": 30827
+  },
+  {
+   "id": 34696,
+   "name": "Club de Nuit Intense Man",
+   "brand": "Armaf",
+   "votes": 29183
+  },
+  {
+   "id": 17,
+   "name": "Terre d'Hermès",
+   "brand": "Hermès",
+   "votes": 29017
+  },
+  {
+   "id": 50757,
+   "name": "Y Eau de Parfum",
+   "brand": "Yves Saint Laurent",
+   "votes": 28789
+  }
+ ],
+ "notes": [
+  {
+   "name": "Ambroxan",
+   "layer": "base"
+  },
+  {
+   "name": "Cedar",
+   "layer": "base"
+  },
+  {
+   "name": "Labdanum",
+   "layer": "base"
+  },
+  {
+   "name": "Sichuan Pepper",
+   "layer": "middle"
+  },
+  {
+   "name": "Lavender",
+   "layer": "middle"
+  },
+  {
+   "name": "Pink Pepper",
+   "layer": "middle"
+  },
+  {
+   "name": "Vetiver",
+   "layer": "middle"
+  },
+  {
+   "name": "Patchouli",
+   "layer": "middle"
+  },
+  {
+   "name": "Geranium",
+   "layer": "middle"
+  },
+  {
+   "name": "Elemi",
+   "layer": "middle"
+  },
+  {
+   "name": "Calabrian bergamot",
+   "layer": "top"
+  },
+  {
+   "name": "Pepper",
+   "layer": "top"
+  }
+ ],
+ "ambroxan_perfumes": 3403
+}

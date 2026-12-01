@@ -211,7 +211,7 @@ EP: dict[str, list[tuple[str, str, str]]] = {
     ],
     "science": [
         ("Sillage vs projection vs longevity", "Three words get mixed up all the time, and they're not the same thing.", "3D scent cloud: trail, bubble, hours."),
-        ("Why you stop smelling your own perfume", "Ten minutes after spraying, you can't smell it. Everyone else can.", "Olfactory adaptation."),
+        ("Why you stop smelling your own perfume (made)", "If your signature scent is Sauvage... everyone in the room knows. Except you.", "Made 2026-12-01 (story nose-blind): the 2-minute fade, #1 men's perfume, a mid-video 'how many sprays?', coffee beans = plain air, the Ambroxan gene, two weeks -> two more weeks."),
         ("Why it smells different on you", "The same perfume can smell different on two people.", "Skin chemistry, oil, temperature."),
         ("How to make perfume last longer", "Most people spray perfume on the wrong surface.", "Moisturised skin, clothes, hair, layering with unscented lotion."),
         ("Don't rub your wrists", "Rubbing your wrists after spraying changes how it smells.", "Friction and the top notes."),
@@ -230,7 +230,7 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ("The unisex takeover", "More new perfumes are now made for everyone than for men or women.", "Gender share by year (catalogue)."),
         ("The Elixir explosion", "Count the perfumes with 'Elixir' in their name, year by year.", "Names by year (catalogue)."),
         ("The year with the most launches", "Draft after data: more perfumes launched in one recent year than in whole decades.", "Launches per year (catalogue)."),
-        ("The most-copied perfumes", "One perfume has more twins than any other.", "Dupe links per original (catalogue)."),
+        ("The most-copied perfumes (made)", "Eighty-two perfumes... all trying to smell like this one bottle.", "Made 2026-12-01 (story most-copied): answers the BR540 cliffhanger - Aventus, 82 twins from 43 houses; the twin with more ratings; a mid-video 'original or twin?'; a twin every year since 2013."),
         ("Fresh vs sweet: who's winning", "Draft after data: the fresh perfume isn't dead.", "Lead accords over time."),
         ("The most prolific perfumers", "One perfumer has signed more perfumes than anyone else in our catalogue.", "Perfumers field counts."),
         ("How many notes in a perfume?", "Draft after data: perfumes are getting more complex, or simpler.", "Average notes per perfume by year."),
@@ -331,7 +331,7 @@ def main() -> None:
             out.append({
                 "id": iid, "series": key, "series_name": s["name"], "episode": n, "title": title.replace(" (made)", "").replace(" (made, pilot)", ""),
                 "hook": hook, "angle": angle, "app": s["app"], "cta_word": s["cta"],
-                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge"}.get(title.split(" (")[0])),
+                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge", "Why you stop smelling your own perfume": "nose-blind", "The most-copied perfumes": "most-copied"}.get(title.split(" (")[0])),
                 "priority": PRIORITY.index(key) + 1, "notes": prev.get("notes", ""), "added_by": "claude", "added": prev.get("added", "2026-11-30"),
             })
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -351,7 +351,7 @@ def main() -> None:
                f"- **Recurring set piece:** {s['set_piece']}",
                f"- **Template:** {s['template']}",
                f"- **App beat:** {s['app']}",
-               f"- **CTA:** \"Comment the word {('[' + s['cta'][4:] + ']') if s['cta'].startswith('the ') else s['cta']} and we'll send you the link. And follow for episode N+1.\"",
+               f"- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. \"Comment the word {('[' + s['cta'][4:] + ']') if s['cta'].startswith('the ') else s['cta']} and we'll send you the link\", \"comment which one you own\", \"comment your favourite\"; it can also sit mid-video with an instant rehook. Then \"And follow for episode N+1.\"",
                f"- **Notes:** {s['notes']}\n",
                "| # | Episode | Hook draft | Angle |", "|---|---|---|---|"]
         for n, (title, hook, angle) in enumerate(eps, 1):

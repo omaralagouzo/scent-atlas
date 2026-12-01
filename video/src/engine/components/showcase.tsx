@@ -383,10 +383,11 @@ export function PriceTag({ x, y, text, at, rot = 8, size = 40 }: { x: number; y:
 // ------------------------------------------------------------------------------------------------ ranked bars
 /**
  * A short ranking as horizontal bars that grow from `at` (one row after another). `hidden` rows keep their name behind
- * a frosted blur (a mystery the viewer can guess in the comments); `hot` marks the row the story is about.
+ * a frosted blur (a mystery the viewer can guess in the comments) until `revealAt` (the answer sharpens in); `hot` marks
+ * the row the story is about.
  */
 export function RankBars({ rows, at, x = 90, y = 800, w = 900, rowH = 130, max }: {
-  rows: { label: string; sub?: string; value: number; hot?: boolean; hidden?: boolean; img?: string }[]; at: number; x?: number; y?: number; w?: number; rowH?: number; max?: number
+  rows: { label: string; sub?: string; value: number; hot?: boolean; hidden?: boolean; revealAt?: number; img?: string }[]; at: number; x?: number; y?: number; w?: number; rowH?: number; max?: number
 }) {
   const frame = useCurrentFrame()
   const top = max ?? Math.max(...rows.map((r) => r.value))
@@ -397,13 +398,15 @@ export function RankBars({ rows, at, x = 90, y = 800, w = 900, rowH = 130, max }
         const a = out3(interpolate(frame, [t0 - 8, t0 + 4], [0, 1], clamp))
         const g = inOut(interpolate(frame, [t0, t0 + 24], [0, 1], clamp))
         const bw = (w - 260) * (r.value / top) * g
+        const rv = r.revealAt !== undefined ? out3(interpolate(frame, [r.revealAt - 4, r.revealAt + 10], [0, 1], clamp)) : 0
+        const veil = r.hidden ? 1 - rv : 0
         return (
           <div key={i} style={{ position: 'absolute', left: x, top: y + i * rowH, width: w, height: rowH - 24, opacity: a, transform: `translateX(${(1 - a) * -40}px)` }}>
             <div style={{ position: 'absolute', left: 0, top: 0, width: 66, height: 66, borderRadius: 99, background: i === 0 ? '#d9a52c' : i === 1 ? '#9aa3b0' : '#c47f4a', color: '#fff',
               fontFamily: font.sans, fontWeight: 750, fontSize: 34, display: 'flex', alignItems: 'center', justifyContent: 'center', fontVariantNumeric: 'tabular-nums' }}>{i + 1}</div>
             <div style={{ position: 'absolute', left: 90, top: -4, fontFamily: font.sans, fontWeight: 700, fontSize: 38, color: sand[900], letterSpacing: '-0.02em', whiteSpace: 'nowrap',
-              filter: r.hidden ? 'blur(14px)' : undefined }}>{r.label}{r.sub && <span style={{ fontWeight: 500, fontSize: 26, color: sand[500], marginLeft: 12 }}>{r.sub}</span>}</div>
-            {r.hidden && <div style={{ position: 'absolute', left: 90, top: -8, fontFamily: font.sans, fontWeight: 750, fontSize: 44, color: sand[700] }}>?</div>}
+              filter: veil > 0.01 ? `blur(${veil * 14}px)` : undefined, transform: `scale(${1 + rv * (1 - rv) * 0.4})`, transformOrigin: '0 50%' }}>{r.label}{r.sub && <span style={{ fontWeight: 500, fontSize: 26, color: sand[500], marginLeft: 12 }}>{r.sub}</span>}</div>
+            {veil > 0.01 && <div style={{ position: 'absolute', left: 90, top: -8, fontFamily: font.sans, fontWeight: 750, fontSize: 44, color: sand[700], opacity: veil }}>?</div>}
             <div style={{ position: 'absolute', left: 90, top: 50, height: 34, width: Math.max(bw, 6), borderRadius: 8, background: r.hot ? `linear-gradient(90deg, ${ember[300]}, #b3122b)` : sand[300] }} />
             <div style={{ position: 'absolute', left: 90 + bw + 16, top: 44, fontFamily: font.sans, fontWeight: 750, fontSize: 40, color: r.hot ? '#a3122a' : sand[700], fontVariantNumeric: 'tabular-nums',
               opacity: g }}>{Math.round(r.value * g)}</div>
@@ -411,5 +414,69 @@ export function RankBars({ rows, at, x = 90, y = 800, w = 900, rowH = 130, max }
         )
       })}
     </>
+  )
+}
+
+// ------------------------------------------------------------------------------------------------ intensity curve
+/**
+ * How strong a smell feels over time, as a chart on a frosted card: one flat line (`steady`, e.g. "everyone who walks
+ * in") and one that fades (`you`) to near nothing by the end of the axis, drawn by a playhead from `at` over `dur`.
+ * `resets` = frames where the fading line jumps back up (a re-spray) and fades again. Qualitative: no y numbers.
+ */
+export function IntensityCurve({ x = 90, y = 700, w = 900, h = 560, at, dur, resets = [], resetDur = 26, axis = ['0:00', '1:00', '2:00'], you = 'you', steady = 'everyone else' }: {
+  x?: number; y?: number; w?: number; h?: number; at: number; dur: number; resets?: number[]; resetDur?: number; axis?: string[]; you?: string; steady?: string
+}) {
+  const frame = useCurrentFrame()
+  const appear = out3(interpolate(frame, [at - 16, at - 2], [0, 1], clamp))
+  const pad = { l: 40, r: 40, t: 60, b: 80 }
+  const cw = w - pad.l - pad.r
+  const ch = h - pad.t - pad.b
+  // the playhead runs once over the axis in `dur`; each reset restarts it from the left, faster (`resetDur`)
+  const lastStart = [...resets].reverse().find((r) => frame >= r)
+  const prog = lastStart === undefined ? Math.min(1, Math.max(0, (frame - at) / dur)) : Math.min(1, (frame - lastStart) / resetDur)
+  const fall = (u: number) => 0.06 + 0.9 * Math.exp(-u * 3.4) * (u < 0.04 ? u / 0.04 : 1) // rise in ~5 s, fade by 2 min
+  const pts = (n: number) => Array.from({ length: n + 1 }, (_, i) => i / n).filter((u) => u <= prog + 1e-6)
+  const path = pts(80).map((u, i) => `${i ? 'L' : 'M'}${pad.l + u * cw} ${pad.t + ch * (1 - fall(u))}`).join(' ')
+  const flat = pts(80).map((u, i) => `${i ? 'L' : 'M'}${pad.l + u * cw} ${pad.t + ch * 0.06}`).join(' ')
+  const headY = pad.t + ch * (1 - fall(prog))
+  const kick = resets.some((r) => frame >= r && frame < r + 6) ? 1 : 0
+  return (
+    <div style={{ position: 'absolute', left: x, top: y, width: w, height: h, borderRadius: 32, opacity: appear, transform: `translateY(${(1 - appear) * 40}px)`,
+      background: 'linear-gradient(160deg, rgba(255,255,255,.92), rgba(248,244,238,.88))', boxShadow: '0 40px 70px -40px rgba(60,40,20,.4), inset 0 0 0 1.5px rgba(255,255,255,.9)' }}>
+      <svg width={w} height={h} style={{ position: 'absolute', inset: 0, overflow: 'visible' }}>
+        {[0.25, 0.5, 0.75].map((g) => <line key={g} x1={pad.l} x2={w - pad.r} y1={pad.t + ch * g} y2={pad.t + ch * g} stroke={sand[200]} strokeWidth={2} strokeDasharray="4 10" />)}
+        <line x1={pad.l} x2={w - pad.r} y1={pad.t + ch} y2={pad.t + ch} stroke={sand[300]} strokeWidth={3} />
+        <path d={flat} fill="none" stroke={sand[400]} strokeWidth={8} strokeLinecap="round" />
+        <path d={path} fill="none" stroke={ember[500]} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx={pad.l + prog * cw} cy={headY} r={14 + kick * 8} fill={ember[500]} stroke="#fff" strokeWidth={5} />
+      </svg>
+      {axis.map((t, i) => (
+        <div key={t} style={{ position: 'absolute', left: pad.l + (i / (axis.length - 1)) * cw - 60, width: 120, top: h - pad.b + 18, textAlign: 'center', fontFamily: font.sans, fontWeight: 600, fontSize: 28,
+          color: sand[500], fontVariantNumeric: 'tabular-nums' }}>{t}</div>
+      ))}
+      <div style={{ position: 'absolute', right: pad.r, top: pad.t - 50, fontFamily: font.sans, fontWeight: 650, fontSize: 30, color: sand[600] }}>{steady}</div>
+      <div style={{ position: 'absolute', left: Math.min(pad.l + prog * cw + 24, w - pad.r - you.length * 19), top: headY - 58, fontFamily: font.sans, fontWeight: 750, fontSize: 34, color: ember[600], whiteSpace: 'nowrap',
+        opacity: prog > 0.05 ? 1 : 0 }}>{you}</div>
+    </div>
+  )
+}
+
+// ------------------------------------------------------------------------------------------------ donut
+/** A share ring (0..1) that fills from `at` with a big tabular percentage in the middle and a label under it. */
+export function Donut({ cx, cy, r = 200, value, at, dur = 30, label, color = ember[500] }: { cx: number; cy: number; r?: number; value: number; at: number; dur?: number; label?: string; color?: string }) {
+  const frame = useCurrentFrame()
+  const appear = out3(interpolate(frame, [at - 4, at + 6], [0, 1], clamp)) // in as it starts filling: no idle 0%
+  const p = inOut(interpolate(frame, [at, at + dur], [0, 1], clamp)) * value
+  const C = 2 * Math.PI * r
+  return (
+    <div style={{ position: 'absolute', left: cx - r - 40, top: cy - r - 40, width: (r + 40) * 2, height: (r + 40) * 2, opacity: appear, transform: `scale(${0.9 + 0.1 * appear})` }}>
+      <svg width={(r + 40) * 2} height={(r + 40) * 2} style={{ position: 'absolute', inset: 0 }}>
+        <circle cx={r + 40} cy={r + 40} r={r} fill="rgba(255,255,255,.85)" stroke={sand[200]} strokeWidth={44} />
+        <circle cx={r + 40} cy={r + 40} r={r} fill="none" stroke={color} strokeWidth={44} strokeLinecap="round" strokeDasharray={`${p * C} ${C}`} transform={`rotate(-90 ${r + 40} ${r + 40})`} />
+      </svg>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: r + 40 - r * 0.32, textAlign: 'center', fontFamily: font.sans, fontWeight: 750, fontSize: r * 0.5, letterSpacing: '-0.05em', color: sand[900],
+        fontVariantNumeric: 'tabular-nums' }}>{Math.round(p * 100)}%</div>
+      {label && <div style={{ position: 'absolute', left: 0, right: 0, top: r + 40 + r * 0.22, textAlign: 'center', fontFamily: font.sans, fontWeight: 600, fontSize: r * 0.13, color: sand[600] }}>{label}</div>}
+    </div>
   )
 }

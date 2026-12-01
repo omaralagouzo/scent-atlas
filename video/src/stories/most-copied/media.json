@@ -1,0 +1,15 @@
+{
+  "_doc": "Third-party media for this story: re-fetched by scripts/fetch_media.py (files are not committed). Clips: muted, 2-4 s, credited on screen with the handle. Segments checked: no negative text about either brand (@mens_improvement 46-48 s avoided).",
+  "clips": [
+    {"id": "aventus-creed-hero", "url": "https://www.tiktok.com/@creedfragrance/video/7520555215175601430", "start": 14, "dur": 2, "credit": "@creedfragrance"},
+    {"id": "aventus-creed-stone", "url": "https://www.tiktok.com/@creedfragrance/video/7110223880513424646", "start": 11.2, "dur": 2.8, "credit": "@creedfragrance"},
+    {"id": "aventus-creed-spray", "url": "https://www.tiktok.com/@creedfragrance/video/7108740781703171334", "start": 2.5, "dur": 2.5, "credit": "@creedfragrance"},
+    {"id": "aventus-hulk-batch", "url": "https://www.tiktok.com/@jackaroofragranceguru/video/7337474190561398017", "start": 30.5, "dur": 3, "credit": "@jackaroofragranceguru"},
+    {"id": "aventus-batch-row", "url": "https://www.tiktok.com/@smelllikepat/video/7475452218536135979", "start": 34.5, "dur": 4, "credit": "@smelllikepat"},
+    {"id": "aventus-1l-unbox", "url": "https://www.tiktok.com/@abovethecollar.au/video/7232135711237934338", "start": 71, "dur": 3, "credit": "@abovethecollar.au"},
+    {"id": "cdnim-hold", "url": "https://www.tiktok.com/@riveraedgetv/video/7157564491117481218", "start": 0, "dur": 3, "credit": "@riveraedgetv"},
+    {"id": "cdnim-unbox", "url": "https://www.tiktok.com/@mens_improvement/video/7106600172871863557", "start": 38.5, "dur": 3, "credit": "@mens_improvement"},
+    {"id": "vs-cologneboy", "url": "https://www.tiktok.com/@thecologneboy/video/7279883843182562565", "start": 3.5, "dur": 3, "credit": "@thecologneboy"}
+  ],
+  "images": []
+}

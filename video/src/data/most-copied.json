@@ -1,0 +1,267 @@
+{
+ "generated": "2026-12-01",
+ "catalog_count": 140297,
+ "originals_with_twins": 1508,
+ "twins": 82,
+ "twin_houses": 43,
+ "twin_countries": 11,
+ "by_country": {
+  "UAE": 28,
+  "UK": 11,
+  "Spain": 8,
+  "Brazil": 6,
+  "USA": 5,
+  "Pakistan": 3,
+  "France": 2,
+  "Italy": 2,
+  "Poland": 1,
+  "Arabia saudi": 1,
+  "India": 1
+ },
+ "first_twin_year": 2013,
+ "per_year": {
+  "2013": 3,
+  "2014": 2,
+  "2015": 2,
+  "2016": 6,
+  "2017": 7,
+  "2018": 8,
+  "2019": 6,
+  "2020": 8,
+  "2021": 6,
+  "2022": 6,
+  "2023": 3,
+  "2024": 7,
+  "2025": 8,
+  "2026": 1
+ },
+ "confidence": {
+  "high": 13,
+  "medium": 30,
+  "low": 39
+ },
+ "ratings": {
+  "aventus": 28444,
+  "club_de_nuit_intense_man": 29183
+ },
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 34696,
+   "name": "Club de Nuit Intense Man",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2015,
+   "votes": 29183,
+   "confidence": "high"
+  },
+  {
+   "id": 68271,
+   "name": "Supremacy Not Only Intense",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 5166,
+   "confidence": "medium"
+  },
+  {
+   "id": 50122,
+   "name": "Vibrant Leather Eau de Parfum",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2018,
+   "votes": 4005,
+   "confidence": "medium"
+  },
+  {
+   "id": 72842,
+   "name": "Club de Nuit Intense Man Parfum",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 3524,
+   "confidence": "high"
+  },
+  {
+   "id": 77861,
+   "name": "Club de Nuit Intense Man Limited Edition Parfum",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 2834,
+   "confidence": "high"
+  },
+  {
+   "id": 40405,
+   "name": "L'Aventure",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2016,
+   "votes": 2816,
+   "confidence": "high"
+  },
+  {
+   "id": 27352,
+   "name": "Supremacy Silver",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2013,
+   "votes": 2548,
+   "confidence": "high"
+  },
+  {
+   "id": 53691,
+   "name": "Vibrant Leather Oud",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2019,
+   "votes": 2098,
+   "confidence": "low"
+  },
+  {
+   "id": 30697,
+   "name": "Insurrection II Pure",
+   "brand": "Reyane Tradition",
+   "country": "UAE",
+   "year": 2013,
+   "votes": 1134,
+   "confidence": "high"
+  },
+  {
+   "id": 45687,
+   "name": "Rumz Al Rasasi 9325 Pour Lui",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2013,
+   "votes": 834,
+   "confidence": "high"
+  },
+  {
+   "id": 41963,
+   "name": "Vibrant Leather",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2016,
+   "votes": 705,
+   "confidence": "high"
+  },
+  {
+   "id": 102813,
+   "name": "Club De Nuit Intense Man Extrait",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 689,
+   "confidence": "high"
+  },
+  {
+   "id": 25890,
+   "name": "Al Dur Al Maknoon Silver",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": null,
+   "votes": 554,
+   "confidence": "high"
+  },
+  {
+   "id": 82815,
+   "name": "Shaheen Silver",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 499,
+   "confidence": "medium"
+  },
+  {
+   "id": 58870,
+   "name": "L'Aventure Intense",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2019,
+   "votes": 482,
+   "confidence": "medium"
+  },
+  {
+   "id": 45249,
+   "name": "Pineapple Vintage Intense",
+   "brand": "Parfums Vintage",
+   "country": "UK",
+   "year": 2017,
+   "votes": 405,
+   "confidence": "medium"
+  },
+  {
+   "id": 91004,
+   "name": "Club de Nuit Intense Man Limited Edition Parfum 2024",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 383,
+   "confidence": "medium"
+  },
+  {
+   "id": 62641,
+   "name": "Black Creek",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2017,
+   "votes": 358,
+   "confidence": "high"
+  },
+  {
+   "id": 52968,
+   "name": "Emperor Extrait",
+   "brand": "Parfums Vintage",
+   "country": "UK",
+   "year": 2018,
+   "votes": 284,
+   "confidence": "medium"
+  },
+  {
+   "id": 26800,
+   "name": "Avenue",
+   "brand": "ALREHAB PERFUMES",
+   "country": "Arabia saudi",
+   "year": 2014,
+   "votes": 253,
+   "confidence": "medium"
+  }
+ ]
+}
