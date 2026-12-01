@@ -49,7 +49,8 @@ def blinks(fr: np.ndarray, min_blocks: int = 32) -> list[tuple[int, int, str]]:
 
 def edge_text(path: str) -> list[int]:
     """Frames where dark caption text touches the outer 40 px of the frame in the caption band (y 280-660): text
-    running off screen (owner, 2026-12-01). Half resolution; > 12 dark pixels in the edge strips counts."""
+    running off screen (owner, 2026-12-01). Half resolution; > 12 near-black pixels (< 60, caption ink) in the edge strips counts, so
+    grey visuals reaching the edge (a globe's land dots) do not."""
     w, h = 540, 960
     proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-vf", f"scale={w}:{h},format=gray", "-f", "rawvideo", "-"],
                             stdout=subprocess.PIPE)
@@ -59,7 +60,7 @@ def edge_text(path: str) -> list[int]:
         if len(b) < w * h:
             break
         band = np.frombuffer(b, np.uint8).reshape(h, w)[140:330]
-        if (np.concatenate([band[:, :20], band[:, -20:]], axis=1) < 90).sum() > 12:
+        if (np.concatenate([band[:, :20], band[:, -20:]], axis=1) < 60).sum() > 12:
             hits.append(n)
         n += 1
     return hits
