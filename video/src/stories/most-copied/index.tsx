@@ -88,6 +88,8 @@ function Answer() {
   return (
     <Stage from="warm">
       <RankBars at={cAsked - 6} y={700} rowH={130} rows={rows} />
+      {/* the callback: last video's bottle holds the stage until the answer lands */}
+      <Bottle id={33519} x={860} floor={1500} h={330} reflection={0.18} opacity={ramp(frame, 0, 8) * (1 - ramp(frame, cAventus - 10, cAventus))} blur={ramp(frame, cAventus - 10, cAventus) * 8} />
       {d.visible && <Bottle id={AV} x={860} floor={1500} h={330} lift={d.lift} scaleY={d.scaleY} reflection={0.18} />}
       <DustBurst x={420} y={730} start={cAventus + 2} count={240} radius={300} />
       <Lines cards={[
@@ -239,6 +241,8 @@ function Money() {
   return (
     <Stage from="neutral" to="warm" t={swap * 0.4}>
       <div style={{ opacity: 1 - swap, filter: swap > 0 ? `blur(${swap * 12}px)` : undefined }}>
+        {/* the bottle holds the stage, then the share ring takes over */}
+        <Bottle id={AV} x={540} floor={1400} h={480} reflection={0.2} opacity={ramp(frame, 0, 8) * (1 - ramp(frame, cThird - 10, cThird - 2))} blur={ramp(frame, cThird - 10, cThird - 2) * 10} />
         <Donut cx={540} cy={1060} r={250} value={0.38} at={cThird - 6} dur={26} label="of Creed's sales · 2020" />
       </div>
       {swap > 0 && (

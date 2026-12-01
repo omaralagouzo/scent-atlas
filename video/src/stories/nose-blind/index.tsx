@@ -189,7 +189,7 @@ function Beans() {
       <div style={{ opacity: 1 - swap, filter: swap > 0 ? `blur(${swap * 12}px)` : undefined }}>
         <div style={{ position: 'absolute', left: 90, top: 680, transform: 'rotate(-4deg)' }}><PhoneMock w={340} video={`${CLIPS}/coffee-jar-sniff.mp4`} at={0} credit="@fragranceadventures" /></div>
         <div style={{ position: 'absolute', left: 600, top: 740, transform: `rotate(4deg) translateY(${(1 - ramp(frame, cCoffee - 8, cCoffee + 6, out3)) * 300}px)` }}>
-          <PhoneMock w={340} video={`${CLIPS}/coffee-beans-glass.mp4`} at={cCoffee - 8} credit="@scentmethod" />
+          <PhoneMock w={340} video={`${CLIPS}/coffee-beans-glass.mp4`} at={0} credit="@scentmethod" />
         </div>
       </div>
       {swap > 0 && (

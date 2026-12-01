@@ -366,6 +366,9 @@ Every episode of a series:
     ids that `cutout.py` produced. Check a substitute's twin target before using it.
   - Phone scrolls: the last stop must be ≤ page height − ~925 css px, or the phone shows black below the page.
   - Caption sizes: big caps need about `size ≤ 1900 / characters` to fit 960 px; check every long big line.
+  - The v1 contact sheets found empty stages again (a scene waiting 1-3 s for its first cue, a phone sliding in black
+    before its clip starts). Every scene has an object on stage from its first frame (the previous hero, the bottle the
+    next set piece replaces); a `PhoneMock` clip starts when the phone starts moving (`at` = its slide-in).
 
 - **2026-11-30. #7 NBDY and #8 Baccarat Rouge 540, the first two on the modern story arc** (rules 11-12).
   - Owner feedback in their words: the Velixir video "didn't perform well because the hook at the very beginning
