@@ -52,6 +52,10 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
       up Manhattan…" and under-performed; the sugar-era video opened on Invictus, put the bottle in everyone's face,
       then let the story progress, and did much better.
     - History, maps and people come in later, as peaks, once the viewer is already holding a perfume.
+    - **A creator episode opens on the creator, not on a product** (owner, 2026-12-02): frame 0 is their own clip
+      doing what they're known for (Jeremy Fragrance's techno dancing), and their name is said in the first line.
+      The person is the fragrance hook there; their perfume comes later as a peak. Office for Men was the wrong
+      opener for Jeremy's episode: not popular enough, and the episode is about a person.
 12. **The modern story arc: start at 70, stack peaks** (owner, 2026-11-30; section 3).
     - The first 5 seconds feel like we dropped in halfway through a story that already started.
     - Within the next 5-10 seconds, spike to 90: a contrast, a contrarian take, a shocking stat, one hit of dopamine.
@@ -184,6 +188,18 @@ Every episode of a series:
   (`components/series.tsx`): ember dust forming the series name and an "Episode N" pill, ~1.5s, the same every time
 - reuses the series' recurring set piece, so it feels like a show
 - ends with "Follow for episode N+1" folded into the CTA
+
+**Behind the Nose (creator episodes)** (owner, 2026-12-02):
+- **Visual aids on every story beat**, not only text and bottles: a still or clip of the thing being said, laid over
+  the stage or full screen (the boy band's single cover and a clip of the band, an Abercrombie storefront on the globe
+  stop, their earliest review at their youngest, the award night). Find media before writing the scene.
+- **Catchphrase montage:** cut 0.4-0.8 s of them saying it, several times in a row ("power, power, power…"), then
+  say it became a meme.
+- **Show their page:** the top of their TikTok profile with the follower and like counts, when we say how big they
+  got.
+- **Cover who they are as a nose**, not just what they released: background, how they blew up, and their taste:
+  favourite fragrances (other people's), dupes yes or no, designer vs niche, their catchphrases and rating style.
+- Their own perfume and its numbers come late, as a peak, ending on "go check what it smells like" (the app).
 
 ## 5. The studio visual kit
 

@@ -20,8 +20,8 @@ SERIES = {
     "nose": dict(
         name="Behind the Nose", tagline="the people behind the fragrance internet",
         promise="This is Behind the Nose: the series on the people who made fragrance a conversation, and how they got here.",
-        set_piece="their real clips in a stack of PhoneMocks + a Turntable of their signature bottles (real cutouts)",
-        template="hook (a surprising moment from their story) -> super hook (how big they are now) -> series line -> where it started -> the turn that made them -> their signature scents -> payoff (callback to the hook) -> app -> CTA",
+        set_piece="their real clips full screen and in PhoneMocks as visual aids on every beat, a catchphrase montage, their TikTok profile header with the counts, their favourite bottles (real cutouts)",
+        template="hook (their own clip doing what they're known for + their name) -> super hook (how big they are now) -> series line -> where it started (visual aid) -> the turn that made them (visual aid) -> how they blew up (catchphrase montage, profile page) -> their taste (favourites, dupes, designer vs niche) -> their own perfume as a peak -> payoff -> app (go smell it) -> CTA",
         app="smells-like on their signature scent, or add it to your wishlist / display wall", cta="the creator's name",
         notes="Positive only. Research their own interviews and videos first; credit every clip. Check the exact handle spelling.",
     ),

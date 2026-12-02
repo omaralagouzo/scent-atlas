@@ -181,8 +181,8 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 
 - **Promise line (at the bridge):** "This is Behind the Nose: the series on the people who made fragrance a conversation, and how they got here."
 - **SeriesCard tagline:** the people behind the fragrance internet
-- **Recurring set piece:** their real clips in a stack of PhoneMocks + a Turntable of their signature bottles (real cutouts)
-- **Template:** hook (a surprising moment from their story) -> super hook (how big they are now) -> series line -> where it started -> the turn that made them -> their signature scents -> payoff (callback to the hook) -> app -> CTA
+- **Recurring set piece:** their real clips full screen and in PhoneMocks as visual aids on every beat, a catchphrase montage, their TikTok profile header with the counts, their favourite bottles (real cutouts)
+- **Template:** hook (their own clip doing what they're known for + their name) -> super hook (how big they are now) -> series line -> where it started (visual aid) -> the turn that made them (visual aid) -> how they blew up (catchphrase montage, profile page) -> their taste (favourites, dupes, designer vs niche) -> their own perfume as a peak -> payoff -> app (go smell it) -> CTA
 - **App beat:** smells-like on their signature scent, or add it to your wishlist / display wall
 - **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [creator's name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Positive only. Research their own interviews and videos first; credit every clip. Check the exact handle spelling.
