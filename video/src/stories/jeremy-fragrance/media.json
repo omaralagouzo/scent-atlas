@@ -1,15 +1,164 @@
 {
-  "_doc": "Third-party media for this story: all from his official TikTok @jeremyfragrance, re-fetched by scripts/fetch_media.py (files are not committed). Muted, 2-4 s, credited on screen. Avoided: beach / speedo clips, clips with other people's faces, fan edits, captions with crude text; nothing about politics, health or religion.",
-  "clips": [
-    {"id": "jf-office-suit", "url": "https://www.tiktok.com/@jeremyfragrance/video/7698675928808901902", "start": 0.8, "dur": 3.5, "credit": "@jeremyfragrance"},
-    {"id": "jf-office-factory", "url": "https://www.tiktok.com/@jeremyfragrance/video/7382653407829511457", "start": 4.9, "dur": 3.0, "credit": "@jeremyfragrance"},
-    {"id": "jf-date-dance", "url": "https://www.tiktok.com/@jeremyfragrance/video/7590777445716954423", "start": 13.0, "dur": 3.5, "credit": "@jeremyfragrance"},
-    {"id": "jf-lemale-spray", "url": "https://www.tiktok.com/@jeremyfragrance/video/7379741195037101345", "start": 10.6, "dur": 3.0, "credit": "@jeremyfragrance"},
-    {"id": "jf-1million-face", "url": "https://www.tiktok.com/@jeremyfragrance/video/7139766419855527173", "start": 1.4, "dur": 2.0, "credit": "@jeremyfragrance"},
-    {"id": "jf-first-tiktok", "url": "https://www.tiktok.com/@jeremyfragrance/video/6782628902566153478", "start": 0.3, "dur": 3.0, "credit": "@jeremyfragrance"},
-    {"id": "jf-energy-power", "url": "https://www.tiktok.com/@jeremyfragrance/video/7132349593165040901", "start": 3.5, "dur": 3.0, "credit": "@jeremyfragrance"},
-    {"id": "jf-thumbs-up", "url": "https://www.tiktok.com/@jeremyfragrance/video/7314158228885998881", "start": 26.6, "dur": 3.0, "credit": "@jeremyfragrance"},
-    {"id": "jf-2020-bottles", "url": "https://www.tiktok.com/@jeremyfragrance/video/6788498171602521350", "start": 2.5, "dur": 3.0, "credit": "@jeremyfragrance"}
-  ],
-  "images": []
+ "_doc": "Third-party media for this story (v4, owner notes 2026-12-02): his own TikTok @jeremyfragrance clips (credited on screen) and stills; re-fetched by scripts/fetch_media.py (files are not committed). YouTube video downloads are blocked from cloud sessions, so the band video, his 2014 review and the 2018 award are YouTube thumbnail stills. The TikTok profile header (tiktok-profile.png) is a Playwright capture (iPhone 14 Pro, 2026-12-02) with the bio cut after 'The Number 1 Fragrance Icon' (no religion, rule). Avoided: beach / shirtless clips, other people's faces, fan edits, crude or religious overlays. The power clips keep their audio (montage).",
+ "clips": [
+  {
+   "id": "jf-dance-1",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7702721163746692366",
+   "start": 13.0,
+   "dur": 3.5,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-dance-2",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7703190126318456078",
+   "start": 17.5,
+   "dur": 3.5,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-dance-3",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7712296148421135630",
+   "start": 12.0,
+   "dur": 4.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-dance-4",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7706041215904468238",
+   "start": 12.0,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-power-1",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7443502911591599382",
+   "start": 12.2,
+   "dur": 0.9,
+   "credit": "@jeremyfragrance",
+   "audio": true
+  },
+  {
+   "id": "jf-power-2",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7046684064866241798",
+   "start": 14.95,
+   "dur": 0.6,
+   "credit": "@jeremyfragrance",
+   "audio": true
+  },
+  {
+   "id": "jf-power-3",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7046684064866241798",
+   "start": 26.55,
+   "dur": 0.47,
+   "credit": "@jeremyfragrance",
+   "audio": true
+  },
+  {
+   "id": "jf-song-1",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7196908495470415110",
+   "start": 1.0,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-early-2",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/6782628902566153478",
+   "start": 0.8,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-fifi-1",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7405881485565201696",
+   "start": 21.0,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-office-1",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7698675928808901902",
+   "start": 0.6,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-office-2",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7709865644199611661",
+   "start": 49.4,
+   "dur": 1.3,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-energy-power",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7132349593165040901",
+   "start": 3.5,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-1million-face",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7139766419855527173",
+   "start": 1.4,
+   "dur": 2.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-thumbs-up",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7314158228885998881",
+   "start": 26.6,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-first-tiktok",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/6782628902566153478",
+   "start": 0.3,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "jf-office-factory",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7382653407829511457",
+   "start": 4.9,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  }
+ ],
+ "images": [
+  {
+   "id": "jf-band-allofme_thumb",
+   "url": "https://i.ytimg.com/vi/xgSfXQsgi8A/maxresdefault.jpg",
+   "credit": "Jeremy Williams, \"All of Me\" (2011) music video, Doneworks (YouTube xgSfXQsgi8A)"
+  },
+  {
+   "id": "YG_XnGIWcrc_hq1",
+   "url": "https://i.ytimg.com/vi/YG_XnGIWcrc/hq1.jpg",
+   "credit": "Part Six, \"Showtime\" (2009) music video (YouTube YG_XnGIWcrc)"
+  },
+  {
+   "id": "YG_XnGIWcrc_hq3",
+   "url": "https://i.ytimg.com/vi/YG_XnGIWcrc/hq3.jpg",
+   "credit": "Part Six, \"Showtime\" (2009) music video (YouTube YG_XnGIWcrc)"
+  },
+  {
+   "id": "af_nyc_urizzato",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abercrombie_%26_Fitch_store_in_New_York_City.jpg",
+   "credit": "Urizzato, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "jf-early-1_yt2014_thumb",
+   "url": "https://i.ytimg.com/vi/veCmi1cNAlg/maxresdefault.jpg",
+   "credit": "Jeremy Fragrance, \"Le Male vs 1 Million\" (YouTube, 2014-06-01)"
+  },
+  {
+   "id": "jf-fifi-yt_thumb_award",
+   "url": "https://i.ytimg.com/vi/3rWIBRzVoKE/maxresdefault.jpg",
+   "credit": "Jeremy Fragrance, 2018 Fragrance Foundation Awards acceptance (YouTube 3rWIBRzVoKE)"
+  },
+  {
+   "id": "jf-fifi-yt_hq3_pushups",
+   "url": "https://i.ytimg.com/vi/3rWIBRzVoKE/hq3.jpg",
+   "credit": "Jeremy Fragrance, 2018 Fragrance Foundation Awards acceptance (YouTube 3rWIBRzVoKE)"
+  }
+ ]
 }

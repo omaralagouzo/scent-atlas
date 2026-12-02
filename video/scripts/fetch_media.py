@@ -1,4 +1,4 @@
-"""Re-fetch a story's third-party media (src/stories/<id>/media.json): social clips cut to short muted segments
+"""Re-fetch a story's third-party media (src/stories/<id>/media.json): social clips cut to short segments (muted unless "audio": true)
 (public/clips/<id>/) and brand images (public/img/<id-prefix>/). Needs yt-dlp and ffmpeg.
 
     python3 video/scripts/fetch_media.py bujairami [--img-dir bj]
@@ -28,7 +28,9 @@ with tempfile.TemporaryDirectory() as tmp:
             subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "best[ext=mp4]/best", "-o", str(out), c["url"]], check=True)
             sources[c["url"]] = out
         dest = clips / f"{c['id']}.mp4"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["start"]), "-i", str(sources[c["url"]]), "-t", str(c["dur"]), "-an",
+        # muted by default; "audio": true keeps the sound (a catchphrase montage plays their own voice)
+        audio = ["-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-16:TP=-1.5"] if c.get("audio") else ["-an"]
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["start"]), "-i", str(sources[c["url"]]), "-t", str(c["dur"]), *audio,
                         "-vf", "scale=720:-2,fps=30", "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(dest)], check=True)
         print("clip", dest)
 for i in spec.get("images", []):

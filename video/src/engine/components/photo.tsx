@@ -80,8 +80,10 @@ export function ClipCredit({ credit, platform = 'TikTok', bottom = 300 }: { cred
  * (`zoom`). Clips are pre-cut by scripts/fetch_media.py, so playback starts at the clip's own first frame on `from`.
  * Cut the clip at least as long as the window (it does not loop). The creator's handle stays on screen.
  */
-export function FullClip({ src, from = 0, to, focus = ['50% 50%', '50% 50%'], zoom = [1.0, 1.04], credit, platform = 'TikTok', fadeIn = 0, grade = 0.08 }: {
+export function FullClip({ src, from = 0, to, focus = ['50% 50%', '50% 50%'], zoom = [1.0, 1.04], credit, platform = 'TikTok', fadeIn = 0, grade = 0.08, volume }: {
   src: string; from?: number; to: number; focus?: [string, string]; zoom?: [number, number]; credit?: string; platform?: string; fadeIn?: number; grade?: number
+  /** play the clip's own sound at this volume (default: muted) */
+  volume?: number
 }) {
   const frame = useCurrentFrame()
   if (frame < from - 1 || frame > to + 1) return null
@@ -94,7 +96,7 @@ export function FullClip({ src, from = 0, to, focus = ['50% 50%', '50% 50%'], zo
   return (
     <AbsoluteFill style={{ overflow: 'hidden', opacity: op, background: '#1b1a19' }}>
       <Sequence from={from} layout="none">
-        <OffthreadVideo src={staticFile(src)} muted style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${s})`, transformOrigin: pos }}
+        <OffthreadVideo src={staticFile(src)} muted={volume === undefined} volume={volume} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${s})`, transformOrigin: pos }}
           delayRenderTimeoutInMilliseconds={60000} />
       </Sequence>
       {grade > 0 && <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(253,250,245,.9) 0%, rgba(253,250,245,0) 30%, rgba(253,250,245,0) 100%)', opacity: grade * 5 }} />}
