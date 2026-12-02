@@ -394,9 +394,14 @@ class Catalog:
             self.note_alt[nm] = i
             self.note_alt[s.replace("-", " ")] = i
         self.note_images_dir = note_images_dir()
+        # only notes of this catalogue count: /img/note/<slug> serves catalogue notes, so a stand-in must be one too
         gen = {q.stem for q in self.note_images_dir.glob("*.webp")} if self.note_images_dir.is_dir() else set()
-        # the generated image each note shows: its own, else a close note's until its own is made (None: no image)
-        self.note_image_slug = [s if s in gen else note_image_stand_in(s, gen) for s in self.note_slug]
+        gen &= set(self.note_slug)
+        # the generated image each note shows: its own, else a close note's until its own is made (None: no image).
+        # The admin can pick a different stand-in (Admin -> New notes), applied with set_note_stand_in.
+        self.note_own_image = [s in gen for s in self.note_slug]
+        self.note_auto_stand_in = [None if own else note_image_stand_in(s, gen) for s, own in zip(self.note_slug, self.note_own_image)]
+        self.note_image_slug = [s if own else auto for s, own, auto in zip(self.note_slug, self.note_own_image, self.note_auto_stand_in)]
         self.note_generated = [x is not None for x in self.note_image_slug]
         self._note_credits = {r[1]: (r[7] or remote_images.note_credit(r[6])) for r in nrows
                               if r[1] not in gen and (r[7] or remote_images.note_credit(r[6]))}
@@ -614,6 +619,31 @@ class Catalog:
             if u:
                 return u
         return f"/img/perfume/{int(self.p_id[i])}"
+
+    def new_notes(self) -> list[int]:
+        """Notes without a generated image of their own (they show a stand-in or the old image), most used first."""
+        return sorted((j for j in range(self.n_notes) if not self.note_own_image[j]), key=lambda j: -int(self.note_df[j]))
+
+    def set_note_stand_in(self, slug: str, stand_in: str | None) -> bool:
+        """Show `stand_in`'s generated image for a note without its own (None: back to the automatic choice).
+        Ignored (False) for unknown notes, notes with their own image, or a stand-in without one."""
+        j = self.note_index.get(slug)
+        if j is None or self.note_own_image[j]:
+            return False
+        if stand_in is not None:
+            k = self.note_index.get(stand_in)
+            if k is None or not self.note_own_image[k]:
+                return False
+        self.note_image_slug[j] = stand_in or self.note_auto_stand_in[j]
+        self.note_generated[j] = self.note_image_slug[j] is not None
+        return True
+
+    def note_perfume_names(self, j: int, limit: int = 4) -> list[dict]:
+        """A few of the most popular perfumes that use note j."""
+        idx = self.na_perf[self.na_indptr[j]:self.na_indptr[j + 1]]
+        if len(idx) > limit and hasattr(self, "p_pop"):
+            idx = idx[np.argsort(-self.p_pop[idx], kind="stable")]
+        return [{"id": int(self.p_id[i]), "brand": self.brand(int(i)), "name": self.name(int(i))} for i in idx[:limit]]
 
     def note_obj(self, j: int, **extra) -> dict:
         fam = self.note_family[j]
