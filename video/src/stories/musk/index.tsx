@@ -27,7 +27,6 @@ const ramp = (f: number, a: number, b: number, e = inOut) => e(interpolate(f, [a
 const HL = { musk: '#efe9e1', gold: '#f2d6a8', num: '#e6dccd', twist: ember[200] }
 const fmt = (n: number) => n.toLocaleString('en-US')
 const I = (f: string) => `img/musk/${f}`
-const SHAMPOO_FOCUS: [string, string] = ['50% 50%', '50% 50%']
 const H = (f: string) => `img/musk/h/${f}`
 
 /** A stamp slammed onto a photo at `at`. */
@@ -355,7 +354,7 @@ function Laundry({ dur }: { dur: number }) {
       {/* each shot is the word it lands on (owner, 2026-12-02): perfume, shampoo, fabric softener, clean laundry, musk */}
       <ImageReel end={dur} shots={[
         { src: I('perfume-white-1.jpg'), at: 0, zoom: [1.06, 1.14] },
-        { src: I('shampoo-1.jpg'), at: cShampoo - 4, focus: SHAMPOO_FOCUS, zoom: [1.04, 1.1] },
+        { src: I('shampoo-1.jpg'), at: cShampoo - 4, contain: true, fill: '#fff', zoom: [0.9, 0.96], focus: ['50% 60%', '50% 60%'] },
         { src: I('softener-1.jpg'), at: cSoftener - 4, focus: ['30% 50%', '32% 55%'], zoom: [1.02, 1.1] },
         { src: I('white-towels-1.jpg'), at: cClean - 4, focus: ['50% 55%', '50% 45%'], zoom: [1.12, 1.2] },
         { src: I('note-musk.jpg'), at: cThat - 4, zoom: [1.1, 1.22] },

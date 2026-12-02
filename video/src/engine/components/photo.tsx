@@ -20,6 +20,8 @@ export interface Shot {
   zoom?: [number, number]
   /** fit the whole image on a blurred copy of itself instead of cropping (for wide images, paintings) */
   contain?: boolean
+  /** with `contain`: a plain colour around the image instead of its blurred copy (product shots on white: '#fff') */
+  fill?: string
   /** for a clip (.mp4): the handle shown on screen (clip credits stay on screen, playbook rule 9) */
   credit?: string
   /** for a clip: where it's from, shown after the handle */
@@ -27,8 +29,8 @@ export interface Shot {
 }
 
 /** One photo filling the frame from `from` to `to` (local frames), moving slowly. */
-export function FullBleed({ src, from = 0, to, focus = ['50% 50%', '50% 50%'], zoom = [1.06, 1.16], contain = false, grade = 0.12, fadeIn = 0 }: {
-  src: string; from?: number; to: number; focus?: [string, string]; zoom?: [number, number]; contain?: boolean; grade?: number; fadeIn?: number
+export function FullBleed({ src, from = 0, to, focus = ['50% 50%', '50% 50%'], zoom = [1.06, 1.16], contain = false, fill, grade = 0.12, fadeIn = 0 }: {
+  src: string; from?: number; to: number; focus?: [string, string]; zoom?: [number, number]; contain?: boolean; fill?: string; grade?: number; fadeIn?: number
 }) {
   const frame = useCurrentFrame()
   if (frame < from - 1 || frame > to + 1) return null
@@ -43,8 +45,8 @@ export function FullBleed({ src, from = 0, to, focus = ['50% 50%', '50% 50%'], z
   const op = fadeIn > 0 ? interpolate(frame, [from, from + fadeIn], [0, 1], clamp) : 1
   const url = staticFile(src)
   return (
-    <AbsoluteFill style={{ overflow: 'hidden', opacity: op, background: '#efe9e1' }}>
-      {contain && <Img src={url} style={{ position: 'absolute', inset: -60, width: 'calc(100% + 120px)', height: 'calc(100% + 120px)', objectFit: 'cover', filter: 'blur(40px) brightness(1.08) saturate(.9)' }} />}
+    <AbsoluteFill style={{ overflow: 'hidden', opacity: op, background: fill ?? '#efe9e1' }}>
+      {contain && !fill && <Img src={url} style={{ position: 'absolute', inset: -60, width: 'calc(100% + 120px)', height: 'calc(100% + 120px)', objectFit: 'cover', filter: 'blur(40px) brightness(1.08) saturate(.9)' }} />}
       <Img src={url} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: contain ? 'contain' : 'cover', objectPosition: pos, transform: `scale(${s})`, transformOrigin: pos }} />
       {/* a soft light grade: lifts shadows a touch toward the warm studio white so photos sit in the house look */}
       {grade > 0 && <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(253,250,245,.9) 0%, rgba(253,250,245,0) 34%, rgba(253,250,245,0) 78%, rgba(253,250,245,.55) 100%)', opacity: grade * 5 }} />}
@@ -59,7 +61,7 @@ export function ImageReel({ shots, end, xfade = 4 }: { shots: Shot[]; end: numbe
       {shots.map((s, i) => {
         const to = i + 1 < shots.length ? shots[i + 1].at + xfade : end
         if (s.src.endsWith('.mp4')) return <FullClip key={i} src={s.src} from={s.at} to={to} focus={s.focus} zoom={s.zoom} credit={s.credit} platform={s.platform} fadeIn={i === 0 ? 0 : xfade} />
-        return <FullBleed key={i} src={s.src} from={s.at} to={to} focus={s.focus} zoom={s.zoom} contain={s.contain} fadeIn={i === 0 ? 0 : xfade} />
+        return <FullBleed key={i} src={s.src} from={s.at} to={to} focus={s.focus} zoom={s.zoom} contain={s.contain} fill={s.fill} fadeIn={i === 0 ? 0 : xfade} />
       })}
     </>
   )
