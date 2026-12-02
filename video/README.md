@@ -27,6 +27,8 @@ video/
                        Turntable, MiniStacks, Droplets, Flow, Treaty, FlipDate, CommentBox, FollowButton),
                        props (Plinth, Laurel, Queue, Reel, Pane, Note), objects (AccordTubes, FillGrid, Blotter,
                        FocusRing), sugar3d, series (SeriesCard: the series opener); see the skill, section 5
+  src/engine/hero/     the Atlas Hero (rigged 3D persona): rig + mask shader, poses + gesture timeline, HeroStage
+                       (desk, lights, procedural Atlas room); see persona/hero/README.md
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
   src/data/            story data JSON (generated, committed so the composition builds)
   scripts/
@@ -39,6 +41,7 @@ video/
     render.mjs         renders MP4 (one frame at a time, audio mastered to -14 LUFS, then QA) or still frames
     qa.py              blink / format / loudness checks on a render (runs after every render)
     motion_check.py    per-frame motion of a region: checks that recorded scrolls play smoothly
+  persona/             the persona: character references, backdrop prompts, hero/ (build_hero.py + setup.sh)
   CONTENT_RADAR.md     which formats to make next, and why
 ```
 
