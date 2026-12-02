@@ -392,6 +392,19 @@ Every episode of a series:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-02. #12 Behind the Nose Ep 1, v4 (owner's notes) and #13 musk v3.**
+  - Jeremy v4 opens on his own dance clip full screen with his name in the first words; Office for Men moved to a
+    late peak. Every story beat got a visual aid (framed video stills, the store photo, the award night), a
+    five-hit "POWER" montage plays his own voice (clips with `"audio": true` in media.json, `FullClip volume`), and his
+    TikTok profile header shows the counts with rings on them.
+  - YouTube video downloads are blocked from cloud sessions (bot check); TikTok works. For YouTube moments use the
+    video's thumbnails (`i.ytimg.com/vi/<id>/maxresdefault.jpg`, `hq1-3.jpg` for other moments) as framed stills,
+    and note the gap to the owner.
+  - Profile captures: mask any bio text that breaks a rule (his bio's religious line) before it goes on screen.
+  - A letterboxed clip needs zoom ~1.6 to fill the frame under `FullClip`.
+  - Research corrected the episode: the Abercrombie store was in Hawaii (Fierce), not "America"; "he had no idea
+    what he was supposed to smell like" was unsourced and is gone.
+
 - **2026-12-02. #13 What musk really is (the first full-photo video).**
   - Owner brief: copy a reference video's idea and hook ("Most people have no idea what musk is... and no, not this
     Musk" over Elon Musk's photo) and be "a lot more visual": internet photos covering the whole screen, the logo

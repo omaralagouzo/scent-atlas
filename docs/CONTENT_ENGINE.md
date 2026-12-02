@@ -61,7 +61,7 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 | `nose-blind` | Science × studio (a room of people, the 2-minute fade curve, coffee beans vs air, a gene helix, a two-week grid) | v3 2026-12-01 (73.5 s, captions fitted), sent for review: diabolical Sauvage hook, mid-video "how many sprays?" |
 | `most-copied` | The Numbers × studio (82 twins wall, the revealed #1, globe of twin countries, batch sliders, share ring, twin-vs-original ratings, twins by year) | v3 2026-12-01 (81 s, captions fitted), sent for review; answers #8's cliffhanger |
 | `chanel-no5` | The Icon × studio (sample vials, a dot timeline of the 200 most-rated, an aldehyde molecule, decade bars, a 10% ring, a Guinness counter) | v1 rendered 2026-12-02 (83 s), sent for review |
-| `jeremy-fragrance` | Behind the Nose #1 × his clips + studio (backers grid, Kickstarter bar, SeriesCard, record sleeve, globe route, POWER in dust, Morillas plinth) | v3 rendered 2026-12-02 (80 s, series opener), sent for review |
+| `jeremy-fragrance` | Behind the Nose #1 × his clips full screen + visual aids (band video still + single sleeve, A&F store, 2014 review, award night), POWER montage in his voice, TikTok profile, his taste (The One, Aventus, clones), Office as a late peak | v4 rendered 2026-12-02 on the owner's notes (opens on his dance + name; content pace), sent for review |
 | `musk` | Note story × full-screen photos (deer, pod, Silk Road, Josephine, labs, Ruzicka) + studio (gold balance, globe route, carbon ring, notes ranking, musk note in the app) | v3 rendered 2026-12-02 (79.5 s, fast-paced re-take, real shampoo + softener shots), the first photo-led video, sent for review |
 | `dust-demo`, `lab` | samplers / scratch bench | not posts |
 

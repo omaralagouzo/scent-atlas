@@ -127,7 +127,7 @@ SERIES = {
 # (title, hook draft, angle) per series. Hooks are drafts: verify every fact before scripting.
 EP: dict[str, list[tuple[str, str, str]]] = {
     "nose": [
-        ("Jeremy Fragrance (made)", "Six thousand strangers paid for this perfume... before a single one of them had smelled it.", "Made 2026-12-02 (story jeremy-fragrance), the series opener: Kickstarter EUR 780k vs 25k, boy band, the store moment, first review 2014, FiFi Award + push-ups, POWER, Morillas made his bottle."),
+        ("Jeremy Fragrance (made)", "This is Jeremy Fragrance. Millions of people let this man decide what they smell like.", "Made 2026-12-02 (story jeremy-fragrance, v4 on the owner's notes): opens on his dance clip + name; boy band (video still, single sleeve), A&F in Hawaii (Fierce), first review 2014, FiFi 2018 + push-ups, POWER montage in his voice, TikTok profile, his taste (D&G The One, Aventus, clones, never too strong), Office for Men by Morillas, 6,000 blind buyers, EUR 25k -> 780k."),
         ("Fragrance Flan (owner's pick, check spelling)", "Draft after research: the moment their channel took off.", "Origin story, style, signature recommendations."),
         ("Calcolone (owner's pick, check spelling)", "Draft after research: the moment their channel took off.", "Origin story, style, signature recommendations."),
         ("Demi Rawling", "Draft after research: from her first video to a household name in fragrance.", "Her path, her signature taste, her community."),
