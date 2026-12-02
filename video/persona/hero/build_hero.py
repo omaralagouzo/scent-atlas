@@ -45,6 +45,22 @@ HERO_TARGETS = {
     'r-lowerarm-muscle-incr': 0.4, 'l-upperleg-muscle-incr': 0.4, 'r-upperleg-muscle-incr': 0.4,
 }
 HEAD_CUT = 0.5   # MakeHuman verts this much (or more) on the head bone are replaced by the mask
+# Proportions, tuned against the owner's reference (video/persona/reference/hero-at-desk.png): params.json overrides.
+PARAMS = {
+    'head': {'w': 0.195, 'h': 0.255, 'd': 0.215, 'chin_drop': 0.0},   # the mask egg, model units (x0.88 in the video)
+    'neck': {'w': 0.133, 'depth_ratio': 0.95},                       # a column, this wide just under the chin
+    'traps': {'flatten': 0.55},                                       # 1 = MakeHuman's slope, lower = flatter shoulders
+}
+_pp = os.path.join(ROOT, 'params.json')
+if os.path.exists(_pp):
+    with open(_pp) as _f:
+        _over = json.load(_f)
+    for _k in ('macros', 'targets'):
+        if _k in _over:
+            (MACROS if _k == 'macros' else HERO_TARGETS).clear()
+            (MACROS if _k == 'macros' else HERO_TARGETS).update(_over[_k])
+    for _k in ('head', 'neck', 'traps', 'gradient', 'head_trace'):
+        PARAMS.setdefault(_k, {}).update(_over.get(_k, {}))
 
 
 def smoothstep(a, b, x):
@@ -98,30 +114,126 @@ bm.to_mesh(mesh)
 bm.free()
 
 # ------------------------------------------------------------------------------------------------ 3. the mask head
-# An egg, sized from MakeHuman's skull without the ears: round dome, the jaw and chin narrowing, the face a little flatter
-# than the back. One closed quad-sphere surface, skinned 100% to the head bone.
-C = Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2 + size.y * 0.03, lo.z + size.z * 0.55))
-AX, AY, AZ_UP, AZ_DN = size.x * 0.40, size.y * 0.47, size.z * 0.47, size.z * 0.58
+# Lofted from the owner's drawings (params.json > head_trace): one ring per height. Each ring is as wide as the front
+# outline at that height and spans the side outline's front and back edges; the cross-section is skull-like (flatter at
+# the face, round at the back). Above the skull base the back edge is the back of the skull; below it, the jaw line.
+# Plus ears and a soft nose. Skinned 100% to the head bone.
+HP = PARAMS['head']
+TR = PARAMS['head_trace']
+FR, SD = dict(TR['front']), dict(TR['side'])
+KPX = HP['w'] / (2 * max(h for _, h in FR['hw']) + 2 * TR['ears']['out_px'])   # model units per front-view pixel
+S_SIDE = (FR['chin'] - FR['top']) / (SD['chin'] - SD['top'])                    # front pixels per side pixel
+HEAD_H = (FR['chin'] - FR['top']) * KPX
+chin0 = lo.z - size.z * 0.03 - HP['chin_drop']        # where MakeHuman's chin was
+Z_TOP = chin0 + HEAD_H
+head_bone = rig.matrix_world @ rig.data.bones['mixamorig:Head'].head_local
+AXIS_X, AXIS_Y = head_bone.x, head_bone.y + HP.get('shift_y', 0.0)
+T_BASE = (next(y for (y, x), (y2, x2) in zip(TR['side']['back'], TR['side']['back'][1:]) if x2 < x - 10) - SD['top']) / (SD['chin'] - SD['top'])
 
 
-def egg_radius(d):
-    """Distance from C to the mask surface along unit direction d."""
-    az = AZ_UP if d.z >= 0 else AZ_DN
-    jaw = 1.0 if d.z >= 0 else 1.0 - 0.30 * (-d.z) ** 1.4     # jaw and chin narrow
-    ay = AY * (0.93 if d.y < 0 else 1.0)                         # face (-Y) slightly flatter than the back
-    if d.z < 0 and d.y > 0:
-        ay *= 1.0 - 0.35 * (-d.z) * d.y                          # under the skull at the back: tuck into the nape
-    return 1.0 / math.sqrt((d.x / (AX * jaw)) ** 2 + (d.y / ay) ** 2 + (d.z / az) ** 2)
+def chaikin(table, n=3, keep=()):
+    """round a traced polyline (corner cutting), keeping its end points and any index in `keep` sharp"""
+    pts = [tuple(p) for p in table]
+    for _ in range(n):
+        out = [pts[0]]
+        for i, ((x0, y0), (x1, y1)) in enumerate(zip(pts, pts[1:])):
+            out += [(0.75 * x0 + 0.25 * x1, 0.75 * y0 + 0.25 * y1), (0.25 * x0 + 0.75 * x1, 0.25 * y0 + 0.75 * y1)]
+        out.append(pts[-1])
+        pts = out
+    return pts
 
 
+def split_smooth(table):
+    """chaikin each side of a jump (the skull base) separately, so the jump stays a jump"""
+    for i, ((y0, x0), (y1, x1)) in enumerate(zip(table, table[1:])):
+        if x1 < x0 - 10:
+            return chaikin(table[:i + 1]) + chaikin(table[i + 1:])
+    return chaikin(table)
+
+
+def interp(table, x):
+    if x <= table[0][0]:
+        return table[0][1]
+    for (x0, y0), (x1, y1) in zip(table, table[1:]):
+        if x <= x1:
+            return y0 + (y1 - y0) * (x - x0) / (x1 - x0)
+    return table[-1][1]
+
+
+FR['hw'] = chaikin(FR['hw'])
+SD['front'] = chaikin(SD['front'])
+SD['back'] = split_smooth(SD['back'])
+
+
+def ring(t):
+    """the head's cross-section at height fraction t (0 = top, 1 = chin): (half width, y front, y back, y widest)"""
+    w = interp(FR['hw'], FR['top'] + t * (FR['chin'] - FR['top'])) * KPX
+    ys = SD['top'] + t * (SD['chin'] - SD['top'])
+    yf = AXIS_Y + (interp(SD['front'], ys) - SD['neck_x']) * S_SIDE * KPX
+    yb = AXIS_Y + (interp(SD['back'], ys) - SD['neck_x']) * S_SIDE * KPX
+    yw = yf + (0.55 if t < T_BASE else 0.72) * (yb - yf)
+    return w, yf, yb, yw
+
+
+def ring_point(t, th):
+    w, yf, yb, yw = ring(t)
+    c, sn = math.cos(th), math.sin(th)
+    nf, nb, nx = 2.5, 2.0, 2.2
+    x = w * math.copysign(abs(sn) ** (2 / nx), sn)
+    y = yw + (yb - yw) * abs(c) ** (2 / nb) if c >= 0 else yw - (yw - yf) * abs(c) ** (2 / nf)
+    return Vector((AXIS_X + x, y, Z_TOP - t * HEAD_H))
+
+
+NO = TR['nose']
+T_NOSE = (NO['front_y'] - FR['top']) / (FR['chin'] - FR['top']) - 0.03
+NOSE_OUT = NO['out_side_px'] * S_SIDE * KPX
+
+
+def nose_push(p, t):
+    """forward (-Y) push for the nose: a soft ridge centred on the face"""
+    sx = NO['front_w'] * 0.45 * KPX
+    st = NO['front_h'] / (FR['chin'] - FR['top']) * 0.32
+    _, yf, _, yw = ring(t)
+    front = smoothstep(0.0, 1.0, (yw - p.y) / max(1e-6, yw - yf)) ** 3
+    return NOSE_OUT * math.exp(-((p.x - AXIS_X) / sx) ** 2) * math.exp(-((t - T_NOSE) / st) ** 2) * front
+
+
+NR, NS = 56, 64
+ts = [(1 - math.cos(math.pi * i / NR)) / 2 for i in range(1, NR)]   # denser at the top and the chin
 bm = bmesh.new()
-bmesh.ops.create_cube(bm, size=2.0)
-bmesh.ops.subdivide_edges(bm, edges=bm.edges[:], cuts=14, use_grid_fill=True)
-for v in bm.verts:
-    dn = v.co.normalized()
-    v.co = C + dn * egg_radius(dn)
-for _ in range(2):
-    bmesh.ops.smooth_vert(bm, verts=bm.verts[:], factor=0.5, use_axis_x=True, use_axis_y=True, use_axis_z=True)
+rings = []
+for t in ts:
+    row = []
+    for j in range(NS):
+        p = ring_point(t, 2 * math.pi * j / NS)
+        p.y -= nose_push(p, t)
+        row.append(bm.verts.new(p))
+    rings.append(row)
+top_v = bm.verts.new(ring_point(0.0, 0.0))
+_, yf1, yb1, _ = ring(1.0)
+bot_v = bm.verts.new(Vector((AXIS_X, (yf1 + yb1) / 2, Z_TOP - HEAD_H)))
+for r0, r1 in zip(rings, rings[1:]):
+    for j in range(NS):
+        bm.faces.new((r0[j], r0[(j + 1) % NS], r1[(j + 1) % NS], r1[j]))
+for j in range(NS):
+    bm.faces.new((top_v, rings[0][(j + 1) % NS], rings[0][j]))
+    bm.faces.new((bot_v, rings[-1][j], rings[-1][(j + 1) % NS]))
+bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+
+# ears: flattened ellipsoids on the sides, where both drawings put them
+EA = TR['ears']
+t_e0, t_e1 = [(y - FR['top']) / (FR['chin'] - FR['top']) for y in EA['front_y']]
+t_e = (t_e0 + t_e1) / 2
+ear_h = (t_e1 - t_e0) * HEAD_H
+ear_d = (EA['side_x'][1] - EA['side_x'][0]) * S_SIDE * KPX
+ear_y = AXIS_Y + ((EA['side_x'][0] + EA['side_x'][1]) / 2 - SD['neck_x']) * S_SIDE * KPX
+w_e = ring(t_e)[0]
+for side in (1, -1):
+    eb = bmesh.ops.create_uvsphere(bm, u_segments=20, v_segments=14, radius=1.0)
+    for v in eb['verts']:
+        v.co = Vector((AXIS_X + side * (w_e - 0.004 + v.co.x * 0.011 + 0.006), ear_y + v.co.y * ear_d / 2,
+                       Z_TOP - t_e * HEAD_H + v.co.z * ear_h / 2))
+
 head_mesh = bpy.data.meshes.new('Mask')
 bm.to_mesh(head_mesh)
 bm.free()
@@ -135,22 +247,205 @@ bpy.context.view_layer.objects.active = body
 bpy.ops.object.join()
 mesh = body.data
 head_w = group_weights(body, 'mixamorig:Head')
-chin_z = C.z - AZ_DN
+chin_z = Z_TOP - HEAD_H
+if '--head-check' in sys.argv:
+    # draw the mask's front and side silhouettes (orthographic) with the traced outlines over them
+    from PIL import Image, ImageDraw
+    SC = 2.0 / KPX / 1.0            # 2 image px per front-view px
+    W_, H_ = 900, 800
+    img = Image.new('RGB', (W_ * 2, H_), (20, 20, 24))
+    dr = ImageDraw.Draw(img)
+    hv = [v.co.copy() for v in mesh.vertices if head_w.get(v.index, 0) >= 0.999]
+    hidx = {v.index for v in mesh.vertices if head_w.get(v.index, 0) >= 0.999}
+    def fx(p):   # front: x right, z up; centre line at image x 450, top of head at y 80
+        return (W_ / 2 + (p.x - AXIS_X) * SC, 80 + (Z_TOP - p.z) * SC)
+    def sx_(p):  # side: facing left (front = -Y to the left), neck_x at image x 450
+        return (W_ + W_ / 2 + (p.y - AXIS_Y) * SC, 80 + (Z_TOP - p.z) * SC)
+    for poly in mesh.polygons:
+        if all(i in hidx for i in poly.vertices):
+            pts = [mesh.vertices[i].co for i in poly.vertices]
+            dr.polygon([fx(p) for p in pts], fill=(200, 90, 30))
+            dr.polygon([sx_(p) for p in pts], fill=(200, 90, 30))
+    # traced front outline (both sides) and side outline, in the same scale
+    fo = [(W_ / 2 + h * 2, 80 + (y - FR['top']) * 2) for y, h in TR['front']['hw']]
+    dr.line(fo, fill=(0, 255, 255), width=2)
+    dr.line([(W_ - x, y) for x, y in fo], fill=(0, 255, 255), width=2)
+    for key in ('front', 'back'):
+        pts = [(W_ + W_ / 2 + (x - SD['neck_x']) * S_SIDE * 2, 80 + (y - SD['top']) * S_SIDE * 2) for y, x in TR['side'][key]]
+        dr.line(pts, fill=(0, 255, 255), width=2)
+    img.save(os.environ.get('HEAD_CHECK', '/tmp/head_check.png'))
+    print('head check written')
 
-# tuck the top of the neck inside the mask: neck verts above the chin that poke out of the egg are pulled in radially,
-# fading out just under the chin, so the mask's jaw sits over the neck like the drawing
+# kept for the logo placement below (metadata)
+C = Vector((AXIS_X, AXIS_Y, Z_TOP - 0.5 * HEAD_H))
+AZ_UP = AZ_DN = HEAD_H / 2
+HP['h'] = HEAD_H
+
+# neck column + flatter trapezius. Axis: the neck bone, rest pose.
+nb = rig.data.bones['mixamorig:Neck']
+neck_base = rig.matrix_world @ nb.head_local
+axis_xy = Vector((neck_base.x, neck_base.y))
+z_sh = (rig.matrix_world @ rig.data.bones['mixamorig:LeftArm'].head_local).z
+rn = PARAMS['neck']['w'] / 2
+egg_ids0 = {i for i, w in head_w.items() if w >= 0.999}
+
+
+def neck_axis(z):
+    """the neck leans forward: from the base of the neck (at the shoulders) to under the skull (the drawing's neck centre)"""
+    k = max(0.0, min(1.0, (z - z_sh) / max(1e-6, chin_z - z_sh)))
+    return axis_xy.lerp(Vector((AXIS_X, AXIS_Y)), k)
+
+
+def neck_profile(label):
+    """debug: the body's radius around the neck axis, in 1 cm height bands from the shoulders to the chin"""
+    if '--debug-neck' not in sys.argv:
+        return
+    print(label, 'z_sh', round(z_sh, 3), 'chin', round(chin_z, 3), 'rn', rn)
+    for zb in [z_sh - 0.02 + 0.01 * i for i in range(int((chin_z - z_sh) / 0.01) + 4)]:
+        rs = [(Vector((v.co.x, v.co.y)) - axis_xy).length for v in mesh.vertices
+              if v.index not in egg_ids0 and zb <= v.co.z < zb + 0.01 and abs(v.co.x - axis_xy.x) < 0.3]
+        rs = sorted(rs)
+        print(f'  z {zb:.3f}  n {len(rs):4d}  r10 {rs[len(rs) // 10] if rs else 0:.3f}  r50 {rs[len(rs) // 2] if rs else 0:.3f}  rmax {rs[-1] if rs else 0:.3f}')
+
+
+neck_profile('before')
+# 1. the traps: outside the neck, a clean slope from just under the chin down and out at the reference's angle;
+#    nothing may sit above that line (soft minimum, 1 cm wide)
+TP = PARAMS['traps']
+R_CUT = rn * TP.get('split', 1.6)
+arm_groups = {g.index for g in body.vertex_groups if g.name.startswith('mixamorig:') and ('Arm' in g.name or 'Hand' in g.name)}
+ARMW = [min(1.0, sum(g.weight for g in v.groups if g.group in arm_groups)) for v in mesh.vertices]
+
+
+def trap_line(r):
+    """the top of the shoulders, out from the neck: a straight trapezius slope, then curving down over the deltoid"""
+    z = chin_z - TP.get('join', 0.022) - TP.get('slope', 0.33) * (r - rn)
+    r1 = TP.get('round_from', 0.19)
+    if r > r1:
+        z -= TP.get('round', 3.5) * (r - r1) ** 2
+    return z
+
+
+R_OUT = TP.get('reach', 0.24)          # the traps end here (the deltoids start)
+mesh.calc_normals_split() if hasattr(mesh, 'calc_normals_split') else None
+shaped = []
+for v in mesh.vertices:
+    if v.index in egg_ids0 or v.co.z < z_sh - 0.06:
+        continue
+    r = (Vector((v.co.x, v.co.y)) - neck_axis(v.co.z)).length
+    if r >= R_CUT:
+        shaped.append(v.index)
+        torso = 1.0 - smoothstep(0.15, 0.5, ARMW[v.index])     # the arms (deltoids) keep their own shape
+        line = trap_line(r)
+        d_ = v.co.z - line
+        z0 = v.co.z
+        if d_ > -0.03:
+            z1 = line - 0.01 * math.log1p(math.exp(-d_ / 0.01)) if d_ < 0.05 else line
+        elif r < R_OUT:
+            # below the line: the top of the shoulders rises to meet it (only where the surface faces up)
+            up = smoothstep(0.25, 0.7, v.normal.z) * (1 - smoothstep(R_OUT - 0.06, R_OUT, r))
+            z1 = z0 + (line - z0) * up * TP.get('raise', 0.9)
+        else:
+            z1 = z0
+        v.co.z = z0 + (z1 - z0) * torso
+
+# 2. MakeHuman's neck goes: everything inside the neck zone above the shoulder joints; the hole is capped
+bm = bmesh.new()
+bm.from_mesh(mesh)
+bm.verts.ensure_lookup_table()
+gone = [v for v in bm.verts if v.index not in egg_ids0 and v.co.z > z_sh - 0.01
+        and (Vector((v.co.x, v.co.y)) - neck_axis(v.co.z)).length < R_CUT]
+bmesh.ops.delete(bm, geom=gone, context='VERTS')
+edges = [e for e in bm.edges if e.is_boundary and all(v.co.z > z_sh - 0.06 for v in e.verts)]
+res = bmesh.ops.holes_fill(bm, edges=edges, sides=0)
+bmesh.ops.triangulate(bm, faces=res['faces'])
+# relax the cap and the traps around it
+near = [v for v in bm.verts if v.co.z > z_sh - 0.03 and (Vector((v.co.x, v.co.y)) - neck_axis(v.co.z)).length < R_CUT + 0.05
+        and not (len(v.link_faces) == 0)]
+for _ in range(TP.get('smooth', 6)):
+    bmesh.ops.smooth_vert(bm, verts=near, factor=0.5, use_axis_x=True, use_axis_y=True, use_axis_z=True)
+# the slope rule again, now over the cap too: it becomes a collar rising to the neck at the reference's angle
+dl = bm.verts.layers.deform.active
+for _pass in range(2):
+    bm.normal_update()
+    for v in bm.verts:
+        armw = min(1.0, sum(w for gi, w in v[dl].items() if gi in arm_groups)) if dl else 0.0
+        torso = 1.0 - smoothstep(0.15, 0.5, armw)
+        if torso <= 0:
+            continue
+        if v.co.z < z_sh - 0.06 or v.co.z > chin_z - 0.018 or not v.link_faces:   # (the mask and its chin: never)
+            continue
+        r = (Vector((v.co.x, v.co.y)) - neck_axis(v.co.z)).length
+        if r > R_OUT:
+            continue
+        line = trap_line(max(r, rn))
+        if v.co.z > line:
+            v.co.z += (line - v.co.z) * torso
+        else:
+            up = smoothstep(0.25, 0.7, v.normal.z) * (1 - smoothstep(R_OUT - 0.06, R_OUT, r))
+            v.co.z += (line - v.co.z) * up * TP.get('raise', 0.9) * torso
+    for _ in range(2):
+        bmesh.ops.smooth_vert(bm, verts=near, factor=0.5, use_axis_x=True, use_axis_y=True, use_axis_z=True)
+bm.to_mesh(mesh)
+bm.free()
+
+# 3. the new neck: an elliptical tube along the leaning axis, from inside the torso up into the skull
+NK = PARAMS['neck']
+NRG, NSG = 14, 32
+z0n, z1n = z_sh - 0.04, chin_z + HEAD_H * (1 - T_BASE) + 0.03
+bm = bmesh.new()
+rows = []
+for i in range(NRG + 1):
+    u = i / NRG
+    z = z0n + (z1n - z0n) * u
+    c = neck_axis(z)
+    rr = rn * (1.0 + NK.get('flare', 0.25) * (1 - smoothstep(0.0, 0.35, u)))   # a little wider where it meets the traps
+    rows.append([bm.verts.new((c.x + rr * math.cos(2 * math.pi * j / NSG),
+                               c.y + rr * NK['depth_ratio'] * math.sin(2 * math.pi * j / NSG), z)) for j in range(NSG)])
+for r0, r1 in zip(rows, rows[1:]):
+    for j in range(NSG):
+        bm.faces.new((r0[j], r0[(j + 1) % NSG], r1[(j + 1) % NSG], r1[j]))
+bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+neck_mesh = bpy.data.meshes.new('Neck')
+bm.to_mesh(neck_mesh)
+bm.free()
+neck_obj = bpy.data.objects.new('Neck', neck_mesh)
+bpy.context.scene.collection.objects.link(neck_obj)
+g_sp, g_nk, g_hd = (neck_obj.vertex_groups.new(name=n) for n in ('mixamorig:Spine2', 'mixamorig:Neck', 'mixamorig:Head'))
+for v in neck_mesh.vertices:
+    u = (v.co.z - z0n) / (z1n - z0n)
+    ws, wh = 1 - smoothstep(0.0, 0.3, u), smoothstep(0.65, 1.0, u)
+    wn = max(0.0, 1 - ws - wh)
+    for g, w in ((g_sp, ws), (g_nk, wn), (g_hd, wh)):
+        if w > 0:
+            g.add([v.index], w, 'REPLACE')
+bpy.ops.object.select_all(action='DESELECT')
+neck_obj.select_set(True)
+body.select_set(True)
+bpy.context.view_layer.objects.active = body
+bpy.ops.object.join()
+mesh = body.data
+head_w = group_weights(body, 'mixamorig:Head')
+for p_ in mesh.polygons:
+    p_.use_smooth = True
+
+# tuck: neck verts that poke out of the skull are pulled inside it. Under the jaw only the face side is protected
+# (the neck shows below the jaw on both sides, like the drawing).
 egg_ids = {i for i, w in head_w.items() if w >= 0.999}
 for v in mesh.vertices:
-    if v.index in egg_ids:
+    if v.index in egg_ids or v.co.z < chin_z - 0.01 or v.co.z > Z_TOP:
         continue
-    k = smoothstep(chin_z - 0.035, chin_z + 0.03, v.co.z)
-    if k <= 0:
-        continue
-    d = v.co - C
-    dn = d.normalized()
-    r = egg_radius(dn) * 0.9
-    if d.length > r:
-        v.co = v.co.lerp(C + dn * r, k)
+    t = (Z_TOP - v.co.z) / HEAD_H
+    w, yf, yb, yw = ring(min(1.0, max(0.0, t)))
+    if t < T_BASE + 0.04:
+        dx, dy = v.co.x - AXIS_X, v.co.y - yw
+        hd = (yb - yw) if dy > 0 else (yw - yf)
+        rho = math.sqrt((dx / max(w, 1e-4)) ** 2 + (dy / max(hd, 1e-4)) ** 2)
+        if rho > 0.92:
+            k = 0.92 / rho
+            v.co.x, v.co.y = AXIS_X + dx * k, yw + dy * k
+    elif v.co.y < yf + 0.01:
+        v.co.y = yf + 0.01
 
 # ------------------------------------------------------------------------------------------------ 4. suit smoothing
 detail = set()
@@ -162,10 +457,11 @@ bm.from_mesh(mesh)
 bm.verts.ensure_lookup_table()
 dv = [bm.verts[i] for i in detail if i < len(bm.verts)]
 grow = set(dv)
-for v in dv:
-    for e in v.link_edges:
-        grow.add(e.other_vert(v))
-for _ in range(8):
+for _ring in range(3):
+    for v in list(grow):
+        for e in v.link_edges:
+            grow.add(e.other_vert(v))
+for _ in range(20):
     bmesh.ops.smooth_vert(bm, verts=list(grow), factor=0.5, use_axis_x=True, use_axis_y=True, use_axis_z=True)
 bm.to_mesh(mesh)
 bm.free()
@@ -197,12 +493,21 @@ for pb in rig.pose.bones:
 
 shoulder_l = rig.matrix_world @ rig.data.bones['mixamorig:LeftArm'].head_local
 neck_base = rig.matrix_world @ rig.data.bones['mixamorig:Neck'].head_local
-z_top = neck_base.z - 0.015          # fully ember above here
-z_bot = shoulder_l.z - 0.10           # fully white below here (upper chest)
+GP = PARAMS.get('gradient', {})
+z_top = shoulder_l.z + GP.get('top', 0.01)       # fully ember above here (neck, traps, top of the deltoids)
+z_bot = shoulder_l.z + GP.get('bottom', -0.16)   # fully white below here (upper chest)
+# R = ember amount; G = glove (hand and finger bones), for the cuff line at the wrist
+hand_groups = {g.index for g in body.vertex_groups if 'Hand' in g.name and g.name.startswith('mixamorig:')}
+fore_groups = {g.index for g in body.vertex_groups if 'ForeArm' in g.name}
 col = mesh.color_attributes.new('Ember', 'FLOAT_COLOR', 'POINT')
 for i, z in enumerate(posed_z):
     e = smoothstep(z_bot, z_top, z)
-    col.data[i].color = (e, e, e, 1.0)
+    # glove: 1 on the hand, 0 up the forearm; the cuff line is drawn at 0.5, so it can only sit at the wrist
+    gs = mesh.vertices[i].groups
+    hw_ = sum(g.weight for g in gs if g.group in hand_groups)
+    fw_ = sum(g.weight for g in gs if g.group in fore_groups)
+    gl = hw_ / (hw_ + fw_) if hw_ + fw_ > 1e-6 else 0.0
+    col.data[i].color = (e, gl, 0.0, 1.0)
 mesh.color_attributes.active_color = col
 
 for p in mesh.polygons:
@@ -226,9 +531,14 @@ def to_gltf(p):  # Blender Z-up (front = -Y)  ->  glTF Y-up (front = +Z)
 meta = {
     'units': 'metres, glTF axes (Y up, the character faces +Z)',
     'height': round(max(v.co.z for v in mesh.vertices), 4),
-    'face': {'centre': to_gltf(Vector((C.x, front_y, C.z - size.z * 0.02))), 'width': round(AX * 2, 4),
-             'height': round((AZ_UP + AZ_DN), 4), 'egg_centre': to_gltf(C)},
+    # the logo: a square texture `width` wide (the glyph fills its height, 94% of its width), centred on the face
+    'face': {'centre': to_gltf(Vector((C.x, front_y, C.z + AZ_UP - HP.get('logo_y', 0.49) * HP['h']))),
+             'width': round(HP['w'] * HP.get('logo_w', 0.78), 4), 'height': round((AZ_UP + AZ_DN), 4),
+             'egg_centre': to_gltf(C)},
     'head_bone_rest': to_gltf(head_rest),
+    'proportions': {'head_w': round(HP['w'], 4), 'head_h': round(AZ_UP + AZ_DN, 4), 'head_top': round(C.z + AZ_UP, 4),
+                    'chin': round(C.z - AZ_DN, 4), 'neck_w': PARAMS['neck']['w'],
+                    'shoulder_w': round(2 * max(abs(v.co.x) for v in mesh.vertices if abs(v.co.z - z_sh) < 0.05 and abs(v.co.y) < 0.2), 4)},
     'bones': [b.name for b in rig.data.bones],
     'macros': MACROS,
 }
@@ -261,18 +571,22 @@ if PREVIEW:
     mix.data_type = 'RGBA'
     mix.inputs[6].default_value = (0.92, 0.92, 0.93, 1)
     mix.inputs[7].default_value = (0.93, 0.33, 0.07, 1)
-    mat.node_tree.links.new(attr.outputs['Color'], mix.inputs['Factor'])
+    sep = nodes.new('ShaderNodeSeparateColor')
+    mat.node_tree.links.new(attr.outputs['Color'], sep.inputs['Color'])
+    mat.node_tree.links.new(sep.outputs['Red'], mix.inputs['Factor'])
     mat.node_tree.links.new(mix.outputs[2], bsdf.inputs['Base Color'])
     bsdf.inputs['Roughness'].default_value = 0.55
     top = max(v.co.z for v in mesh.vertices)
     for name, loc, rot in (('front', (0.9, -3.6, top * 0.55), (math.radians(88), 0, math.radians(14))),
                            ('head', (0.3, -1.2, top * 0.90), (math.radians(90), 0, math.radians(14))),
-                           ('side', (-3.7, -0.6, top * 0.55), (math.radians(88), 0, math.radians(-80)))):
+                           ('side', (-3.7, -0.6, top * 0.55), (math.radians(88), 0, math.radians(-80))),
+                           ('neckside', (-1.25, 0.0, top * 0.87), (math.radians(90), 0, math.radians(-90))),
+                           ('neck34', (-0.8, -0.95, top * 0.87), (math.radians(90), 0, math.radians(-40)))):
         cam_data = bpy.data.cameras.new(name)
         cam = bpy.data.objects.new(name, cam_data)
         scn.collection.objects.link(cam)
         cam.location, cam.rotation_euler = loc, rot
-        cam_data.lens = 85 if name == 'head' else 50
+        cam_data.lens = 85 if name in ('head', 'neckside', 'neck34') else 50
         scn.camera = cam
         if not bpy.data.lights:
             for lname, lloc, energy in (('key', (-2, -3, 3), 2500), ('rim', (2, 2.5, 3), 1800), ('fill', (3, -2, 1.5), 900)):

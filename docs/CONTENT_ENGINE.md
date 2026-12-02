@@ -121,12 +121,17 @@ The first three are not being re-rendered; new videos use the current look.
 5. **Idea bank** (brainstorm session): extend `video/ideas/build_ideas.py` (series and episodes), re-run it.
 6. **The Atlas Hero persona** (started 2026-12-02): a masked hero whose face is the Scent Atlas logo fronts the page and
    delivers the owner's reviews. His set is **the Atlas**: a huge cylindrical room whose one circular shelf holds all
-   140k+ fragrances. **Decided:** he is our own rigged 3D character, animated in code by the video engine (keyframed
-   gestures, no filming, no video-generation models); the look is animated, not photoreal. Built and working: the
-   character (`video/persona/hero/`, MakeHuman CC0 body + our mask), the pose/gesture engine and the set
-   (`video/src/engine/hero/`), the test compositions `hero-test` / `hero-hands`. Read `video/persona/hero/README.md`.
-   Still-image prompts for backdrops: `video/persona/ATLAS_ROOM_PROMPTS.md`. Next: the owner's voice through
-   ElevenLabs speech-to-speech driving the `talk` ranges, a bottle in hand, boots, the empty-room backdrop plates.
+   140k+ fragrances. **Decided:**
+   - he is our own rigged 3D character, animated in code by the video engine (keyframed gestures, no filming, no
+     video-generation models)
+   - drawn **comic style** (cel bands, ink outline, halftone)
+   - composited into the **owner's backdrop image** (not a 3D room)
+   - proportions matched to the owner's reference image and checked with `compare.py`
+   - fingers checked in the hand lab
+
+   Read `video/persona/hero/README.md`. Still-image prompts for backdrops: `video/persona/ATLAS_ROOM_PROMPTS.md`.
+   Next: the owner's voice through ElevenLabs speech-to-speech driving the `talk` ranges, ink lines inside the body,
+   a bottle in hand, more plates.
 
 ## 6. Instagram sources: contract between the owner's local routine and the cloud
 

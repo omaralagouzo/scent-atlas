@@ -1,7 +1,9 @@
-// Test bench for the Atlas Hero (not a post): the gesture library in one take, in the procedural Atlas.
+// Test bench for the Atlas Hero (not a post): the gesture library in one take, on the owner's Amber plate.
 import { HeroStage, SHOTS } from '../../engine/hero/stage'
 import type { Performance } from '../../engine/hero/poses'
 import type { Beat } from '../../engine/story'
+
+const PLATE = 'persona/backdrops/amber-desk.png'
 
 const perf: Performance = {
   keys: [
@@ -15,14 +17,17 @@ const perf: Performance = {
   ],
   talk: [[24, 150], [175, 205]],
 }
+/** the reference pose: hands resting on the desk, looking straight ahead */
+const still: Performance = { keys: [{ at: 0, pose: { L: 'flat', R: 'flat', lean: 0.06, pitch: 0 } }], blinks: [] }
 
-function Scene() {
-  return <HeroStage perf={perf} look="amber" />
-}
-function Hands() {
-  return <HeroStage perf={perf} look="amber" shot={SHOTS.hands} />
-}
+const Scene = () => <HeroStage perf={perf} backdrop={PLATE} />
+const Hands = () => <HeroStage perf={perf} shot={SHOTS.hands} />
+const Matte = () => <HeroStage perf={still} matte />
+const Ref = () => <HeroStage perf={still} backdrop={PLATE} />
 
 export const beats: Beat[] = [{ id: 'hero', dur: 300, Comp: Scene }]
 /** the same take, framed on the hands (for checking poses) */
 export const handsBeats: Beat[] = [{ id: 'hands', dur: 300, Comp: Hands }]
+/** the reference pose on magenta (silhouette measurement) and on the plate */
+export const matteBeats: Beat[] = [{ id: 'matte', dur: 30, Comp: Matte }]
+export const refBeats: Beat[] = [{ id: 'ref', dur: 30, Comp: Ref }]

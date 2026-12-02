@@ -1,100 +1,120 @@
 # The Atlas Hero: our own 3D character, animated in code
 
 The page's persona: a masked hero whose face is the Scent Atlas logo. The owner reviews; the hero performs. He is a
-rigged 3D model, posed and animated by the video engine frame by frame, so no video-generation models are involved:
-each video costs only the ElevenLabs voice, and the logo on the mask is the same in every frame.
+rigged 3D model, posed and animated by the video engine frame by frame, drawn comic style, over the owner's backdrop
+plate. No video-generation models are involved: each video costs only the ElevenLabs voice, and the logo on the mask
+is the same in every frame.
 
-Decided 2026-12-02: no filming and no motion capture. Movement and gestures are written as keyframes. The look is
-animated (stylised 3D), not photoreal.
+## The owner's decisions (2026-12-02, do not re-litigate)
+
+- He is our own 3D character, with **no filming and no motion capture**. Movement and gestures are written as
+  keyframes.
+- **Comic style, not 3D-animated and not photoreal.** He has flat cel bands, an ink outline, halftone texture and
+  print grain.
+- **The backdrop is the owner's image** (`public/persona/backdrops/amber-desk.png`), not a 3D room. He is composited
+  into it; the procedural 3D room in `stage.tsx` is only a fallback.
+- **The proportions follow the owner's reference image** (`persona/reference/hero-at-desk.png`) and the character
+  sheet's side view:
+  - a tall skull with ears
+  - a jaw tapering to a broad chin, and a short neck column
+  - traps sloping into round shoulders
+  - the orange fading out at the collarbones
+- **The fingers must bend like a human's.** Check every hand change in the hand lab (below).
 
 ## Files
 
 | Path | What |
 | --- | --- |
-| `video/persona/reference/` | The owner's character sheet, plus front and three-quarter crops |
-| `video/persona/hero/setup.sh` | One-time setup: headless Blender (`bpy` 5.3) + MPFB (MakeHuman, CC0), pinned |
-| `video/persona/hero/build_hero.py` | Builds the character, writing `video/public/persona/hero.glb` + `hero.json` |
-| `video/src/engine/hero/rig.ts` | Loads the GLB, the suit/mask shader (ember gradient, logo petals, blinks), the pose solver |
-| `video/src/engine/hero/poses.ts` | The set (seat, desk), the hand library, the performance timeline, procedural life |
-| `video/src/engine/hero/stage.tsx` | `HeroStage`: camera shots, lights, desk, backdrop plate or the procedural Atlas room |
-| `video/src/stories/hero-test/` | The test bench: compositions `hero-test` (desk shot) and `hero-hands` (close on the hands) |
+| `persona/reference/` | The owner's character sheet, front and three-quarter crops, the reference image and its silhouette |
+| `persona/hero/setup.sh` | One-time setup: headless Blender (`bpy` 5.3) + MPFB (MakeHuman, CC0), pinned |
+| `persona/hero/build_hero.py` | Builds `public/persona/hero.glb` + `hero.json` (about 10 s) |
+| `persona/hero/params.json` | All proportions, including the traced head outlines. Edit this, rebuild, and compare. |
+| `persona/hero/compare.py` | Silhouette check against the reference: landmarks, overlap and an overlay image |
+| `src/engine/hero/rig.ts` | Loads the GLB; the comic suit shader (cel bands, ember fade, logo and nostrils, glove cuff, halftone, grain), the ink outline, and the pose solver (FK, two-bone IK, hand orientation, fingers, thumb) |
+| `src/engine/hero/poses.ts` | The seat and desk, the hand library, the performance timeline, and procedural life (breathing, head drift, talking beats, blinks) |
+| `src/engine/hero/stage.tsx` | `HeroStage`: the plate, the matched camera (`SHOTS.plate`), lights, and an invisible desk that hides him below its edge and catches the hand shadows |
+| `src/stories/hero-test/` | `hero-test` (the gesture take on the plate), `hero-ref` (the reference pose on the plate), `hero-matte` (on magenta, for `compare.py`) |
+| `src/stories/hand-lab/` | `hand-lab-front` / `-side` / `-q34`: the right hand in 8 poses from 3 angles |
 
-## The character (build_hero.py)
+## How the body is built (build_hero.py)
 
-1. **Body.** MPFB human: male, max muscle, idealised proportions. Hero targets on top: V-taper, broad shoulders,
-   chest, lats, arms. The rig is the Mixamo-named skeleton with full fingers, which means Mixamo-style animation
-   libraries can drive it later.
-2. **Mask.** The MakeHuman head is replaced by a smooth egg (dome, narrowing jaw, flatter face), skinned 100% to the
-   head bone. The top of the neck is tucked inside it. There are no ears or facial features: the face is the logo.
-3. **Suit.** Vertex colour `COLOR_0` holds the ember amount: 1 on the head, neck and the top of the shoulders, fading
-   to white over the upper chest. It's measured with the arms down, so the arms stay white. Nipples, navel and nails
-   are smoothed away.
-4. **The logo** is not in the file. The shader draws it from the app's own wing paths (`WINGS` in
-   `engine/components/brand.tsx`), projected from the front onto the rest-pose face. It's always exact, and it can
-   animate: `uExpr.x` narrows the petals (a blink or squint) and `uExpr.y` makes them glow.
+1. **Body.** An MPFB human (male, max muscle, idealised proportions) with targets from `params.json`. The rig is the
+   Mixamo-named skeleton with full fingers.
+2. **Mask head**, lofted from hand-traced outlines (`params.json > head_trace`):
+   - the front outline from the owner's reference
+   - the side profile from the sheet's third figure: skull, forehead, brow, jaw line, skull base
 
-Rebuild after changing the build:
+   One ring per height, with a skull-like cross-section, ears from both drawings and a soft nose bump.
+   `--head-check` draws the mesh's front and side silhouettes over the traced lines.
+3. **Neck.** MakeHuman's neck is removed and replaced by a tube that leans forward from the shoulders into the skull.
+4. **Traps.** A slope line from just under the chin runs down and out at the reference's angle, then curves down over
+   the deltoids. It applies to the torso only, weighted by arm influence. Shoulder tops rise or fall to meet it, and
+   the hole where the neck was is capped.
+5. **Vertex colour `COLOR_0`:**
+   - R = ember amount, measured with the arms down, ending at the collarbones
+   - G = glove, the share of hand versus forearm weight; the cuff line is drawn at 0.5, at the wrist
+
+Rebuild and check:
 
 ```bash
 bash video/persona/hero/setup.sh
 ```
 
 ```bash
-python3 -I video/persona/hero/build_hero.py --preview
+python3 -I video/persona/hero/build_hero.py --preview --head-check
 ```
 
-`--preview` also renders Cycles stills (front, head, side) to `$PREVIEW_DIR`. The build takes about 10 s; the preview
-about 90 s.
+```bash
+cd video && node scripts/render.mjs hero-matte --stills 0 && python3 persona/hero/compare.py
+```
+
+Last result (2026-12-02):
+- overlap with the reference silhouette: 0.92
+- head width and height: within 2–3%
+- head-to-shoulder ratio: 3.11 (reference 2.95)
+
+The plate camera depends on the body's scale (`height / meta.height` in `rig.ts`). If the head or the height changes
+a lot, re-run the compare and re-check `SHOTS.plate`.
 
 ## Animating him (a story)
 
 ```tsx
-import { HeroStage, SHOTS } from '../../engine/hero/stage'
+import { HeroStage } from '../../engine/hero/stage'
 import type { Performance } from '../../engine/hero/poses'
 
 const perf: Performance = {
   keys: [
-    { at: 0, pose: { L: 'flat', R: 'flat' } },                          // hands resting on the desk
-    { at: 30, pose: { R: 'explain', yaw: -0.08 }, blend: 14 },          // right hand up, head turns a little
-    { at: 120, pose: { L: 'present', yaw: 0.45, turn: 0.12 }, blend: 18 }, // presents the Atlas behind him
+    { at: 0, pose: { L: 'flat', R: 'flat' } },                     // hands resting on the desk
+    { at: 30, pose: { R: 'explain', yaw: -0.08 }, blend: 14 },     // right hand up, head turns a little
+    { at: 120, pose: { L: 'present', yaw: 0.45, turn: 0.12 }, blend: 18 },
   ],
   talk: [[24, 150]],   // frames where he speaks: head bobs and hand beats
-  blinks: [90],        // extra blinks; automatic ones happen every ~3-4 s
+  blinks: [90],        // extra blinks; automatic ones happen every 3-4 s
 }
-<HeroStage perf={perf} shot={SHOTS.desk} look="amber" backdrop="persona/backdrops/amber-desk.png" />
+<HeroStage perf={perf} backdrop="persona/backdrops/amber-desk.png" />
 ```
 
-- **Hands** (`HANDS` in poses.ts): `flat`, `fistDesk`, `explain`, `palmUp`, `point`, `present`, `chin`, `raisedFist`.
-  Each is a wrist position, a finger direction, a palm direction and a finger curl. The arm is solved backwards from
-  the hand position (two-bone IK), so adding a gesture means adding one line.
-- **Body and head** (radians): `lean`, `turn`, `tilt`, `yaw`, `pitch`, `roll`, `shrug`. Keys ease into each other
-  over `blend` frames.
-- **Shots**: `desk` (the creator shot, desk in the lower third), `medium` (chest up), `wide` (the room towers over
-  him), and `hands` (for checking poses).
-- **Background**: give `backdrop` a plate of the empty room (a generated image, same framing as the shot), or leave it
-  out for the procedural Atlas: a cylindrical room, a shelf every 30 cm, bottles at real size (7-24 cm) in six shapes
-  with mixed glass and caps, an LED strip with a halo under every level, haze towards the top, and a compass rose in
-  the floor. `look="lab"` switches to white, cool light.
+**Hands** (`HANDS` in `poses.ts`): `flat`, `fistDesk`, `explain`, `palmUp` (shrug), `point`, `present`, `chin`,
+`raisedFist`, or an explicit `HandPose`. Each is a wrist position, a finger direction, a palm direction, a curl and
+`point`.
 
-Render:
+**Rules for writing a gesture:**
+- He sits low, with shoulders about 1.0 m up and the chin about 1.1 m up. His reach is 0.58 m from the shoulder.
+- With the 24° plate lens, keep the hands within ±0.25 m of the centre, and don't aim fingers straight at the lens,
+  because they foreshorten into stubs.
+- A still taken exactly on a key's frame shows the previous pose, since the blend starts there. Check stills a few
+  frames after the key.
 
-```bash
-cd video && node scripts/render.mjs hero-test --stills 10,100,190
-```
-
-```bash
-cd video && node scripts/render.mjs hero-test
-```
-
-A frame takes about 2 s on the cloud CPU (no GPU needed).
+**Fingers:**
+- They curl about `dir × palm`, which moves the fingertips toward the palm. This is checked in the hand lab.
+- They also close together as they curl, because MakeHuman's rest hand is splayed.
+- The thumb is aimed in the hand's own frame: alongside the fingers when open, across the fingers in a fist.
 
 ## Next
 
-- **Voice:** the owner records the review, ElevenLabs speech-to-speech turns it into the brand voice, and the `talk`
-  ranges (and later the head bobs and blink accents) come from the voice's word timings, which the engine already
-  gets from `voiceover.mts`.
-- **Bottles in hand:** a 3D bottle (or the catalogue photo as a card) parented to the hand bone, for a "holding it up"
-  gesture.
-- **Character polish:** boots (the feet are bare and hidden by the desk for now), glove cuffs, an optional ink
-  outline to match the drawn sheet, a chair.
-- **More of the room:** the wide and orbit shots, the ladder and the balcony rings, and the Lab look tuned.
+- **Voice:** the owner records the review, ElevenLabs speech-to-speech turns it into the brand voice, and the word
+  timings drive the `talk` ranges and blink accents.
+- **Comic ink inside the silhouette:** pec, ab and neck lines like the drawing, from a normal-edge pass.
+- **Bulkier arms and biceps,** to match the reference.
+- **A bottle in hand.**
+- **More plates** (the Lab look) and more shots.

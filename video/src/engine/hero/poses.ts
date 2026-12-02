@@ -6,10 +6,10 @@ import type { HandPose, HeroPose, V3 } from './rig'
 // ------------------------------------------------------------------------------------------------ the set
 /**
  * Desk and seat, in metres. The hero (1.88 m) sits at z = SEAT.hipZ facing +Z; the desk's near edge is at DESK.z0.
- * Seated landmarks (from the skeleton): shoulders y 1.16 (x +-0.24), chin y 1.27, top of the head 1.38; upper arm
- * 0.29 + forearm 0.28 = 0.58 m reach.
+ * Seated low, like the owner's reference (the desk comes up to his lower chest): shoulders y ~1.0 (x +-0.24),
+ * top of the head ~1.33; upper arm 0.29 + forearm 0.28 = 0.58 m reach.
  */
-export const SEAT = { hipY: 0.72, hipZ: -0.32 }
+export const SEAT = { hipY: 0.56, hipZ: -0.32 }
 export const DESK = { top: 0.74, z0: -0.02, z1: 0.72, w: 1.7, thick: 0.045 }
 const WRIST_ON_DESK = DESK.top + 0.035
 
@@ -18,27 +18,30 @@ const m = (side: 'L' | 'R', v: V3): V3 => (side === 'L' ? v : [-v[0], v[1], v[2]
 
 export const HANDS = {
   /** resting flat on the desk, fingers forward and a little inward */
-  flat: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.2, WRIST_ON_DESK, 0.04]), dir: m(s, [-0.3, -0.1, 1]), palm: [0, -1, 0], curl: 0.04, pole: m(s, [1, -0.4, -0.5]) }),
+  flat: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.18, WRIST_ON_DESK, 0.18]), dir: m(s, [-0.45, -0.08, 0.9]), palm: [0, -1, 0], curl: 0.04, pole: m(s, [0.6, -1, 0.15]) }),
   /** loosely closed, knuckles down on the desk */
   fistDesk: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.2, WRIST_ON_DESK + 0.01, 0.03]), dir: m(s, [-0.5, -0.1, 1]), palm: m(s, [-0.7, -0.7, 0]), curl: 0.85, pole: m(s, [1, -0.4, -0.5]) }),
   /** raised, palm facing in, "let me explain" */
-  explain: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.2, 1.02, 0.14]), dir: m(s, [-0.15, 0.55, 0.8]), palm: m(s, [-1, 0, 0.15]), curl: 0.28, pole: m(s, [1, -0.8, -0.2]) }),
+  explain: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.2, 0.9, 0.2]), dir: m(s, [-0.15, 0.55, 0.8]), palm: m(s, [-1, 0, 0.15]), curl: 0.28, pole: m(s, [1, -0.8, -0.2]) }),
   /** open palm up, offering */
-  palmUp: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.3, 0.93, 0.16]), dir: m(s, [0.25, 0.1, 1]), palm: [0, 1, 0.1], curl: 0.12, pole: m(s, [1, -1, -0.2]) }),
+  palmUp: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.2, 0.88, 0.12]), dir: m(s, [0.55, 0.35, 0.75]), palm: [0, 1, 0.2], curl: 0.15, pole: m(s, [1, -1, -0.3]) }),
   /** pointing at the camera */
-  point: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.14, 1.08, 0.2]), dir: m(s, [-0.05, 0.1, 1]), palm: m(s, [-0.6, -0.8, 0]), curl: 0.95, point: 1, pole: m(s, [1, -0.6, -0.3]) }),
+  point: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.16, 0.95, 0.26]), dir: m(s, [-0.35, 0.25, 1]), palm: m(s, [-0.55, -0.8, 0]), curl: 0.95, point: 1, pole: m(s, [1, -0.6, -0.3]) }),
   /** sweeping out to the side, presenting the Atlas behind him */
-  present: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.62, 1.12, -0.06]), dir: m(s, [1, 0.25, 0.25]), palm: [0, 0.8, 0.6], curl: 0.08, pole: m(s, [0.3, -1, -0.3]) }),
+  present: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.58, 0.98, -0.02]), dir: m(s, [1, 0.25, 0.25]), palm: [0, 0.8, 0.6], curl: 0.08, pole: m(s, [0.3, -1, -0.3]) }),
   /** hand up near the chin, thinking */
-  chin: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.03, 1.08, -0.08]), dir: m(s, [-0.2, 1, 0.25]), palm: m(s, [-0.2, 0, -1]), curl: 0.7, pole: m(s, [0.6, -1, 0.3]) }),
+  chin: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.04, 0.95, 0.02]), dir: m(s, [-0.2, 1, 0.3]), palm: m(s, [-0.2, 0, -1]), curl: 0.75, pole: m(s, [0.6, -1, 0.3]) }),
   /** thumbs-up-ish closed hand, raised */
-  raisedFist: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.24, 1.12, 0.12]), dir: m(s, [0, 1, 0.3]), palm: m(s, [-1, 0, 0]), curl: 1, pole: m(s, [1, -0.8, -0.2]) }),
+  raisedFist: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.24, 0.98, 0.16]), dir: m(s, [0, 1, 0.3]), palm: m(s, [-1, 0, 0]), curl: 1, pole: m(s, [1, -0.8, -0.2]) }),
 }
 export type HandName = keyof typeof HANDS
 
+/** a named hand from HANDS, or an explicit pose (world space, as given: not mirrored) */
+export type HandSpec = HandName | HandPose
+
 export interface PoseSpec {
-  L?: HandName
-  R?: HandName
+  L?: HandSpec
+  R?: HandSpec
   lean?: number
   turn?: number
   tilt?: number
@@ -48,7 +51,7 @@ export interface PoseSpec {
   shrug?: number
 }
 
-export const BASE: Required<Omit<PoseSpec, 'L' | 'R'>> & { L: HandName; R: HandName } = {
+export const BASE: Required<Omit<PoseSpec, 'L' | 'R'>> & { L: HandSpec; R: HandSpec } = {
   L: 'flat', R: 'flat', lean: 0.12, turn: 0, tilt: 0, yaw: 0, pitch: 0.06, roll: 0, shrug: 0,
 }
 
@@ -116,7 +119,8 @@ export function poseAt(perf: Performance, frame: number, fps = 30): { pose: Hero
     t = ease(kt)
   }
   const s = mixSpec(prev, cur, t)
-  const hand = (side: 'L' | 'R') => blendHand(HANDS[prev[side]](side), HANDS[cur[side]](side), t)
+  const get = (h: HandSpec, side: 'L' | 'R') => (typeof h === 'string' ? HANDS[h](side) : h)
+  const hand = (side: 'L' | 'R') => blendHand(get(prev[side], side), get(cur[side], side), t)
   const L = hand('L'), R = hand('R')
 
   // ---- procedural life

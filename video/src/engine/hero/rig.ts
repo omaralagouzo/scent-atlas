@@ -60,42 +60,84 @@ export function loadHero() {
   return cache
 }
 
+/** collarbones forward and down (radians) */
+const PROTRACT = 0.3
+const SETTLE = 0.22
+/** MakeHuman's head rests tipped forward; this levels it (pitch 0 = looking straight ahead) */
+const HEAD_LEVEL = -0.04
+/** gloved hero hands are bigger than MakeHuman's */
+const HAND_SCALE = 1.18
+
 const norm = (n: string) => n.replace(/[^A-Za-z0-9]/g, '').replace(/^mixamorig/, '')
 
 // ------------------------------------------------------------------------------------------------ the logo on the mask
+/**
+ * The mask's face, drawn into a square texture that the shader projects from the front onto the rest-pose head:
+ * the app's logo wings in white (alpha + red channel) and, below them, the two nostrils of the owner's reference
+ * (alpha, red 0 = ink).
+ */
 function logoTexture() {
   const S = 1024
   const c = document.createElement('canvas')
   c.width = c.height = S
   const g = c.getContext('2d')!
+  g.save()
   // glyph viewBox: x -102..102, y -129..89 (218 tall). Fit it to the square, centred.
   const k = S / 218
   g.translate(S / 2, S / 2 + (-129 + 89) / 2 * -k)
   g.scale(k, k)
   g.fillStyle = '#fff'
   for (const d of WINGS) g.fill(new Path2D(d))
+  g.restore()
+  // nostrils: 45% of the square below its centre, 9.5% either side (measured on the reference)
+  g.fillStyle = '#000'
+  for (const sx of [-1, 1]) {
+    g.save()
+    g.translate(S / 2 + sx * 0.095 * S, S * 0.95)
+    g.rotate(sx * -0.45)
+    g.beginPath()
+    g.ellipse(0, 0, 0.016 * S, 0.032 * S, 0, 0, Math.PI * 2)
+    g.fill()
+    g.restore()
+  }
   const t = new THREE.CanvasTexture(c)
   t.anisotropy = 8
   t.colorSpace = THREE.SRGBColorSpace
   return t
 }
 
-export const HERO_COLORS = { suit: '#ECEAE6', ember: '#EC6A1F', petal: '#FFFFFF' }
+export const HERO_COLORS = { suit: '#F4F2EF', ember: '#F26A1B', petal: '#FFFFFF', ink: '#2a1308' }
 
+/** cel-shading bands: shadow, mid, lit (indexed by N.L) */
+function toonGradient(bands = [0.4, 0.7, 1.0]) {
+  const data = new Uint8Array(bands.map((b) => Math.round(b * 255)))
+  const t = new THREE.DataTexture(data, bands.length, 1, THREE.RedFormat)
+  t.minFilter = t.magFilter = THREE.NearestFilter
+  t.generateMipmaps = false
+  t.needsUpdate = true
+  return t
+}
+
+/**
+ * The suit, comic style: flat cel bands, the ember gradient and the mask logo from the vertex data, a cuff line where
+ * the glove meets the sleeve, halftone dots in the shadow bands and a fine print grain.
+ */
 function suitMaterial(meta: HeroMeta) {
-  const m = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.62, metalness: 0, vertexColors: true })
+  const m = new THREE.MeshToonMaterial({ color: '#ffffff', vertexColors: true, gradientMap: toonGradient() })
   const tex = logoTexture()
-  // the glyph square is `w` metres wide on the face (rest pose, model units)
-  const w = meta.face.width * 1.02
+  const w = meta.face.width
   const [cx, cy] = meta.face.centre
   const uniforms = {
     uSuit: { value: new THREE.Color(HERO_COLORS.suit) },
     uEmber: { value: new THREE.Color(HERO_COLORS.ember) },
     uPetal: { value: new THREE.Color(HERO_COLORS.petal) },
+    uInk: { value: new THREE.Color(HERO_COLORS.ink) },
     uLogoMap: { value: tex },
-    uLogo: { value: new THREE.Vector4(cx, cy + meta.face.height * 0.02, w, w) },
+    uLogo: { value: new THREE.Vector4(cx, cy, w, w) },
     /** x: squint (0..1, petals narrow vertically), y: glow */
     uExpr: { value: new THREE.Vector2(0, 0) },
+    /** halftone: cell size (px), strength */
+    uDots: { value: new THREE.Vector2(7, 0.2) },
   }
   m.onBeforeCompile = (sh) => {
     Object.assign(sh.uniforms, uniforms)
@@ -106,25 +148,60 @@ function suitMaterial(meta: HeroMeta) {
       .replace('#include <common>', `#include <common>
 varying vec3 vRest;
 varying vec3 vRestN;
-uniform vec3 uSuit; uniform vec3 uEmber; uniform vec3 uPetal;
-uniform sampler2D uLogoMap; uniform vec4 uLogo; uniform vec2 uExpr;`)
+uniform vec3 uSuit; uniform vec3 uEmber; uniform vec3 uPetal; uniform vec3 uInk;
+uniform sampler2D uLogoMap; uniform vec4 uLogo; uniform vec2 uExpr; uniform vec2 uDots;
+float hash12(vec2 p) { vec3 p3 = fract(vec3(p.xyx) * 0.1031); p3 += dot(p3, p3.yzx + 33.33); return fract((p3.x + p3.y) * p3.z); }`)
       .replace('#include <color_fragment>', `
 #ifdef USE_COLOR
   float e = clamp(vColor.r, 0.0, 1.0);
+  float glove = clamp(vColor.g, 0.0, 1.0);
 #else
-  float e = 0.0;
+  float e = 0.0; float glove = 0.0;
 #endif
-  diffuseColor.rgb = mix(uSuit, uEmber, e);
+  // ember: a comic gradient, softened a little less than the raw ramp
+  // (blended in display space: a linear blend of orange into white goes pink in the middle)
+  diffuseColor.rgb = pow(mix(pow(uSuit, vec3(1.0 / 2.2)), pow(uEmber, vec3(1.0 / 2.2)), smoothstep(0.0, 1.0, e)), vec3(2.2));
+  // the glove cuff: a thin ink line where the glove meets the sleeve
+  float cuff = 1.0 - smoothstep(0.0, fwidth(glove) * 1.5 + 0.02, abs(glove - 0.5));
+  diffuseColor.rgb = mix(diffuseColor.rgb, uInk, cuff * 0.85);
   vec2 luv = vec2((vRest.x - uLogo.x) / uLogo.z + 0.5, (vRest.y - uLogo.y) / uLogo.w + 0.5);
-  // squint: compress each wing towards the glyph's horizontal axis
-  luv.y = 0.5 + (luv.y - 0.5) / max(0.05, 1.0 - 0.6 * uExpr.x);
+  vec2 puv = luv;
+  // squint: compress each wing towards the glyph's horizontal axis (the nostrils stay)
+  puv.y = 0.5 + (puv.y - 0.5) / max(0.05, 1.0 - 0.6 * uExpr.x);
   float inside = step(0.0, luv.x) * step(luv.x, 1.0) * step(0.0, luv.y) * step(luv.y, 1.0) * smoothstep(0.15, 0.4, vRestN.z) * step(${(cy - meta.face.height * 0.75).toFixed(4)}, vRest.y);
-  float petal = texture2D(uLogoMap, luv).a * inside;
-  diffuseColor.rgb = mix(diffuseColor.rgb, uPetal, petal);`)
+  vec4 lw = texture2D(uLogoMap, puv);
+  vec4 ln = texture2D(uLogoMap, luv);
+  float petal = lw.a * lw.r * inside;
+  float nostril = ln.a * (1.0 - ln.r) * inside;
+  diffuseColor.rgb = mix(diffuseColor.rgb, uPetal, petal);
+  diffuseColor.rgb = mix(diffuseColor.rgb, uInk, nostril);`)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
-  totalEmissiveRadiance += uPetal * petal * (0.08 + uExpr.y);`)
+  totalEmissiveRadiance += uPetal * petal * (0.12 + uExpr.y);`)
+      .replace('#include <opaque_fragment>', `
+  // halftone in the shade, by how much darker than its own colour this pixel is lit
+  float base = max(0.02, dot(diffuseColor.rgb, vec3(0.299, 0.587, 0.114)));
+  float lit = dot(outgoingLight, vec3(0.299, 0.587, 0.114)) / base;
+  vec2 cell = mat2(0.7071, -0.7071, 0.7071, 0.7071) * gl_FragCoord.xy / uDots.x;
+  float rad = clamp((0.95 - lit) * 0.9, 0.0, 0.48) * (1.0 - petal);
+  float dotm = 1.0 - smoothstep(rad - 0.08, rad + 0.08, length(fract(cell) - 0.5));
+  outgoingLight *= 1.0 - dotm * uDots.y;
+  // print grain
+  outgoingLight *= 0.985 + 0.03 * hash12(floor(gl_FragCoord.xy));
+  #include <opaque_fragment>`)
   }
   return { material: m, uniforms }
+}
+
+/** the ink outline: the same skinned mesh, pushed out along its normals and drawn inside-out in ink */
+function outlineMaterial(thickness: number) {
+  const m = new THREE.MeshBasicMaterial({ color: HERO_COLORS.ink, side: THREE.BackSide })
+  m.onBeforeCompile = (sh) => {
+    sh.uniforms.uInkW = { value: thickness }
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', '#include <common>\nuniform float uInkW;')
+      .replace('#include <skinning_vertex>', '#include <skinning_vertex>\ntransformed += normalize(objectNormal) * uInkW;')
+  }
+  return m
 }
 
 // ------------------------------------------------------------------------------------------------ the rig instance
@@ -145,19 +222,28 @@ export class HeroRig {
     this.root.add(model)
     const { material, uniforms } = suitMaterial(meta)
     this.uniforms = uniforms
+    const skinned: THREE.SkinnedMesh[] = []
     model.traverse((o) => {
       if ((o as THREE.Bone).isBone) {
         const b = o as THREE.Bone
         this.bones[norm(b.name)] = b
         this.rest.set(b, { q: b.quaternion.clone(), p: b.position.clone() })
       }
-      if ((o as THREE.SkinnedMesh).isSkinnedMesh) {
-        const sm = o as THREE.SkinnedMesh
-        sm.material = material
-        sm.castShadow = true
-        sm.frustumCulled = false
-      }
+      if ((o as THREE.SkinnedMesh).isSkinnedMesh) skinned.push(o as THREE.SkinnedMesh)
     })
+    for (const sm of skinned) {
+      sm.material = material
+      sm.castShadow = true
+      sm.frustumCulled = false
+      // the ink line around him: ~3.5 mm, in model units
+      const ink = new THREE.SkinnedMesh(sm.geometry, outlineMaterial(0.0035 / this.scale))
+      ink.bind(sm.skeleton, sm.bindMatrix)
+      ink.position.copy(sm.position)
+      ink.quaternion.copy(sm.quaternion)
+      ink.scale.copy(sm.scale)
+      ink.frustumCulled = false
+      sm.parent!.add(ink)
+    }
   }
 
   b(name: string) {
@@ -171,6 +257,8 @@ export class HeroRig {
       b.quaternion.copy(r.q)
       b.position.copy(r.p)
     }
+    this.b('LeftHand').scale.setScalar(HAND_SCALE)
+    this.b('RightHand').scale.setScalar(HAND_SCALE)
     this.root.updateMatrixWorld(true)
   }
 
@@ -216,12 +304,14 @@ export class HeroRig {
     // head and neck
     for (const [bone, share] of [['Neck', 0.4], ['Head', 0.6]] as const) {
       this.rotAxis(bone, [0, 1, 0], p.yaw * share)
-      this.rotAxis(bone, [1, 0, 0], p.pitch * share)
+      this.rotAxis(bone, [1, 0, 0], (p.pitch + HEAD_LEVEL) * share)
       this.rotAxis(bone, [0, 0, 1], -p.roll * share)
     }
-    // shoulders
-    this.rotAxis('LeftShoulder', [0, 0, 1], p.shrug + br * 0.015)
-    this.rotAxis('RightShoulder', [0, 0, 1], -(p.shrug + br * 0.015))
+    // shoulders: relaxed and a little rounded forward when seated (narrower in front view, like the reference)
+    this.rotAxis('LeftShoulder', [0, 1, 0], -PROTRACT)
+    this.rotAxis('RightShoulder', [0, 1, 0], PROTRACT)
+    this.rotAxis('LeftShoulder', [0, 0, 1], p.shrug - SETTLE + br * 0.015)
+    this.rotAxis('RightShoulder', [0, 0, 1], -(p.shrug - SETTLE + br * 0.015))
     this.arm('L', p.L)
     this.arm('R', p.R)
   }
@@ -283,21 +373,38 @@ export class HeroRig {
   private fingers(side: Side, h: HandPose) {
     const s = side === 'L' ? 'Left' : 'Right'
     const f = this.handFrame(side)
-    const axis = new THREE.Vector3().crossVectors(f.palm, f.dir).normalize() // curls fingers toward the palm
-    const rest = 0.05 // a relaxed hand is never dead straight
-    for (const finger of ['Index', 'Middle', 'Ring', 'Pinky']) {
+    // a positive turn about dir x palm moves the fingertips towards the palm side (checked in the hand lab)
+    const axis = new THREE.Vector3().crossVectors(f.dir, f.palm).normalize()
+    // towards the thumb side of the hand: pinky knuckle -> index knuckle
+    const across = this.wp(`${s}HandIndex1`).sub(this.wp(`${s}HandPinky1`)).normalize()
+    // a relaxed hand cascades: the little finger curls a bit more than the index
+    const relax = { Index: 0.06, Middle: 0.1, Ring: 0.14, Pinky: 0.2 } as const
+    // MakeHuman's rest hand is splayed: bring the fingers together (more so as the hand closes), about the palm normal
+    for (const finger of ['Index', 'Middle', 'Ring', 'Pinky'] as const) {
+      const fd = this.wp(`${s}Hand${finger}2`).sub(this.wp(`${s}Hand${finger}1`))
+      fd.sub(f.palm.clone().multiplyScalar(fd.dot(f.palm))).normalize()
+      const target = { Index: 0.1, Middle: 0.0, Ring: -0.08, Pinky: -0.16 }[finger]   // a slight fan, across-wise
+      const want = f.dir.clone().add(across.clone().multiplyScalar(target * (1 - h.curl * 0.8))).normalize()
+      let ang = Math.acos(THREE.MathUtils.clamp(fd.dot(want), -1, 1))
+      if (new THREE.Vector3().crossVectors(fd, want).dot(f.palm) < 0) ang = -ang
+      this.rotW(this.b(`${s}Hand${finger}1`), new THREE.Quaternion().setFromAxisAngle(f.palm, ang * (0.6 + 0.4 * h.curl)))
+    }
+    for (const finger of ['Index', 'Middle', 'Ring', 'Pinky'] as const) {
       const c = finger === 'Index' ? h.curl * (1 - (h.point ?? 0)) : h.curl
-      const spread = { Index: 0, Middle: 0.06, Ring: 0.12, Pinky: 0.2 }[finger]!
-      for (const [j, k] of [[1, 1.25], [2, 1.55], [3, 1.0]] as const) {
-        this.rotW(this.b(`${s}Hand${finger}${j}`), new THREE.Quaternion().setFromAxisAngle(axis, (rest + spread * 0.5) + c * k))
+      // knuckle, middle joint, tip joint: a closed fist is about 85, 100 and 65 degrees
+      for (const [j, k] of [[1, 1.5], [2, 1.75], [3, 1.1]] as const) {
+        this.rotW(this.b(`${s}Hand${finger}${j}`), new THREE.Quaternion().setFromAxisAngle(axis, relax[finger] * (1 - c) + c * k))
       }
     }
-    // thumb: fold across the palm as the hand closes
-    const tAxis = f.dir.clone()
-    for (const [j, k] of [[1, 0.35], [2, 0.55], [3, 0.6]] as const) {
-      this.rotW(this.b(`${s}HandThumb${j}`), new THREE.Quaternion().setFromAxisAngle(side === 'L' ? tAxis : tAxis.clone().negate(), h.curl * k * 0.8))
-      this.rotW(this.b(`${s}HandThumb${j}`), new THREE.Quaternion().setFromAxisAngle(axis, 0.1 + h.curl * k * 0.6))
+    // thumb: each joint aimed in the hand's own frame. Open: alongside the fingers, a little out to the side.
+    // Closed: the base swings in front of the palm and the end folds across the fingers.
+    const mix = (a: number[], b: number[], t: number) => {
+      const v = (w: number[]) => f.dir.clone().multiplyScalar(w[0]).add(across.clone().multiplyScalar(w[1])).add(f.palm.clone().multiplyScalar(w[2]))
+      return v(a).normalize().lerp(v(b).normalize(), t).normalize()
     }
+    const t = Math.min(1, h.curl * 1.1)
+    this.aim(`${s}HandThumb1`, `${s}HandThumb2`, mix([0.6, 0.65, 0.25], [0.6, 0.0, 0.5], t))
+    this.aim(`${s}HandThumb2`, `${s}HandThumb3`, mix([0.75, 0.55, 0.05], [0.1, -0.85, 0.25], t))
   }
 
   /** mask expression: squint 0..1, glow 0..1 */

@@ -15,7 +15,13 @@ export interface Shot {
   fov: number
 }
 export const SHOTS = {
-  /** the creator desk shot: centred, desk in the lower third, the wall rising behind */
+  /**
+   * Matched to the Amber backdrop plate (public/persona/backdrops/amber-desk.png, the owner's image): a level 24-degree
+   * lens 2.6 m back puts the desk's back edge at 1268/1672 of the frame and the top of his head at 400/1672, as in the
+   * owner's reference (video/persona/reference/hero-at-desk.png).
+   */
+  plate: { pos: [0, 1.023, 2.6], look: [0, 1.023, 0], fov: 23.6 } as Shot,
+  /** the creator desk shot in the procedural room: centred, desk in the lower third, the wall rising behind */
   desk: { pos: [0, 1.2, 3.0], look: [0, 1.25, 0], fov: 38 } as Shot,
   /** closer, chest up */
   medium: { pos: [0, 1.22, 2.1], look: [0, 1.15, 0], fov: 34 } as Shot,
@@ -94,11 +100,31 @@ function Desk() {
   )
 }
 
+/**
+ * For plates: the plate already has the desk, so the 3D desk is invisible. It only writes depth, hiding him below the
+ * desk's back edge, and catches the shadows of his hands and arms on the desktop.
+ */
+function DeskOccluder() {
+  const occ = useMemo(() => new THREE.MeshBasicMaterial({ colorWrite: false }), [])
+  const zc = (DESK.z0 + 2.4) / 2
+  return (
+    <group>
+      <mesh position={[0, DESK.top / 2, zc]} material={occ} renderOrder={-1}>
+        <boxGeometry args={[6, DESK.top, 2.4 - DESK.z0]} />
+      </mesh>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, DESK.top + 0.001, zc]} receiveShadow>
+        <planeGeometry args={[6, 2.4 - DESK.z0]} />
+        <shadowMaterial opacity={0.38} color="#1a0c04" />
+      </mesh>
+    </group>
+  )
+}
+
 function Lights({ look }: { look: 'amber' | 'lab' }) {
   const amber = look === 'amber'
   const key = useMemo(() => {
-    const l = new THREE.DirectionalLight(amber ? '#ffe4c8' : '#ffffff', amber ? 2.4 : 2.2)
-    l.position.set(-2.2, 3.2, 3.6)
+    const l = new THREE.DirectionalLight('#ffffff', amber ? 2.3 : 2.2)
+    l.position.set(-3.2, 2.8, 2.6)
     l.castShadow = true
     l.shadow.mapSize.set(2048, 2048)
     const c = l.shadow.camera as THREE.OrthographicCamera
@@ -110,13 +136,13 @@ function Lights({ look }: { look: 'amber' | 'lab' }) {
   }, [amber])
   return (
     <>
-      <hemisphereLight args={[amber ? '#ffd2a6' : '#f4f6ff', amber ? '#2a160b' : '#cfcfd4', amber ? 0.75 : 1.0]} />
+      <hemisphereLight args={[amber ? '#fff6ee' : '#f4f6ff', amber ? '#3a2412' : '#cfcfd4', amber ? 0.4 : 0.6]} />
       <primitive object={key} />
       <primitive object={key.target} />
       {/* rim from the glowing shelves behind */}
-      <directionalLight position={[2.4, 2.6, -3.5]} intensity={amber ? 3.2 : 1.6} color={amber ? '#ffa24a' : '#e8f0ff'} />
-      <directionalLight position={[-2.6, 2.0, -3.2]} intensity={amber ? 2.2 : 1.2} color={amber ? '#ff9a3c' : '#e8f0ff'} />
-      <directionalLight position={[3, 1.4, 2.5]} intensity={amber ? 0.5 : 0.8} color={amber ? '#ffd9b0' : '#ffffff'} />
+      <directionalLight position={[2.4, 2.6, -3.5]} intensity={amber ? 0.9 : 0.6} color={amber ? '#ffb35c' : '#e8f0ff'} />
+      <directionalLight position={[-2.6, 2.0, -3.2]} intensity={amber ? 0.7 : 0.5} color={amber ? '#ffa04a' : '#e8f0ff'} />
+      <directionalLight position={[3, 1.4, 2.5]} intensity={amber ? 0.35 : 0.5} color={amber ? '#ffe2c4' : '#ffffff'} />
     </>
   )
 }
@@ -287,20 +313,27 @@ function compassTexture(amber: boolean) {
 }
 
 // ------------------------------------------------------------------------------------------------ the whole set
-export function HeroStage({ perf, shot = SHOTS.desk, look = 'amber', backdrop }: {
+export function HeroStage({ perf, shot, look = 'amber', backdrop, matte }: {
   perf: Performance
   shot?: Shot
   look?: 'amber' | 'lab'
-  /** a plate of the empty room (public/ path). Without one, the procedural Atlas is drawn. */
+  /** a plate of the empty room (public/ path), e.g. 'persona/backdrops/amber-desk.png'. Without one (and without
+   * `matte`), the procedural Atlas is drawn. */
   backdrop?: string
+  /** solid magenta behind him (for measuring his silhouette against the reference) */
+  matte?: boolean
 }) {
+  const plated = !!backdrop || !!matte
+  shot = shot ?? (plated ? SHOTS.plate : SHOTS.desk)
   const asset = useHeroAsset()
   const rig = useMemo(() => (asset ? new HeroRig(asset.scene, asset.meta) : null), [asset])
   const { width, height } = useVideoConfig()
   const amber = look === 'amber'
   return (
     <AbsoluteFill style={{ background: amber ? '#120a05' : '#ecebe8' }}>
-      {backdrop ? (
+      {matte ? (
+        <AbsoluteFill style={{ background: '#ff00ff' }} />
+      ) : backdrop ? (
         <Img src={staticFile(backdrop)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
       ) : (
         // the room in its own canvas, softened a touch: depth of field for free, and no shimmer from tiny bottles
@@ -318,16 +351,18 @@ export function HeroStage({ perf, shot = SHOTS.desk, look = 'amber', backdrop }:
         </AbsoluteFill>
       )}
       <AbsoluteFill>
-        <ThreeCanvas width={width} height={height} shadows gl={{ antialias: true, alpha: true }}>
+        <ThreeCanvas width={width} height={height} shadows flat gl={{ antialias: true, alpha: true }}>
           <Cam shot={shot} />
           <Lights look={look} />
-          <Desk />
+          {plated ? <DeskOccluder /> : <Desk />}
           {rig && <Hero rig={rig} perf={perf} />}
-          {/* a shadow catcher on the floor under the desk (the backdrop has its own floor) */}
-          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.001, 0.2]} receiveShadow>
-            <planeGeometry args={[4, 4]} />
-            <shadowMaterial opacity={0.35} />
-          </mesh>
+          {!plated && (
+            // a shadow catcher on the floor under the desk
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.001, 0.2]} receiveShadow>
+              <planeGeometry args={[4, 4]} />
+              <shadowMaterial opacity={0.35} />
+            </mesh>
+          )}
         </ThreeCanvas>
       </AbsoluteFill>
     </AbsoluteFill>

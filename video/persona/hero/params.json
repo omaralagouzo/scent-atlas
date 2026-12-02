@@ -1,0 +1,310 @@
+{
+ "head": {
+  "w": 0.195,
+  "h": 0.255,
+  "d": 0.215,
+  "chin_drop": 0.0,
+  "up_frac": 0.5,
+  "jaw": 0.42,
+  "jaw_pow": 1.0,
+  "nose": 0.012,
+  "nose_z": 0.42,
+  "logo_y": 0.49,
+  "logo_w": 0.78,
+  "shift_y": 0.02
+ },
+ "neck": {
+  "w": 0.14,
+  "depth_ratio": 0.95,
+  "rise": 0.03
+ },
+ "traps": {
+  "join": 0.012,
+  "slope": 0.4,
+  "split": 1.6,
+  "smooth": 6,
+  "reach": 0.3,
+  "round_from": 0.19,
+  "round": 3.5
+ },
+ "targets": {
+  "torso-vshape-incr": 0.5,
+  "torso-muscle-pectoral-incr": 0.8,
+  "torso-muscle-dorsi-incr": 0.5,
+  "measure-waist-circ-decr": 0.3,
+  "measure-neck-circ-incr": 0.6,
+  "l-upperarm-muscle-incr": 0.6,
+  "r-upperarm-muscle-incr": 0.6,
+  "l-lowerarm-muscle-incr": 0.4,
+  "r-lowerarm-muscle-incr": 0.4,
+  "l-upperleg-muscle-incr": 0.4,
+  "r-upperleg-muscle-incr": 0.4,
+  "measure-shoulder-dist-decr": 0.85,
+  "l-upperarm-shoulder-muscle-decr": 0.3,
+  "r-upperarm-shoulder-muscle-decr": 0.3,
+  "measure-neck-height-decr": 0.8
+ },
+ "gradient": {
+  "top": 0.035,
+  "bottom": -0.12
+ },
+ "head_trace": {
+  "_note": "Traced by hand from the owner's drawings (2026-12-02). front: video/persona/reference/hero-at-desk.png, half-width (px) of the mask from the centre line x=471, by row y; ears excluded. side: character-sheet.png, third figure (facing left), front and back edge x (px) by row y; the face line leaves out the nose (added as a bump); below the skull base the back edge is the jaw line. neck_x: centre of the neck in the side view.",
+  "front": {
+   "top": 397,
+   "chin": 719,
+   "hw": [
+    [
+     397,
+     0
+    ],
+    [
+     400,
+     30
+    ],
+    [
+     405,
+     48
+    ],
+    [
+     410,
+     63
+    ],
+    [
+     420,
+     80
+    ],
+    [
+     430,
+     93
+    ],
+    [
+     440,
+     100
+    ],
+    [
+     450,
+     105
+    ],
+    [
+     470,
+     111
+    ],
+    [
+     500,
+     114
+    ],
+    [
+     530,
+     114
+    ],
+    [
+     550,
+     113
+    ],
+    [
+     575,
+     110
+    ],
+    [
+     600,
+     106
+    ],
+    [
+     630,
+     101
+    ],
+    [
+     650,
+     93
+    ],
+    [
+     670,
+     83
+    ],
+    [
+     690,
+     67
+    ],
+    [
+     700,
+     58
+    ],
+    [
+     710,
+     47
+    ],
+    [
+     716,
+     36
+    ],
+    [
+     719,
+     26
+    ]
+   ]
+  },
+  "side": {
+   "top": 138.5,
+   "chin": 232,
+   "neck_x": 766,
+   "front": [
+    [
+     138.5,
+     757
+    ],
+    [
+     140,
+     748
+    ],
+    [
+     145,
+     733
+    ],
+    [
+     150,
+     724
+    ],
+    [
+     155,
+     718
+    ],
+    [
+     160,
+     715
+    ],
+    [
+     170,
+     711
+    ],
+    [
+     180,
+     711
+    ],
+    [
+     188,
+     713
+    ],
+    [
+     195,
+     713.5
+    ],
+    [
+     203,
+     714
+    ],
+    [
+     210,
+     716
+    ],
+    [
+     220,
+     718
+    ],
+    [
+     228,
+     719.5
+    ],
+    [
+     232,
+     722
+    ]
+   ],
+   "back": [
+    [
+     138.5,
+     757
+    ],
+    [
+     140,
+     772
+    ],
+    [
+     145,
+     780
+    ],
+    [
+     150,
+     785
+    ],
+    [
+     155,
+     790
+    ],
+    [
+     160,
+     793
+    ],
+    [
+     170,
+     796
+    ],
+    [
+     180,
+     796.5
+    ],
+    [
+     190,
+     794
+    ],
+    [
+     195,
+     792
+    ],
+    [
+     201,
+     790
+    ],
+    [
+     203,
+     769
+    ],
+    [
+     206,
+     768
+    ],
+    [
+     211,
+     765
+    ],
+    [
+     218,
+     758
+    ],
+    [
+     224,
+     751
+    ],
+    [
+     230,
+     740
+    ],
+    [
+     232,
+     733
+    ]
+   ]
+  },
+  "ears": {
+   "front_y": [
+    548,
+    628
+   ],
+   "out_px": 7,
+   "side_x": [
+    765,
+    777
+   ],
+   "side_y": [
+    180,
+    206
+   ]
+  },
+  "nose": {
+   "front_y": 640,
+   "front_w": 36,
+   "front_h": 46,
+   "out_side_px": 4
+  }
+ }
+}
