@@ -74,8 +74,11 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
       answered or turned on the spot by the next line ("Original, or twin? Most people pick the twin. And here's
       why…"), never as a pause that sounds like a sign-off.
 14. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
-15. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a curious storyteller, never
-    hyped. The voice runs at **1.2x** (atempo on the voice only).
+15. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), curious, never hyped.
+    **Content pace, not storytelling** (owner, 2026-12-02: the musk video was "way too slow… it needs to say content
+    and not storytelling"): every line is generated fast with a `fast-paced` delivery tag next to its emotion
+    (`[intrigued, fast-paced]`), never `storytelling` or `measured`, and no "..." pauses; then `tempo: 1.25`.
+    Emotion stays. Scenes are fitted to their line (beat `dur` 30 = "as long as the voice"), no padding.
 16. **No background music.** Sound effects only, landing on the frame where their motion lands.
 17. **Numbers in Geist with tabular figures, never Geist Mono** (the slashed zero was rejected).
 
@@ -295,8 +298,12 @@ Every episode of a series:
 
 - **Model:**
   - `eleven_v4` with delivery tags; CAPS stress a word, but never CAPS a brand name.
-  - `voice = { model: 'eleven_v4', tempo: 1.2 }` in `script.ts`.
-  - The key is a proxy-injected network secret (header `xi-api-key`); run node with `NODE_USE_ENV_PROXY=1`.
+  - `voice = { model: 'eleven_v4', tempo: 1.25 }` in `script.ts`, and `fast-paced` in every line's tag (rule 15).
+  - v4 ignores the API's `speed` setting (tested 2026-12-02: 7.16 s vs 7.31 s at speed 1.2). Pace comes from the
+    delivery tag (`fast-paced` cut a line from 7.2 s to 5.9 s) and from tempo; the musk re-take spoke 89.6 s → 70.8 s.
+  - The key is the `ELEVENLABS_API_KEY` environment variable here (the script reads it; a proxy-injected secret
+    also works with a placeholder).
+  - Run node with `NODE_USE_ENV_PROXY=1`.
 - **Names:**
   - Try the plain spelling first. Add `video/pronunciations.json` (`ipa` for v4) only if the plain read is wrong,
     and check by reading back with Whisper.
@@ -305,6 +312,7 @@ Every episode of a series:
   - Re-take when a line can be misheard badly ("Got a Velixir" → "God of Elixir").
 - **Lines:**
   - One clip per beat in `public/vo/<id>/` (committed, paid once). Re-record one line with `--only <beat>`.
+  - After every take: Whisper read-back, then `python3 scripts/cuecheck.py <story>` (every cue lands on its word).
   - Years before "…" get clipped; a year needs ~0.6s.
 - **Names to watch:** Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit, Le Male (IPA `/mal/`),
   Bujairami (IPA in the file).
@@ -336,6 +344,10 @@ Every episode of a series:
 - **Photos:**
   - Wikimedia rate-limits (429). fimgs note photos (`o.<id>.jpg`) are large and work.
   - Credit CC photos in the caption, not on screen.
+  - **Use the best image for the line, whatever its source** (owner, 2026-12-02: non-commercial storytelling, "use
+    the best images you can possibly get every single time"): brand product shots, press photos and stock are all
+    fine. The image must read instantly as what the voice says ("fabric softener" = a softener bottle, not a woman
+    hanging laundry). Still note the source and credit where we can.
   - Full-screen photos: portrait or large originals (≥1600 px on the long side); small or landscape files go in
     `contain` mode. Store them in `public/img/<story>/` (never committed) with a credits file beside them.
 - **App captures:**
@@ -394,7 +406,7 @@ Every episode of a series:
     60; the 1979 protection is CITES; "more than gold" is sourced (ADW, Nepal 1972); 1 kg ≈ 40 pods of ~25 g.
   - Cue words collide with the voice's emotion tag: "[intrigued]" normalises to "intrigued", so a cue "in" or
     "In" lands on frame 4. Short cues ("it", "a", "A") hit earlier words. Check every cue with a script against the
-    voice manifest before the stills (scratchpad `cuecheck.py`; worth adding to the engine).
+    voice manifest before the stills: `python3 scripts/cuecheck.py <story>` (added 2026-12-02).
   - Grey, low-contrast stock photos read as murky under the warm grade; prefer bright, high-key shots.
   - Crop check: a landscape photo cover-cropped to 9:16 keeps only its centre column (a maid holding towels became
     a black shirt). Look at every photo at its crop in the 1-fps sheet, not at the original.

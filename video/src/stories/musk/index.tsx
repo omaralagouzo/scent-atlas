@@ -81,7 +81,7 @@ function Elon({ dur }: { dur: number }) {
     <AbsoluteFill>
       <FullBleed src={H('elon_musk_portrait_royal_society_2018.jpg')} from={0} to={dur} focus={['50% 25%', '50% 28%']} zoom={[1.02, 1.1]} />
       <Stamp text="WRONG MUSK" at={cMusk + 2} y={1300} />
-      <Lines plate cards={[{ segs: [{ t: 'And no…', cue: 'And' }, { t: 'not this Musk.', big: true, hl: HL.twist, cue: 'not', br: true }], size: 140 }]} />
+      <Lines plate cards={[{ segs: [{ t: 'And no,', cue: 'And' }, { t: 'not this Musk.', big: true, hl: HL.twist, cue: 'not', br: true }], size: 140 }]} />
       <Watermark chip />
       <Sfx at={cMusk + 2} src="stamp-thud" volume={0.5} />
     </AbsoluteFill>
@@ -101,7 +101,7 @@ function Clean({ dur }: { dur: number }) {
       ]} />
       <DustBurst x={540} y={1100} start={cOpposite} count={200} radius={320} />
       <Lines plate cards={[
-        { segs: [{ t: 'You probably think it smells like', cue: 'You' }, { t: 'clean laundry.', big: true, hl: HL.musk, cue: 'clean', br: true }], size: 130 },
+        { segs: [{ t: 'You think it smells like', cue: 'You' }, { t: 'clean laundry.', big: true, hl: HL.musk, cue: 'clean', br: true }], size: 130 },
         { segs: [{ t: 'It started as the', cue: 'started' }, { t: 'exact opposite.', big: true, hl: HL.twist, cue: 'exact', br: true }], size: 130 },
       ]} />
       <Watermark chip />
@@ -124,7 +124,7 @@ function Deer({ dur }: { dur: number }) {
       ]} />
       <Lines plate cards={[
         { segs: [{ t: 'Real musk came from a', cue: 'Real' }, { t: 'small deer,', big: true, hl: HL.num, cue: 'small', br: true }, { t: 'high in the mountains of Asia.', cue: 'high', br: true }], size: 140 },
-        { segs: [{ t: 'A deer…', cue: 'deer', nth: 2 }, { t: 'with fangs.', big: true, hl: HL.twist, cue: 'with', br: true }], size: 150 },
+        { segs: [{ t: 'A deer', cue: 'deer', nth: 2 }, { t: 'with fangs.', big: true, hl: HL.twist, cue: 'with', br: true }], size: 150 },
       ]} />
       <Watermark chip />
       <Sfx at={cDeer - 4} src="whoosh-air" volume={0.25} />
@@ -232,7 +232,7 @@ function Silk({ dur }: { dur: number }) {
 function Josephine({ dur }: { dur: number }) {
   const cNap = useCue('Napoleon', 82)
   const cForty = useCue('Forty', 130)
-  const cPerfumer = useCue('perfumer', 179)
+  const cPerfumer = useCue('dressing', 170)
   return (
     <AbsoluteFill>
       <ImageReel end={dur} shots={[
@@ -243,7 +243,7 @@ function Josephine({ dur }: { dur: number }) {
       <Note x={110} y={1180} w={860} rot={-2} at={cPerfumer + 6} quote="neither scrubbing… nor paint has been able to remove the smell of the good Empress's musk." by="G. W. S. Piesse, The Art of Perfumery, 1862" />
       <Lines plate cards={[
         { segs: [{ t: 'Empress Joséphine filled her rooms with it.', cue: 'Empress' }, { t: 'Napoleon complained.', big: true, hl: HL.num, cue: 'Napoleon', br: true }], size: 110 },
-        { segs: [{ t: 'Forty years after she died,', big: true, hl: HL.gold, cue: 'Forty' }, { t: 'a perfumer wrote, her dressing room still smelled of musk.', cue: 'perfumer', br: true }], size: 96 },
+        { segs: [{ t: 'Forty years after she died,', big: true, hl: HL.gold, cue: 'Forty' }, { t: 'her dressing room still smelled of musk.', cue: 'dressing', br: true }], size: 96 },
       ]} />
       <Watermark chip />
       <Sfx at={cNap - 4} src="card-swipe" volume={0.25} />
@@ -358,7 +358,7 @@ function Laundry({ dur }: { dur: number }) {
       ]} />
       <DustWords keys={[{ at: cThat + 2, text: 'MUSK' }]} cx={540} cy={1180} size={260} weight={800} maxWidth={940} step={3} morph={12} scatter={420} />
       <Lines plate cards={[
-        { segs: [{ t: 'Today, synthetic musk is in perfume, in shampoo, and in your', cue: 'Today' }, { t: 'fabric softener.', big: true, hl: HL.musk, cue: 'fabric', br: true }], size: 120 },
+        { segs: [{ t: 'Today, synthetic musk is in perfume, shampoo, and your', cue: 'Today' }, { t: 'fabric softener.', big: true, hl: HL.musk, cue: 'fabric', br: true }], size: 120 },
         { segs: [{ t: 'That clean laundry smell?', cue: 'That', nth: 1 }, { t: "That's musk.", big: true, hl: HL.twist, cue: "That's", br: true }], size: 150 },
       ]} />
       <Watermark chip />
@@ -380,8 +380,8 @@ function Data() {
       </div>
       <DustBurst x={420} y={730} start={cFifty} count={220} radius={300} />
       <Lines cards={[
-        { segs: [{ t: "It's now the", cue: "It's" }, { t: 'most-used note', big: true, hl: HL.twist, cue: 'most-used', br: true }, { t: 'in our catalogue:', cue: 'in', br: true }], size: 130 },
-        { segs: [{ t: 'in', cue: 'in', nth: 2 }, { t: '52,432 perfumes.', big: true, hl: HL.num, cue: 'fifty-two' }, { t: 'More than vanilla. More than rose.', cue: 'More', br: true }], size: 120 },
+        { segs: [{ t: "It's now the", cue: "It's" }, { t: 'most-used note', big: true, hl: HL.twist, cue: 'most-used', br: true }, { t: 'in our catalogue:', cue: 'our', br: true }], size: 130 },
+        { segs: [{ t: 'in', cue: 'in', nth: 3 }, { t: '52,432 perfumes.', big: true, hl: HL.num, cue: 'fifty-two' }, { t: 'More than vanilla. More than rose.', cue: 'More', br: true }], size: 120 },
       ]} />
       <Watermark />
       <Sfx at={cMost} src="ticks" volume={0.22} dur={8 * 7 + 24} />
@@ -452,20 +452,20 @@ function End() {
 }
 
 export const beats: Beat[] = [
-  { id: 'hook', dur: 115, Comp: Hook, vo: script.hook },
-  { id: 'elon', dur: 90, Comp: Elon, enter: 'cut', vo: script.elon },
-  { id: 'clean', dur: 170, Comp: Clean, enter: 'cut', vo: script.clean },
-  { id: 'deer', dur: 200, Comp: Deer, enter: 'blur', enterDur: 8, vo: script.deer },
-  { id: 'pod', dur: 200, Comp: Pod, enter: 'cut', vo: script.pod },
-  { id: 'gold', dur: 120, Comp: Gold, enter: 'blur', enterDur: 8, vo: script.gold },
-  { id: 'silk', dur: 190, Comp: Silk, enter: 'blur', enterDur: 8, vo: script.silk },
-  { id: 'josephine', dur: 280, Comp: Josephine, enter: 'cut', vo: script.josephine },
-  { id: 'protected', dur: 190, Comp: Protected, enter: 'cut', vo: script.protected },
-  { id: 'tnt', dur: 260, Comp: Tnt, enter: 'cut', vo: script.tnt },
-  { id: 'nobel', dur: 200, Comp: Nobel, enter: 'cut', vo: script.nobel },
-  { id: 'laundry', dur: 220, Comp: Laundry, enter: 'cut', vo: script.laundry },
-  { id: 'data', dur: 220, Comp: Data, enter: 'blur', enterDur: 8, vo: script.data },
-  { id: 'app', dur: 150, Comp: App, enter: 'blur', vo: script.app },
-  { id: 'cta', dur: 120, Comp: Cta, enter: 'blur', vo: script.cta },
+  { id: 'hook', dur: 30, Comp: Hook, vo: script.hook },
+  { id: 'elon', dur: 30, Comp: Elon, enter: 'cut', vo: script.elon },
+  { id: 'clean', dur: 30, Comp: Clean, enter: 'cut', vo: script.clean },
+  { id: 'deer', dur: 30, Comp: Deer, enter: 'blur', enterDur: 8, vo: script.deer },
+  { id: 'pod', dur: 30, Comp: Pod, enter: 'cut', vo: script.pod },
+  { id: 'gold', dur: 30, Comp: Gold, enter: 'blur', enterDur: 8, vo: script.gold },
+  { id: 'silk', dur: 30, Comp: Silk, enter: 'blur', enterDur: 8, vo: script.silk },
+  { id: 'josephine', dur: 30, Comp: Josephine, enter: 'cut', vo: script.josephine },
+  { id: 'protected', dur: 30, Comp: Protected, enter: 'cut', vo: script.protected },
+  { id: 'tnt', dur: 30, Comp: Tnt, enter: 'cut', vo: script.tnt },
+  { id: 'nobel', dur: 30, Comp: Nobel, enter: 'cut', vo: script.nobel },
+  { id: 'laundry', dur: 30, Comp: Laundry, enter: 'cut', vo: script.laundry },
+  { id: 'data', dur: 30, Comp: Data, enter: 'blur', enterDur: 8, vo: script.data },
+  { id: 'app', dur: 30, Comp: App, enter: 'blur', vo: script.app },
+  { id: 'cta', dur: 30, Comp: Cta, enter: 'blur', vo: script.cta },
   { id: 'end', dur: 75, Comp: End, enter: 'dust' },
 ]

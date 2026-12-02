@@ -21,22 +21,25 @@
 // - Catalogue (scripts/fetch_assets.py story_musk): Musk is the most-used note, 52,432 of 140,297 perfumes (vanilla
 //   39,190, rose 29,399).
 
-export const voice = { model: 'eleven_v4', tempo: 1.2 }
+// v3 (owner, 2026-12-02): "way too slow… content, not storytelling". eleven_v4 ignores the speed setting, so the
+// pace comes from the delivery direction ("fast-paced" on every line, no "storytelling", no "..." pauses), a slightly
+// tighter text, then tempo 1.25; scenes are fitted to their line (no padding past the voice).
+export const voice = { model: 'eleven_v4', tempo: 1.25 }
 
 export const script: Record<string, string> = {
-  hook: '[intrigued] Most people have no idea what musk actually is.',
-  elon: '[curious] And no... not this Musk.',
-  clean: '[intrigued] You probably think it smells like clean laundry. It started as the exact opposite.',
-  deer: '[warm, storytelling] Real musk came from a small deer, high in the mountains of Asia. A deer... with fangs.',
-  pod: '[measured] Only the males carry it, in a pod of about twenty-five grams. One kilo took more than forty of them.',
-  gold: '[intrigued] And for centuries, it was worth more than its weight in gold.',
-  silk: '[curious] Seventeen centuries ago, a merchant on the Silk Road wrote home about thirty-two pods of musk.',
-  josephine: "[warm, storytelling] Empress Joséphine filled her rooms with it. Napoleon complained. Forty years after she died, a perfumer wrote, her dressing room still smelled of musk.",
-  protected: '[thoughtful] But it cost so many deer that, by nineteen seventy-nine, every musk deer species was protected.',
-  tnt: '[intrigued] The rescue came from the strangest place. In eighteen eighty-eight, a chemist chasing a stronger explosive made the first synthetic musk instead.',
-  nobel: '[curious] Then another chemist cracked the real molecule: a giant ring of carbon. He later won a Nobel Prize.',
-  laundry: "[warm] Today, synthetic musk is in perfume, in shampoo, and in your fabric softener. That clean laundry smell? That's musk.",
-  data: "[measured] It's now the most-used note in our catalogue: in fifty-two thousand perfumes. More than vanilla. More than rose.",
-  app: '[warm] Open musk in the Scent Atlas notes library, and see every perfume built around it.',
-  cta: '[friendly] Comment your favourite musk perfume. And follow for the next one.',
+  hook: '[intrigued, fast-paced] Most people have no idea what musk actually is.',
+  elon: '[playful, fast-paced] And no, not this Musk.',
+  clean: '[intrigued, fast-paced] You think it smells like clean laundry. It started as the exact opposite.',
+  deer: '[excited, fast-paced] Real musk came from a small deer, high in the mountains of Asia. A deer with fangs.',
+  pod: '[intrigued, fast-paced] Only the males carry it, in a pod of about twenty-five grams. One kilo took more than forty of them.',
+  gold: '[excited, fast-paced] And for centuries, it was worth more than its weight in gold.',
+  silk: '[curious, fast-paced] Seventeen centuries ago, a merchant on the Silk Road wrote home about thirty-two pods of musk.',
+  josephine: '[excited, fast-paced] Empress Joséphine filled her rooms with it. Napoleon complained. Forty years after she died, her dressing room still smelled of musk.',
+  protected: '[serious, fast-paced] But it cost so many deer that, by nineteen seventy-nine, every musk deer species was protected.',
+  tnt: '[intrigued, fast-paced] The rescue came from the strangest place. In eighteen eighty-eight, a chemist chasing a stronger explosive made the first synthetic musk instead.',
+  nobel: '[curious, fast-paced] Then another chemist cracked the real molecule: a giant ring of carbon. He later won a Nobel Prize.',
+  laundry: "[excited, fast-paced] Today, synthetic musk is in perfume, shampoo, and your fabric softener. That clean laundry smell? That's musk.",
+  data: "[intrigued, fast-paced] It's now the most-used note in our catalogue: in fifty-two thousand perfumes. More than vanilla. More than rose.",
+  app: '[warm, fast-paced] Open musk in the Scent Atlas notes library, and see every perfume built around it.',
+  cta: '[friendly, fast-paced] Comment your favourite musk perfume. And follow for the next one.',
 }
