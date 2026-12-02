@@ -527,7 +527,27 @@ def story_jeremy_fragrance(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance}
+def story_musk(db: sqlite3.Connection, api: str) -> dict:
+    """What musk really is (owner brief 2026-12-02): musk's rank among notes by the number of perfumes listing it,
+    the musk family's reach, and white musk by decade. History facts are cited in script.ts."""
+    one = lambda q, *a: db.execute(q, a).fetchone()[0]
+    top = [{"name": r[0], "perfumes": r[1]} for r in db.execute(
+        "select n.name, count(distinct pn.perfume_id) c from perfume_notes pn join notes n on n.id=pn.note_id group by n.id order by c desc limit 8")]
+    fam = [r[0] for r in db.execute("select id from notes where lower(name) like '%musk%'")]
+    white = {str(d): n for d, n in db.execute(
+        "select (p.year/10)*10, count(distinct p.id) from perfume_notes pn join notes n on n.id=pn.note_id join perfumes p on p.id=pn.perfume_id "
+        "where lower(n.name)='white musk' and p.year between 1960 and 2029 group by 1")}
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": one("select count(*) from perfumes"),
+        "top_notes": top,
+        "musk_rank": next(i + 1 for i, t in enumerate(top) if t["name"] == "Musk"),
+        "musk_family_perfumes": one(f"select count(distinct perfume_id) from perfume_notes where note_id in ({','.join(map(str, fam))})"),
+        "white_musk_by_decade": white,
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk}
 
 
 def main() -> None:

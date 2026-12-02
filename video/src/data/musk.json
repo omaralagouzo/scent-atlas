@@ -1,0 +1,49 @@
+{
+ "generated": "2026-12-02",
+ "catalog_count": 140297,
+ "top_notes": [
+  {
+   "name": "Musk",
+   "perfumes": 52432
+  },
+  {
+   "name": "Vanilla",
+   "perfumes": 39190
+  },
+  {
+   "name": "Amber",
+   "perfumes": 39141
+  },
+  {
+   "name": "Bergamot",
+   "perfumes": 38773
+  },
+  {
+   "name": "Sandalwood",
+   "perfumes": 37052
+  },
+  {
+   "name": "Jasmine",
+   "perfumes": 35730
+  },
+  {
+   "name": "Patchouli",
+   "perfumes": 34464
+  },
+  {
+   "name": "Rose",
+   "perfumes": 29399
+  }
+ ],
+ "musk_rank": 1,
+ "musk_family_perfumes": 62686,
+ "white_musk_by_decade": {
+  "1960": 2,
+  "1970": 11,
+  "1980": 20,
+  "1990": 58,
+  "2000": 487,
+  "2010": 2631,
+  "2020": 4186
+ }
+}
