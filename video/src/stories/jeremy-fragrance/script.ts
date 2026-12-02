@@ -24,21 +24,21 @@
 //   (kickstarter.com stats.json; backerkit.com). "Created by Alberto Morillas" (fragrance.one); Morillas made Acqua
 //   di Gio (1996) (catalogue perfumers field).
 
-export const voice = { model: 'eleven_v4', tempo: 1.2 }
+export const voice = { model: 'eleven_v4', tempo: 1.25 } // content pace (playbook rule 15)
 
 export const script: Record<string, string> = {
-  hook: '[excited] This is Jeremy Fragrance. Millions of people let this man decide what they smell like.',
-  series: '[warm] This is Behind the Nose: the people who made fragrance a conversation. Episode one: Jeremy Fragrance.',
-  boyband: '[warm, storytelling] Before fragrance, he was Jeremy Williams, a singer in a German boy band called Part Six.',
-  spark: '[intrigued] Then, on a trip to Hawaii, he walked into an Abercrombie and Fitch store, sprayed with its perfume, Fierce. That, he says, is where he fell in love with fragrance.',
-  first: '[curious] So in twenty fourteen, he filmed his first review: Le Male, against One Million.',
-  award: '[intrigued] Four years later, at Lincoln Center, he won a Fragrance Foundation award... and dropped for ten one-handed push-ups on stage.',
-  power1: '[warm] Then TikTok found him. And one word...',
-  power2: '[intrigued] Became a meme. Today: almost ten million followers, and over two hundred million likes.',
-  taste1: '[curious] So what does he actually wear? His all-time number one, besides his own brand, is Dolce and Gabbana, The One. And Creed Aventus? Cool a hundred years ago... and cool in a hundred years.',
-  taste2: '[thoughtful] Clones? He reviews them, but he says the original deserves the credit. And his one rule: a fragrance can never be too strong.',
-  office: '[intrigued] Then he made his own: Office for Men, by Alberto Morillas, the perfumer behind Acqua di Giò.',
-  raised: '[curious] Almost six thousand people bought it blind. The goal was twenty-five thousand euros. It raised seven hundred and eighty thousand.',
-  app: '[warm] Curious what it smells like? Open Office for Men in Scent Atlas, and see what smells closest.',
-  cta: '[friendly] Which fragrance creator should be episode two? Comment their name. And follow for the next episode.',
+  hook: '[excited, fast-paced] This is Jeremy Fragrance. Millions of people let this man decide what they smell like.',
+  series: '[warm, fast-paced] This is Behind the Nose: the people who made fragrance a conversation. Episode one: Jeremy Fragrance.',
+  boyband: '[warm, fast-paced] Before fragrance, he was Jeremy Williams, a singer in a German boy band called Part Six.',
+  spark: '[intrigued, fast-paced] Then, on a trip to Hawaii, he walked into an Abercrombie and Fitch store, sprayed with its perfume, Fierce. That, he says, is where he fell in love with fragrance.',
+  first: '[curious, fast-paced] So in twenty fourteen, he filmed his first review: Le Male, against One Million.',
+  award: '[intrigued, fast-paced] Four years later, at Lincoln Center, he won a Fragrance Foundation award, and dropped for ten one-handed push-ups on stage.',
+  power1: '[warm, fast-paced] Then TikTok found him. And one word...',
+  power2: '[intrigued, fast-paced] Became a meme. Today: almost ten million followers, and over two hundred million likes.',
+  taste1: '[curious, fast-paced] So what does he actually wear? His all-time number one, besides his own brand, is Dolce and Gabbana, The One. And Creed Aventus? Cool a hundred years ago, and cool in a hundred years.',
+  taste2: '[thoughtful, fast-paced] Clones? He reviews them, but he says the original deserves the credit. And his one rule: a fragrance can never be too strong.',
+  office: '[intrigued, fast-paced] Then he made his own: Office for Men, by Alberto Morillas, the perfumer behind Acqua di Giò.',
+  raised: '[curious, fast-paced] Almost six thousand people bought it blind. The goal was twenty-five thousand euros. It raised seven hundred and eighty thousand.',
+  app: '[warm, fast-paced] Curious what it smells like? Open Office for Men in Scent Atlas, and see what smells closest.',
+  cta: '[friendly, fast-paced] Which fragrance creator should be episode two? Comment their name. And follow for the next episode.',
 }
