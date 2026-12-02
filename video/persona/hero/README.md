@@ -1,5 +1,8 @@
 # The Atlas Hero: our own 3D character, animated in code
 
+> **2026-12-02: the body is now the sculpt** (`../sculpt/`, rigged by `../sculpt/rig_sculpt.py`), shaded soft matte.
+> `build_hero.py` below built the earlier self-made body and is kept for reference. Read `../sculpt/README.md` first.
+
 The page's persona: a masked hero whose face is the Scent Atlas logo. The owner reviews; the hero performs. He is a
 rigged 3D model, posed and animated by the video engine frame by frame, drawn comic style, over the owner's backdrop
 plate. No video-generation models are involved: each video costs only the ElevenLabs voice, and the logo on the mask

@@ -12,7 +12,7 @@ import { beats as sugarEra } from './stories/sugar-era'
 import { beats as velixir } from './stories/velixir'
 import { beats as seriesDemo } from './stories/series-demo'
 import { frontBeats as handFront, sideBeats as handSide, q34Beats as handQ34 } from './stories/hand-lab'
-import { beats as heroTest, handsBeats as heroHands, matteBeats as heroMatte, refBeats as heroRef } from './stories/hero-test'
+import { beats as heroTest, handsBeats as heroHands, matteBeats as heroMatte, refBeats as heroRef, deskSideBeats as heroDeskSide } from './stories/hero-test'
 
 type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]>; voTag?: string }
 
@@ -60,6 +60,7 @@ export function Root() {
       {storyComposition('hero-hands', heroHands)}
       {storyComposition('hero-matte', heroMatte)}
       {storyComposition('hero-ref', heroRef)}
+      {storyComposition('hero-deskside', heroDeskSide)}
       {storyComposition('hand-lab-front', handFront)}
       {storyComposition('hand-lab-side', handSide)}
       {storyComposition('hand-lab-q34', handQ34)}

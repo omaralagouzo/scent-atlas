@@ -9,6 +9,9 @@ import { AbsoluteFill, continueRender, delayRender, Img, staticFile, useCurrentF
 import { HeroRig, loadHero } from './rig'
 import { DESK, poseAt, SEAT, type Performance } from './poses'
 
+/** the hero's height in the video (metres); calibrated against the owner's reference with persona/hero/compare.py */
+export const HERO_HEIGHT = 1.82
+
 export interface Shot {
   pos: [number, number, number]
   look: [number, number, number]
@@ -55,7 +58,7 @@ function Cam({ shot }: { shot: Shot }) {
 }
 
 // ------------------------------------------------------------------------------------------------ hero + desk
-function Hero({ rig, perf }: { rig: HeroRig; perf: Performance }) {
+function Hero({ rig, perf, bones }: { rig: HeroRig; perf: Performance; bones?: boolean }) {
   const frame = useCurrentFrame()
   const { fps } = useVideoConfig()
   useLayoutEffect(() => {
@@ -70,7 +73,19 @@ function Hero({ rig, perf }: { rig: HeroRig; perf: Performance }) {
     rig.apply(pose)
     rig.expr(squint, 0)
   }, [rig, perf, frame, fps])
-  return <primitive object={rig.root} />
+  const helper = useMemo(() => {
+    if (!bones) return null
+    const h = new THREE.SkeletonHelper(rig.root)
+    ;(h.material as THREE.LineBasicMaterial).depthTest = false
+    ;(h.material as THREE.LineBasicMaterial).linewidth = 2
+    return h
+  }, [rig, bones])
+  return (
+    <>
+      <primitive object={rig.root} />
+      {helper && <primitive object={helper} />}
+    </>
+  )
 }
 
 const walnut = new THREE.MeshStandardMaterial({ color: '#3a2214', roughness: 0.38, metalness: 0 })
@@ -124,7 +139,7 @@ function DeskOccluder() {
 function Lights({ look }: { look: 'amber' | 'lab' }) {
   const amber = look === 'amber'
   const key = useMemo(() => {
-    const l = new THREE.DirectionalLight('#ffffff', amber ? 2.0 : 1.9)
+    const l = new THREE.DirectionalLight('#ffffff', amber ? 2.6 : 2.4)
     l.position.set(-3.6, 2.6, 1.7)
     l.castShadow = true
     l.shadow.mapSize.set(2048, 2048)
@@ -137,13 +152,13 @@ function Lights({ look }: { look: 'amber' | 'lab' }) {
   }, [amber])
   return (
     <>
-      <hemisphereLight args={[amber ? '#fff6ee' : '#f4f6ff', amber ? '#3a2412' : '#cfcfd4', amber ? 0.75 : 0.9]} />
+      <hemisphereLight args={[amber ? '#fff6ee' : '#f4f6ff', amber ? '#5a3a22' : '#cfcfd4', amber ? 1.5 : 1.6]} />
       <primitive object={key} />
       <primitive object={key.target} />
       {/* rim from the glowing shelves behind */}
       <directionalLight position={[2.4, 2.6, -3.5]} intensity={amber ? 0.6 : 0.45} color={amber ? '#ffb35c' : '#e8f0ff'} />
       <directionalLight position={[-2.6, 2.0, -3.2]} intensity={amber ? 0.45 : 0.35} color={amber ? '#ffa04a' : '#e8f0ff'} />
-      <directionalLight position={[3, 1.4, 2.5]} intensity={amber ? 0.08 : 0.15} color={amber ? '#ffe2c4' : '#ffffff'} />
+      <directionalLight position={[3, 1.4, 2.5]} intensity={amber ? 0.7 : 0.8} color={amber ? '#ffe9d4' : '#ffffff'} />
     </>
   )
 }
@@ -314,7 +329,7 @@ function compassTexture(amber: boolean) {
 }
 
 // ------------------------------------------------------------------------------------------------ the whole set
-export function HeroStage({ perf, shot, look = 'amber', backdrop, matte }: {
+export function HeroStage({ perf, shot, look = 'amber', backdrop, matte, bones }: {
   perf: Performance
   shot?: Shot
   look?: 'amber' | 'lab'
@@ -323,11 +338,13 @@ export function HeroStage({ perf, shot, look = 'amber', backdrop, matte }: {
   backdrop?: string
   /** solid magenta behind him (for measuring his silhouette against the reference) */
   matte?: boolean
+  /** draw the skeleton over him (debugging poses) */
+  bones?: boolean
 }) {
   const plated = !!backdrop || !!matte
   shot = shot ?? (plated ? SHOTS.plate : SHOTS.desk)
   const asset = useHeroAsset()
-  const rig = useMemo(() => (asset ? new HeroRig(asset.scene, asset.meta) : null), [asset])
+  const rig = useMemo(() => (asset ? new HeroRig(asset.scene, asset.meta, HERO_HEIGHT) : null), [asset])
   const { width, height } = useVideoConfig()
   const amber = look === 'amber'
   return (
@@ -356,7 +373,7 @@ export function HeroStage({ perf, shot, look = 'amber', backdrop, matte }: {
           <Cam shot={shot} />
           <Lights look={look} />
           {plated ? <DeskOccluder /> : <Desk />}
-          {rig && <Hero rig={rig} perf={perf} />}
+          {rig && <Hero rig={rig} perf={perf} bones={bones} />}
           {!plated && (
             // a shadow catcher on the floor under the desk
             <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.001, 0.2]} receiveShadow>

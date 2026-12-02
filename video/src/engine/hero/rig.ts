@@ -66,7 +66,7 @@ const SETTLE = 0.22
 /** MakeHuman's head rests tipped forward; this levels it (pitch 0 = looking straight ahead) */
 const HEAD_LEVEL = 0.08
 /** gloved hero hands are bigger than MakeHuman's */
-const HAND_SCALE = 1.18
+const HAND_SCALE = 1.0
 
 const norm = (n: string) => n.replace(/[^A-Za-z0-9]/g, '').replace(/^mixamorig/, '')
 
@@ -135,8 +135,17 @@ function toonGradient(bands = [0.52, 0.78, 1.0], edges = [0.55, 0.82], soft = 0.
  * The suit, comic style: flat cel bands, the ember gradient and the mask logo from the vertex data, a cuff line where
  * the glove meets the sleeve, halftone dots in the shadow bands and a fine print grain.
  */
-function suitMaterial(meta: HeroMeta) {
-  const m = new THREE.MeshToonMaterial({ color: '#ffffff', vertexColors: true, gradientMap: toonGradient() })
+/**
+ * 'matte' (the owner's choice, 2026-12-02): soft, smooth stylised-3D shading like the reference image, the sculpt's own
+ * forms carrying the definition. 'comic': flat cel bands, halftone and an ink outline (the earlier look).
+ */
+export type HeroStyle = 'matte' | 'comic'
+
+function suitMaterial(meta: HeroMeta, style: HeroStyle = 'matte') {
+  const comic = style === 'comic'
+  const m: THREE.Material = comic
+    ? new THREE.MeshToonMaterial({ color: '#ffffff', vertexColors: true, gradientMap: toonGradient() })
+    : new THREE.MeshStandardMaterial({ color: '#ffffff', vertexColors: true, roughness: 0.78, metalness: 0 })
   const tex = logoTexture()
   const w = meta.face.width
   const [cx, cy] = meta.face.centre
@@ -188,7 +197,7 @@ float hash12(vec2 p) { vec3 p3 = fract(vec3(p.xyx) * 0.1031); p3 += dot(p3, p3.y
   diffuseColor.rgb = pow(mix(pow(uSuit, vec3(1.0 / 2.2)), pow(uEmber, vec3(1.0 / 2.2)), smoothstep(0.0, 1.0, e)), vec3(2.2));
   // the glove cuff: a thin ink line where the glove meets the sleeve
   float cuff = 1.0 - smoothstep(0.0, fwidth(glove) * 1.5 + 0.02, abs(glove - 0.5));
-  diffuseColor.rgb = mix(diffuseColor.rgb, uInk, cuff * 0.85);
+  diffuseColor.rgb = mix(diffuseColor.rgb, uInk, cuff * ${comic ? '0.85' : '0.0'});
   vec2 luv = vec2((vRest.x - uLogo.x) / uLogo.z + 0.5, (vRest.y - uLogo.y) / uLogo.w + 0.5);
   vec2 puv = luv;
   // squint: compress each wing towards the glyph's horizontal axis (the nostrils stay)
@@ -208,13 +217,13 @@ float hash12(vec2 p) { vec3 p3 = fract(vec3(p.xyx) * 0.1031); p3 += dot(p3, p3.y
   float lit = dot(outgoingLight, vec3(0.299, 0.587, 0.114)) / base;
   vec2 cell = mat2(0.7071, -0.7071, 0.7071, 0.7071) * gl_FragCoord.xy / uDots.x;
   // only the deepest shade gets dots, and small ones: a matte print, not blotches
-  float rad = clamp((0.62 - lit) * 1.1, 0.0, 0.42) * (1.0 - petal);
+  float rad = ${comic ? 'clamp((0.62 - lit) * 1.1, 0.0, 0.42)' : '0.0'} * (1.0 - petal);
   float dotm = 1.0 - smoothstep(rad - 0.08, rad + 0.08, length(fract(cell) - 0.5));
   outgoingLight *= 1.0 - dotm * uDots.y;
   // painted-in shade in the creases (the build's cavity map), never on the logo
   outgoingLight *= mix(1.0, vAO, 1.0 - petal);
   // print grain
-  outgoingLight *= 0.985 + 0.03 * hash12(floor(gl_FragCoord.xy));
+  outgoingLight *= ${comic ? '0.985 + 0.03' : '0.993 + 0.014'} * hash12(floor(gl_FragCoord.xy));
   outgoingLight = mix(outgoingLight, uInk, inkLine * 0.85);
   #include <opaque_fragment>`)
   }
@@ -244,14 +253,14 @@ export class HeroRig {
   /** the head's world rotation in the rest pose (the mask faces +Z there) */
   headRest0 = new THREE.Quaternion()
 
-  constructor(src: THREE.Group, meta: HeroMeta, height = 1.88) {
+  constructor(src: THREE.Group, meta: HeroMeta, height = 1.88, style: HeroStyle = 'matte') {
     this.meta = meta
     this.root = new THREE.Group()
     const model = cloneSkinned(src) as THREE.Group
     this.scale = height / meta.height
     model.scale.setScalar(this.scale)
     this.root.add(model)
-    const { material, uniforms } = suitMaterial(meta)
+    const { material, uniforms } = suitMaterial(meta, style)
     this.uniforms = uniforms
     const skinned: THREE.SkinnedMesh[] = []
     model.traverse((o) => {
@@ -266,6 +275,7 @@ export class HeroRig {
       sm.material = material
       sm.castShadow = true
       sm.frustumCulled = false
+      if (style !== 'comic') continue
       // the ink line around him: ~3.5 mm, in model units
       const ink = new THREE.SkinnedMesh(sm.geometry, outlineMaterial(0.0035 / this.scale))
       ink.bind(sm.skeleton, sm.bindMatrix)
@@ -277,6 +287,7 @@ export class HeroRig {
     }
     this.root.updateMatrixWorld(true)
     this.b('Head').getWorldQuaternion(this.headRest0)
+    this.measureRestPalms()
   }
 
   b(name: string) {
@@ -377,9 +388,9 @@ export class HeroRig {
     const elbow = S.clone().add(u.clone().multiplyScalar(a * cosA)).add(pn.multiplyScalar(a * Math.sqrt(1 - cosA * cosA)))
     this.aim(up, fore, elbow.clone().sub(S))
     this.aim(fore, hand, T.clone().sub(this.wp(fore)))
-    // forearm twist toward the palm direction, half on the forearm (the mesh has no twist bones)
-    this.orientHand(side, h, 0.5, fore)
+    // orient the hand fully, then share its twist with the forearm (the mesh has no twist bones)
     this.orientHand(side, h, 1, hand)
+    this.shareTwist(side)
     this.fingers(side, h)
     this.keepAboveDesk(side, h, depth)
   }
@@ -430,6 +441,41 @@ export class HeroRig {
   }
 
   private armSnapshot: [THREE.Bone, THREE.Quaternion][] | null = null
+
+  /** the hand's palm normal at rest, in the forearm's frame (for measuring wrist twist) */
+  palmRest: Record<Side, THREE.Vector3> = { L: new THREE.Vector3(), R: new THREE.Vector3() }
+
+  private measureRestPalms() {
+    this.reset()
+    for (const side of ['L', 'R'] as Side[]) {
+      const s = side === 'L' ? 'Left' : 'Right'
+      const qF = this.b(`${s}ForeArm`).getWorldQuaternion(new THREE.Quaternion())
+      this.palmRest[side] = this.handFrame(side).palm.applyQuaternion(qF.invert())
+    }
+  }
+
+  /**
+   * Wrist twist, shared: measure how far the hand is turned about the forearm's own axis relative to where the forearm
+   * would carry it, then turn the forearm half of that and the hand back by the same, so the hand ends exactly where
+   * it was put and the wrist never wrings.
+   */
+  private shareTwist(side: Side) {
+    const s = side === 'L' ? 'Left' : 'Right'
+    const fore = this.b(`${s}ForeArm`), hand = this.b(`${s}Hand`)
+    const axis = this.wp(`${s}Hand`).sub(this.wp(`${s}ForeArm`)).normalize()
+    const carried = this.palmRest[side].clone().applyQuaternion(fore.getWorldQuaternion(new THREE.Quaternion()))
+    const actual = this.handFrame(side).palm
+    const p0 = carried.sub(axis.clone().multiplyScalar(carried.dot(axis))).normalize()
+    const p1 = actual.sub(axis.clone().multiplyScalar(actual.dot(axis))).normalize()
+    let ang = Math.acos(THREE.MathUtils.clamp(p0.dot(p1), -1, 1))
+    if (new THREE.Vector3().crossVectors(p0, p1).dot(axis) < 0) ang = -ang
+    const half = ang * 0.5
+    const handQ = hand.getWorldQuaternion(new THREE.Quaternion())
+    this.rotW(fore, new THREE.Quaternion().setFromAxisAngle(axis, half))
+    // put the hand back to its world orientation
+    const nowQ = hand.getWorldQuaternion(new THREE.Quaternion())
+    this.rotW(hand, handQ.multiply(nowQ.invert()))
+  }
 
   /** current finger direction and palm normal of a hand (world) */
   handFrame(side: Side) {

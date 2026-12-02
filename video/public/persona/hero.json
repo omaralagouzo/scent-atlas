@@ -1,33 +1,21 @@
 {
- "units": "metres, glTF axes (Y up, the character faces +Z)",
- "height": 2.0991,
+ "units": "metres (MakeHuman scale), glTF axes (Y up, the character faces +Z)",
+ "source": "sculpt-A-hunyuan.glb, rigged by rig_sculpt.py",
+ "height": 1.9967,
  "face": {
   "centre": [
-   0.00373,
-   1.97315,
-   0.15058
+   0.01194,
+   1.86595,
+   0.13732
   ],
-  "width": 0.1521,
-  "height": 0.2584,
-  "egg_centre": [
-   0.00373,
-   1.97057,
-   0.00075
-  ]
+  "width": 0.1574,
+  "height": 0.2669
  },
  "head_bone_rest": [
-  0.00373,
-  1.88423,
-  0.02075
+  0.01194,
+  1.75778,
+  0.05006
  ],
- "proportions": {
-  "head_w": 0.195,
-  "head_h": 0.2584,
-  "head_top": 2.0998,
-  "chin": 1.8414,
-  "neck_w": 0.14,
-  "shoulder_w": 0.7416
- },
  "bones": [
   "mixamorig:Hips",
   "mixamorig:LeftUpLeg",
@@ -81,20 +69,5 @@
   "mixamorig:RightHandThumb1",
   "mixamorig:RightHandThumb2",
   "mixamorig:RightHandThumb3"
- ],
- "macros": {
-  "gender": 1.0,
-  "age": 0.5,
-  "muscle": 1.0,
-  "weight": 0.68,
-  "proportions": 1.0,
-  "height": 0.8,
-  "cupsize": 0.5,
-  "firmness": 0.5,
-  "race": {
-   "asian": 0.33,
-   "caucasian": 0.34,
-   "african": 0.33
-  }
- }
+ ]
 }

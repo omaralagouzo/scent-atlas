@@ -22,11 +22,11 @@ const perf: Performance = {
   keys: LAB.map(([, h], i) => ({ at: i * 10, pose: { L: 'flat', R: h, lean: 0.08 }, blend: 1 })),
   blinks: [],
 }
-const FRONT: Shot = { pos: [-0.2, 1.06, 0.95], look: [-0.2, 1.06, 0.22], fov: 26 }
-const SIDE: Shot = { pos: [-0.95, 1.06, 0.26], look: [-0.2, 1.06, 0.26], fov: 26 }
-const Front = () => <HeroStage perf={perf} shot={FRONT} matte />
-const Side = () => <HeroStage perf={perf} shot={SIDE} matte />
-const Q34: Shot = { pos: [-0.7, 1.32, 0.78], look: [-0.2, 1.04, 0.22], fov: 26 }
+const FRONT: Shot = { pos: [-0.1, 1.0, 2.2], look: [-0.1, 1.0, 0], fov: 30 }
+const SIDE: Shot = { pos: [-2.2, 1.0, 0.1], look: [0, 1.0, 0.1], fov: 30 }
+const Front = () => <HeroStage perf={perf} shot={FRONT} matte bones />
+const Side = () => <HeroStage perf={perf} shot={SIDE} matte bones />
+const Q34: Shot = { pos: [-1.5, 1.4, 1.6], look: [-0.1, 1.0, 0.1], fov: 30 }
 const Three = () => <HeroStage perf={perf} shot={Q34} matte />
 export const frontBeats: Beat[] = [{ id: 'front', dur: 80, Comp: Front }]
 export const sideBeats: Beat[] = [{ id: 'side', dur: 80, Comp: Side }]
