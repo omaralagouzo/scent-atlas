@@ -43,7 +43,7 @@ function useTimes(cards: Card[]) {
   }))
 }
 
-export function Lines({ cards, top = 300, width = 960, align = 'center' }: { cards: Card[]; top?: number; width?: number; align?: 'center' | 'left' }) {
+export function Lines({ cards, top = 300, width = 960, align = 'center', plate = false }: { cards: Card[]; top?: number; width?: number; align?: 'center' | 'left'; plate?: boolean }) {
   const frame = useCurrentFrame()
   const times = useTimes(cards)
   return (
@@ -62,10 +62,12 @@ export function Lines({ cards, top = 300, width = 960, align = 'center' }: { car
         })
         return (
           <div key={ci} style={{ position: 'absolute', top, left: (1080 - width) / 2, width, textAlign: align,
-            opacity: 1 - out, filter: out > 0 ? `blur(${out * 14}px)` : undefined, transform: `translateY(${-out * 30}px)` }}>
+            opacity: 1 - out, filter: out > 0 ? `blur(${out * 14}px)` : undefined, transform: `translateY(${-out * 30}px)`,
+            // plate: a frosted card behind the words, so captions read over full-screen photos
+            ...(plate ? { boxSizing: 'border-box', padding: '22px 30px 26px', borderRadius: 34, background: 'rgba(253,250,245,.86)', boxShadow: '0 24px 50px -30px rgba(30,20,10,.55)', backdropFilter: 'blur(10px)' } : {}) }}>
             {lines.map((line, li) => (
               <div key={li} style={{ display: 'flex', flexWrap: 'wrap', justifyContent: align === 'center' ? 'center' : 'flex-start', alignItems: 'baseline', columnGap: 18, marginTop: li ? 6 : 0 }}>
-                {line.map(({ s, at }, si) => <Fragment key={si}>{s.big ? <Big s={s} at={at} size={s.size ?? big} frame={frame} /> : <Small s={s} at={at} frame={frame} />}</Fragment>)}
+                {line.map(({ s, at }, si) => <Fragment key={si}>{s.big ? <Big s={s} at={at} size={s.size ?? big} frame={frame} fit={plate ? Math.min(FIT, width - 90) : FIT} /> : <Small s={s} at={at} frame={frame} />}</Fragment>)}
               </div>
             ))}
           </div>
@@ -101,8 +103,8 @@ export function fitSize(text: string, size: number, max = FIT) {
   return w > max ? Math.floor((size * max) / w) : size
 }
 
-function Big({ s, at, size: wanted, frame }: { s: Seg; at: number; size: number; frame: number }) {
-  const size = fitSize(s.t, wanted)
+function Big({ s, at, size: wanted, frame, fit = FIT }: { s: Seg; at: number; size: number; frame: number; fit?: number }) {
+  const size = fitSize(s.t, wanted, fit)
   const p = expo(interpolate(frame, [at, at + 8], [0, 1], clamp))
   const h = interpolate(frame, [at + 4, at + 13], [0, 1], { ...clamp, easing: (t) => 1 - Math.pow(1 - t, 3) })
   return (

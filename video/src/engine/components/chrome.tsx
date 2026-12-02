@@ -7,9 +7,11 @@ import { ember, sand, tones, type Tone } from '../theme'
 import { Logo } from './brand'
 
 /** Small logo + name, top left, inside the safe area. */
-export function Watermark({ tone = 'light' }: { tone?: Tone }) {
+export function Watermark({ tone = 'light', chip = false }: { tone?: Tone; chip?: boolean }) {
+  // chip: a frosted pill behind the logo, for full-screen photos
   return (
-    <div style={{ position: 'absolute', top: 150, left: 72, display: 'flex', alignItems: 'center', gap: 14, opacity: 0.95 }}>
+    <div style={{ position: 'absolute', top: chip ? 140 : 150, left: chip ? 60 : 72, display: 'flex', alignItems: 'center', gap: 14, opacity: 0.95,
+      ...(chip ? { padding: '10px 22px 10px 12px', borderRadius: 999, background: 'rgba(253,250,245,.82)', boxShadow: '0 10px 24px -14px rgba(40,30,20,.5)', backdropFilter: 'blur(8px)' } : {}) }}>
       <Logo size={44} />
       <span style={{ ...type.h2, fontSize: 30, letterSpacing: '-0.04em', color: tones[tone].fg }}>Scent Atlas</span>
     </div>
