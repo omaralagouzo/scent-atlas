@@ -309,3 +309,38 @@ def test_scheduled_trigger_needs_the_token(app, monkeypatch):
     time.sleep(0.5)
     again = c.post(url, headers={**H, "Authorization": f"Bearer {token}"}, json={}).json()
     assert again["started"] is False
+
+
+# ---------------------------------------------------------------------------- owner-approved research files
+def test_publish_file_goes_live_with_its_prepared_image(app, tmp_path):
+    import io
+    from PIL import Image
+    st = app.state.store
+    folder = tmp_path / "discovery"
+    (folder / "images").mkdir(parents=True)
+    (folder / "approved.json").write_text(json.dumps({"publish": True, "fragrances": [
+        cand(name="Ready One"), cand(name="Gappy One", notes=NO_NOTES),
+        cand(brand="Beta", name="D Oud Rose Intense", concentration="Intense")]}))      # a possible duplicate
+    (folder / "queued.json").write_text(json.dumps([cand(name="Waits For Review")]))
+    buf = io.BytesIO()
+    Image.new("RGB", (800, 800), "white").save(buf, "WEBP")
+    (folder / "images" / "ready.webp").write_bytes(buf.getvalue())
+    key = dz.item_key("Nova", "Ready One", dz.clean_conc("Eau de Parfum"))
+    (folder / "images" / "manifest.json").write_text(json.dumps([{"key": key, "file": "ready.webp", "source": "https://x.example/r.jpg"}]))
+    calls = []
+    dz.startup_import(st, app.state.cat, folder, on_published=lambda: calls.append(1))
+
+    with st.eng.connect() as c:
+        rows = {r.name: r for r in c.execute(dz.sa.select(dz.discovery_items))}
+    assert rows["Ready One"].state == "published" and rows["Ready One"].approved_by == "owner"
+    assert rows["Ready One"].perfume_id == dz.ID_BASE + rows["Ready One"].id
+    assert rows["Gappy One"].state == "published"                       # gaps are fine: the backlog keeps looking
+    assert rows["D Oud Rose Intense"].state == "duplicate"              # a possible duplicate still waits for review
+    assert rows["Waits For Review"].state != "published"                # a plain file goes to the queue as before
+    assert calls == [1]                                                 # one refresh brings them onto the site
+    with st.eng.connect() as c:                                         # the prepared image went in before publishing
+        img = c.execute(dz.sa.select(dz.discovery_images.c.data).where(
+            dz.discovery_images.c.item_id == rows["Ready One"].id)).scalar()
+    assert img == buf.getvalue()
+    dz.startup_import(st, app.state.cat, folder, on_published=lambda: calls.append(1))
+    assert calls == [1]                                                 # once only
