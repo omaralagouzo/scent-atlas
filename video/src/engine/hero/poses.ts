@@ -30,7 +30,7 @@ export const HANDS = {
   /** sweeping out to the side, presenting the Atlas behind him */
   present: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.58, 0.98, -0.02]), dir: m(s, [1, 0.25, 0.25]), palm: [0, 0.8, 0.6], curl: 0.08, pole: m(s, [0.3, -1, -0.3]) }),
   /** hand up near the chin, thinking */
-  chin: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.04, 0.95, 0.02]), dir: m(s, [-0.2, 1, 0.3]), palm: m(s, [-0.2, 0, -1]), curl: 0.75, pole: m(s, [0.6, -1, 0.3]) }),
+  chin: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.04, 0.92, 0.05]), dir: m(s, [-0.2, 1, 0.35]), palm: m(s, [-0.2, 0, -1]), curl: 0.75, pole: m(s, [0.6, -1, 0.3]) }),
   /** thumbs-up-ish closed hand, raised */
   raisedFist: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.24, 0.98, 0.16]), dir: m(s, [0, 1, 0.3]), palm: m(s, [-1, 0, 0]), curl: 1, pole: m(s, [1, -0.8, -0.2]) }),
 }
