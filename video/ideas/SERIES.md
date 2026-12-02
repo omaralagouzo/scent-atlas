@@ -45,7 +45,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 
 | # | Episode | Hook draft | Angle |
 |---|---|---|---|
-| 1 | Chanel No 5 | The most famous perfume in the world was the fifth sample on a tray. | Ernest Beaux, aldehydes, the number. |
+| 1 | Chanel No 5 (made) | The most famous perfume in the world... started as sample number five. | Made 2026-12-02 (story chanel-no5): the only pre-1984 perfume among our 200 most-rated, aldehydes in one in three 1960s perfumes, a thousand jasmine flowers, she owned 10%, 2% in 1947, Monroe, the Guinness ad. |
 | 2 | Shalimar | A perfume inspired by a love story and a garden. | Guerlain, 1925, vanilla. |
 | 3 | Angel (Mugler) | In nineteen ninety-two, one perfume smelled like dessert, and changed everything. | The first modern gourmand; links to The Sugar Era. |
 | 4 | CK One | In nineteen ninety-four, one bottle said a perfume could be for everyone. | Unisex before unisex was normal. |
@@ -189,7 +189,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 
 | # | Episode | Hook draft | Angle |
 |---|---|---|---|
-| 1 | Jeremy Fragrance | One word turned a German fragrance reviewer into one of the most recognised faces online. | From early reviews to the catchphrase era; his most-loved picks. |
+| 1 | Jeremy Fragrance (made) | Six thousand strangers paid for this perfume... before a single one of them had smelled it. | Made 2026-12-02 (story jeremy-fragrance), the series opener: Kickstarter EUR 780k vs 25k, boy band, the store moment, first review 2014, FiFi Award + push-ups, POWER, Morillas made his bottle. |
 | 2 | Fragrance Flan (owner's pick, check spelling) | Draft after research: the moment their channel took off. | Origin story, style, signature recommendations. |
 | 3 | Calcolone (owner's pick, check spelling) | Draft after research: the moment their channel took off. | Origin story, style, signature recommendations. |
 | 4 | Demi Rawling | Draft after research: from her first video to a household name in fragrance. | Her path, her signature taste, her community. |

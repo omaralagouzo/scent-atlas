@@ -127,7 +127,7 @@ SERIES = {
 # (title, hook draft, angle) per series. Hooks are drafts: verify every fact before scripting.
 EP: dict[str, list[tuple[str, str, str]]] = {
     "nose": [
-        ("Jeremy Fragrance", "One word turned a German fragrance reviewer into one of the most recognised faces online.", "From early reviews to the catchphrase era; his most-loved picks."),
+        ("Jeremy Fragrance (made)", "Six thousand strangers paid for this perfume... before a single one of them had smelled it.", "Made 2026-12-02 (story jeremy-fragrance), the series opener: Kickstarter EUR 780k vs 25k, boy band, the store moment, first review 2014, FiFi Award + push-ups, POWER, Morillas made his bottle."),
         ("Fragrance Flan (owner's pick, check spelling)", "Draft after research: the moment their channel took off.", "Origin story, style, signature recommendations."),
         ("Calcolone (owner's pick, check spelling)", "Draft after research: the moment their channel took off.", "Origin story, style, signature recommendations."),
         ("Demi Rawling", "Draft after research: from her first video to a household name in fragrance.", "Her path, her signature taste, her community."),
@@ -174,7 +174,7 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ("NBDY (made)", "This perfume comes in a block of foam, taped shut, inside a giant green bag... and you open it wearing gloves.", "Made 2026-11-30 on the owner's brief (modern story arc): the cracked cap (Kintsugi), 'Nobody' had no TikTok in March, six Extraits by June, Volume II by a Dubai master perfumer who was a touring guitarist, Beautyworld Dubai."),
     ],
     "icon": [
-        ("Chanel No 5", "The most famous perfume in the world was the fifth sample on a tray.", "Ernest Beaux, aldehydes, the number."),
+        ("Chanel No 5 (made)", "The most famous perfume in the world... started as sample number five.", "Made 2026-12-02 (story chanel-no5): the only pre-1984 perfume among our 200 most-rated, aldehydes in one in three 1960s perfumes, a thousand jasmine flowers, she owned 10%, 2% in 1947, Monroe, the Guinness ad."),
         ("Shalimar", "A perfume inspired by a love story and a garden.", "Guerlain, 1925, vanilla."),
         ("Angel (Mugler)", "In nineteen ninety-two, one perfume smelled like dessert, and changed everything.", "The first modern gourmand; links to The Sugar Era."),
         ("CK One", "In nineteen ninety-four, one bottle said a perfume could be for everyone.", "Unisex before unisex was normal."),
@@ -331,7 +331,7 @@ def main() -> None:
             out.append({
                 "id": iid, "series": key, "series_name": s["name"], "episode": n, "title": title.replace(" (made)", "").replace(" (made, pilot)", ""),
                 "hook": hook, "angle": angle, "app": s["app"], "cta_word": s["cta"],
-                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge", "Why you stop smelling your own perfume": "nose-blind", "The most-copied perfumes": "most-copied"}.get(title.split(" (")[0])),
+                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge", "Why you stop smelling your own perfume": "nose-blind", "The most-copied perfumes": "most-copied", "Chanel No 5": "chanel-no5", "Jeremy Fragrance": "jeremy-fragrance"}.get(title.split(" (")[0])),
                 "priority": PRIORITY.index(key) + 1, "notes": prev.get("notes", ""), "added_by": "claude", "added": prev.get("added", "2026-11-30"),
             })
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

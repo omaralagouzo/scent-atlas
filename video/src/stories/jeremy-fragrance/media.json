@@ -1,0 +1,15 @@
+{
+  "_doc": "Third-party media for this story: all from his official TikTok @jeremyfragrance, re-fetched by scripts/fetch_media.py (files are not committed). Muted, 2-4 s, credited on screen. Avoided: beach / speedo clips, clips with other people's faces, fan edits, captions with crude text; nothing about politics, health or religion.",
+  "clips": [
+    {"id": "jf-office-suit", "url": "https://www.tiktok.com/@jeremyfragrance/video/7698675928808901902", "start": 0.8, "dur": 3.5, "credit": "@jeremyfragrance"},
+    {"id": "jf-office-factory", "url": "https://www.tiktok.com/@jeremyfragrance/video/7382653407829511457", "start": 4.9, "dur": 3.0, "credit": "@jeremyfragrance"},
+    {"id": "jf-date-dance", "url": "https://www.tiktok.com/@jeremyfragrance/video/7590777445716954423", "start": 13.0, "dur": 3.5, "credit": "@jeremyfragrance"},
+    {"id": "jf-lemale-spray", "url": "https://www.tiktok.com/@jeremyfragrance/video/7379741195037101345", "start": 10.6, "dur": 3.0, "credit": "@jeremyfragrance"},
+    {"id": "jf-1million-face", "url": "https://www.tiktok.com/@jeremyfragrance/video/7139766419855527173", "start": 1.4, "dur": 2.0, "credit": "@jeremyfragrance"},
+    {"id": "jf-first-tiktok", "url": "https://www.tiktok.com/@jeremyfragrance/video/6782628902566153478", "start": 0.3, "dur": 3.0, "credit": "@jeremyfragrance"},
+    {"id": "jf-energy-power", "url": "https://www.tiktok.com/@jeremyfragrance/video/7132349593165040901", "start": 3.5, "dur": 3.0, "credit": "@jeremyfragrance"},
+    {"id": "jf-thumbs-up", "url": "https://www.tiktok.com/@jeremyfragrance/video/7314158228885998881", "start": 26.6, "dur": 3.0, "credit": "@jeremyfragrance"},
+    {"id": "jf-2020-bottles", "url": "https://www.tiktok.com/@jeremyfragrance/video/6788498171602521350", "start": 2.5, "dur": 3.0, "credit": "@jeremyfragrance"}
+  ],
+  "images": []
+}

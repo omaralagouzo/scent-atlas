@@ -323,3 +323,69 @@ export function Helix({ cx, top, h = 700, w = 220, at = 0, markAt, mark = 0.55, 
     </svg>
   )
 }
+
+// ------------------------------------------------------------------------------------------------ sample vial
+/**
+ * A perfumer's glass sample vial with golden juice and a hanging paper tag (`label`, e.g. "5"), standing on the floor
+ * at (x, floor). `pick` (0..1) lifts it and turns the tag ember: the chosen sample. Appears on `at`.
+ */
+export function Vial({ x, floor, h = 220, label, at, pick = 0, dim = 0 }: { x: number; floor: number; h?: number; label: string; at: number; pick?: number; dim?: number }) {
+  const frame = useCurrentFrame()
+  const p = out3(interpolate(frame, [at - 10, at + 4], [0, 1], clamp))
+  if (p <= 0) return null
+  const w = h * 0.34
+  const lift = pick * h * 0.35
+  return (
+    <div style={{ position: 'absolute', left: x - w / 2, top: floor - h - lift - (1 - p) * 60, width: w, height: h, opacity: p * (1 - dim * 0.6), filter: dim > 0 ? `blur(${dim * 2.5}px)` : undefined }}>
+      <div style={{ position: 'absolute', left: -w * 0.2, right: -w * 0.2, top: h + lift - 8, height: 16, borderRadius: '50%', background: 'rgba(58,44,30,.3)', filter: 'blur(5px)', opacity: 1 - pick * 0.6 }} />
+      {/* stopper */}
+      <div style={{ position: 'absolute', left: w * 0.22, width: w * 0.56, top: 0, height: h * 0.12, borderRadius: 6, background: 'linear-gradient(90deg, #4a3b2e, #7a6450 50%, #3e3127)' }} />
+      {/* glass */}
+      <div style={{ position: 'absolute', left: 0, right: 0, top: h * 0.1, bottom: 0, borderRadius: `${w * 0.18}px ${w * 0.18}px ${w * 0.45}px ${w * 0.45}px`, overflow: 'hidden',
+        background: 'linear-gradient(90deg, rgba(255,255,255,.35), rgba(255,255,255,.75) 40%, rgba(255,255,255,.3))', boxShadow: 'inset 0 0 0 2px rgba(160,150,140,.45)' }}>
+        <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: '62%', background: 'linear-gradient(90deg, #d9a43a, #f2cf74 45%, #c99232)', opacity: 0.85 }} />
+        <div style={{ position: 'absolute', left: w * 0.18, width: w * 0.12, top: '12%', bottom: '10%', borderRadius: 9, background: 'rgba(255,255,255,.6)' }} />
+      </div>
+      {/* tag */}
+      <div style={{ position: 'absolute', left: w * 0.55, top: h * 0.2, transform: `rotate(${12 - pick * 6}deg)`, transformOrigin: '0 0' }}>
+        <svg width={3} height={36} style={{ position: 'absolute', left: 0, top: 0 }}><line x1="1.5" y1="0" x2="1.5" y2="36" stroke={sand[500]} strokeWidth="2" /></svg>
+        <div style={{ position: 'absolute', top: 34, left: -6, minWidth: h * 0.2, padding: `${h * 0.02}px ${h * 0.04}px`, borderRadius: 6, background: pick > 0.5 ? ember[500] : '#fffdf8',
+          color: pick > 0.5 ? '#fff' : sand[900], boxShadow: '0 8px 14px -8px rgba(60,40,20,.45)', fontFamily: font.sans, fontWeight: 750, fontSize: h * 0.13, textAlign: 'center', fontVariantNumeric: 'tabular-nums' }}>{label}</div>
+      </div>
+    </div>
+  )
+}
+
+// ------------------------------------------------------------------------------------------------ molecule
+/**
+ * A skeletal formula drawn bond by bond from `at`: a zigzag carbon chain of `n` bonds ending in an aldehyde group
+ * (C=O, H), the way chemists draw undecanal. (x, y) = the chain's left end; `bond` = bond length in px.
+ */
+export function Molecule({ x, y, n = 10, bond = 70, at, color = sand[800], accent = ember[500] }: { x: number; y: number; n?: number; bond?: number; at: number; color?: string; accent?: string }) {
+  const frame = useCurrentFrame()
+  const dx = bond * Math.cos(Math.PI / 6)
+  const dy = bond * Math.sin(Math.PI / 6)
+  const pts = Array.from({ length: n + 1 }, (_, i) => [x + i * dx, y + (i % 2 ? -dy : dy)])
+  const last = pts[n]
+  const up = n % 2 ? -1 : 1
+  const o = [last[0] + dx * 0.15, last[1] + up * bond * 0.95]
+  const draw = (i: number) => interpolate(frame, [at + i * 2, at + i * 2 + 6], [0, 1], clamp)
+  const end = draw(n + 1)
+  return (
+    <svg width={1080} height={1920} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none' }}>
+      {pts.slice(1).map((p, i) => {
+        const a = pts[i]
+        const t = draw(i)
+        return t > 0 ? <line key={i} x1={a[0]} y1={a[1]} x2={a[0] + (p[0] - a[0]) * t} y2={a[1] + (p[1] - a[1]) * t} stroke={color} strokeWidth={7} strokeLinecap="round" /> : null
+      })}
+      {end > 0 && (
+        <g opacity={end}>
+          <line x1={last[0] - 6} y1={last[1]} x2={o[0] - 6} y2={o[1] - up * 26} stroke={accent} strokeWidth={7} strokeLinecap="round" />
+          <line x1={last[0] + 8} y1={last[1]} x2={o[0] + 8} y2={o[1] - up * 26} stroke={accent} strokeWidth={7} strokeLinecap="round" />
+          <text x={o[0] - 22} y={o[1] + (up > 0 ? 34 : 4)} fontFamily="Geist, sans-serif" fontWeight={800} fontSize={58} fill={accent}>O</text>
+          <text x={last[0] + dx * 0.55} y={last[1] + 18} fontFamily="Geist, sans-serif" fontWeight={700} fontSize={44} fill={color}>H</text>
+        </g>
+      )}
+    </svg>
+  )
+}

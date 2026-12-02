@@ -1,0 +1,14 @@
+{
+  "_doc": "Third-party media for this story: re-fetched by scripts/fetch_media.py (files are not committed). Muted, 2-4 s, credited on screen. Windows checked: no actors / Monroe footage, no Coco Chanel archive photos, no faces (the @chanel.beauty jasmine clip stays strictly inside 9.5-12.2 s), no DIOR hat in the Brut windows.",
+  "clips": [
+    {"id": "no5-icon-jasmine-bottle", "url": "https://www.tiktok.com/@chanel.beauty/video/7657581189783473440", "start": 14.0, "dur": 2.0, "credit": "@chanel.beauty"},
+    {"id": "no5-baudruchage", "url": "https://www.tiktok.com/@chanel.beauty/video/7657581189783473440", "start": 23.2, "dur": 3.0, "credit": "@chanel.beauty"},
+    {"id": "no5-jasmine-petals", "url": "https://www.tiktok.com/@chanel.beauty/video/7697632482736213281", "start": 10.3, "dur": 1.9, "credit": "@chanel.beauty"},
+    {"id": "jasmine-picking-cna", "url": "https://www.tiktok.com/@channelnewsasia/video/7289351636043025671", "start": 17.3, "dur": 3.0, "credit": "@channelnewsasia"},
+    {"id": "jasmine-picking-brut", "url": "https://www.tiktok.com/@brutofficiel/video/7261245275786759451", "start": 15.5, "dur": 3.0, "credit": "@brutofficiel"},
+    {"id": "no5-grasse-giant-bottle", "url": "https://www.tiktok.com/@sircandleman/video/7284021620392414506", "start": 39.9, "dur": 3.0, "credit": "@sircandleman"},
+    {"id": "no5-bag-charm", "url": "https://www.tiktok.com/@loveybuns_/video/7439643159438560558", "start": 3.5, "dur": 3.5, "credit": "@loveybuns_"},
+    {"id": "no5-edp-snow", "url": "https://www.tiktok.com/@chanel.beauty/video/7710630899976539425", "start": 10.5, "dur": 3.3, "credit": "@chanel.beauty"}
+  ],
+  "images": []
+}

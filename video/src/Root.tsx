@@ -15,6 +15,8 @@ import { beats as baccaratRouge } from './stories/baccarat-rouge'
 import { beats as nbdy } from './stories/nbdy'
 import { beats as mostCopied } from './stories/most-copied'
 import { beats as noseBlind } from './stories/nose-blind'
+import { beats as chanelNo5 } from './stories/chanel-no5'
+import { beats as jeremyFragrance } from './stories/jeremy-fragrance'
 
 type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]>; voTag?: string }
 
@@ -71,6 +73,8 @@ export function Root() {
       {storyComposition('nbdy', nbdy)}
       {storyComposition('most-copied', mostCopied)}
       {storyComposition('nose-blind', noseBlind)}
+      {storyComposition('chanel-no5', chanelNo5)}
+      {storyComposition('jeremy-fragrance', jeremyFragrance)}
     </>
   )
 }

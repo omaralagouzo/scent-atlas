@@ -26,7 +26,7 @@ video/
                        lines (kinetic captions), globe (LightGlobe), map (CountryMap), showcase (PhoneMock,
                        Turntable, MiniStacks, Droplets, Flow, Treaty, FlipDate, CommentBox, FollowButton, Gauge, GiftBox, PriceTag,
                        RankBars, IntensityCurve, Donut),
-                       props (Plinth, Laurel, Queue, Reel, Pane, Note, KintsugiBowl, Guitar, Bust, Helix), objects (AccordTubes, FillGrid, Blotter,
+                       props (Plinth, Laurel, Queue, Reel, Pane, Note, KintsugiBowl, Guitar, Bust, Helix, Vial, Molecule), objects (AccordTubes, FillGrid, Blotter,
                        FocusRing), sugar3d, series (SeriesCard: the series opener); see the skill, section 5
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
   src/data/            story data JSON (generated, committed so the composition builds)

@@ -240,6 +240,8 @@ Every episode of a series:
   one), `Pane` (frosted plaque), `Note` (paper quote).
 - `KintsugiBowl` (a cream bowl whose cracks are mended in gold, drawn on), `Guitar` (a sunburst electric guitar).
 - `Bust` (a simple person, head and shoulders, for a room of people), `Helix` (a DNA helix with a highlighted gene).
+- `Vial` (a perfumer's sample vial with a numbered tag; `pick` lifts the chosen one), `Molecule` (a skeletal formula
+  drawn bond by bond, ending in an aldehyde group).
 
 **Signature** (`dust.tsx`, `dusttext.tsx`)
 - `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
@@ -353,6 +355,21 @@ Every episode of a series:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-02. #11 Chanel No 5 and #12 Behind the Nose, Episode 1: Jeremy Fragrance.**
+  - Built on the performing pattern: a hugely popular bottle + a data-backed surprise + stacked peaks, no
+    mid-video comment prompt (rule 13), one topic ask at the end ("the oldest perfume on your shelf", "which creator
+    should be episode two?").
+  - No 5's best peaks came from the catalogue: of the 200 most-rated perfumes it is the only one born before 1984
+    (63 years older than the next); aldehydes were in 3.5% of 1910s perfumes, 34% of the 1960s', 1.8% now.
+  - Research killed famous "facts": Monroe's "five drops" (no primary source), "5 May 1921" (lore), "the bottle is in
+    MoMA's collection" (the 1959 show exhibited the box), "one bottle every 30 seconds" (an unsourced estimate),
+    aldehydes "first" in No 5 (Quelques Fleurs, 1912) and the overdose accident (legend). None is said.
+  - Creator episodes: stay on the fragrance career; check recent coverage first. Jeremy Fragrance's press since late
+    2023 is political and since 2025 about his wellbeing, so the episode stops at 2023 and his religious bio line is
+    left out. Use only his own account's clips, no other faces, no beach / speedo clips, no fan edits.
+  - Two renders started in the same second collide in the webpack bundle cache ("unsettled top-level await", exit
+    13): start the second render a minute after the first.
 
 - **2026-12-02. Performance feedback (owner).** What did really well: the Aventus video ("the structure + the
   popularity of the fragrance"), the sugar-era video (opens on Invictus, vanilla taking over), the Baccarat Rouge 540
