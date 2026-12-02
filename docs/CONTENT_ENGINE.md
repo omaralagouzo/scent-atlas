@@ -119,6 +119,10 @@ The first three are not being re-rendered; new videos use the current look.
 4. **Series kits** (production session): one reusable story template per series (set piece + SeriesCard wired), so
    episodes are research + script + voice + assets. Needed to sustain 4 posts a day.
 5. **Idea bank** (brainstorm session): extend `video/ideas/build_ideas.py` (series and episodes), re-run it.
+6. **The Atlas Hero persona** (started 2026-12-02): a masked hero whose face is the Scent Atlas logo fronts the page and
+   delivers the owner's reviews. His set is **the Atlas**: a huge cylindrical room whose one circular shelf holds all
+   140k+ fragrances. References and the first still-image prompts (the desk shot in Amber and Lab looks) are in
+   `video/persona/` (`ATLAS_ROOM_PROMPTS.md`). Next: pick a look, then more angles of the room, then video.
 
 ## 6. Instagram sources: contract between the owner's local routine and the cloud
 
