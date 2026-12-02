@@ -28,7 +28,7 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 - **Standing rules:** the playbook skill, section 1, is the single list of the owner's rules (positive about brands,
   no deity/myth framing, light only, real products, no text-only scenes, bridges, our signature, no source lines,
   creator clips credited, a fragrance-first hook, the modern story arc (start at 70, stacked peaks), app + a comment
-  prompt that fits the concept (it may sit mid-video), counting sounds as long as their animation, every video
+  prompt that fits the concept (only at the very end), counting sounds as long as their animation, every video
   better than the last).
 - **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a delivery tag on every line,
   pronunciations as IPA (`video/pronunciations.json`), numbers as words, years as words.

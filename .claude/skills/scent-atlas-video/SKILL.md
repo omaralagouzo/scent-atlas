@@ -64,8 +64,11 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
       is one option, not the default. Others: "comment your favourite", "comment which one you own", "comment the
       best-performing fragrance you have", "comment your signature scent", "comment the twin you think smells
       closest". Then "And follow for the next one."
-    - **A comment prompt can sit mid-video** when it fits ("So be honest: how many sprays? Comment the number."),
-      followed straight away by a rehook ("Because those coffee beans…") so nobody leaves to type.
+    - **The comment ask comes only at the very end** (owner, 2026-12-02). The Aventus video did really well but
+      had a huge drop-off at its first mid-video "comment…": people thought the video was over. So no "comment",
+      "follow" or `CommentBox` before the final CTA. A mid-video question is fine only as part of the story,
+      answered or turned on the spot by the next line ("Original, or twin? Most people pick the twin. And here's
+      why…"), never as a pause that sounds like a sign-off.
 14. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
 15. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), a curious storyteller, never
     hyped. The voice runs at **1.2x** (atempo on the voice only).
@@ -145,9 +148,9 @@ bridges and payoff callbacks it keeps. The story does not start at zero: it star
 | 7 | **App beat** | | a real feature tied to the topic | display wall, friends, smells-like, the pyramid builder, layering… |
 | 8 | **CTA** | | a topic comment prompt + follow | "Comment your signature scent. And follow for the next one." (rule 13: the prompt fits the concept; the "comment X for the link" form is one option) |
 
-**Mid-video comment prompt** (optional, rule 13): a short beat right after a peak ("original, or twin? Comment which
-one is on your shelf.") with a `CommentBox` typing a real-sounding answer, then an instant rehook line that starts the
-next peak ("Because the copying never stopped.").
+**No mid-video comment prompts** (rule 13, owner 2026-12-02: the mid-video "comment…" in the Aventus video caused a
+huge drop-off, people thought it was over). Keep every line between hook and CTA sounding mid-story; questions are
+answered or turned by the very next line.
 
 Check a script against the arc before recording: list its peaks with their times (from ~2.7 words a second at 1.2x).
 No stretch longer than ~20s without a new number, contrast or reveal; no peak saved for the middle.
@@ -350,6 +353,12 @@ Every episode of a series:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-02. Performance feedback (owner).** What did really well: the Aventus video ("the structure + the
+  popularity of the fragrance"), the sugar-era video (opens on Invictus, vanilla taking over), the Baccarat Rouge 540
+  video. Pattern: a hugely popular bottle, a surprising data-backed story, stacked peaks. What hurt: "a huge drop off
+  rate at the first 'comment…' because people think the video is over" -> rule 13 now forbids mid-video comment
+  prompts (the 2026-12-01 guidance allowing them is withdrawn).
 
 - **2026-12-01. Owner: "some of the text is practically outside the screen… fix it everywhere."**
   - Cause: big caption phrases are one nowrap line; hand-picked sizes let 62 phrases across 6 videos run wider than

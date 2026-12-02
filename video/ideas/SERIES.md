@@ -13,7 +13,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** CountryMap of the home country + MiniStacks of their real bottles + creator clips in PhoneMocks
 - **Template:** hook (the moment it blew up) -> super hook (the scale now) -> series line -> where they started -> what they did differently -> the launch / viral moment -> payoff -> app -> CTA
 - **App beat:** add their bottles to your display wall; compare shelves with friends
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [brand name] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [brand name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Episode 1 = Velixir (made), Bujairami was the pilot. Their numbers are their claims ('they say'). Never 'hype'.
 
 | # | Episode | Hook draft | Angle |
@@ -40,7 +40,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** the hero bottle on a Plinth + its pyramid built from real note photos + a LightGlobe/FlipDate for its origin
 - **Template:** hook (the surprising origin) -> super hook (how big it became) -> series line -> how it was made -> what's inside (notes as real objects) -> why it worked -> payoff -> app -> CTA
 - **App beat:** its page: pyramid, accords, smells-like, layering ideas
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [perfume's name] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [perfume's name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Catalogue numbers (ratings, launch year, notes) come from fetch_assets.
 
 | # | Episode | Hook draft | Angle |
@@ -73,7 +73,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** 3D molecules (ember atoms) + the Blotter + a body/skin cross-section diagram
 - **Template:** hook (the myth or the everyday mystery) -> super hook (the surprising science) -> series line -> mechanism 1 -> mechanism 2 -> what to do about it -> payoff -> app -> CTA
 - **App beat:** accords and the pyramid on any perfume page (what fades first, what stays)
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word LAST (or the topic word) and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word LAST (or the topic word) and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Cite studies in script.ts comments; say 'research suggests' where it's not settled.
 
 | # | Episode | Hook draft | Angle |
@@ -98,7 +98,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** 3D data metaphors (sugar cubes, AccordTubes, FillGrid) built only from catalogue numbers
 - **Template:** hook (a named bottle + a counter-intuitive number) -> super hook (the trend) -> series line -> beat 1 -> beat 2 -> the twist -> payoff with a judgment question -> app -> CTA
 - **App beat:** the matching search / filter in the app (accords, notes, years)
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word DATA (or the topic word) and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word DATA (or the topic word) and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Episode 1 = The Sugar Era (made). Every number from fetch_assets; trends people argue about drive comments.
 
 | # | Episode | Hook draft | Angle |
@@ -123,7 +123,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** the material as a real photo cutout + LightGlobe of where it grows + a Turntable of famous perfumes built on it
 - **Template:** hook (the surprising fact about the material) -> super hook (how many perfumes use it: catalogue count) -> series line -> where it grows -> how it becomes a note -> what it smells like / pairs with -> payoff -> app -> CTA
 - **App beat:** the Notes library page for the note (every perfume built on it)
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [note's name] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [note's name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** perfume_count per note from the catalogue; photos via fimgs sastojci o.<id>.jpg.
 
 | # | Episode | Hook draft | Angle |
@@ -156,7 +156,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** LightGlobe pin on the house's city + a Plinth line-up of its icons + a FlipDate for the founding year
 - **Template:** hook (the founding fact nobody knows) -> super hook (what the house is today) -> series line -> the founder -> the breakthrough perfume -> the signature style -> payoff -> app -> CTA
 - **App beat:** the house's perfumes in the app, with smells-like on its icon
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [house name] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [house name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Use well-documented history; brand myths are said as 'the house says'.
 
 | # | Episode | Hook draft | Angle |
@@ -184,7 +184,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** their real clips in a stack of PhoneMocks + a Turntable of their signature bottles (real cutouts)
 - **Template:** hook (a surprising moment from their story) -> super hook (how big they are now) -> series line -> where it started -> the turn that made them -> their signature scents -> payoff (callback to the hook) -> app -> CTA
 - **App beat:** smells-like on their signature scent, or add it to your wishlist / display wall
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [creator's name] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [creator's name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Positive only. Research their own interviews and videos first; credit every clip. Check the exact handle spelling.
 
 | # | Episode | Hook draft | Angle |
@@ -209,7 +209,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** 3D process diagrams (still, flask, field-to-bottle Flow) + real material photos as objects
 - **Template:** hook (the astonishing number or process) -> super hook (why it matters for what you wear) -> series line -> step 1 -> step 2 -> step 3 -> payoff -> app -> CTA
 - **App beat:** the notes library: tap the material to see every perfume built on it
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [material] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [material] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Process facts from reputable sources (perfumery houses, suppliers, encyclopedias).
 
 | # | Episode | Hook draft | Angle |
@@ -234,7 +234,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** LightGlobe + Treaty / FlipDate for the date + the bottle of the moment as an object
 - **Template:** hook (the moment) -> super hook (what it changed) -> series line -> before -> the moment -> after (what we wear because of it) -> payoff -> app -> CTA
 - **App beat:** perfumes from that era / that family in the app
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [year or the name] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [year or the name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Hook the Velixir v2 way: a historic fact people retell.
 
 | # | Episode | Hook draft | Angle |
@@ -257,7 +257,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** the two bottles face to face (split warm/cool Stage) + the Reel landing on the match + ScoreRing
 - **Template:** hook (a loved bottle + 'what smells closest?') -> super hook (the engine searched 140k) -> series line -> the closest -> what they share (notes as objects) -> what's different -> payoff -> app -> CTA
 - **App beat:** smells-like and dupes on the original's page
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [original's name] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [original's name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Positive about both houses: same mood, different bottle. Engine numbers only.
 
 | # | Episode | Hook draft | Angle |
@@ -280,7 +280,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** a Plinth gallery of their real bottles + a FlipDate timeline + their signature material as an object
 - **Template:** hook (a famous bottle + 'the same person made…') -> super hook (their catalogue count) -> series line -> how they started -> the breakthrough -> their signature style -> payoff -> app -> CTA
 - **App beat:** smells-like / the perfumes they made
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [perfumer's name] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [perfumer's name] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Perfume counts from the catalogue's perfumers field.
 
 | # | Episode | Hook draft | Angle |
@@ -303,7 +303,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** two bottles pouring into one glass (Flow + FillGrid) + the pyramid merging
 - **Template:** hook (an unexpected pair) -> super hook (why layering works) -> series line -> bottle A -> bottle B -> what they make together -> payoff -> app -> CTA
 - **App beat:** Layering in the app: verdict, how to, community votes
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word LAYER and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word LAYER and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Pairs from the app's curated / community layering data.
 
 | # | Episode | Hook draft | Angle |
@@ -322,7 +322,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 - **Recurring set piece:** CountryMap of the region + real material photos (oud chips, rose, saffron) + a Flow of smoke particles
 - **Template:** hook (the tradition or fact) -> super hook (how it shapes perfume worldwide) -> series line -> the tradition -> the material -> how it's worn today -> payoff -> app -> CTA
 - **App beat:** the notes library (oud, saffron, rose) and Middle Eastern houses in the app
-- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [material or the tradition] and we'll send you the link", "comment which one you own", "comment your favourite"; it can also sit mid-video with an instant rehook. Then "And follow for episode N+1."
+- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. "Comment the word [material or the tradition] and we'll send you the link", "comment which one you own", "comment your favourite"; only at the very end (a mid-video prompt makes viewers think it's over). Then "And follow for episode N+1."
 - **Notes:** Respectful and celebratory; cultural, not religious framing.
 
 | # | Episode | Hook draft | Angle |

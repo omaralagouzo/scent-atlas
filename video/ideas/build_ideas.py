@@ -351,7 +351,7 @@ def main() -> None:
                f"- **Recurring set piece:** {s['set_piece']}",
                f"- **Template:** {s['template']}",
                f"- **App beat:** {s['app']}",
-               f"- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. \"Comment the word {('[' + s['cta'][4:] + ']') if s['cta'].startswith('the ') else s['cta']} and we'll send you the link\", \"comment which one you own\", \"comment your favourite\"; it can also sit mid-video with an instant rehook. Then \"And follow for episode N+1.\"",
+               f"- **CTA:** a comment prompt that fits the episode (playbook rule 13): e.g. \"Comment the word {('[' + s['cta'][4:] + ']') if s['cta'].startswith('the ') else s['cta']} and we'll send you the link\", \"comment which one you own\", \"comment your favourite\"; only at the very end (a mid-video prompt makes viewers think it's over). Then \"And follow for episode N+1.\"",
                f"- **Notes:** {s['notes']}\n",
                "| # | Episode | Hook draft | Angle |", "|---|---|---|---|"]
         for n, (title, hook, angle) in enumerate(eps, 1):
