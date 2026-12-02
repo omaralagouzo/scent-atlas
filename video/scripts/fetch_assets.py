@@ -516,10 +516,15 @@ def story_jeremy_fragrance(db: sqlite3.Connection, api: str) -> dict:
     line = [{"id": r[0], "name": r[1], "year": r[2], "votes": r[3]} for r in db.execute(
         "select id, name, year, rating_count from perfumes where brand='Fragrance One' order by coalesce(rating_count,0) desc")]
     sim = get_json(api, "/api/perfumes/55166/similar?limit=5&exclude_brand=1")
-    for t in line[:8]:
-        download(f"https://fimgs.net/mdimg/perfume/o.{t['id']}.jpg", IMG / "p" / f"{t['id']}.jpg")
+    # his own line + the bottles of his story: Fierce (the Abercrombie store, Hawaii), his all-time #1 D&G The One EDP,
+    # Creed Aventus, Dior Sauvage, Prada L'Homme, Acqua di Gio Profumo (his "All Time Top 50", 2021 / 2017 lists)
+    taste = [3508, 31909, 9828, 31861, 39029, 29727]
+    for pid in [t["id"] for t in line[:8]] + taste:
+        download(f"https://fimgs.net/mdimg/perfume/o.{pid}.jpg", IMG / "p" / f"{pid}.jpg")
     return {
         "generated": time.strftime("%Y-%m-%d"),
+        "taste": [{"id": r[0], "name": r[1], "brand": r[2], "year": r[3]} for r in db.execute(
+            f"select id, name, brand, year from perfumes where id in ({','.join(map(str, taste))})")],
         "fragrance_one": line,
         "fragrance_one_count": len(line),
         "fragrance_one_votes": sum(t["votes"] or 0 for t in line),

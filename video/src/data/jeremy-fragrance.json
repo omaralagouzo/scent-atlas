@@ -1,5 +1,43 @@
 {
  "generated": "2026-12-02",
+ "taste": [
+  {
+   "id": 3508,
+   "name": "Fierce",
+   "brand": "Abercrombie & Fitch",
+   "year": 2002
+  },
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "year": 2010
+  },
+  {
+   "id": 29727,
+   "name": "Acqua di Giò Profumo",
+   "brand": "Giorgio Armani",
+   "year": 2015
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "year": 2015
+  },
+  {
+   "id": 31909,
+   "name": "The One for Men Eau de Parfum",
+   "brand": "Dolce&Gabbana",
+   "year": 2015
+  },
+  {
+   "id": 39029,
+   "name": "Prada L'Homme",
+   "brand": "Prada",
+   "year": 2016
+  }
+ ],
  "fragrance_one": [
   {
    "id": 55166,
