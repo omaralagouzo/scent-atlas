@@ -215,13 +215,13 @@ export function AtlasRoom({ look = 'amber', R = 11, levels = 64, spacing = 0.3, 
   const capMat = useMemo(() => new THREE.MeshBasicMaterial({ fog: true }), [])
   const capGeo = useMemo(() => new THREE.CylinderGeometry(0.5, 0.5, 1, 8).translate(0, 0.5, 0), [])
   const H = 0.32 + levels * spacing + 2
-  const shelfGeo = useMemo(() => new THREE.CylinderGeometry(R - 0.02, R - 0.02, 0.028, 160, 1, true), [R])
-  const ledGeo = useMemo(() => new THREE.CylinderGeometry(R - 0.03, R - 0.03, 0.009, 160, 1, true), [R])
+  const shelfGeo = useMemo(() => new THREE.CylinderGeometry(R - 0.02, R - 0.02, 0.028, 512, 1, true), [R])
+  const ledGeo = useMemo(() => new THREE.CylinderGeometry(R - 0.03, R - 0.03, 0.009, 512, 1, true), [R])
   const shelfMats = useMemo(() => Array.from({ length: levels }, (_, i) => new THREE.Matrix4().makeTranslation(0, 0.32 + i * spacing, 0)), [levels, spacing])
   const ledMats = useMemo(() => Array.from({ length: levels }, (_, i) => new THREE.Matrix4().makeTranslation(0, 0.32 + (i + 1) * spacing - 0.03, 0)), [levels, spacing])
   const shelfCols = useMemo(() => shelfMats.map(() => new THREE.Color(amber ? '#5a3720' : '#f3f1ee')), [shelfMats, amber])
   const ledCols = useMemo(() => ledMats.map(() => new THREE.Color(amber ? '#ffc36e' : '#f4f8ff').multiplyScalar(amber ? 3.2 : 1.6)), [ledMats, amber])
-  const haloGeo = useMemo(() => new THREE.CylinderGeometry(R - 0.035, R - 0.035, 0.07, 160, 1, true), [R])
+  const haloGeo = useMemo(() => new THREE.CylinderGeometry(R - 0.035, R - 0.035, 0.07, 512, 1, true), [R])
   const haloMat = useMemo(() => new THREE.MeshBasicMaterial({ side: THREE.BackSide, transparent: true, opacity: amber ? 0.34 : 0.12, blending: THREE.AdditiveBlending, depthWrite: false, fog: true }), [amber])
   const shelfMat = useMemo(() => new THREE.MeshBasicMaterial({ side: THREE.BackSide, fog: true }), [])
   const ledMat = useMemo(() => new THREE.MeshBasicMaterial({ side: THREE.BackSide, fog: true, toneMapped: false }), [])
@@ -230,7 +230,7 @@ export function AtlasRoom({ look = 'amber', R = 11, levels = 64, spacing = 0.3, 
     <group position={[0, 0, SEAT.hipZ]}>
       {/* the wall behind the shelves */}
       <mesh position={[0, H / 2, 0]}>
-        <cylinderGeometry args={[R, R, H, 160, 1, true]} />
+        <cylinderGeometry args={[R, R, H, 512, 1, true]} />
         <meshBasicMaterial color={amber ? '#140b06' : '#e9e7e3'} side={THREE.BackSide} />
       </mesh>
       <Instanced geo={shelfGeo} mats={shelfMats} cols={shelfCols} material={shelfMat} />
