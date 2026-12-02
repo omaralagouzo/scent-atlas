@@ -59,8 +59,13 @@ if os.path.exists(_pp):
         if _k in _over:
             (MACROS if _k == 'macros' else HERO_TARGETS).clear()
             (MACROS if _k == 'macros' else HERO_TARGETS).update(_over[_k])
-    for _k in ('head', 'neck', 'traps', 'gradient', 'head_trace'):
-        PARAMS.setdefault(_k, {}).update(_over.get(_k, {}))
+    for _k, _v in _over.items():
+        if _k in ('macros', 'targets'):
+            continue
+        if isinstance(_v, dict):
+            PARAMS.setdefault(_k, {}).update(_v)
+        else:
+            PARAMS[_k] = _v
 
 
 def smoothstep(a, b, x):
@@ -358,7 +363,10 @@ gone = [v for v in bm.verts if v.index not in egg_ids0 and v.co.z > z_sh - 0.01
 bmesh.ops.delete(bm, geom=gone, context='VERTS')
 edges = [e for e in bm.edges if e.is_boundary and all(v.co.z > z_sh - 0.06 for v in e.verts)]
 res = bmesh.ops.holes_fill(bm, edges=edges, sides=0)
-bmesh.ops.triangulate(bm, faces=res['faces'])
+tri = bmesh.ops.triangulate(bm, faces=res['faces'])
+# the cap is a few big triangles: subdivide it to the density of the rest of the body (for the shading and the ink)
+cap_edges = list({e for f in tri['faces'] for e in f.edges})
+bmesh.ops.subdivide_edges(bm, edges=cap_edges, cuts=3, use_grid_fill=True)
 # relax the cap and the traps around it
 near = [v for v in bm.verts if v.co.z > z_sh - 0.03 and (Vector((v.co.x, v.co.y)) - neck_axis(v.co.z)).length < R_CUT + 0.05
         and not (len(v.link_faces) == 0)]
@@ -399,7 +407,11 @@ for i in range(NRG + 1):
     u = i / NRG
     z = z0n + (z1n - z0n) * u
     c = neck_axis(z)
-    rr = rn * (1.0 + NK.get('flare', 0.25) * (1 - smoothstep(0.0, 0.35, u)))   # a little wider where it meets the traps
+    # below where the traps join, the neck flares out along the trap slope itself (a soft fillet), so the traps grow
+    # out of the neck like the reference instead of meeting it at a crease
+    d_ = (chin_z - TP.get('join', 0.022)) - z
+    fw = NK.get('fillet', 0.012)
+    rr = min(R_CUT * 1.08, rn + fw * math.log1p(math.exp(d_ / fw)) / TP.get('slope', 0.33))
     rows.append([bm.verts.new((c.x + rr * math.cos(2 * math.pi * j / NSG),
                                c.y + rr * NK['depth_ratio'] * math.sin(2 * math.pi * j / NSG), z)) for j in range(NSG)])
 for r0, r1 in zip(rows, rows[1:]):
@@ -466,6 +478,119 @@ for _ in range(20):
 bm.to_mesh(mesh)
 bm.free()
 
+# ------------------------------------------------------------------------------------------------ 4b. subdivide
+# one Catmull-Clark level: smoother silhouette and cel-band edges, and enough vertices for the ink lines
+if PARAMS.get('subdivide', 1):
+    bpy.ops.object.select_all(action='DESELECT')
+    bpy.context.view_layer.objects.active = body
+    body.select_set(True)
+    sd = body.modifiers.new('Subdiv', 'SUBSURF')
+    sd.levels = sd.render_levels = PARAMS.get('subdivide', 1)
+    sd.uv_smooth = 'PRESERVE_CORNERS'
+    while body.modifiers[0] != sd:
+        bpy.ops.object.modifier_move_up(modifier=sd.name)
+    bpy.ops.object.modifier_apply(modifier=sd.name)
+    mesh = body.data
+    head_w = group_weights(body, 'mixamorig:Head')
+
+# ------------------------------------------------------------------------------------------------ 4c. ink lines
+INK_DEBUG = [] if '--ink-check' in sys.argv else None
+
+
+def ink_field():
+    """
+    The comic definition lines of the owner's reference, computed in the rest pose: collarbones, the sternum line, the
+    lower pec borders, the deltoid's V over the biceps, and the two neck muscles from behind the ears to the throat.
+    Per vertex: the SIGNED distance to the nearest line (B = 0.5 + 0.5 d / range, so the line is the exact 0.5
+    crossing and stays continuous between vertices) and a strength (A: fades the line at its ends and away from it, so
+    the saturated values far from a line never draw a false crossing).
+    """
+    IP = PARAMS.get('ink', {})
+    rng = IP.get('range', 0.02)
+    sh_l = rig.matrix_world @ rig.data.bones['mixamorig:LeftArm'].head_local
+    zs, xs = sh_l.z, abs(sh_l.x)
+    arm_gi = {side: body.vertex_groups[f'mixamorig:{side}Arm'].index for side in ('Left', 'Right')}
+    neck_gi = body.vertex_groups['mixamorig:Neck'].index
+    head_gi = body.vertex_groups['mixamorig:Head'].index
+    arms = {}
+    for side in ('Left', 'Right'):
+        S = rig.matrix_world @ rig.data.bones[f'mixamorig:{side}Arm'].head_local
+        E = rig.matrix_world @ rig.data.bones[f'mixamorig:{side}ForeArm'].head_local
+        ax_ = (E - S).normalized()
+        lat = Vector((1 if side == 'Left' else -1, 0, 0))
+        lat = (lat - ax_ * lat.dot(ax_)).normalized()
+        fr = ax_.cross(lat).normalized()
+        if fr.y > 0:
+            fr = -fr                                     # front = -Y
+        arms[side] = (S, ax_, lat, fr, (E - S).length)
+    out = []
+    for v in mesh.vertices:
+        p_, n_ = v.co, v.normal
+        wmap = {g.group: g.weight for g in v.groups}
+        armw = wmap.get(arm_gi['Left'], 0) + wmap.get(arm_gi['Right'], 0)
+        neckw = wmap.get(neck_gi, 0) + wmap.get(head_gi, 0)
+        front, ax = -n_.y, abs(p_.x)
+        cands = []                                       # (signed distance, fade)
+        torso_ok = neckw < 0.3
+        # collarbones: from the throat notch out (and a little up) to the shoulder, along the top of the pecs
+        if torso_ok and front > -0.35 and n_.z > -0.2 and ax < xs * 0.95 and armw < 0.4 and p_.y < 0.02:
+            u = ax / (xs * 0.95)
+            zc = zs + IP.get('clav_z', -0.035) + IP.get('clav_rise', 0.03) * u - IP.get('clav_sag', 0.012) * math.sin(math.pi * u)
+            cands.append((p_.z - zc, smoothstep(0.02, 0.12, u) * (1 - smoothstep(0.8, 1.0, u)), 'clav'))
+        # sternum line between the pecs
+        if torso_ok and front > 0.4 and zs - 0.21 < p_.z < zs - 0.04:
+            u = (zs - 0.04 - p_.z) / 0.17
+            cands.append((p_.x, smoothstep(0.05, 0.3, u) * (1 - smoothstep(0.65, 0.85, u)) * 0.8, 'stern'))
+        # lower pec border: from the sternum curving out and up to the armpit
+        if torso_ok and front > 0.15 and ax < xs * 0.9 and armw < 0.5:
+            u = ax / (xs * 0.9)
+            zp = zs + IP.get('pec_z', -0.2) + 0.1 * u * u
+            cands.append((p_.z - zp, smoothstep(0.14, 0.3, u) * (1 - smoothstep(0.75, 1.0, u)), 'pec'))
+        # deltoid over the biceps: a V on the outside of each upper arm
+        for side in ('Left', 'Right'):
+            if wmap.get(arm_gi[side], 0) < 0.45:
+                continue
+            S, ax_, lat, fr, L = arms[side]
+            d = p_ - S
+            t = d.dot(ax_) / L
+            q = d - ax_ * d.dot(ax_)
+            th = math.atan2(q.dot(fr), q.dot(lat))      # 0 = straight out, +pi/2 = front
+            if abs(th) < 1.9:
+                tb = IP.get('delt_t', 0.5) - 0.28 * min(1.0, abs(th) / 1.6)
+                cands.append(((t - tb) * L, 1 - smoothstep(1.3, 1.9, abs(th)), 'delt'))
+        # neck muscles: from behind the ears down to the throat notch
+        if wmap.get(neck_gi, 0) > 0.3 and wmap.get(head_gi, 0) < 0.5:
+            c = neck_axis(p_.z)
+            off = Vector((p_.x - c.x, p_.y - c.y))
+            phi = math.atan2(abs(off.x), -off.y)        # 0 = front, pi/2 = side
+            u = smoothstep(z_sh, chin_z + 0.04, p_.z)
+            ph = IP.get('scm_low', 0.15) + (IP.get('scm_high', 1.9) - IP.get('scm_low', 0.15)) * u
+            cands.append(((phi - ph) * rn, smoothstep(0.0, 0.2, u) * (1 - smoothstep(0.92, 1.0, u)), 'scm'))
+        if not cands:
+            out.append((1.0, 0.0))
+            continue
+        sd, fade, kind = min(cands, key=lambda c: abs(c[0]))
+        strength = fade * (1 - smoothstep(0.5 * rng, rng, abs(sd)))
+        out.append((0.5 + 0.5 * max(-1.0, min(1.0, sd / rng)), strength))
+        if INK_DEBUG is not None and abs(sd) < 0.004 and strength > 0.3:
+            INK_DEBUG.append((p_.copy(), kind))
+    if INK_DEBUG is not None:
+        from PIL import Image, ImageDraw
+        cols = {'clav': (255, 60, 60), 'stern': (60, 200, 60), 'pec': (60, 120, 255), 'delt': (255, 200, 0), 'scm': (255, 0, 255)}
+        img = Image.new('RGB', (900, 900), (30, 30, 30))
+        dr = ImageDraw.Draw(img)
+        for vv in mesh.vertices:          # the body, faint, front view
+            if vv.normal.y < -0.2 and vv.co.z > zs - 0.35:
+                X, Y = 450 + vv.co.x * 1400, 120 + (zs + 0.25 - vv.co.z) * 1400
+                dr.point((X, Y), fill=(90, 90, 90))
+        for pp, kind in INK_DEBUG:
+            X, Y = 450 + pp.x * 1400, 120 + (zs + 0.25 - pp.z) * 1400
+            dr.ellipse((X - 2, Y - 2, X + 2, Y + 2), fill=cols[kind])
+        dr.line((0, 120 + 0.25 * 1400, 900, 120 + 0.25 * 1400), fill=(80, 80, 0))   # shoulder-joint height
+        img.save(os.environ.get('INK_CHECK', '/tmp/ink_check.png'))
+    return out
+
+
 # ------------------------------------------------------------------------------------------------ 5. ember gradient (arms down)
 bpy.context.view_layer.objects.active = rig
 bpy.ops.object.mode_set(mode='POSE')
@@ -500,6 +625,7 @@ z_bot = shoulder_l.z + GP.get('bottom', -0.16)   # fully white below here (upper
 hand_groups = {g.index for g in body.vertex_groups if 'Hand' in g.name and g.name.startswith('mixamorig:')}
 fore_groups = {g.index for g in body.vertex_groups if 'ForeArm' in g.name}
 col = mesh.color_attributes.new('Ember', 'FLOAT_COLOR', 'POINT')
+INK = ink_field()
 for i, z in enumerate(posed_z):
     e = smoothstep(z_bot, z_top, z)
     # glove: 1 on the hand, 0 up the forearm; the cuff line is drawn at 0.5, so it can only sit at the wrist
@@ -507,11 +633,35 @@ for i, z in enumerate(posed_z):
     hw_ = sum(g.weight for g in gs if g.group in hand_groups)
     fw_ = sum(g.weight for g in gs if g.group in fore_groups)
     gl = hw_ / (hw_ + fw_) if hw_ + fw_ > 1e-6 else 0.0
-    col.data[i].color = (e, gl, 0.0, 1.0)
+    col.data[i].color = (e, gl, INK[i][0], INK[i][1])
 mesh.color_attributes.active_color = col
 
 for p in mesh.polygons:
     p.use_smooth = True
+
+# creases: a per-vertex cavity map (how much each vertex sits in a hollow), blurred, for soft painted-in shade in the
+# folds (under the pecs, round the deltoids, where the neck meets the traps). Exported as the custom attribute _AO.
+bm = bmesh.new()
+bm.from_mesh(mesh)
+bm.verts.ensure_lookup_table()
+bm.normal_update()
+cav = []
+for v in bm.verts:
+    acc, n_ = 0.0, 0
+    for e in v.link_edges:
+        o = e.other_vert(v)
+        d = o.co - v.co
+        if d.length > 1e-7:
+            acc += v.normal.dot(d.normalized())          # > 0: the neighbours rise above this vertex's tangent plane
+            n_ += 1
+    cav.append(acc / max(1, n_))
+for _ in range(PARAMS.get('crease', {}).get('blur', 6)):
+    cav = [0.5 * cav[v.index] + 0.5 * sum(cav[e.other_vert(v).index] for e in v.link_edges) / max(1, len(v.link_edges)) for v in bm.verts]
+bm.free()
+CK = PARAMS.get('crease', {})
+ao_attr = mesh.attributes.new('_AO', 'FLOAT', 'POINT')
+for i, c_ in enumerate(cav):
+    ao_attr.data[i].value = max(0.0, min(1.0, 1.0 - smoothstep(CK.get('lo', 0.02), CK.get('hi', 0.12), c_) * CK.get('depth', 0.45)))
 
 # ------------------------------------------------------------------------------------------------ 6. materials + export
 mat = bpy.data.materials.new('Suit')
@@ -550,7 +700,7 @@ body.select_set(True)
 rig.select_set(True)
 bpy.ops.export_scene.gltf(filepath=os.path.join(OUT, 'hero.glb'), export_format='GLB', use_selection=True,
                           export_skins=True, export_animations=False, export_morph=False,
-                          export_vertex_color='ACTIVE', export_all_vertex_colors=False, export_yup=True,
+                          export_vertex_color='ACTIVE', export_all_vertex_colors=False, export_yup=True, export_attributes=True,
                           export_apply=False, export_materials='PLACEHOLDER')
 print('wrote', os.path.join(OUT, 'hero.glb'), 'verts', len(mesh.vertices))
 

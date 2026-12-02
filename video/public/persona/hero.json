@@ -1,17 +1,17 @@
 {
  "units": "metres, glTF axes (Y up, the character faces +Z)",
- "height": 2.1002,
+ "height": 2.0991,
  "face": {
   "centre": [
    0.00373,
-   1.9737,
-   0.15142
+   1.97315,
+   0.15058
   ],
   "width": 0.1521,
-  "height": 0.2595,
+  "height": 0.2584,
   "egg_centre": [
    0.00373,
-   1.9711,
+   1.97057,
    0.00075
   ]
  },
@@ -22,11 +22,11 @@
  ],
  "proportions": {
   "head_w": 0.195,
-  "head_h": 0.2595,
-  "head_top": 2.1008,
+  "head_h": 0.2584,
+  "head_top": 2.0998,
   "chin": 1.8414,
   "neck_w": 0.14,
-  "shoulder_w": 0.7454
+  "shoulder_w": 0.7416
  },
  "bones": [
   "mixamorig:Hips",

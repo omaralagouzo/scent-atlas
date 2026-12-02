@@ -18,7 +18,7 @@ const m = (side: 'L' | 'R', v: V3): V3 => (side === 'L' ? v : [-v[0], v[1], v[2]
 
 export const HANDS = {
   /** resting flat on the desk, fingers forward and a little inward */
-  flat: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.18, WRIST_ON_DESK, 0.18]), dir: m(s, [-0.45, -0.08, 0.9]), palm: [0, -1, 0], curl: 0.04, pole: m(s, [0.6, -1, 0.15]) }),
+  flat: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.25, WRIST_ON_DESK, 0.14]), dir: m(s, [-0.78, 0, 0.62]), palm: [0, -1, 0], curl: 0.08, pole: m(s, [0.6, -1, 0.15]) }),
   /** loosely closed, knuckles down on the desk */
   fistDesk: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.2, WRIST_ON_DESK + 0.01, 0.03]), dir: m(s, [-0.5, -0.1, 1]), palm: m(s, [-0.7, -0.7, 0]), curl: 0.85, pole: m(s, [1, -0.4, -0.5]) }),
   /** raised, palm facing in, "let me explain" */

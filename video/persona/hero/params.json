@@ -19,7 +19,7 @@
   "rise": 0.03
  },
  "traps": {
-  "join": 0.012,
+  "join": 0.03,
   "slope": 0.4,
   "split": 1.6,
   "smooth": 6,
@@ -29,7 +29,7 @@
  },
  "targets": {
   "torso-vshape-incr": 0.5,
-  "torso-muscle-pectoral-incr": 0.8,
+  "torso-muscle-pectoral-incr": 0.3,
   "torso-muscle-dorsi-incr": 0.5,
   "measure-waist-circ-decr": 0.3,
   "measure-neck-circ-incr": 0.6,
@@ -49,7 +49,7 @@
   "bottom": -0.12
  },
  "head_trace": {
-  "_note": "Traced by hand from the owner's drawings (2026-12-02). front: video/persona/reference/hero-at-desk.png, half-width (px) of the mask from the centre line x=471, by row y; ears excluded. side: character-sheet.png, third figure (facing left), front and back edge x (px) by row y; the face line leaves out the nose (added as a bump); below the skull base the back edge is the jaw line. neck_x: centre of the neck in the side view.",
+  "_note": "Traced by hand from the owner's drawings (2026-12-02). front: video/persona/reference/hero-at-desk.png, half-width (px) of the mask from the centre line x=471, by row y; ears excluded. side: character-sheet.png, third figure (facing left), front and back edge x (px) by row y; the face line leaves out the nose (added as a bump); below the skull base the back edge is the jaw line. neck_x: centre of the neck in the side view. Front half-widths from y 397 to 545 re-measured from the reference silhouette (2026-12-02, round 2); the jaw below the ears is still the hand trace.",
   "front": {
    "top": 397,
    "chin": 719,
@@ -59,60 +59,148 @@
      0
     ],
     [
-     400,
-     30
+     399,
+     25.5
+    ],
+    [
+     401,
+     33.5
+    ],
+    [
+     403,
+     39.0
     ],
     [
      405,
-     48
+     43.5
     ],
     [
      410,
-     63
+     53.0
+    ],
+    [
+     415,
+     61.0
     ],
     [
      420,
-     80
+     69.5
+    ],
+    [
+     425,
+     77.0
     ],
     [
      430,
-     93
+     82.5
+    ],
+    [
+     435,
+     86.5
     ],
     [
      440,
-     100
+     89.5
+    ],
+    [
+     445,
+     94.0
     ],
     [
      450,
-     105
+     96.0
+    ],
+    [
+     455,
+     98.0
+    ],
+    [
+     460,
+     100.0
+    ],
+    [
+     465,
+     98.0
     ],
     [
      470,
-     111
+     103.0
+    ],
+    [
+     475,
+     107.0
+    ],
+    [
+     480,
+     108.5
+    ],
+    [
+     485,
+     110.0
+    ],
+    [
+     490,
+     111.5
+    ],
+    [
+     495,
+     113.0
     ],
     [
      500,
-     114
+     114.5
+    ],
+    [
+     505,
+     113.5
+    ],
+    [
+     510,
+     112.0
+    ],
+    [
+     515,
+     111.0
+    ],
+    [
+     520,
+     112.0
+    ],
+    [
+     525,
+     111.5
     ],
     [
      530,
-     114
+     111.5
+    ],
+    [
+     535,
+     112.0
+    ],
+    [
+     540,
+     110.0
+    ],
+    [
+     545,
+     107.5
     ],
     [
      550,
-     113
+     107
     ],
     [
      575,
-     110
+     105
     ],
     [
      600,
-     106
+     102
     ],
     [
      630,
-     101
+     98
     ],
     [
      650,
@@ -306,5 +394,21 @@
    "front_h": 46,
    "out_side_px": 4
   }
+ },
+ "subdivide": 1,
+ "ink": {
+  "range": 0.035,
+  "clav_z": 0.02,
+  "clav_rise": 0.02,
+  "delt_t": 0.5,
+  "scm_low": 0.12,
+  "scm_high": 1.35,
+  "clav_sag": 0.0
+ },
+ "crease": {
+  "blur": 6,
+  "lo": 0.004,
+  "hi": 0.05,
+  "depth": 0.5
  }
 }

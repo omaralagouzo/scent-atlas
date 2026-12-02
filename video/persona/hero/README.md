@@ -50,9 +50,20 @@ is the same in every frame.
 4. **Traps.** A slope line from just under the chin runs down and out at the reference's angle, then curves down over
    the deltoids. It applies to the torso only, weighted by arm influence. Shoulder tops rise or fall to meet it, and
    the hole where the neck was is capped.
-5. **Vertex colour `COLOR_0`:**
+5. **Subdivision:** one Catmull-Clark level, about 57k vertices. It gives smooth cel-band edges and enough detail for
+   the ink lines. The neck cap is subdivided to match the rest of the body.
+6. **Vertex colour `COLOR_0`:**
    - R = ember amount, measured with the arms down, ending at the collarbones
    - G = glove, the share of hand versus forearm weight; the cuff line is drawn at 0.5, at the wrist
+   - B and A = the comic definition lines: a signed distance to the nearest line (the line is the 0.5 crossing, so
+     it stays continuous between vertices), plus a strength that fades each line at its ends. The lines are the
+     collarbones, the sternum, the lower pec borders, the deltoid's V over the biceps, and the two neck muscles from
+     behind the ears to the notch at the base of the throat. `--ink-check` plots them by type, front view, on the
+     rest pose. Tune them in `params.json > ink`.
+7. **Attribute `_AO`:** a blurred cavity map (`params.json > crease`), giving soft painted-in shade in the folds.
+
+`params.json` is read section by section: every key overrides the defaults. An earlier loader silently ignored new
+sections, so check that a change actually shows up.
 
 Rebuild and check:
 
@@ -61,7 +72,7 @@ bash video/persona/hero/setup.sh
 ```
 
 ```bash
-python3 -I video/persona/hero/build_hero.py --preview --head-check
+python3 -I video/persona/hero/build_hero.py --preview --head-check --ink-check
 ```
 
 ```bash
@@ -105,6 +116,16 @@ const perf: Performance = {
 - A still taken exactly on a key's frame shows the previous pose, since the blend starts there. Check stills a few
   frames after the key.
 
+**Head pitch is absolute.** `pitch: 0` means the face looks straight at the lens, whatever the spine does.
+`HEAD_LEVEL` (0.08) tips the face slightly down toward the plate camera, which sits below his head. Seen from
+below, the long skull would read flat-topped and wide-jawed.
+
+**The desk:** the rig knows the desk top (`rig.desk`). After each arm is solved:
+1. If the knuckles are under the desk top, the hand is lifted and the arm solved again.
+2. Any finger that still dips is straightened, end joints first.
+
+Hands never go through the desk.
+
 **Fingers:**
 - They curl about `dir × palm`, which moves the fingertips toward the palm. This is checked in the hand lab.
 - They also close together as they curl, because MakeHuman's rest hand is splayed.
@@ -114,7 +135,6 @@ const perf: Performance = {
 
 - **Voice:** the owner records the review, ElevenLabs speech-to-speech turns it into the brand voice, and the word
   timings drive the `talk` ranges and blink accents.
-- **Comic ink inside the silhouette:** pec, ab and neck lines like the drawing, from a normal-edge pass.
 - **Bulkier arms and biceps,** to match the reference.
 - **A bottle in hand.**
 - **More plates** (the Lab look) and more shots.

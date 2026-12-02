@@ -64,7 +64,7 @@ export function loadHero() {
 const PROTRACT = 0.3
 const SETTLE = 0.22
 /** MakeHuman's head rests tipped forward; this levels it (pitch 0 = looking straight ahead) */
-const HEAD_LEVEL = -0.04
+const HEAD_LEVEL = 0.08
 /** gloved hero hands are bigger than MakeHuman's */
 const HAND_SCALE = 1.18
 
@@ -108,11 +108,24 @@ function logoTexture() {
 
 export const HERO_COLORS = { suit: '#F4F2EF', ember: '#F26A1B', petal: '#FFFFFF', ink: '#2a1308' }
 
-/** cel-shading bands: shadow, mid, lit (indexed by N.L) */
-function toonGradient(bands = [0.4, 0.7, 1.0]) {
-  const data = new Uint8Array(bands.map((b) => Math.round(b * 255)))
-  const t = new THREE.DataTexture(data, bands.length, 1, THREE.RedFormat)
-  t.minFilter = t.magFilter = THREE.NearestFilter
+/**
+ * Cel-shading ramp, indexed by N.L (0..1): flat bands with soft, anti-aliased steps between them (a matte, drawn
+ * look; hard 1-texel steps show every facet of the mesh as a jagged edge).
+ */
+function toonGradient(bands = [0.52, 0.78, 1.0], edges = [0.55, 0.82], soft = 0.035) {
+  const N = 256
+  const data = new Uint8Array(N)
+  for (let i = 0; i < N; i++) {
+    const x = (i + 0.5) / N
+    let v = bands[0]
+    edges.forEach((e, k) => {
+      const t = Math.min(1, Math.max(0, (x - (e - soft)) / (2 * soft)))
+      v += (bands[k + 1] - bands[k]) * t * t * (3 - 2 * t)
+    })
+    data[i] = Math.round(v * 255)
+  }
+  const t = new THREE.DataTexture(data, N, 1, THREE.RedFormat)
+  t.minFilter = t.magFilter = THREE.LinearFilter
   t.generateMipmaps = false
   t.needsUpdate = true
   return t
@@ -136,27 +149,39 @@ function suitMaterial(meta: HeroMeta) {
     uLogo: { value: new THREE.Vector4(cx, cy, w, w) },
     /** x: squint (0..1, petals narrow vertically), y: glow */
     uExpr: { value: new THREE.Vector2(0, 0) },
+    /** definition-line width, as a fraction of the stored distance range (2 cm) */
+    uInkW: { value: 0.18 },
     /** halftone: cell size (px), strength */
-    uDots: { value: new THREE.Vector2(7, 0.2) },
+    uDots: { value: new THREE.Vector2(5, 0.16) },
   }
   m.onBeforeCompile = (sh) => {
     Object.assign(sh.uniforms, uniforms)
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', '#include <common>\nvarying vec3 vRest;\nvarying vec3 vRestN;')
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvRest = position;\nvRestN = normal;')
+      .replace('#include <common>', '#include <common>\nvarying vec3 vRest;\nvarying vec3 vRestN;\nattribute float _ao;\nvarying float vAO;')
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvRest = position;\nvRestN = normal;\nvAO = _ao;')
     sh.fragmentShader = sh.fragmentShader
       .replace('#include <common>', `#include <common>
 varying vec3 vRest;
 varying vec3 vRestN;
+varying float vAO;
 uniform vec3 uSuit; uniform vec3 uEmber; uniform vec3 uPetal; uniform vec3 uInk;
-uniform sampler2D uLogoMap; uniform vec4 uLogo; uniform vec2 uExpr; uniform vec2 uDots;
+uniform sampler2D uLogoMap; uniform vec4 uLogo; uniform vec2 uExpr; uniform vec2 uDots; uniform float uInkW;
 float hash12(vec2 p) { vec3 p3 = fract(vec3(p.xyx) * 0.1031); p3 += dot(p3, p3.yzx + 33.33); return fract((p3.x + p3.y) * p3.z); }`)
       .replace('#include <color_fragment>', `
 #ifdef USE_COLOR
   float e = clamp(vColor.r, 0.0, 1.0);
   float glove = clamp(vColor.g, 0.0, 1.0);
+  // the definition lines (collarbones, sternum, pecs, deltoids, neck): B holds a signed distance (line at 0.5),
+  // A its strength (fades the line at its ends)
+  float inkd = abs(vColor.b - 0.5) * 2.0;
+  #ifdef USE_COLOR_ALPHA
+    float inkA = clamp(vColor.a, 0.0, 1.0);
+  #else
+    float inkA = 0.0;
+  #endif
+  float inkLine = (1.0 - smoothstep(uInkW * inkA, uInkW * inkA + fwidth(inkd) * 1.2, inkd)) * smoothstep(0.05, 0.35, inkA);
 #else
-  float e = 0.0; float glove = 0.0;
+  float e = 0.0; float glove = 0.0; float inkLine = 0.0;
 #endif
   // ember: a comic gradient, softened a little less than the raw ramp
   // (blended in display space: a linear blend of orange into white goes pink in the middle)
@@ -182,11 +207,15 @@ float hash12(vec2 p) { vec3 p3 = fract(vec3(p.xyx) * 0.1031); p3 += dot(p3, p3.y
   float base = max(0.02, dot(diffuseColor.rgb, vec3(0.299, 0.587, 0.114)));
   float lit = dot(outgoingLight, vec3(0.299, 0.587, 0.114)) / base;
   vec2 cell = mat2(0.7071, -0.7071, 0.7071, 0.7071) * gl_FragCoord.xy / uDots.x;
-  float rad = clamp((0.95 - lit) * 0.9, 0.0, 0.48) * (1.0 - petal);
+  // only the deepest shade gets dots, and small ones: a matte print, not blotches
+  float rad = clamp((0.62 - lit) * 1.1, 0.0, 0.42) * (1.0 - petal);
   float dotm = 1.0 - smoothstep(rad - 0.08, rad + 0.08, length(fract(cell) - 0.5));
   outgoingLight *= 1.0 - dotm * uDots.y;
+  // painted-in shade in the creases (the build's cavity map), never on the logo
+  outgoingLight *= mix(1.0, vAO, 1.0 - petal);
   // print grain
   outgoingLight *= 0.985 + 0.03 * hash12(floor(gl_FragCoord.xy));
+  outgoingLight = mix(outgoingLight, uInk, inkLine * 0.85);
   #include <opaque_fragment>`)
   }
   return { material: m, uniforms }
@@ -212,6 +241,8 @@ export class HeroRig {
   meta: HeroMeta
   uniforms: ReturnType<typeof suitMaterial>['uniforms']
   scale: number
+  /** the head's world rotation in the rest pose (the mask faces +Z there) */
+  headRest0 = new THREE.Quaternion()
 
   constructor(src: THREE.Group, meta: HeroMeta, height = 1.88) {
     this.meta = meta
@@ -244,6 +275,8 @@ export class HeroRig {
       ink.frustumCulled = false
       sm.parent!.add(ink)
     }
+    this.root.updateMatrixWorld(true)
+    this.b('Head').getWorldQuaternion(this.headRest0)
   }
 
   b(name: string) {
@@ -301,12 +334,18 @@ export class HeroRig {
       this.rotAxis(bone, [0, 1, 0], p.turn * share)
       this.rotAxis(bone, [0, 0, 1], -p.tilt * share)
     }
-    // head and neck
+    // head and neck. Pitch is absolute: whatever the spine and MakeHuman's forward neck do, pitch 0 is the face
+    // looking straight ahead (a head tipped down shows its flat-looking top and the underside of the jaw)
     for (const [bone, share] of [['Neck', 0.4], ['Head', 0.6]] as const) {
       this.rotAxis(bone, [0, 1, 0], p.yaw * share)
-      this.rotAxis(bone, [1, 0, 0], (p.pitch + HEAD_LEVEL) * share)
       this.rotAxis(bone, [0, 0, 1], -p.roll * share)
     }
+    this.rotAxis('Neck', [1, 0, 0], p.pitch * 0.35)
+    const head = this.b('Head')
+    const fwd = new THREE.Vector3(0, 0, 1).applyQuaternion(head.getWorldQuaternion(new THREE.Quaternion()).multiply(this.headRest0.clone().invert()))
+    const now = Math.atan2(-fwd.y, Math.hypot(fwd.x, fwd.z))
+    const axis = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), fwd).normalize()
+    this.rotW(head, new THREE.Quaternion().setFromAxisAngle(axis, p.pitch + HEAD_LEVEL - now))
     // shoulders: relaxed and a little rounded forward when seated (narrower in front view, like the reference)
     this.rotAxis('LeftShoulder', [0, 1, 0], -PROTRACT)
     this.rotAxis('RightShoulder', [0, 1, 0], PROTRACT)
@@ -316,9 +355,15 @@ export class HeroRig {
     this.arm('R', p.R)
   }
 
-  private arm(side: Side, h: HandPose) {
+  private arm(side: Side, h: HandPose, depth = 0) {
     const s = side === 'L' ? 'Left' : 'Right'
     const sx = side === 'L' ? 1 : -1
+    if (depth === 0) {
+      // remember the arm chain before solving, so the desk check can solve it again from the same start
+      this.armSnapshot = Object.entries(this.bones)
+        .filter(([n]) => n.startsWith(s) && (n.includes('Arm') || n.includes('Hand')))
+        .map(([, b]) => [b, b.quaternion.clone()] as [THREE.Bone, THREE.Quaternion])
+    }
     const up = `${s}Arm`, fore = `${s}ForeArm`, hand = `${s}Hand`
     const S = this.wp(up), E = this.wp(fore), H = this.wp(hand)
     const T = new THREE.Vector3(...h.pos)
@@ -336,7 +381,55 @@ export class HeroRig {
     this.orientHand(side, h, 0.5, fore)
     this.orientHand(side, h, 1, hand)
     this.fingers(side, h)
+    this.keepAboveDesk(side, h, depth)
   }
+
+  /** the desk top (world y) and its near edge (world z); set by the stage. Hands never go through it. */
+  desk: { y: number; z0: number } | null = null
+
+  /** the finger joints and estimated fingertips of a hand (world), with the finger's thickness as radius */
+  private fingerPoints(side: Side) {
+    const s = side === 'L' ? 'Left' : 'Right'
+    const pts: { p: THREE.Vector3; finger: string }[] = []
+    for (const f of ['Index', 'Middle', 'Ring', 'Pinky', 'Thumb']) {
+      const j = [1, 2, 3].map((k) => this.wp(`${s}Hand${f}${k}`))
+      const tip = j[2].clone().add(j[2].clone().sub(j[1]).multiplyScalar(0.85))
+      for (const p of [...j, tip]) pts.push({ p, finger: f })
+    }
+    return pts
+  }
+
+  private keepAboveDesk(side: Side, h: HandPose, depth: number) {
+    if (!this.desk) return
+    const R = 0.009 // half a gloved finger's thickness
+    const over = (p: THREE.Vector3) => p.z > this.desk!.z0 - 0.01
+    // only the knuckles lift the hand; fingers that dip are straightened instead (step 2)
+    const s0 = side === 'L' ? 'Left' : 'Right'
+    const knuckles = ['Index', 'Middle', 'Ring', 'Pinky'].map((f) => this.wp(`${s0}Hand${f}1`)).filter(over)
+    const need = knuckles.length ? this.desk.y - Math.min(...knuckles.map((p) => p.y - R * 1.4)) : 0
+    if (need > 0.0005 && depth < 2) {
+      // 1. lift the whole hand (wrist target up by the overlap) and solve the arm again
+      for (const [b, q] of this.armSnapshot!) b.quaternion.copy(q)
+      this.root.updateMatrixWorld(true)
+      this.arm(side, { ...h, pos: [h.pos[0], h.pos[1] + need, h.pos[2]] }, depth + 1)
+      return
+    }
+    // 2. any single finger still through the top: uncurl it at the knuckle until its tip rests on it
+    const s = side === 'L' ? 'Left' : 'Right'
+    const f = this.handFrame(side)
+    const axis = new THREE.Vector3().crossVectors(f.dir, f.palm).normalize()
+    for (const finger of ['Index', 'Middle', 'Ring', 'Pinky', 'Thumb']) {
+      for (let i = 0; i < 24; i++) {
+        const pts = this.fingerPoints(side).filter((q) => q.finger === finger && over(q.p))
+        if (!pts.length || Math.min(...pts.map((q) => q.p.y - R)) >= this.desk.y) break
+        // straighten from the tip back: the end joints first, then the knuckle
+        const joint = i < 8 ? 3 : i < 16 ? 2 : 1
+        this.rotW(this.b(`${s}Hand${finger}${joint}`), new THREE.Quaternion().setFromAxisAngle(axis, -0.07))
+      }
+    }
+  }
+
+  private armSnapshot: [THREE.Bone, THREE.Quaternion][] | null = null
 
   /** current finger direction and palm normal of a hand (world) */
   handFrame(side: Side) {

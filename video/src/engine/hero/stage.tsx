@@ -65,6 +65,7 @@ function Hero({ rig, perf }: { rig: HeroRig; perf: Performance }) {
     const hp = hips.getWorldPosition(new THREE.Vector3()).sub(rig.root.position)
     rig.root.position.set(-hp.x, SEAT.hipY - hp.y, SEAT.hipZ - hp.z)
     rig.root.updateMatrixWorld(true)
+    rig.desk = { y: DESK.top, z0: DESK.z0 }
     const { pose, squint } = poseAt(perf, frame, fps)
     rig.apply(pose)
     rig.expr(squint, 0)
@@ -123,8 +124,8 @@ function DeskOccluder() {
 function Lights({ look }: { look: 'amber' | 'lab' }) {
   const amber = look === 'amber'
   const key = useMemo(() => {
-    const l = new THREE.DirectionalLight('#ffffff', amber ? 2.3 : 2.2)
-    l.position.set(-3.2, 2.8, 2.6)
+    const l = new THREE.DirectionalLight('#ffffff', amber ? 2.0 : 1.9)
+    l.position.set(-3.6, 2.6, 1.7)
     l.castShadow = true
     l.shadow.mapSize.set(2048, 2048)
     const c = l.shadow.camera as THREE.OrthographicCamera
@@ -136,13 +137,13 @@ function Lights({ look }: { look: 'amber' | 'lab' }) {
   }, [amber])
   return (
     <>
-      <hemisphereLight args={[amber ? '#fff6ee' : '#f4f6ff', amber ? '#3a2412' : '#cfcfd4', amber ? 0.4 : 0.6]} />
+      <hemisphereLight args={[amber ? '#fff6ee' : '#f4f6ff', amber ? '#3a2412' : '#cfcfd4', amber ? 0.75 : 0.9]} />
       <primitive object={key} />
       <primitive object={key.target} />
       {/* rim from the glowing shelves behind */}
-      <directionalLight position={[2.4, 2.6, -3.5]} intensity={amber ? 0.9 : 0.6} color={amber ? '#ffb35c' : '#e8f0ff'} />
-      <directionalLight position={[-2.6, 2.0, -3.2]} intensity={amber ? 0.7 : 0.5} color={amber ? '#ffa04a' : '#e8f0ff'} />
-      <directionalLight position={[3, 1.4, 2.5]} intensity={amber ? 0.35 : 0.5} color={amber ? '#ffe2c4' : '#ffffff'} />
+      <directionalLight position={[2.4, 2.6, -3.5]} intensity={amber ? 0.6 : 0.45} color={amber ? '#ffb35c' : '#e8f0ff'} />
+      <directionalLight position={[-2.6, 2.0, -3.2]} intensity={amber ? 0.45 : 0.35} color={amber ? '#ffa04a' : '#e8f0ff'} />
+      <directionalLight position={[3, 1.4, 2.5]} intensity={amber ? 0.08 : 0.15} color={amber ? '#ffe2c4' : '#ffffff'} />
     </>
   )
 }
