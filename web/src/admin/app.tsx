@@ -1,6 +1,6 @@
 // Admin shell: boots from /api/admin/me, then shows sign-in or the dashboard (hash routes, so it works at / and /admin).
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react'
-import { Activity, BarChart3, LogOut, Moon, ShieldCheck, Sparkles, Store, Sun, Users } from 'lucide-react'
+import { Activity, BarChart3, Leaf, LogOut, Moon, ShieldCheck, Sparkles, Store, Sun, Users } from 'lucide-react'
 import { ApiError } from '@/lib/api'
 import { useTheme } from '@/lib/theme'
 import { cn } from '@/lib/utils'
@@ -16,6 +16,7 @@ import { ActivityFeed } from './activity'
 import { Security } from './security'
 import { Market, usePendingCount } from './market'
 import { Discovery, useCompleteCount } from './discovery'
+import { NewNotes, useNewNotesCount } from './new-notes'
 
 const TABS = [
   { key: 'overview', label: 'Overview', icon: BarChart3 },
@@ -23,6 +24,7 @@ const TABS = [
   { key: 'activity', label: 'Activity', icon: Activity },
   { key: 'market', label: 'Marketplace', icon: Store },
   { key: 'discovery', label: 'New releases', icon: Sparkles },
+  { key: 'notes', label: 'New notes', icon: Leaf },
   { key: 'security', label: 'Security', icon: ShieldCheck },
 ] as const
 type Tab = (typeof TABS)[number]['key']
@@ -131,8 +133,10 @@ function Dashboard({ me, onSignOut }: { me: Me; onSignOut: () => void }) {
   const tab = useSyncExternalStore(subscribeHash, readTab)
   const pending = usePendingCount()
   const releases = useCompleteCount()
-  const badge = (key: Tab) => (key === 'market' ? pending : key === 'discovery' ? releases : 0) || 0
-  const badgeLabel = (key: Tab, n: number) => (key === 'market' ? `${n} waiting for review` : `${n} new releases ready to review`)
+  const newNotes = useNewNotesCount()
+  const badge = (key: Tab) => (key === 'market' ? pending : key === 'discovery' ? releases : key === 'notes' ? newNotes : 0) || 0
+  const badgeLabel = (key: Tab, n: number) =>
+    key === 'market' ? `${n} waiting for review` : key === 'notes' ? `${n} new notes to review` : `${n} new releases ready to review`
   const link = (t: (typeof TABS)[number], compact: boolean) => {
     const on = t.key === tab
     return (
@@ -172,7 +176,7 @@ function Dashboard({ me, onSignOut }: { me: Me; onSignOut: () => void }) {
   // phones: keep the current tab (with its badge) visible in the scrolling pill row
   useEffect(() => {
     compactNav.current?.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
-  }, [tab, pending, releases])
+  }, [tab, pending, releases, newNotes])
   return (
     <>
       <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur-md supports-[backdrop-filter]:bg-background/70">
@@ -199,6 +203,7 @@ function Dashboard({ me, onSignOut }: { me: Me; onSignOut: () => void }) {
         {tab === 'activity' && <ActivityFeed />}
         {tab === 'market' && <Market />}
         {tab === 'discovery' && <Discovery />}
+        {tab === 'notes' && <NewNotes />}
         {tab === 'security' && <Security twoFactor={me.two_factor} />}
       </main>
     </>
