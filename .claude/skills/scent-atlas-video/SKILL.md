@@ -402,6 +402,8 @@ Every episode of a series:
     and note the gap to the owner.
   - Profile captures: mask any bio text that breaks a rule (his bio's religious line) before it goes on screen.
   - A letterboxed clip needs zoom ~1.6 to fill the frame under `FullClip`.
+  - Clip audio (a shouted catchphrase) can push the master over 0 dBTP: play montage clips at ~0.6, and if QA still
+    flags the true peak, re-master the audio only: `ffmpeg -i in.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5 -c:a aac out.mp4`.
   - Research corrected the episode: the Abercrombie store was in Hawaii (Fierce), not "America"; "he had no idea
     what he was supposed to smell like" was unsourced and is gone.
 

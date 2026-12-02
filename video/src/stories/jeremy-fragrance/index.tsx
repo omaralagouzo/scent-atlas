@@ -297,7 +297,7 @@ function Montage() {
   return (
     <AbsoluteFill style={{ background: '#1b1a19' }}>
       {HITS.map((h, i) => (
-        <FullClip key={i} src={C(h.v)} from={h.at} to={h.at + h.len} zoom={[h.zoom[0], h.zoom[1]]} focus={[h.focus, h.focus]} volume={i === HITS.length - 1 ? 0.9 : 1} grade={0} />
+        <FullClip key={i} src={C(h.v)} from={h.at} to={h.at + h.len} zoom={[h.zoom[0], h.zoom[1]]} focus={[h.focus, h.focus]} volume={i === HITS.length - 1 ? 0.5 : 0.6} grade={0} />
       ))}
       {HITS.map((h, i) => {
         const p = interpolate(frame, [h.at, h.at + 3, h.at + h.len - 2, h.at + h.len], [0, 1, 1, 0], clamp)
