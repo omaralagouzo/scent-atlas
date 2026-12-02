@@ -168,6 +168,10 @@ The catalogue is a snapshot, so new launches are found by research and reviewed 
 - **Auto-approve** (the switch on New releases, on by default): at the end of each run, candidates that are complete,
   not possible duplicates, confirmed (identity 0.9+ from the brand's own page or two independent sites, notes 0.6+),
   and whose image passed the check are published without you. They carry an "Auto" badge under Published.
+- **Publishing a research file directly**: a file under `data/discovery/` written as
+  `{"publish": true, "fragrances": [...]}` skips the review queue. At start-up its perfumes are imported, get their
+  prepared images (`data/discovery/images/`), are published (approved by the owner), and one restart / deploy puts them
+  on the site. Possible duplicates still wait for review. Plain files (a list, or without `"publish"`) go to the queue.
 - **Scheduled runs**: `POST https://admin.scentatlas.app/api/admin/discovery/scheduled?min_hours=60&budget_usd=5`
   with `Authorization: Bearer $DISCOVERY_CRON_TOKEN` (24+ characters; unset = 404) starts a full run (find, then the
   backlog) unless one is going or one started within `min_hours`. A daily Render cron job calls it; with

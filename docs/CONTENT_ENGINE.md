@@ -82,16 +82,17 @@ The first three are not being re-rendered; new videos use the current look.
   scent-atlas-dev.onrender.com, scent-atlas.onrender.com, and package registries.
 
 **Render (workspace "Omar", `tea-da289p4iu20c739kncn0`)**
-- `scent-atlas` (prod, branch `main`), `scent-atlas-dev` (branch `dev`, where the owner approves releases;
-  `srv-dbh3id59fdbs73a5klig`).
+- `scent-atlas` (prod, branch `main`; **where the owner approves releases**, admin at https://admin.scentatlas.app),
+  `scent-atlas-dev` (branch `dev`, `srv-dbh3id59fdbs73a5klig`; follows production's published list, own Postgres
+  `scent-atlas-dev-db`).
 - Cron job `scent-atlas-discovery-cron` (`crn-dc5l7p4ipgvc73cpplr0`): daily 22:30 UTC (02:30 UAE), POSTs
-  `https://scent-atlas-dev.onrender.com/api/admin/discovery/scheduled?min_hours=60&budget_usd=5` with
-  `Authorization: Bearer $DISCOVERY_CRON_TOKEN` (+ `X-Requested-With: scent-atlas`, JSON body). The endpoint
-  (`app/discovery_api.py`, on `dev`) starts a `full` run unless one is going or one started < 60 h ago → one run every
-  3 days, max $5 each. Token: env var on both the dev service and the cron job (value not in the repo).
-- Known issue: a deploy of `dev` while a run is going interrupts the run (run #5, 2026-11-29, may have been cut by a
-  deploy at ~04:12 UAE). Ideas: skip deploys during runs, or resume interrupted runs on startup.
-- `dev` needs `ANTHROPIC_API_KEY` (set) for research runs.
+  `https://admin.scentatlas.app/api/admin/discovery/scheduled?min_hours=60&budget_usd=5` (production; with
+  `ADMIN_HOST` set the admin API only answers on the admin host) with `Authorization: Bearer $DISCOVERY_CRON_TOKEN`
+  (+ `X-Requested-With: scent-atlas`, JSON body). Starts a `full` run (find new releases, then the backlog) unless one
+  is going or one started < 60 h ago → one run every 3 days, max $5 each. Token: env var on production and the cron.
+- Publishing waits while a research run is going (a deploy would end it); one deploy follows the run.
+- Production needs `ANTHROPIC_API_KEY` (set) for research runs. See DEPLOY.md "New releases" for the backlog,
+  auto-approve, and research files that publish directly.
 
 ## 5. Next workstreams (one session each)
 

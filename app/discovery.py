@@ -957,8 +957,12 @@ def merged_catalog(base: Path, rows: list[dict], work_dir: Path) -> Path:
 
 
 # ---------------------------------------------------------------------------- research files committed to the repo
-def import_files(store, cat, folder: Path, fetch: bool = True) -> list[int]:
-    """Import data/discovery/*.json once each (tracked by file name in meta), as runs of kind "import"."""
+def import_files(store, cat, folder: Path, fetch: bool = True, to_publish: list | None = None) -> list[int]:
+    """Import data/discovery/*.json once each (tracked by file name in meta), as runs of kind "import".
+
+    A file is a list of fragrances, or {"fragrances": [...]}. With {"publish": true, "fragrances": [...]} the owner
+    has already approved them: their ids are added to `to_publish`, and startup_import() publishes them (after their
+    prepared images are in place)."""
     if not folder.is_dir():
         return []
     done = set(json.loads(store.get_meta("discovery_imports") or "[]"))
@@ -966,9 +970,11 @@ def import_files(store, cat, folder: Path, fetch: bool = True) -> list[int]:
     for f in sorted(folder.glob("*.json")):
         if f.name in done:
             continue
+        publish = False
         try:
             raws = json.loads(f.read_text("utf-8"))
             if isinstance(raws, dict):
+                publish = raws.get("publish") is True
                 raws = raws.get("fragrances") or raws.get("items") or []
         except (OSError, ValueError) as e:
             print(f"[scent-atlas] discovery import: could not read {f.name} ({e})")
@@ -979,6 +985,8 @@ def import_files(store, cat, folder: Path, fetch: bool = True) -> list[int]:
                 kind="import", status="running", params=json.dumps({"file": f.name}), stats="{}", log="",
                 created_at=now, started_at=now)).inserted_primary_key[0])
         res = ingest(store, cat, raws if isinstance(raws, list) else [], run_id=rid, origin=f"import:{f.name}"[:60])
+        if publish and to_publish is not None:
+            to_publish.extend(res["ids"])
         done.add(f.name)
         store.set_meta("discovery_imports", json.dumps(sorted(done)))
         if fetch:
@@ -1037,10 +1045,32 @@ def apply_image_files(store, folder: Path) -> int:
     return applied
 
 
-def startup_import(store, cat, folder: Path):
-    """At start: research files first (data/discovery/*.json), then the prepared images (data/discovery/images/)."""
-    import_files(store, cat, folder)
+def publish_imported(store, ids: list[int], note: str = "Published directly (owner-approved research file)") -> list[int]:
+    """Publish candidates the owner approved in advance. Possible duplicates (and anything set aside) are left in
+    the queue for review. Returns the ids published."""
+    done = []
+    now = int(time.time())
+    with store.eng.begin() as c:
+        for iid in dict.fromkeys(ids):
+            r = _row(c, iid)
+            if not r or r["state"] not in ("complete", "incomplete"):
+                continue
+            c.execute(discovery_items.update().where(discovery_items.c.id == iid).values(
+                state="published", perfume_id=r["perfume_id"] or ID_BASE + iid, reviewed_at=now, published_at=now,
+                updated_at=now, approved_by="owner", review_note=note))
+            done.append(iid)
+    return done
+
+
+def startup_import(store, cat, folder: Path, on_published=None):
+    """At start: research files first (data/discovery/*.json), then the prepared images (data/discovery/images/),
+    then the perfumes of files marked "publish" (images first: prepared images never touch a published perfume).
+    on_published() is called once when something was published (it brings the catalogue up to date)."""
+    to_publish: list[int] = []
+    import_files(store, cat, folder, to_publish=to_publish)
     apply_image_files(store, folder / "images")
+    if to_publish and publish_imported(store, to_publish) and on_published:
+        on_published()
 
 
 # ---------------------------------------------------------------------------- one perfume list for every environment
