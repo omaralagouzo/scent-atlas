@@ -380,6 +380,10 @@ Every episode of a series:
     "In" lands on frame 4. Short cues ("it", "a", "A") hit earlier words. Check every cue with a script against the
     voice manifest before the stills (scratchpad `cuecheck.py`; worth adding to the engine).
   - Grey, low-contrast stock photos read as murky under the warm grade; prefer bright, high-key shots.
+  - Crop check: a landscape photo cover-cropped to 9:16 keeps only its centre column (a maid holding towels became
+    a black shirt). Look at every photo at its crop in the 1-fps sheet, not at the original.
+  - QA on photo videos: `qa.py`'s edge-text check counts dark photo detail at the frame edge (tree trunks) as text;
+    it flagged 1,095 frames, all false. Captions sit on plates, so confirm on the contact sheet and move on.
 
 - **2026-12-02. #11 Chanel No 5 and #12 Behind the Nose, Episode 1: Jeremy Fragrance.**
   - Built on the performing pattern: a hugely popular bottle + a data-backed surprise + stacked peaks, no

@@ -299,9 +299,9 @@ function Tnt({ dur }: { dur: number }) {
 // ------------------------------------------------------------------------------------------------ 11. the giant ring; a Nobel Prize
 function Nobel({ dur }: { dur: number }) {
   const frame = useCurrentFrame()
-  const cRing = useCue('ring', 106)
   const cNobel = useCue('Nobel', 158)
-  const ring = ramp(frame, cRing - 14, cRing - 4)
+  const cGiant = useCue('giant', 92)
+  const ring = ramp(frame, cGiant - 12, cGiant - 2)
   const N = 15
   const R = 230
   const cx = 540
@@ -309,22 +309,22 @@ function Nobel({ dur }: { dur: number }) {
   const pts = Array.from({ length: N }, (_, i) => [cx + R * Math.cos((i / N) * Math.PI * 2 - Math.PI / 2), cy + R * Math.sin((i / N) * Math.PI * 2 - Math.PI / 2)])
   return (
     <AbsoluteFill style={{ background: '#fbf8f3' }}>
-      <div style={{ opacity: 1 - ring }}><FullBleed src={H('ruzicka_portrait_eth_pd.jpg')} from={0} to={cRing} focus={['50% 30%', '50% 36%']} zoom={[1.06, 1.16]} /></div>
+      <div style={{ opacity: 1 - ring }}><FullBleed src={H('ruzicka_portrait_eth_pd.jpg')} from={0} to={cGiant} focus={['50% 30%', '50% 36%']} zoom={[1.06, 1.16]} /></div>
       {ring > 0 && (
         <Stage from="neutral" to="warm" t={0.4} style={{ opacity: ring }}>
           <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
             {pts.map((p, i) => {
               const q = pts[(i + 1) % N]
-              const t = interpolate(frame, [cRing - 4 + i * 1.6, cRing + i * 1.6], [0, 1], clamp)
+              const t = interpolate(frame, [cGiant + i * 1.6, cGiant + 4 + i * 1.6], [0, 1], clamp)
               return t > 0 ? <line key={i} x1={p[0]} y1={p[1]} x2={p[0] + (q[0] - p[0]) * t} y2={p[1] + (q[1] - p[1]) * t} stroke={sand[800]} strokeWidth={8} strokeLinecap="round" /> : null
             })}
             {/* the ketone: C=O on the top carbon */}
-            <g opacity={ramp(frame, cRing + 24, cRing + 30)}>
+            <g opacity={ramp(frame, cGiant + 28, cGiant + 34)}>
               <line x1={cx - 8} y1={cy - R} x2={cx - 8} y2={cy - R - 80} stroke={ember[500]} strokeWidth={8} strokeLinecap="round" />
               <line x1={cx + 8} y1={cy - R} x2={cx + 8} y2={cy - R - 80} stroke={ember[500]} strokeWidth={8} strokeLinecap="round" />
               <text x={cx - 22} y={cy - R - 92} fontFamily="Geist, sans-serif" fontWeight={800} fontSize={58} fill={ember[500]}>O</text>
             </g>
-            <text x={cx} y={cy + 18} textAnchor="middle" fontFamily="Geist, sans-serif" fontWeight={700} fontSize={44} fill={sand[600]} opacity={ramp(frame, cRing + 26, cRing + 34)}>15 carbons</text>
+            <text x={cx} y={cy + 18} textAnchor="middle" fontFamily="Geist, sans-serif" fontWeight={700} fontSize={44} fill={sand[600]} opacity={ramp(frame, cGiant + 30, cGiant + 38)}>15 carbons</text>
           </svg>
           <div style={{ position: 'absolute', left: 0, right: 0, top: 1460, textAlign: 'center', opacity: ramp(frame, cNobel - 4, cNobel + 8, out3) }}>
             <span style={{ display: 'inline-block', padding: '16px 32px', borderRadius: 999, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5), inset 0 0 0 3px #e4c98e', fontFamily: font.sans, fontWeight: 750, fontSize: 40, color: '#7a5a22' }}>Nobel Prize in Chemistry · 1939</span>
@@ -337,7 +337,7 @@ function Nobel({ dur }: { dur: number }) {
         { segs: [{ t: 'He later won a', cue: 'He' }, { t: 'Nobel Prize.', big: true, hl: HL.gold, cue: 'Nobel', br: true }], size: 140 },
       ]} />
       <Watermark chip />
-      <Sfx at={cRing - 4} src="ticks" volume={0.22} dur={26} />
+      <Sfx at={cGiant} src="ticks" volume={0.22} dur={28} />
       <Sfx at={cNobel} src="sparkle-chime" volume={0.3} />
     </AbsoluteFill>
   )
@@ -352,7 +352,7 @@ function Laundry({ dur }: { dur: number }) {
     <AbsoluteFill>
       <ImageReel end={dur} shots={[
         { src: I('perfume-white-1.jpg'), at: 0, zoom: [1.06, 1.14] },
-        { src: I('white-towels-3.jpg'), at: cShampoo - 4, focus: ['50% 30%', '50% 40%'] },
+        { src: I('white-towels-1.jpg'), at: cShampoo - 4, focus: ['50% 55%', '50% 45%'], zoom: [1.12, 1.2] },
         { src: I('laundry-line-3.jpg'), at: cSoftener - 4, focus: ['50% 40%', '50% 50%'] },
         { src: I('note-musk.jpg'), at: cThat - 4, zoom: [1.1, 1.22] },
       ]} />
