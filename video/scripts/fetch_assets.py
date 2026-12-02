@@ -478,7 +478,56 @@ def story_nose_blind(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind}
+def story_chanel_no5(db: sqlite3.Connection, api: str) -> dict:
+    """Chanel No 5 (ICON-01): its place among the most-rated perfumes (the launch years of the 200 most-rated: No 5 is
+    the oldest by decades), its versions and their combined ratings, and aldehydes per decade in the catalogue (share
+    of that decade's perfumes). Brand facts are cited in script.ts."""
+    no5 = 28711
+    one = lambda q, *a: db.execute(q, a).fetchone()[0]
+    top = [{"id": r[0], "name": r[1], "brand": r[2], "year": r[3], "votes": r[4]} for r in db.execute(
+        "select id, name, brand, year, rating_count from perfumes where rating_count is not null order by rating_count desc limit 200")]
+    dated = sorted([t for t in top if t["year"]], key=lambda t: t["year"])
+    versions = "brand='Chanel' and (name like '%No 5%' or name like '%N°5%')"
+    decades = {}
+    for d, n in db.execute("select (p.year/10)*10, count(distinct p.id) from perfume_notes pn join notes n on n.id=pn.note_id "
+                           "join perfumes p on p.id=pn.perfume_id where lower(n.name) like 'aldehyde%' and p.year between 1900 and 2029 group by 1"):
+        tot = one("select count(*) from perfumes where year between ? and ?", d, d + 9)
+        decades[str(d)] = {"aldehydes": n, "perfumes": tot, "share": round(n / tot, 4)}
+    for pid in [no5, 40069, 609] + [t["id"] for t in top[:24]]:
+        download(f"https://fimgs.net/mdimg/perfume/o.{pid}.jpg", IMG / "p" / f"{pid}.jpg")
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": one("select count(*) from perfumes"),
+        "rank": next(i + 1 for i, t in enumerate(top) if t["id"] == no5),
+        "top200_years": [t["year"] for t in top],
+        "oldest": dated[:3],
+        "gap_years": dated[1]["year"] - dated[0]["year"],
+        "versions": one(f"select count(*) from perfumes where {versions}"),
+        "versions_votes": one(f"select sum(rating_count) from perfumes where {versions}"),
+        "no5_votes": one("select rating_count from perfumes where id=?", no5),
+        "aldehydes_by_decade": decades,
+        "top24": top[:24],
+    }
+
+
+def story_jeremy_fragrance(db: sqlite3.Connection, api: str) -> dict:
+    """Behind the Nose #1, Jeremy Fragrance: his brand Fragrance One in the catalogue (launches, ratings) and the
+    'smells like' top 5 of Office for Men (needs a running app, --api). Creator facts are cited in script.ts."""
+    line = [{"id": r[0], "name": r[1], "year": r[2], "votes": r[3]} for r in db.execute(
+        "select id, name, year, rating_count from perfumes where brand='Fragrance One' order by coalesce(rating_count,0) desc")]
+    sim = get_json(api, "/api/perfumes/55166/similar?limit=5&exclude_brand=1")
+    for t in line[:8]:
+        download(f"https://fimgs.net/mdimg/perfume/o.{t['id']}.jpg", IMG / "p" / f"{t['id']}.jpg")
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "fragrance_one": line,
+        "fragrance_one_count": len(line),
+        "fragrance_one_votes": sum(t["votes"] or 0 for t in line),
+        "office_similar": [{"id": r["id"], "name": r["name"], "brand": r["brand"], "score": round(r["score"], 3)} for r in sim["results"]],
+    }
+
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance}
 
 
 def main() -> None:

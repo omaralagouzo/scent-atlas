@@ -1,0 +1,111 @@
+{
+ "generated": "2026-12-02",
+ "fragrance_one": [
+  {
+   "id": 55166,
+   "name": "Office For Men",
+   "year": 2019,
+   "votes": 3199
+  },
+  {
+   "id": 58376,
+   "name": "Date For Men",
+   "year": 2019,
+   "votes": 1393
+  },
+  {
+   "id": 64101,
+   "name": "Black Tie",
+   "year": 2020,
+   "votes": 634
+  },
+  {
+   "id": 64102,
+   "name": "Unisex For Everybody",
+   "year": 2020,
+   "votes": 294
+  },
+  {
+   "id": 59540,
+   "name": "Night For Women",
+   "year": 2020,
+   "votes": 266
+  },
+  {
+   "id": 59539,
+   "name": "Day For Women",
+   "year": 2020,
+   "votes": 264
+  },
+  {
+   "id": 102422,
+   "name": "Most Masculine",
+   "year": 2025,
+   "votes": 221
+  },
+  {
+   "id": 103285,
+   "name": "Club for Men",
+   "year": 2025,
+   "votes": 82
+  },
+  {
+   "id": 140246,
+   "name": "The MINT Energy",
+   "year": 2025,
+   "votes": null
+  },
+  {
+   "id": 140247,
+   "name": "The INCENSE Focus",
+   "year": 2025,
+   "votes": null
+  },
+  {
+   "id": 140248,
+   "name": "The ROSE Relax",
+   "year": 2025,
+   "votes": null
+  },
+  {
+   "id": 142376,
+   "name": "Men",
+   "year": null,
+   "votes": null
+  }
+ ],
+ "fragrance_one_count": 12,
+ "fragrance_one_votes": 6353,
+ "office_similar": [
+  {
+   "id": 95757,
+   "name": "Hekayat",
+   "brand": "De Dallad Perfumes Olfactive Galleries",
+   "score": 0.97
+  },
+  {
+   "id": 108394,
+   "name": "Celestia Blu",
+   "brand": "Fragrance World",
+   "score": 0.897
+  },
+  {
+   "id": 132002,
+   "name": "Executive",
+   "brand": "Elodora",
+   "score": 0.74
+  },
+  {
+   "id": 74749,
+   "name": "Jeremiah",
+   "brand": "Noses",
+   "score": 0.611
+  },
+  {
+   "id": 123202,
+   "name": "Cotton Kiss",
+   "brand": "Forment",
+   "score": 0.601
+  }
+ ]
+}
