@@ -1,0 +1,148 @@
+{
+ "publish": true,
+ "note": "Approved by the owner in advance: published at start-up without the review queue.",
+ "fragrances": [
+  {
+   "brand": "Al Majed Oud",
+   "name": "Dark",
+   "concentration": "Extrait de Parfum",
+   "gender": "unisex",
+   "release_date": "2026-11",
+   "status": "released",
+   "perfumers": [],
+   "notes": {
+    "top": [
+     "Caviar Accord",
+     "Cherry",
+     "Davana"
+    ],
+    "middle": [
+     "Sandalwood",
+     "Cinnamon",
+     "Caramel"
+    ],
+    "base": [
+     "Labdanum",
+     "Vanilla",
+     "Musk"
+    ],
+    "general": []
+   },
+   "family": "Woody Ambery",
+   "description": "A dark, gourmand-leaning woody amber extrait for evenings, opening on a briny caviar accord and cherry and settling into creamy sandalwood, caramel, vanilla and musk.",
+   "image_url": "https://cdn.salla.sa/OqeQlR/5e94c8db-a6c6-4218-9831-ecbf34f7199c-1000x1000-pqioMMnY3rt42IhqoJYm8b102rX1rGPxqrjYeyLK.jpg",
+   "official_url": "https://global.almajed4oud.com/en/dark-100ml-extrait-de-parfum/p1308124139",
+   "sources": [
+    {
+     "url": "https://global.almajed4oud.com/en/dark-100ml-extrait-de-parfum/p1308124139",
+     "title": "Al Majed for Oud official store: Dark 100ml Extrait de Parfum",
+     "kind": "official",
+     "supports": [
+      "identity",
+      "notes",
+      "gender",
+      "concentration",
+      "image"
+     ]
+    },
+    {
+     "url": "https://uae.almajed4oud.com/en/blog/general/c-2129637191",
+     "title": "Al Majed for Oud blog: 'Meet Dark: A New Signature of Mystery and Refined Elegance' (1 November 2026)",
+     "kind": "official",
+     "supports": [
+      "identity",
+      "release_date"
+     ]
+    }
+   ],
+   "confidence": {
+    "identity": 0.95,
+    "release_date": 0.75,
+    "notes": 0.95,
+    "perfumers": 0,
+    "image": 0.95,
+    "gender": 0.95,
+    "concentration": 0.97
+   },
+   "comment": "Reported missing by a member; published directly at the owner's request as 'Lile Dark': the brand's own name is just 'Dark' (Arabic دارك), 100 ml Extrait de Parfum (box: VOL 55%). Notes, family (Woody, Ambery) and Unisex from the brand's page. Launched with a brand blog post on 1 November 2026; no perfumer named. Image: the brand's product photo with the background removed."
+  },
+  {
+   "brand": "Osma Perfumes",
+   "name": "Amalfi",
+   "concentration": "EDP",
+   "gender": "unisex",
+   "release_date": "2026",
+   "status": "released",
+   "perfumers": [],
+   "notes": {
+    "top": [
+     "Freesia",
+     "Italian Lemon",
+     "Nectarine",
+     "Apple"
+    ],
+    "middle": [
+     "Marshmallow",
+     "Strawberry",
+     "Coconut",
+     "Orange Blossom"
+    ],
+    "base": [
+     "Vanilla",
+     "Musk",
+     "Red Berries",
+     "Ambroxan"
+    ],
+    "general": []
+   },
+   "family": "Fruity Gourmand",
+   "description": "A bright, summery fruity gourmand pairing Italian lemon, nectarine and freesia with marshmallow, strawberry and coconut over vanilla and musk.",
+   "image_url": "https://cdn.files.salla.network/products/465941588/29dcd15a-7675-40f0-a2bd-64ea62bfb68c_900x900.webp",
+   "official_url": "https://sa.osmaperfumes.com/en/amalfi-perfume-75-ml/p40074558",
+   "sources": [
+    {
+     "url": "https://sa.osmaperfumes.com/en/amalfi-perfume-75-ml/p40074558",
+     "title": "OSMA official store: Amalfi Perfume 75 ml ('Summer in a Scent')",
+     "kind": "official",
+     "supports": [
+      "identity",
+      "gender",
+      "concentration",
+      "image"
+     ]
+    },
+    {
+     "url": "https://dcperfumes.ae/product/osma-amalfi/",
+     "title": "DC Perfumes (UAE): Osma Amalfi 75 ml, top / heart / base notes",
+     "kind": "retailer",
+     "supports": [
+      "identity",
+      "notes",
+      "gender"
+     ]
+    },
+    {
+     "url": "https://www.parfumo.com/Perfumes/osma/amalfi-eau-de-parfum",
+     "title": "Parfumo: Amalfi by Osma (Eau de Parfum), 2026",
+     "kind": "aggregator",
+     "supports": [
+      "identity",
+      "release_date",
+      "notes",
+      "concentration"
+     ]
+    }
+   ],
+   "confidence": {
+    "identity": 0.95,
+    "release_date": 0.5,
+    "notes": 0.7,
+    "perfumers": 0,
+    "image": 0.95,
+    "gender": 0.85,
+    "concentration": 0.95
+   },
+   "comment": "Reported missing by a member; published directly at the owner's request. Part of Osma's Italian-coast line (Capri, Portofino, Positano). Eau de Parfum 75 ml (printed on bottle and box). Osma publishes no full note list: its Arabic page summarises Freesia, Marshmallow, Vanilla; the full pyramid is from DC Perfumes and agrees with Parfumo's top notes. Release year 2026 per Parfumo; no launch date found. Image: the brand's product photo with the background and shadow removed."
+  }
+ ]
+}

@@ -208,9 +208,14 @@ def create_app(db_path: str | Path | None = None, data_dir: str | Path | None = 
         # build the layering model (pool features, curated pairs: ~1 s, ~4 MB) off the request path
         threading.Thread(target=layering.model, args=(cat,), daemon=True, name="layering-warmup").start()
         if discovery_files is not None:
-            # research results committed under data/discovery/ go into the review queue once each (never published)
-            threading.Thread(target=discovery.startup_import, args=(store, cat, discovery_files), daemon=True,
-                             name="discovery-import").start()
+            # research results committed under data/discovery/ go into the review queue once each; a file marked
+            # "publish" (approved by the owner in advance) is published, then one restart / deploy loads it
+            def published():
+                live = getattr(ctx, "live_refresh", None)
+                if live:
+                    live.schedule()
+            threading.Thread(target=discovery.startup_import, args=(store, cat, discovery_files, published),
+                             daemon=True, name="discovery-import").start()
         if catalog_source:
             # follow production's list: reload (restart) when it changes
             threading.Thread(target=discovery.watch_source, daemon=True, name="catalog-source-watch",
