@@ -140,7 +140,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 | 10 | Tonka | Draft after research: the bean behind the warm sweetness. | Coumarin, gourmands. |
 | 11 | Saffron | Draft after research: the most expensive spice, in perfume. | Harvest by hand, saffron perfumes. |
 | 12 | Amber | Amber in perfume isn't amber at all. | The fantasy accord explained. |
-| 13 | Musk | Draft after research: the note in more perfumes than any other. | From history to clean musks. |
+| 13 | Musk (made) | Most people have no idea what musk actually is. And no... not this Musk. | Made 2026-12-02 (story musk), the first full-photo video, on the owner's reference: the musk deer and its pod, worth more than gold, a Silk Road letter c. 313, Josephine's room, CITES 1979, Baur's explosive (1888), Ruzicka's ring + Nobel, the laundry payoff, #1 note in the catalogue. |
 | 14 | Leather | Draft after research: how a perfume smells like leather. | Birch tar, suede accords. |
 | 15 | Tobacco | Draft after research: a cosy smell in a bottle. | Tobacco absolute, famous tobacco perfumes. |
 | 16 | Coffee | Draft after research: the morning in a bottle. | Coffee perfumes. |

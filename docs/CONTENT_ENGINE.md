@@ -62,6 +62,7 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 | `most-copied` | The Numbers × studio (82 twins wall, the revealed #1, globe of twin countries, batch sliders, share ring, twin-vs-original ratings, twins by year) | v3 2026-12-01 (81 s, captions fitted), sent for review; answers #8's cliffhanger |
 | `chanel-no5` | The Icon × studio (sample vials, a dot timeline of the 200 most-rated, an aldehyde molecule, decade bars, a 10% ring, a Guinness counter) | v1 rendered 2026-12-02 (83 s), sent for review |
 | `jeremy-fragrance` | Behind the Nose #1 × his clips + studio (backers grid, Kickstarter bar, SeriesCard, record sleeve, globe route, POWER in dust, Morillas plinth) | v3 rendered 2026-12-02 (80 s, series opener), sent for review |
+| `musk` | Note story × full-screen photos (deer, pod, Silk Road, Josephine, labs, Ruzicka) + studio (gold balance, globe route, carbon ring, notes ranking, musk note in the app) | v1 rendered 2026-12-02, the first photo-led video, sent for review |
 | `dust-demo`, `lab` | samplers / scratch bench | not posts |
 
 The first three are not being re-rendered; new videos use the current look.

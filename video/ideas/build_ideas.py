@@ -250,7 +250,7 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ("Tonka", "Draft after research: the bean behind the warm sweetness.", "Coumarin, gourmands."),
         ("Saffron", "Draft after research: the most expensive spice, in perfume.", "Harvest by hand, saffron perfumes."),
         ("Amber", "Amber in perfume isn't amber at all.", "The fantasy accord explained."),
-        ("Musk", "Draft after research: the note in more perfumes than any other.", "From history to clean musks."),
+        ("Musk (made)", "Most people have no idea what musk actually is. And no... not this Musk.", "Made 2026-12-02 (story musk), the first full-photo video, on the owner's reference: the musk deer and its pod, worth more than gold, a Silk Road letter c. 313, Josephine's room, CITES 1979, Baur's explosive (1888), Ruzicka's ring + Nobel, the laundry payoff, #1 note in the catalogue."),
         ("Leather", "Draft after research: how a perfume smells like leather.", "Birch tar, suede accords."),
         ("Tobacco", "Draft after research: a cosy smell in a bottle.", "Tobacco absolute, famous tobacco perfumes."),
         ("Coffee", "Draft after research: the morning in a bottle.", "Coffee perfumes."),
@@ -331,7 +331,7 @@ def main() -> None:
             out.append({
                 "id": iid, "series": key, "series_name": s["name"], "episode": n, "title": title.replace(" (made)", "").replace(" (made, pilot)", ""),
                 "hook": hook, "angle": angle, "app": s["app"], "cta_word": s["cta"],
-                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge", "Why you stop smelling your own perfume": "nose-blind", "The most-copied perfumes": "most-copied", "Chanel No 5": "chanel-no5", "Jeremy Fragrance": "jeremy-fragrance"}.get(title.split(" (")[0])),
+                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge", "Why you stop smelling your own perfume": "nose-blind", "The most-copied perfumes": "most-copied", "Chanel No 5": "chanel-no5", "Jeremy Fragrance": "jeremy-fragrance", "Musk": "musk"}.get(title.split(" (")[0])),
                 "priority": PRIORITY.index(key) + 1, "notes": prev.get("notes", ""), "added_by": "claude", "added": prev.get("added", "2026-11-30"),
             })
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

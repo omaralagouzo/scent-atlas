@@ -243,6 +243,12 @@ Every episode of a series:
 - `Vial` (a perfumer's sample vial with a numbered tag; `pick` lifts the chosen one), `Molecule` (a skeletal formula
   drawn bond by bond, ending in an aldehyde group).
 
+**Photos** (`components/photo.tsx`, `chrome.tsx`), for photo-led videos (owner, 2026-12-02)
+- `FullBleed`: one photo covering the frame with a slow Ken Burns move (`focus`, `zoom`), a light warm grade;
+  `contain` letterboxes a drawing or print over a blurred copy of itself.
+- `ImageReel`: a list of shots (`src`, `at`, `focus`, `zoom`, `contain`) cross-fading on cue words.
+- `Lines plate`: a frosted card behind each caption so it reads on any photo. `Watermark chip`: the logo on a pill.
+
 **Signature** (`dust.tsx`, `dusttext.tsx`)
 - `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
 - Ember only, never glowing, 2-3 moments a video.
@@ -314,6 +320,8 @@ Every episode of a series:
 - **Photos:**
   - Wikimedia rate-limits (429). fimgs note photos (`o.<id>.jpg`) are large and work.
   - Credit CC photos in the caption, not on screen.
+  - Full-screen photos: portrait or large originals (≥1600 px on the long side); small or landscape files go in
+    `contain` mode. Store them in `public/img/<story>/` (never committed) with a credits file beside them.
 - **App captures:**
   - Local server: `CATALOG_DB=… IMAGE_MODE=remote COOKIE_SECURE=0 DATABASE_URL=sqlite:////tmp/users-scratch.db
     python3 -m uvicorn app.server:app --port 8765`.
@@ -355,6 +363,23 @@ Every episode of a series:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-02. #13 What musk really is (the first full-photo video).**
+  - Owner brief: copy a reference video's idea and hook ("Most people have no idea what musk is... and no, not this
+    Musk" over Elon Musk's photo) and be "a lot more visual": internet photos covering the whole screen, the logo
+    in a corner. This **overrides the light-stage-only look for photo-led videos**: full-bleed photos (`FullBleed`,
+    `ImageReel`, a new shot every 1-2 s cut on the words), captions on frosted plates (`Lines plate`), the logo as a
+    chip (`Watermark chip`). Studio scenes still carry the data, the map and the molecule (gold balance, globe route,
+    the carbon ring drawn bond by bond, the notes ranking), so the video alternates photo, stage, photo.
+  - Photos: Wikimedia Commons (public domain / CC) and Pexels, plus our own note photos. Keep the licence and author
+    of every file (a `credits.jsonl` / `licences.json` beside them) and paste the credit block into the caption.
+    CC BY-SA needs the licence named. Portraits of real people: the joke must not imply they endorse anything.
+  - Research corrected the reference's lore: Josephine's dressing room smelled 40 years later (Piesse 1862), not
+    60; the 1979 protection is CITES; "more than gold" is sourced (ADW, Nepal 1972); 1 kg ≈ 40 pods of ~25 g.
+  - Cue words collide with the voice's emotion tag: "[intrigued]" normalises to "intrigued", so a cue "in" or
+    "In" lands on frame 4. Short cues ("it", "a", "A") hit earlier words. Check every cue with a script against the
+    voice manifest before the stills (scratchpad `cuecheck.py`; worth adding to the engine).
+  - Grey, low-contrast stock photos read as murky under the warm grade; prefer bright, high-key shots.
 
 - **2026-12-02. #11 Chanel No 5 and #12 Behind the Nose, Episode 1: Jeremy Fragrance.**
   - Built on the performing pattern: a hugely popular bottle + a data-backed surprise + stacked peaks, no
