@@ -114,13 +114,13 @@ function Series() {
   const frame = useCurrentFrame()
   const cBehind = useCue('Behind', 22)
   const cJeremy = useCue('Jeremy', 168)
-  const ph = ramp(frame, cJeremy - 12, cJeremy + 4, out3)
+  const ph = ramp(frame, cJeremy - 22, cJeremy - 4, out3)
   return (
     <Stage from="neutral" to="warm" t={0.4}>
       <Particles kind="mist" count={40} seed={6} start={0} area={[100, 700, 980, 1400]} opacity={0.6} />
-      <SeriesCard name="Behind the Nose" episode={1} at={cBehind + 6} hold={Math.max(60, cJeremy - cBehind - 50)} tagline="the people behind the fragrance internet" />
+      <SeriesCard name="Behind the Nose" episode={1} at={cBehind + 6} hold={Math.max(60, cJeremy - cBehind - 30)} tagline="the people behind the fragrance internet" />
       <div style={{ position: 'absolute', left: 540 - 190, top: 640, opacity: ph, transform: `translateY(${(1 - ph) * 300}px)` }}>
-        <PhoneMock w={380} video={`${CLIPS}/jf-first-tiktok.mp4`} at={cJeremy - 12} credit="@jeremyfragrance" />
+        <PhoneMock w={380} video={`${CLIPS}/jf-first-tiktok.mp4`} at={cJeremy - 22} credit="@jeremyfragrance" />
       </div>
       <Lines cards={[
         { segs: [{ t: 'This is', cue: 'This' }, { t: 'Behind the Nose:', big: true, hl: HL.gold, cue: 'Behind', br: true }, { t: 'the people who made fragrance a conversation.', cue: 'the', nth: 2, br: true }], size: 120 },
@@ -138,7 +138,7 @@ function Boyband() {
   const frame = useCurrentFrame()
   const cWilliams = useCue('Williams', 60)
   const cPart = useCue('Part', 136)
-  const sleeve = ramp(frame, cWilliams - 10, cWilliams + 6, out3)
+  const sleeve = ramp(frame, 0, 14, out3) // on stage from the first frame; the name lands on its word
   const disc = ramp(frame, cPart - 6, cPart + 14, out3)
   return (
     <Stage from="warm">
@@ -244,7 +244,7 @@ function Award() {
   const cAward = useCue('award', 118)
   const cTen = useCue('ten', 171)
   const n = Math.min(10, Math.floor(interpolate(frame, [cTen - 2, cTen + 24], [0, 10], clamp)))
-  const plaque = ramp(frame, cLincoln - 10, cLincoln + 4, out3)
+  const plaque = ramp(frame, 0, 14, out3)
   const win = ramp(frame, cAward - 4, cAward + 8, out3)
   return (
     <Stage from="neutral" to="warm" t={0.3}>
@@ -302,7 +302,7 @@ function Power() {
       })}
       <DustWords keys={[{ at: cPower, text: 'POWER!' }, { at: cToday - 4, text: null }]} cx={540} cy={980} size={230} weight={800} maxWidth={940} step={3} morph={12} scatter={420} />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 860, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
-        {[[`9.9M`, 'TikTok followers', cToday + 22], ['494M', 'YouTube views', cBillion + 6]].map(([n, l, at]) => (
+        {[[`9.9M`, 'TikTok followers', cToday + 12], ['494M', 'YouTube views', cBillion + 6]].map(([n, l, at]) => (
           <span key={String(l)} style={{ padding: '18px 34px', borderRadius: 26, background: '#fff', boxShadow: '0 24px 40px -24px rgba(60,40,20,.45)', opacity: stat(Number(at)), transform: `scale(${0.85 + 0.15 * stat(Number(at))})` }}>
             <b style={{ fontFamily: font.sans, fontWeight: 750, fontSize: 80, color: ember[600], letterSpacing: '-0.04em', fontVariantNumeric: 'tabular-nums' }}>{n}</b>
             <span style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 32, color: sand[600], marginLeft: 14 }}>{l}</span>
@@ -317,7 +317,7 @@ function Power() {
       <Watermark />
       <Sfx at={cTik - 6} src="card-swipe" volume={0.3} />
       <Sfx at={cPower} src="impact-deep" volume={0.4} />
-      <Sfx at={cToday + 22} src="pop" volume={0.3} />
+      <Sfx at={cToday + 12} src="pop" volume={0.3} />
       <Sfx at={cBillion + 6} src="pop" volume={0.3} />
     </Stage>
   )
