@@ -9,16 +9,19 @@ import type { HandPose, HeroPose, V3 } from './rig'
  * Seated low, like the owner's reference (the desk comes up to his lower chest): shoulders y ~1.0 (x +-0.24),
  * top of the head ~1.33; upper arm 0.29 + forearm 0.28 = 0.58 m reach.
  */
+/** the hero's height in the video (metres); calibrated against the owner's reference with persona/hero/compare.py */
+export const HERO_HEIGHT = 1.72
+
 export const SEAT = { hipY: 0.62, hipZ: -0.32 }
 export const DESK = { top: 0.74, z0: -0.02, z1: 0.72, w: 1.7, thick: 0.045 }
-const WRIST_ON_DESK = DESK.top + 0.035
+const WRIST_ON_DESK = DESK.top + 0.05
 
 // ------------------------------------------------------------------------------------------------ hands
 const m = (side: 'L' | 'R', v: V3): V3 => (side === 'L' ? v : [-v[0], v[1], v[2]])
 
 export const HANDS = {
   /** resting flat on the desk, fingers forward and a little inward */
-  flat: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.25, WRIST_ON_DESK, 0.14]), dir: m(s, [-0.78, 0, 0.62]), palm: [0, -1, 0], curl: 0.0, pole: m(s, [0.6, -1, 0.15]) }),
+  flat: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.25, WRIST_ON_DESK, 0.14]), dir: m(s, [-0.78, -0.08, 0.62]), palm: [0, -1, 0], curl: 0.12, pole: m(s, [0.6, -1, 0.15]) }),
   /** loosely closed, knuckles down on the desk */
   fistDesk: (s: 'L' | 'R'): HandPose => ({ pos: m(s, [0.2, WRIST_ON_DESK + 0.01, 0.03]), dir: m(s, [-0.5, -0.1, 1]), palm: m(s, [-0.7, -0.7, 0]), curl: 0.85, pole: m(s, [1, -0.4, -0.5]) }),
   /** raised, palm facing in, "let me explain" */

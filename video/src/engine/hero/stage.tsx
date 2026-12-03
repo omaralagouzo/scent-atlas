@@ -7,10 +7,9 @@ import { ThreeCanvas } from '@remotion/three'
 import { useThree } from '@react-three/fiber'
 import { AbsoluteFill, continueRender, delayRender, Img, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
 import { HeroRig, loadHero } from './rig'
-import { DESK, poseAt, SEAT, type Performance } from './poses'
+import { DESK, HERO_HEIGHT, poseAt, SEAT, type Performance } from './poses'
+export { HERO_HEIGHT }
 
-/** the hero's height in the video (metres); calibrated against the owner's reference with persona/hero/compare.py */
-export const HERO_HEIGHT = 1.72
 
 export interface Shot {
   pos: [number, number, number]

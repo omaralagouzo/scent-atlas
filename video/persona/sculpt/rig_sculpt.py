@@ -40,15 +40,18 @@ CHECK = '--check' in sys.argv
 CHECK_DIR = os.environ.get('CHECK_DIR', '/tmp')
 P = {
     'target_faces': 240000,      # the animation mesh (more than before: smoother silhouettes and shading)
-    'band_small': 150.0,         # implicit-smoothing scales (edge units^2) of the muscle band that is softened:
+    'band_small': 300.0,         # implicit-smoothing scales (edge units^2) of the muscle band that is softened:
     'band_large': 3000.0,        #   ~12 edges (5 cm: ab grooves, separations) up to ~55 edges (large forms kept)
-    'detail': 0.3,              # how much of the sculpt's fine muscle detail survives on the body (1 = all)
-    'v_chin': 0.42,              # how much the lower face narrows towards the chin
-    'neck': 0.78,                # the visible neck is shortened to this fraction (the head sinks into the traps)
-    'spike': 0.45,               # a vertex further than this x its edge length off its neighbours' mean is a spike
+    'detail': 1.0,              # how much of the sculpt's fine muscle detail survives on the body (1 = all)
+    'v_chin': 0.0,               # how much the lower face narrows towards the chin
+    'face_detail': 0.05,
+    'face_band': None,           # a wider band for the face only, e.g. (1200, 8000); None: the body's band         # how much of the sculpted face's features survive on the mask
+    'traps': 0.35,               # the traps' height above the shoulder joints is reduced by this much (0 = as sculpted)
+    'neck': 1.0,                 # the visible neck is shortened to this fraction (the head sinks into the traps)
+    'spike': 0.9,                # a vertex further than this x its edge length off its neighbours' mean is a spike
     'weight_smooth': 6,          # passes of skin-weight smoothing (clean bends at shoulders and armpits)
     'reg_iters': 24,             # registration steps
-    'face_smooth': 400,          # smoothing passes that turn the sculpted face into the mask
+    'face_smooth': 150,           # smoothing passes that turn the sculpted face into the mask
     'band_smooth': 60,           # smoothing passes at the wrists (removes the bands)
 }
 
@@ -352,7 +355,26 @@ D = orig_co - S_small                                     # everything finer tha
 D_low = implicit_smooth(D, P['band_large'])               # ...minus its large-scale part (that is shrinkage, not detail)
 band = D - D_low
 keep = P['detail'] + (1 - P['detail']) * (1 - strength)   # strength 1: body; lower: hands and head keep more
+# the face becomes a mask: the face-sized band (brow, eye sockets, cheekbones, mouth, chin dimple) is removed on the
+# front of the head; the head's overall shape and size stay (this filter cannot shrink or fold)
+# the sculpt's own nose tip, measured before anything is smoothed (the logo is placed from it)
+_mid = (np.abs(co[:, 0] - hj[0]) < 0.015) & (co[:, 2] > hj[2] - 0.05) & (co[:, 2] < hj[2] + 0.15)
+NOSE0 = co[_mid][np.argmin(co[_mid][:, 1])].copy()
+log('sculpt nose tip', np.round(NOSE0, 3))
+fc = hj + np.array([0.0, -0.09, 0.03])                    # the middle of the face, in front of the head joint
+dfc = co - fc
+face_r = np.sqrt((dfc[:, 0] / 0.1) ** 2 + (dfc[:, 2] / 0.12) ** 2)
+face_w = (1 - ss(0.7, 1.1, face_r)) * ss(hj[1] - 0.01, hj[1] - 0.06, co[:, 1])
+keep = keep[:, None] if keep.ndim == 1 else keep
 co = orig_co - band * (1 - keep)
+# the face: its own, wider band (whole-face forms: the muzzle, the mouth, the chin pad, the cheekbones)
+if P['face_band']:   # (tried 2026-12-03 at 1200/8000: distorts the whole head; left off)
+    Sf = implicit_smooth(orig_co, P['face_band'][0])
+    Df = orig_co - Sf
+    band_f = Df - implicit_smooth(Df, P['face_band'][1])
+    co = co - band_f * (face_w * (1 - P['face_detail']))[:, None]
+else:
+    co = co - band * (face_w * (1 - P['face_detail']))[:, None]
 _d = np.linalg.norm(band, axis=1)
 log('band removed, mm  median', round(float(np.median(_d)) * 1000, 2), ' p95', round(float(np.percentile(_d, 95)) * 1000, 2),
     ' mean edge mm', round(float(np.linalg.norm(orig_co[ed[:, 0]] - orig_co[ed[:, 1]], axis=1).mean()) * 1000, 2))
@@ -398,6 +420,23 @@ for eb in rig.data.edit_bones:
         eb.roll = roll
 bpy.ops.object.mode_set(mode='OBJECT')
 log('neck shortened by', round(drop, 3), 'm')
+
+# ------------------------------------------------------------------------------------------------ 5c. lower, gentler traps
+# The owner: "the traps are too large and too steep". Between the neck and the shoulders, everything above the
+# shoulder joints is brought down towards them (heights above the joints scaled by 1 - traps). A smooth field (no
+# hard edges): it fades in from the side of the neck, out before the deltoids, and out below the joints.
+if P['traps'] > 0:
+    sh_l = rig.matrix_world @ rig.data.bones['mixamorig:LeftArm'].head_local
+    z_sh = sh_l.z
+    nck = rig.matrix_world @ rig.data.bones['mixamorig:Neck'].head_local
+    co, ed = mesh_arrays(sc.data)
+    r = np.hypot(co[:, 0] - nck.x, co[:, 1] - nck.y)
+    zc = co[:, 2]
+    k = ss(0.065, 0.1, r) * (1 - ss(0.17, 0.235, r)) * ss(z_sh - 0.03, z_sh + 0.01, zc) * (1 - ss(z_sh + 0.2, z_sh + 0.26, zc))
+    co[:, 2] = np.where(zc > z_sh, z_sh + (zc - z_sh) * (1 - P['traps'] * k), zc)
+    sc.data.vertices.foreach_set('co', co.ravel())
+    sc.data.update()
+    log('traps lowered', P['traps'])
 
 # ------------------------------------------------------------------------------------------------ 6. the animation mesh
 select_only(sc)
@@ -727,7 +766,8 @@ meta = {
     'units': 'metres (MakeHuman scale), glTF axes (Y up, the character faces +Z)',
     'source': 'sculpt-A-hunyuan.glb, rigged by rig_sculpt.py',
     'height': round(max(v.co.z for v in mesh.vertices), 4),
-    'face': {'centre': to_gltf(Vector((head_j.x, front_y, h_top - 0.5 * h_h))), 'width': round(h_w * 0.74, 4),
+    # the logo is centred a little above the nose tip (the reference: the lower petals end just above the nostrils)
+    'face': {'centre': to_gltf(Vector((head_j.x, front_y, float(NOSE0[2]) + 0.045))), 'width': round(h_w * 0.74, 4),
              'height': round(h_h, 4)},
     'head_bone_rest': to_gltf(head_j),
     'bones': [b.name for b in rig.data.bones],

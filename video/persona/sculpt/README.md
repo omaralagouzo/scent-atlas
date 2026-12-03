@@ -79,3 +79,26 @@ calibration against the reference, and the gesture take.
 - **Skin weights** are smoothed over the surface (6 passes, top 4 kept) so shoulders and armpits bend without creases.
 - A thin line at the wrists that shows in Blender's clay preview is not geometry (measured offsets under 0.01 mm) and
   doesn't show in the engine.
+
+## v6 (2026-12-03): the sculpt as sculpted, rendered in Blender
+
+The owner: "the initial 3D sculpt was great, the problem is how bad the 3D render of the final product is".
+
+- **No more body reshaping.** In `rig_sculpt.py`: `detail` 1.0, `neck` 1.0, `v_chin` 0.0, spike threshold 0.9 (only real
+  spikes, 7 of them). The shoulder hacks in `rig.ts` are off (`PROTRACT`, `SETTLE` = 0); they steepened the traps on
+  this body.
+- **Kept, targeted:**
+  - `traps` 0.35: a smooth field lowers the traps' height above the shoulder joints (owner: "too large and too steep")
+  - the face is band-filtered into a mask (`face_detail` 0.05, inside an ellipse at the front of the head)
+  - the logo is placed from the sculpt's own nose tip, measured before smoothing
+- **Rendered in Blender Cycles, not the browser** (`render_hero.py`):
+  - `scripts/hero_pose.ts` runs the engine's pose solver in Node (`HeroRig` style 'none') and writes each bone's world
+    matrix, at rest and per frame
+  - Blender places the glTF in the same world and applies each bone's world-space change from rest, parents first
+  - the plate camera, a holdout desk with a shadow catcher on top, a soft key, a fill, amber rims and warm bounce
+  - the logo is projected from rest-pose positions (as the engine's shader does), with the ember fade from COLOR_0
+  - about 2 min per 1080x1920 frame at 48 samples on the cloud CPU
+- **Resting hands:** the wrists sit 5 cm over the desk, with a slight curl (they were dipping into the desk and reading
+  as claws).
+- **Open:** the head and chin read long, with a muzzle, against the reference's egg mask with a V chin; the lower pecs
+  are square where the reference's are rounded; the neck shows the sculpt's neck-muscle ridges.

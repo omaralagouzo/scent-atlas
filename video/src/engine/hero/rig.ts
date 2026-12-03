@@ -61,8 +61,8 @@ export function loadHero() {
 }
 
 /** collarbones forward and down (radians) */
-const PROTRACT = 0.3
-const SETTLE = 0.22
+const PROTRACT = 0
+const SETTLE = 0
 /** MakeHuman's head rests tipped forward; this levels it (pitch 0 = looking straight ahead) */
 const HEAD_LEVEL = -0.02
 /** gloved hero hands are bigger than MakeHuman's */
@@ -253,14 +253,17 @@ export class HeroRig {
   /** the head's world rotation in the rest pose (the mask faces +Z there) */
   headRest0 = new THREE.Quaternion()
 
-  constructor(src: THREE.Group, meta: HeroMeta, height = 1.88, style: HeroStyle = 'matte') {
+  /** style 'none': no material at all (posing only, e.g. scripts/hero_pose.mts outside the browser) */
+  constructor(src: THREE.Group, meta: HeroMeta, height = 1.88, style: HeroStyle | 'none' = 'matte') {
     this.meta = meta
     this.root = new THREE.Group()
     const model = cloneSkinned(src) as THREE.Group
     this.scale = height / meta.height
     model.scale.setScalar(this.scale)
     this.root.add(model)
-    const { material, uniforms } = suitMaterial(meta, style)
+    const { material, uniforms } = style === 'none'
+      ? { material: new THREE.MeshBasicMaterial(), uniforms: null as unknown as ReturnType<typeof suitMaterial>['uniforms'] }
+      : suitMaterial(meta, style)
     this.uniforms = uniforms
     const skinned: THREE.SkinnedMesh[] = []
     model.traverse((o) => {
@@ -548,7 +551,7 @@ export class HeroRig {
 
   /** mask expression: squint 0..1, glow 0..1 */
   expr(squint: number, glow: number) {
-    this.uniforms.uExpr.value.set(squint, glow)
+    this.uniforms?.uExpr.value.set(squint, glow)
   }
 }
 
