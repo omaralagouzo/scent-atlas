@@ -10,7 +10,7 @@ import { HeroRig, loadHero } from './rig'
 import { DESK, poseAt, SEAT, type Performance } from './poses'
 
 /** the hero's height in the video (metres); calibrated against the owner's reference with persona/hero/compare.py */
-export const HERO_HEIGHT = 1.82
+export const HERO_HEIGHT = 1.72
 
 export interface Shot {
   pos: [number, number, number]

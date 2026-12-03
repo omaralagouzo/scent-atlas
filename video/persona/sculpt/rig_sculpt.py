@@ -39,10 +39,17 @@ SCULPT = os.path.join(HERE, 'sculpt-A-hunyuan.glb')
 CHECK = '--check' in sys.argv
 CHECK_DIR = os.environ.get('CHECK_DIR', '/tmp')
 P = {
-    'target_faces': 160000,      # the animation mesh
+    'target_faces': 240000,      # the animation mesh (more than before: smoother silhouettes and shading)
+    'band_small': 150.0,         # implicit-smoothing scales (edge units^2) of the muscle band that is softened:
+    'band_large': 3000.0,        #   ~12 edges (5 cm: ab grooves, separations) up to ~55 edges (large forms kept)
+    'detail': 0.3,              # how much of the sculpt's fine muscle detail survives on the body (1 = all)
+    'v_chin': 0.42,              # how much the lower face narrows towards the chin
+    'neck': 0.78,                # the visible neck is shortened to this fraction (the head sinks into the traps)
+    'spike': 0.45,               # a vertex further than this x its edge length off its neighbours' mean is a spike
+    'weight_smooth': 6,          # passes of skin-weight smoothing (clean bends at shoulders and armpits)
     'reg_iters': 24,             # registration steps
-    'face_smooth': 220,          # smoothing passes that turn the sculpted face into the mask
-    'band_smooth': 30,           # smoothing passes at the wrists (removes the bands)
+    'face_smooth': 400,          # smoothing passes that turn the sculpted face into the mask
+    'band_smooth': 60,           # smoothing passes at the wrists (removes the bands)
 }
 
 addon_utils.enable('bl_ext.user_default.mpfb', default_set=True)
@@ -283,12 +290,156 @@ for eb in rig.data.edit_bones:
 bpy.ops.object.mode_set(mode='OBJECT')
 log('skeleton moved with the skin, bones', len(rig.data.bones))
 
+# ------------------------------------------------------------------------------------------------ 5b. softer definition, shorter neck
+import numpy as np  # noqa: E402
+
+
+def mesh_arrays(me):
+    n = len(me.vertices)
+    co = np.empty(n * 3, dtype=np.float64)
+    me.vertices.foreach_get('co', co)
+    ed = np.empty(len(me.edges) * 2, dtype=np.int64)
+    me.edges.foreach_get('vertices', ed)
+    return co.reshape(n, 3), ed.reshape(-1, 2)
+
+
+def neighbour_mean(X, ed, n):
+    acc = np.zeros_like(X)
+    cnt = np.zeros(n)
+    np.add.at(acc, ed[:, 0], X[ed[:, 1]])
+    np.add.at(acc, ed[:, 1], X[ed[:, 0]])
+    np.add.at(cnt, ed[:, 0], 1)
+    np.add.at(cnt, ed[:, 1], 1)
+    return acc / np.maximum(cnt, 1)[:, None]
+
+
+# 1. Taubin smoothing (a shrink step then an inflate step): the fine, ripped detail goes, the big forms stay, the body
+#    keeps its size. Hands get a quarter of it, so the fingers keep their shape.
+co, ed = mesh_arrays(sc.data)
+n = len(co)
+hand_pts = np.array([list(rig.matrix_world @ rig.data.bones[f'mixamorig:{s_}Hand'].head_local) for s_ in ('Left', 'Right')])
+dh = np.min(np.linalg.norm(co[:, None, :] - hand_pts[None, :, :], axis=2), axis=1)
+# the head and ears keep their sculpted shape (the mask is handled on its own below)
+hj = np.array(list(rig.matrix_world @ rig.data.bones['mixamorig:Head'].head_local))
+def ss(a, b, x):
+    t = np.clip((x - a) / (b - a), 0, 1)
+    return t * t * (3 - 2 * t)
+
+
+# gradual everywhere: an abrupt change of strength would itself leave a step in the surface
+hand_k = ss(0.1, 0.24, dh)                                # 0 at the hand, 1 from mid-forearm up
+head_k = 1 - ss(hj[2] - 0.08, hj[2] + 0.02, co[:, 2])     # 1 on the body, 0 on the head (from under the jaw up)
+strength = (0.2 + 0.8 * hand_k) * (0.15 + 0.85 * head_k)
+strength = strength[:, None]
+import scipy.sparse as sp  # noqa: E402
+from scipy.sparse.linalg import cg  # noqa: E402
+A = sp.coo_matrix((np.ones(len(ed) * 2), (np.r_[ed[:, 0], ed[:, 1]], np.r_[ed[:, 1], ed[:, 0]])), shape=(n, n)).tocsr()
+A.data[:] = 1.0
+Lg = sp.diags(np.asarray(A.sum(axis=1)).ravel()) - A    # graph Laplacian (symmetric, positive semi-definite)
+
+
+def implicit_smooth(X, t):
+    """(I + t L) Y = X: unconditionally stable low-pass (no overshoot, no folds); feature scale ~ sqrt(t) edges"""
+    M = (sp.identity(n) + t * Lg).tocsr()
+    return np.stack([cg(M, X[:, k], x0=X[:, k], rtol=1e-7, maxiter=3000)[0] for k in range(3)], axis=1)
+
+
+# band split: the muscle-separation band (between the two scales) is attenuated; the large forms, and the body's size
+# (which plain smoothing would shrink), are kept exactly
+orig_co = co.copy()
+S_small = implicit_smooth(co, P['band_small'])
+D = orig_co - S_small                                     # everything finer than the small scale
+D_low = implicit_smooth(D, P['band_large'])               # ...minus its large-scale part (that is shrinkage, not detail)
+band = D - D_low
+keep = P['detail'] + (1 - P['detail']) * (1 - strength)   # strength 1: body; lower: hands and head keep more
+co = orig_co - band * (1 - keep)
+_d = np.linalg.norm(band, axis=1)
+log('band removed, mm  median', round(float(np.median(_d)) * 1000, 2), ' p95', round(float(np.percentile(_d, 95)) * 1000, 2),
+    ' mean edge mm', round(float(np.linalg.norm(orig_co[ed[:, 0]] - orig_co[ed[:, 1]], axis=1).mean()) * 1000, 2))
+sc.data.vertices.foreach_set('co', co.ravel())
+sc.data.update()
+log('definition softened')
+
+# 2. the neck: the column between the base of the neck and the skull base is compressed and the head comes down with
+#    it, only near the neck axis (the traps round it stay where they are)
+nb_ = rig.data.bones['mixamorig:Neck']
+# the visible neck: from just under the shoulder joints (the collarbones) to the skull base
+z_a = (rig.matrix_world @ rig.data.bones['mixamorig:LeftArm'].head_local).z - 0.02
+z_b = (rig.matrix_world @ rig.data.bones['mixamorig:Head'].head_local).z
+ax_ = rig.matrix_world @ nb_.head_local
+drop = (1 - P['neck']) * (z_b - z_a)
+
+
+def neck_fn(p, force=False):
+    r = math.hypot(p.x - ax_.x, p.y - ax_.y)
+    if p.z <= z_a:
+        return p
+    w_neck = 1 - smoothstep(0.1, 0.17, r)                # the neck and the nape come down with the head, the traps stay
+    # continuous in z: at the skull base the falloff is the neck's, and it widens to the whole head over 6 cm
+    w = 1.0 if force else (w_neck if p.z <= z_b else w_neck + (1 - w_neck) * smoothstep(z_b, z_b + 0.06, p.z))
+    if p.z <= z_b:
+        return Vector((p.x, p.y, z_a + (p.z - z_a) * (1 - (1 - P['neck']) * w)))
+    return Vector((p.x, p.y, p.z - drop * w))
+
+
+for me_ in (sc.data, mh.data):
+    for v in me_.vertices:
+        v.co = neck_fn(v.co)
+    me_.update()
+select_only(rig)
+bpy.ops.object.mode_set(mode='EDIT')
+inv = rig.matrix_world.inverted()
+# every bone moves exactly like the skin round it (same falloff), so shoulders and collarbones stay put
+plan = {eb.name: (neck_fn(rig.matrix_world @ eb.head), neck_fn(rig.matrix_world @ eb.tail)) for eb in rig.data.edit_bones}
+for eb in rig.data.edit_bones:
+    if eb.name in plan:
+        roll = eb.roll
+        eb.head, eb.tail = inv @ plan[eb.name][0], inv @ plan[eb.name][1]
+        eb.roll = roll
+bpy.ops.object.mode_set(mode='OBJECT')
+log('neck shortened by', round(drop, 3), 'm')
+
 # ------------------------------------------------------------------------------------------------ 6. the animation mesh
 select_only(sc)
 dec = sc.modifiers.new('Decimate', 'DECIMATE')
 dec.ratio = min(1.0, P['target_faces'] / max(1, len(sc.data.polygons)))
 bpy.ops.object.modifier_apply(modifier=dec.name)
 log('animation mesh faces', len(sc.data.polygons))
+# no stray fragments: keep only the largest connected piece
+bm = bmesh.new()
+bm.from_mesh(sc.data)
+bm.verts.ensure_lookup_table()
+seen, parts = set(), []
+for v0 in bm.verts:
+    if v0.index in seen:
+        continue
+    stack, part = [v0], []
+    seen.add(v0.index)
+    while stack:
+        v = stack.pop()
+        part.append(v)
+        for e in v.link_edges:
+            o = e.other_vert(v)
+            if o.index not in seen:
+                seen.add(o.index)
+                stack.append(o)
+    parts.append(part)
+parts.sort(key=len, reverse=True)
+loose = [v for part in parts[1:] for v in part]
+if loose:
+    bmesh.ops.delete(bm, geom=loose, context='VERTS')
+bm.to_mesh(sc.data)
+bm.free()
+log('loose fragments removed', len(parts) - 1, 'pieces,', len(loose), 'verts')
+bm = bmesh.new()
+bm.from_mesh(sc.data)
+before = len(bm.verts)
+bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=1e-5)
+open_e = [e for e in bm.edges if e.is_boundary]
+log('merged duplicate verts', before - len(bm.verts), '; open edges left', len(open_e),
+    'z', round(min((e.verts[0].co.z for e in open_e), default=0), 3), '..', round(max((e.verts[0].co.z for e in open_e), default=0), 3))
+bm.to_mesh(sc.data)
+bm.free()
 
 bones = {b.name.replace('mixamorig:', ''): rig.matrix_world @ b.head_local for b in rig.data.bones}
 bone_tail = {b.name.replace('mixamorig:', ''): rig.matrix_world @ b.tail_local for b in rig.data.bones}
@@ -306,18 +457,35 @@ nose_c = min(mid, key=lambda v: v.co.y).co.copy()
 face, keep = [], []
 for v in bm.verts:
     d = v.co - nose_c
-    # the face: within an ellipse round the nose (wider than tall), on the front of the head only
-    r = Vector((d.x / 0.085, 0, d.z / 0.1)).length
-    if r > 1.0 or d.y > 0.06 or v.normal.y > -0.05:
+    # the face: an ellipse centred a little above the nose tip, taking in the brow, the eye sockets, the cheeks, the
+    # mouth and the chin; on the front of the head only (the ears and the skull keep their shape)
+    dc = d - Vector((0, 0, 0.025))
+    r = Vector((dc.x / 0.105, 0, dc.z / 0.13)).length
+    if r > 1.0 or d.y > 0.075 or v.normal.y > 0.15:
         continue
     face.append(v)
     dn = Vector((d.x / 0.016, 0, (d.z - 0.004) / 0.026)).length
-    edge = smoothstep(1.0, 0.75, r)                         # fade out at the border so it blends into the head
+    edge = smoothstep(1.0, 0.6, r) * smoothstep(0.15, -0.25, v.normal.y)   # long fade at the border and round the sides
     keep.append((v, edge * (0.55 + 0.45 * smoothstep(0.6, 1.4, dn))))   # the nose stays as a small soft bump
 for _ in range(P['face_smooth']):
     for v, w in keep:
         ns = [e.other_vert(v).co for e in v.link_edges]
         v.co = v.co.lerp(sum(ns, Vector()) / len(ns), 0.5 * w)
+
+# the V chin: below the nose the lower face narrows towards the chin (the owner's reference tapers to a V); the front
+# of the jaw narrows most, the back of the jaw under the ears not at all, so the head keeps its width at the ears
+chin_v = min((v for v in bm.verts if abs(v.co.x - head_j.x) < 0.02 and v.co.y < nose_c.y + 0.05 and nose_c.z - 0.12 < v.co.z < nose_c.z
+               and v.normal.y < -0.3),
+             key=lambda v: v.co.z).co.copy()
+for v in bm.verts:
+    p = v.co
+    if not (chin_v.z - 0.02 < p.z < nose_c.z) or abs(p.x - head_j.x) > 0.13:
+        continue
+    t = smoothstep(nose_c.z, chin_v.z, p.z)                 # 0 at the nose, 1 at the chin
+    front = smoothstep(head_j.y + 0.02, head_j.y - 0.06, p.y)   # 0 at the back of the jaw, 1 at the face
+    k = 1 - P['v_chin'] * t * front
+    p.x = head_j.x + (p.x - head_j.x) * k
+log('V chin, chin at z', round(chin_v.z, 3))
 
 # the suit hides nipples: MakeHuman marks its nipples, and after registration they sit on the sculpt's chest; smooth a
 # small disc round each
@@ -360,14 +528,42 @@ log('face verts smoothed into the mask', len(face))
 for side in ('Left', 'Right'):
     wj = bones[f'{side}Hand']
     fa = (bones[f'{side}Hand'] - bones[f'{side}ForeArm']).normalized()
-    ring = [v for v in bm.verts if abs((v.co - wj).dot(fa)) < 0.035 and ((v.co - wj) - fa * (v.co - wj).dot(fa)).length < 0.07]
+    ring = [v for v in bm.verts if -0.07 < (v.co - wj).dot(fa) < 0.03 and ((v.co - wj) - fa * (v.co - wj).dot(fa)).length < 0.08]
     for _ in range(P['band_smooth']):
         for v in ring:
             ns = [e.other_vert(v).co for e in v.link_edges]
-            v.co = v.co.lerp(sum(ns, Vector()) / len(ns), 0.5)
+            t_ = (v.co - wj).dot(fa)
+            k_ = smoothstep(-0.07, -0.045, t_) * (1 - smoothstep(0.005, 0.03, t_))   # fades out at both ends of the zone
+            v.co = v.co.lerp(sum(ns, Vector()) / len(ns), 0.5 * k_)
     log(side, 'wrist ring verts', len(ring))
 bm.to_mesh(sc.data)
 bm.free()
+sc.data.update()
+
+# final clean-up: no tiny pieces sticking out. A vertex that sits far off the mean of its neighbours (relative to the
+# local edge length) is a spike or a pit; pull it, and its ring, back. Repeated until none are left.
+co, ed = mesh_arrays(sc.data)
+n = len(co)
+for it in range(10):
+    m = neighbour_mean(co, ed, n)
+    elen = np.zeros(n)
+    cnt = np.zeros(n)
+    L_ = np.linalg.norm(co[ed[:, 0]] - co[ed[:, 1]], axis=1)
+    np.add.at(elen, ed[:, 0], L_); np.add.at(elen, ed[:, 1], L_)
+    np.add.at(cnt, ed[:, 0], 1); np.add.at(cnt, ed[:, 1], 1)
+    elen /= np.maximum(cnt, 1)
+    off = np.linalg.norm(co - m, axis=1) / np.maximum(elen, 1e-6)
+    bad = off > P['spike']
+    if not bad.any():
+        break
+    # grow by one ring so the fix blends
+    ring = bad.copy()
+    ring[ed[bad[ed[:, 0]], 1]] = True
+    ring[ed[bad[ed[:, 1]], 0]] = True
+    for _ in range(4):
+        co[ring] = 0.5 * co[ring] + 0.5 * neighbour_mean(co, ed, n)[ring]
+    log(f'spike pass {it + 1}: {int(bad.sum())} spikes')
+sc.data.vertices.foreach_set('co', co.ravel())
 sc.data.update()
 
 # skin weights: copied from MakeHuman's registered skin (nearest surface point, interpolated)
@@ -403,6 +599,29 @@ for v in sc.data.vertices:
         if w / t > 0.01:
             dst[name_of[gi]].add([v.index], w / t, 'REPLACE')
 mbvh_bm.free()
+# smooth the skin weights over the surface (clean bends: no abrupt weight steps at shoulders and armpits), then keep
+# the four strongest per vertex
+gnames = [g.name for g in sc.vertex_groups]
+N_ = len(sc.data.vertices)
+W = np.zeros((N_, len(gnames)))
+for v in sc.data.vertices:
+    for g in v.groups:
+        W[v.index, g.group] = g.weight
+_, ed2 = mesh_arrays(sc.data)
+for _ in range(P['weight_smooth']):
+    W = 0.5 * W + 0.5 * neighbour_mean(W, ed2, N_)
+top4 = np.argsort(-W, axis=1)[:, :4]
+for gi in range(len(gnames)):
+    sc.vertex_groups[gi].remove(list(range(N_)))
+for i in range(N_):
+    idx = top4[i]
+    ws = W[i, idx]
+    t = ws.sum()
+    for gi, w in zip(idx, ws):
+        if t > 0 and w / t > 0.01:
+            sc.vertex_groups[int(gi)].add([i], float(w / t), 'REPLACE')
+log('skin weights smoothed', P['weight_smooth'], 'passes')
+
 # hands: the copied weights blend neighbouring fingers (the sculpt's fingers sit close together), so every hand vertex
 # is re-weighted from geometry: it follows the finger bone it sits round (distance to each bone segment, Gaussian
 # falloff), and the forearm's share at the wrist is kept.
@@ -482,7 +701,7 @@ for _ in range(4):
 bm.free()
 ao = mesh.attributes.new('_AO', 'FLOAT', 'POINT')
 for i, c in enumerate(cav):
-    ao.data[i].value = 1.0 - smoothstep(0.004, 0.06, c) * 0.5
+    ao.data[i].value = 1.0 - smoothstep(0.004, 0.06, c) * 0.35
 for p in mesh.polygons:
     p.use_smooth = True
 mat = bpy.data.materials.new('Suit')
@@ -508,7 +727,7 @@ meta = {
     'units': 'metres (MakeHuman scale), glTF axes (Y up, the character faces +Z)',
     'source': 'sculpt-A-hunyuan.glb, rigged by rig_sculpt.py',
     'height': round(max(v.co.z for v in mesh.vertices), 4),
-    'face': {'centre': to_gltf(Vector((head_j.x, front_y, h_top - 0.49 * h_h))), 'width': round(h_w * 0.7, 4),
+    'face': {'centre': to_gltf(Vector((head_j.x, front_y, h_top - 0.5 * h_h))), 'width': round(h_w * 0.74, 4),
              'height': round(h_h, 4)},
     'head_bone_rest': to_gltf(head_j),
     'bones': [b.name for b in rig.data.bones],

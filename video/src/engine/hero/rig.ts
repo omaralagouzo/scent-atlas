@@ -64,7 +64,7 @@ export function loadHero() {
 const PROTRACT = 0.3
 const SETTLE = 0.22
 /** MakeHuman's head rests tipped forward; this levels it (pitch 0 = looking straight ahead) */
-const HEAD_LEVEL = 0.08
+const HEAD_LEVEL = -0.02
 /** gloved hero hands are bigger than MakeHuman's */
 const HAND_SCALE = 1.0
 

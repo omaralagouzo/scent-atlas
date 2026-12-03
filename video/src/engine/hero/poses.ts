@@ -9,7 +9,7 @@ import type { HandPose, HeroPose, V3 } from './rig'
  * Seated low, like the owner's reference (the desk comes up to his lower chest): shoulders y ~1.0 (x +-0.24),
  * top of the head ~1.33; upper arm 0.29 + forearm 0.28 = 0.58 m reach.
  */
-export const SEAT = { hipY: 0.55, hipZ: -0.32 }
+export const SEAT = { hipY: 0.62, hipZ: -0.32 }
 export const DESK = { top: 0.74, z0: -0.02, z1: 0.72, w: 1.7, thick: 0.045 }
 const WRIST_ON_DESK = DESK.top + 0.035
 

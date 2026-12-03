@@ -56,3 +56,26 @@ Debug tools:
 
 Still to do: the resting-hands pose on the desk (the fingers drape down), small creases in a full fist, final
 calibration against the reference, and the gesture take.
+
+## v5 (2026-12-03): owner's notes "neck too long, definition too high, finish not smooth, no pieces sticking out"
+
+- **Softer definition:** a stable band filter (implicit smoothing, `(I + tL)y = x`, solved with CG) splits the surface
+  into scales. The muscle-separation band (`band_small` 150 to `band_large` 3000, about 5 to 25 cm) is kept at
+  `detail` 0.3 on the body, more on the hands and head. Large forms and the body's size are untouched. Don't use many
+  Taubin passes: high counts amplify mid frequencies and fold the surface into shards (tried, broke).
+- **Shorter neck:** the visible neck (collarbones to skull base) is compressed to `neck` 0.78. The move is continuous
+  in height and radius, so the nape comes down with the head and nothing shears. Bones move with the same function.
+- **V chin:** the lower face narrows towards the chin (`v_chin` 0.42). The front of the jaw narrows most; the head
+  stays full width at the ears.
+- **Face to mask:** a larger, softer ellipse covering the brow, eye sockets and cheeks (400 passes).
+- **Clean surface:**
+  - 240k faces (finer than before)
+  - only the largest connected piece is kept
+  - duplicate vertices are merged
+  - a wider, feathered wrist zone
+  - smoothing-strength transitions are gradual (an abrupt step leaves a ledge)
+  - a final spike pass: any vertex further than 0.45 edge lengths off its neighbours' mean, plus its ring, is pulled
+    back until none are left
+- **Skin weights** are smoothed over the surface (6 passes, top 4 kept) so shoulders and armpits bend without creases.
+- A thin line at the wrists that shows in Blender's clay preview is not geometry (measured offsets under 0.01 mm) and
+  doesn't show in the engine.
