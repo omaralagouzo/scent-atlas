@@ -110,18 +110,18 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 | 5 | The Elixir explosion | Count the perfumes with 'Elixir' in their name, year by year. | Names by year (catalogue). |
 | 6 | The year with the most launches | Draft after data: more perfumes launched in one recent year than in whole decades. | Launches per year (catalogue). |
 | 7 | The most-copied perfumes (made) | Eighty-two perfumes... all trying to smell like this one bottle. | Made 2026-12-01 (story most-copied): answers the BR540 cliffhanger - Aventus, 82 twins from 43 houses; the twin with more ratings; a mid-video 'original or twin?'; a twin every year since 2013. |
-| 8 | Most-copied: Dior Sauvage (made) | Thirty-seven perfumes... all trying to smell like this one bottle. | Made 2026-12-03 (story twins-sauvage, twins template): 37 twins / 26 houses / 8 countries; Demachy 2015, bergamot + Ambroxan; LVMH: world's best-selling fragrance 2021; Kurkdjian 'everyone chases you'; Elixir 24 twins; a twin every year since 2016. |
-| 9 | Most-copied: Kilian Angels' Share (made) | Thirty-six perfumes... all trying to smell like this one bottle. | Made 2026-12-03 (story twins-angels-share): 36 twins; cognac + cinnamon; the angels' share and the Hennessy family; 'absolute top seller', $285; twist: Khamrah has more ratings; 14 twins in 2023. |
-| 10 | Most-copied: JPG Ultra Male (made) | Twenty-five perfumes... all trying to smell like this one bottle. | Made 2026-12-03 (story twins-ultra-male): 25 twins; Kurkdjian 2015, pear + black vanilla; sailor torso, tin can; Puig: Le Male #3 men's 2024; twist: Afnan 9pm has more ratings. |
-| 11 | Most-copied: PDM Althaïr (made) | Twenty-seven perfumes... all trying to smell like this one bottle. | Made 2026-12-03 (story twins-althair): 27 twins in under three years; Bourbon vanilla + praline; the Marly horses / 1743; Fragrantica best men's 2023, $400; twist: Liquid Brun has more ratings; 14 twins in 2025. |
-| 12 | Most-copied: Carolina Herrera Good Girl (made) | Twenty-nine perfumes... all trying to smell like this one shoe. | Made 2026-12-03 (story twins-good-girl): 29 twins / 9 countries; Turner & Bisch 2016, jasmine + tonka; heel: 4 years, 600 tests; best-selling perfume in the US, Dec 2023; Lattafa, La Rive, Zara; a twin every year since 2017. |
-| 13 | Most-copied: Emporio Armani Stronger With You | Draft: only ten twins so far, a small wall; needs its own twist (the owner's suggestion, 2026-12-03). | Catalogue: SWY 10 twins, SWY Intensely 10 (Khamrah Qahwa, low confidence). |
-| 14 | Most-copied: YSL Y Eau de Parfum | Draft: fourteen perfumes... all trying to smell like this one bottle. | Catalogue: 14 twins; top twin Lattafa Fakhar Black. |
-| 15 | Fresh vs sweet: who's winning | Draft after data: the fresh perfume isn't dead. | Lead accords over time. |
-| 16 | The most prolific perfumers | One perfumer has signed more perfumes than anyone else in our catalogue. | Perfumers field counts. |
-| 17 | How many notes in a perfume? | Draft after data: perfumes are getting more complex, or simpler. | Average notes per perfume by year. |
-| 18 | The pistachio moment | Draft after data: a nut became the trend of the year. | Pistachio launches by year. |
-| 19 | Cherry: the comeback | Draft after data: cherry is back. | Cherry note by year. |
+| 8 | Fresh vs sweet: who's winning | Draft after data: the fresh perfume isn't dead. | Lead accords over time. |
+| 9 | The most prolific perfumers | One perfumer has signed more perfumes than anyone else in our catalogue. | Perfumers field counts. |
+| 10 | How many notes in a perfume? | Draft after data: perfumes are getting more complex, or simpler. | Average notes per perfume by year. |
+| 11 | The pistachio moment | Draft after data: a nut became the trend of the year. | Pistachio launches by year. |
+| 12 | Cherry: the comeback | Draft after data: cherry is back. | Cherry note by year. |
+| 13 | Most-copied: Dior Sauvage (made) | Thirty-seven perfumes... all trying to smell like this one bottle. | Made 2026-12-03 (story twins-sauvage, twins template): 37 twins / 26 houses / 8 countries; Demachy 2015, bergamot + Ambroxan; LVMH: world's best-selling fragrance 2021; Kurkdjian 'everyone chases you'; Elixir 24 twins; a twin every year since 2016. |
+| 14 | Most-copied: Kilian Angels' Share (made) | Thirty-six perfumes... all trying to smell like this one bottle. | Made 2026-12-03 (story twins-angels-share): 36 twins; cognac + cinnamon; the angels' share and the Hennessy family; 'absolute top seller', $285; twist: Khamrah has more ratings; 14 twins in 2023. |
+| 15 | Most-copied: JPG Ultra Male (made) | Twenty-five perfumes... all trying to smell like this one bottle. | Made 2026-12-03 (story twins-ultra-male): 25 twins; Kurkdjian 2015, pear + black vanilla; sailor torso, tin can; Puig: Le Male #3 men's 2024; twist: Afnan 9pm has more ratings. |
+| 16 | Most-copied: PDM Althaïr (made) | Twenty-seven perfumes... all trying to smell like this one bottle. | Made 2026-12-03 (story twins-althair): 27 twins in under three years; Bourbon vanilla + praline; the Marly horses / 1743; Fragrantica best men's 2023, $400; twist: Liquid Brun has more ratings; 14 twins in 2025. |
+| 17 | Most-copied: Carolina Herrera Good Girl (made) | Twenty-nine perfumes... all trying to smell like this one shoe. | Made 2026-12-03 (story twins-good-girl): 29 twins / 9 countries; Turner & Bisch 2016, jasmine + tonka; heel: 4 years, 600 tests; best-selling perfume in the US, Dec 2023; Lattafa, La Rive, Zara; a twin every year since 2017. |
+| 18 | Most-copied: Emporio Armani Stronger With You | Draft: only ten twins so far, a small wall; needs its own twist (the owner's suggestion, 2026-12-03). | Catalogue: SWY 10 twins, SWY Intensely 10 (Khamrah Qahwa, low confidence). |
+| 19 | Most-copied: YSL Y Eau de Parfum | Draft: fourteen perfumes... all trying to smell like this one bottle. | Catalogue: 14 twins; top twin Lattafa Fakhar Black. |
 
 ## One Note  (`note`, 20 episodes)
 
