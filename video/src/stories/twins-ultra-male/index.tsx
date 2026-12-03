@@ -42,7 +42,7 @@ export const beats = twinsBeats({
       shots: [
         { src: C('um-jpg-3'), when: { at: 0 }, credit: '@jeanpaulgaultier' },
         { src: I('lemale-family-wall-still.jpg'), when: { at: 60 }, zoom: [1.06, 1.16] },
-        { src: C('um-creator-1'), when: { cue: 'world', offset: -6 }, credit: '@tito.scents' },
+        { src: C('um-vs-2'), when: { cue: 'world', offset: -6 }, credit: '@aromatix.neeb' },
       ],
       pills: [{ text: "#3 men's fragrance in the world · 2024", when: { cue: 'three' } }],
       lines: [

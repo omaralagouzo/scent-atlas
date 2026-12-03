@@ -172,7 +172,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     const cPerf = useAt(cfg.origin.perfumerAt, 60)
     const n0 = useAt(cfg.origin.notes[0]?.when, 90)
     const n1 = useAt(cfg.origin.notes[1]?.when, 120)
-    const d = useDrop(cYear + 2, 320, 12)
+    const d = useDrop(2, 320, 12) // the bottle is on stage from the first frames; the year lands on its word
     const note = (i: number, at: number) => {
       const n = cfg.origin.notes[i]
       if (!n) return null
@@ -196,10 +196,11 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         )}
         {note(0, n0)}
         {note(1, n1)}
-        <DustBurst x={540} y={1150} start={cYear + 2} count={180} radius={260} />
+        <DustBurst x={540} y={1150} start={cYear} count={180} radius={260} />
         <Lines cards={cfg.origin.lines} />
         <Watermark />
-        <Sfx at={cYear + 2} src="glass-set-down" volume={0.45} />
+        <Sfx at={4} src="glass-set-down" volume={0.45} />
+        <Sfx at={cYear} src="pop" volume={0.25} />
         <Sfx at={n0} src="pop" volume={0.3} />
         <Sfx at={n1} src="pop" volume={0.3} />
       </Stage>
