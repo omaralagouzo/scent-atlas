@@ -73,6 +73,9 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
       "follow" or `CommentBox` before the final CTA. A mid-video question is fine only as part of the story,
       answered or turned on the spot by the next line ("Original, or twin? Most people pick the twin. And here's
       why…"), never as a pause that sounds like a sign-off.
+    - **The comment ask is the last thing in the video** (owner, 2026-12-03): viewers leave at "comment…" because it
+      sounds like the end, so the video ends there. No end card, payoff or logo beat after the CTA (the corner logo
+      is the branding), and keep the whole video short (45-55 s): cut any beat that isn't a peak.
 14. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
 15. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), curious, never hyped.
     **Content pace, not storytelling** (owner, 2026-12-02: the musk video was "way too slow… it needs to say content
@@ -273,6 +276,10 @@ Every episode of a series:
 - Ember only, never glowing, 2-3 moments a video.
 
 **Rules for using the kit**
+- **Dupe walls show the real dupes** (owner, 2026-12-03): when a scene stacks a perfume's twins, every bottle is a
+  different real twin from the catalogue (`perfume_dupes`), cut out, never the same few bottles repeated; repeat
+  only when there are more slots than twins. A dupe is whatever the catalogue lists as one, good or bad, even when
+  its notes differ or miss a few: never filter twins by note similarity.
 - **Layout:**
   - Keep what matters inside y 250-1520, x 72-1008.
   - Captions sit at the top (~y 300-560), the visual in the middle, and nothing crosses a caption.
