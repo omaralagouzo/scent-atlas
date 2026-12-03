@@ -12,8 +12,14 @@ norm=lambda s: re.sub(r'[^a-z0-9]','',s.lower())
 # component -> beat id
 beats=re.findall(r"\{ id: '([\w-]+)', dur: (\d+), Comp: (\w+)(?:, enter: '(\w+)')?(?:, enterDur: (\d+))?",src)
 comp2id={c:i for i,d,c,e,ed in beats}
-# split source per function
-funcs=re.split(r'\nfunction (\w+)',src)
+# split source per function, or per "// beat: <id>" marker (config-driven stories, e.g. the twins template)
+if '// beat:' in src:
+  parts=re.split(r'// beat: ([\w-]+)',src)
+  funcs=[parts[0]]
+  for k in range(1,len(parts),2): funcs+=['__'+parts[k],parts[k+1]]
+  comp2id={'__'+b:b for b in man}
+else:
+  funcs=re.split(r'\nfunction (\w+)',src)
 for k in range(1,len(funcs),2):
   name,body=funcs[k],funcs[k+1]
   bid=comp2id.get(name)

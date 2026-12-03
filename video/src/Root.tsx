@@ -18,6 +18,11 @@ import { beats as noseBlind } from './stories/nose-blind'
 import { beats as chanelNo5 } from './stories/chanel-no5'
 import { beats as jeremyFragrance } from './stories/jeremy-fragrance'
 import { beats as musk } from './stories/musk'
+import { beats as twinsSauvage } from './stories/twins-sauvage'
+import { beats as twinsAngelsShare } from './stories/twins-angels-share'
+import { beats as twinsUltraMale } from './stories/twins-ultra-male'
+import { beats as twinsAlthair } from './stories/twins-althair'
+import { beats as twinsGoodGirl } from './stories/twins-good-girl'
 
 type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]>; voTag?: string }
 
@@ -77,6 +82,11 @@ export function Root() {
       {storyComposition('chanel-no5', chanelNo5)}
       {storyComposition('jeremy-fragrance', jeremyFragrance)}
       {storyComposition('musk', musk)}
+      {storyComposition('twins-sauvage', twinsSauvage)}
+      {storyComposition('twins-angels-share', twinsAngelsShare)}
+      {storyComposition('twins-ultra-male', twinsUltraMale)}
+      {storyComposition('twins-althair', twinsAlthair)}
+      {storyComposition('twins-good-girl', twinsGoodGirl)}
     </>
   )
 }

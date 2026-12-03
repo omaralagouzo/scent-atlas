@@ -385,7 +385,8 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
   beats.push(
     { id: 'yearly', dur: 30, Comp: Yearly, enter: 'blur', enterDur: 8, vo: S.yearly },
     { id: 'app', dur: 30, Comp: App, enter: 'blur', enterDur: 8, vo: S.app },
-    { id: 'cta', dur: 30, Comp: Cta, enter: 'blur', enterDur: 8, vo: S.cta },
+    // the last beat holds ~1 s after the last word so the comment posts, then the video ends
+    { id: 'cta', dur: 136, Comp: Cta, enter: 'blur', enterDur: 8, vo: S.cta },
   )
   return beats
 }
