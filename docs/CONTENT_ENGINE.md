@@ -63,6 +63,11 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 | `chanel-no5` | The Icon × studio (sample vials, a dot timeline of the 200 most-rated, an aldehyde molecule, decade bars, a 10% ring, a Guinness counter) | v1 rendered 2026-12-02 (83 s), sent for review |
 | `jeremy-fragrance` | Behind the Nose #1 × his clips full screen + visual aids (band video still + single sleeve, A&F store, 2014 review, award night), POWER montage in his voice, TikTok profile, his taste (The One, Aventus, clones), Office as a late peak | v4 rendered 2026-12-02 on the owner's notes (opens on his dance + name; content pace), sent for review |
 | `musk` | Note story × full-screen photos (deer, pod, Silk Road, Josephine, labs, Ruzicka) + studio (gold balance, globe route, carbon ring, notes ranking, musk note in the app) | v3 rendered 2026-12-02 (79.5 s, fast-paced re-take, real shampoo + softener shots), the first photo-led video, sent for review |
+| `twins-sauvage` | The most-copied series × twins template (wall of all 37 real twins, globe, origin notes, Dior clips + LVMH #1, Elixir's 24, twins by year, app, CTA last) | v1 rendered 2026-12-03 (42 s), sent for review |
+| `twins-angels-share` | The most-copied series (36 twins; cognac casks, the Hennessy founder, $285; twist: Khamrah out-rates it) | v1 rendered 2026-12-03 (45 s), sent for review |
+| `twins-ultra-male` | The most-copied series (25 twins; sailor torso, tin can, Puig #3; twist: Afnan 9pm out-rates it) | v1 rendered 2026-12-03 (47 s), sent for review |
+| `twins-althair` | The most-copied series (27 twins in under 3 years; Marly horses, Fragrantica 2023, $400; twist: Liquid Brun out-rates it) | v1 rendered 2026-12-03 (47 s), sent for review |
+| `twins-good-girl` | The most-copied series, women's (29 twins; the stiletto, 4 years / 600 tests, US #1 Dec 2023; Lattafa, La Rive, Zara) | v1 rendered 2026-12-03 (42 s), sent for review |
 | `dust-demo`, `lab` | samplers / scratch bench | not posts |
 
 The first three are not being re-rendered; new videos use the current look.

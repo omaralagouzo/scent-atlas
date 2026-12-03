@@ -399,6 +399,24 @@ Every episode of a series:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-03. The most-copied series: five episodes on the Aventus format (Sauvage, Angels' Share, Ultra Male,
+  Althaïr, Good Girl).**
+  - Owner: Aventus did really well (structure + a hugely popular bottle), but viewers left at the mid-video
+    "comment…". So the series is short (42-47 s), content-paced, and ends on the comment ask: no end card.
+  - Built once as a template (`src/stories/twins/template.tsx`, `twinsBeats(cfg)`): each episode is a config of
+    data (`fetch_assets.py` `story_twins`), voice lines, captions and cue words. Hook wall and year stacks show every
+    real twin once (`MiniStacks columns` = that year's real twins); the twist beat appears when the data has a twin
+    with more ratings than the original (Khamrah, 9pm, Liquid Brun).
+  - Pick episodes by the data, not only fame: Stronger With You (the owner's suggestion) has only 10 twins and no
+    twist, so it waits for its own angle; the five chosen have 25-37 twins each.
+  - Pronunciation entries are global: the IPA for "Male" (Le Male) was read aloud as "slash" inside "Ultra Male".
+    Check every name-bearing line with Whisper; spell the voice text plainly ("Ultra Mahl") when an entry leaks.
+  - `scripts/cuecheck.py` reads `// beat: <id>` markers in config stories; shared helper cues (`twins/lines.ts`)
+    need the same check (they hit "Lattafa" for "La", "Turner and" for "and").
+  - Research corrected the briefs: Good Girl is #2 worldwide / #1 in the US (Puig), not #1 worldwide; "It's so good to
+    be bad" is a tagline, not Carolina Herrera's quote; Khamrah is a cheaper cousin in the same style (the catalogue
+    still lists it as a twin, which is the owner's definition).
+
 - **2026-12-02. #12 Behind the Nose Ep 1, v4 (owner's notes) and #13 musk v3.**
   - Jeremy v4 opens on his own dance clip full screen with his name in the first words; Office for Men moved to a
     late peak. Every story beat got a visual aid (framed video stills, the store photo, the award night), a

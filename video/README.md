@@ -30,6 +30,7 @@ video/
                        FocusRing), sugar3d, series (SeriesCard: the series opener), photo (FullBleed, ImageReel:
                        full-screen photos with Ken Burns moves, for photo-led videos); see the skill, section 5
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
+  src/stories/twins/   the most-copied series template (twinsBeats + shared captions); each twins-<id>/ is a config
   src/data/            story data JSON (generated, committed so the composition builds)
   scripts/
     fetch_assets.py    builds src/data/<story>.json + downloads bottle/note images (catalog DB + app API)
