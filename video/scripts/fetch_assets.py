@@ -552,7 +552,58 @@ def story_musk(db: sqlite3.Connection, api: str) -> dict:
     }
 
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk}
+
+def story_twins(db: sqlite3.Connection, pid: int, base: str) -> dict:
+    """The most-copied series ("N perfumes, all trying to smell like this one bottle", on the Aventus format): one
+    original's twins (perfume_dupes: whatever the catalogue lists as a dupe / alternative, at any confidence, good or
+    bad, notes alike or not), their houses, countries and years, the original's rank among the most-copied, the
+    most-rated twin next to the original (the twist), and the twins of its flankers. Brand facts are in script.ts."""
+    one = lambda q, *a: db.execute(q, a).fetchone()[0]
+    o = db.execute("select id, name, brand, year, gender, rating_count from perfumes where id=?", (pid,)).fetchone()
+    twins = [{"id": r[0], "name": r[1], "brand": r[2], "country": r[3], "year": r[4], "votes": r[5] or 0, "confidence": r[6]} for r in db.execute(
+        "select p.id, p.name, p.brand, p.country, p.year, p.rating_count, d.confidence from perfume_dupes d join perfumes p on p.id=d.perfume_id "
+        "where d.target_id=? order by coalesce(p.rating_count,0) desc", (pid,))]
+    by_country: dict = {}
+    for t in twins:
+        if t["country"]:
+            by_country[t["country"]] = by_country.get(t["country"], 0) + 1
+    years = sorted({t["year"] for t in twins if t["year"]})
+    counts = [r[0] for r in db.execute("select count(distinct perfume_id) n from perfume_dupes group by target_id order by n desc")]
+    ranking = [{"id": r[0], "name": r[1], "brand": r[2], "twins": r[3]} for r in db.execute(
+        "select d.target_id, p.name, p.brand, count(distinct d.perfume_id) n from perfume_dupes d join perfumes p on p.id=d.target_id "
+        "group by d.target_id order by n desc limit 12")]
+    flankers = [{"id": r[0], "name": r[1], "year": r[2], "twins": r[3]} for r in db.execute(
+        "select p.id, p.name, p.year, (select count(distinct perfume_id) from perfume_dupes where target_id=p.id) n from perfumes p "
+        "where p.brand=? and p.name like ? and p.id<>? order by n desc limit 6", (o[2], base + "%", pid)) if r[3]]
+    for q in [pid] + [t["id"] for t in twins] + [r["id"] for r in ranking[:6]]:
+        download(f"https://fimgs.net/mdimg/perfume/o.{q}.jpg", IMG / "p" / f"{q}.jpg")
+    top = twins[0] if twins else None
+    return {
+        "generated": time.strftime("%Y-%m-%d"),
+        "catalog_count": one("select count(*) from perfumes"),
+        "original": {"id": o[0], "name": o[1], "brand": o[2], "year": o[3], "gender": o[4], "votes": o[5]},
+        "gender_rank": one("select count(*)+1 from perfumes where gender=? and rating_count>?", o[4], o[5]),
+        "twins": len(twins),
+        "twin_houses": len({t["brand"] for t in twins}),
+        "twin_countries": len(by_country),
+        "by_country": dict(sorted(by_country.items(), key=lambda kv: -kv[1])),
+        "first_twin_year": years[0] if years else None,
+        "per_year": {y: sum(1 for t in twins if t["year"] == y) for y in years},
+        "copied_rank": sum(1 for c in counts if c > len(twins)) + 1,
+        "more_copied": sum(1 for c in counts if c > len(twins)),
+        "ranking": ranking,
+        "top_twin": top,
+        "top_twin_beats_original": bool(top and top["votes"] > (o[5] or 0)),
+        "flankers": flankers,
+        "twin_list": twins,
+    }
+
+
+TWIN_EPISODES = {"twins-sauvage": (31861, "Sauvage"), "twins-angels-share": (62615, "Angels"), "twins-ultra-male": (30947, "Ultra Male"),
+                 "twins-althair": (84109, "Alth"), "twins-good-girl": (39681, "Good Girl")}
+
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk,
+           **{k: (lambda db, api, _p=v[0], _b=v[1]: story_twins(db, _p, _b)) for k, v in TWIN_EPISODES.items()}}
 
 
 def main() -> None:

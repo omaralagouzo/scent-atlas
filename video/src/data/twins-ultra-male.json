@@ -1,0 +1,349 @@
+{
+ "generated": "2026-12-03",
+ "catalog_count": 140297,
+ "original": {
+  "id": 30947,
+  "name": "Ultra Male",
+  "brand": "Jean Paul Gaultier",
+  "year": 2015,
+  "gender": "men",
+  "votes": 17594
+ },
+ "gender_rank": 30,
+ "twins": 25,
+ "twin_houses": 18,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 11,
+  "Spain": 6,
+  "Brazil": 2,
+  "France": 2
+ },
+ "first_twin_year": 2017,
+ "per_year": {
+  "2017": 2,
+  "2018": 3,
+  "2019": 2,
+  "2020": 3,
+  "2021": 1,
+  "2022": 2,
+  "2023": 2,
+  "2024": 6,
+  "2025": 3,
+  "2026": 1
+ },
+ "copied_rank": 17,
+ "more_copied": 16,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 65414,
+  "name": "9pm",
+  "brand": "Afnan",
+  "country": "UAE",
+  "year": 2020,
+  "votes": 18363,
+  "confidence": "high"
+ },
+ "top_twin_beats_original": true,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 65414,
+   "name": "9pm",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 18363,
+   "confidence": "high"
+  },
+  {
+   "id": 71868,
+   "name": "Ramz Lattafa Silver",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 3375,
+   "confidence": "high"
+  },
+  {
+   "id": 105031,
+   "name": "Lion",
+   "brand": "Rayhaan",
+   "country": null,
+   "year": 2024,
+   "votes": 1730,
+   "confidence": "high"
+  },
+  {
+   "id": 78529,
+   "name": "Attar Al Wesal",
+   "brand": "Al Wataniah",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 683,
+   "confidence": "high"
+  },
+  {
+   "id": 98692,
+   "name": "Odyssey Spectra",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 520,
+   "confidence": "medium"
+  },
+  {
+   "id": 43905,
+   "name": "Gourmand Leather",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2017,
+   "votes": 354,
+   "confidence": "high"
+  },
+  {
+   "id": 55091,
+   "name": "Gourmand Leather 2019",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2019,
+   "votes": 252,
+   "confidence": "high"
+  },
+  {
+   "id": 73024,
+   "name": "Nitro Green",
+   "brand": "Dumont",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 202,
+   "confidence": "medium"
+  },
+  {
+   "id": 93647,
+   "name": "Glacier Ultra",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 191,
+   "confidence": "medium"
+  },
+  {
+   "id": 74436,
+   "name": "Gourmand Leather Nº0059",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2022,
+   "votes": 184,
+   "confidence": "medium"
+  },
+  {
+   "id": 105530,
+   "name": "Blue Zenith",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2025,
+   "votes": 161,
+   "confidence": "low"
+  },
+  {
+   "id": 52447,
+   "name": "Hi-Lo Country",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2018,
+   "votes": 98,
+   "confidence": "medium"
+  },
+  {
+   "id": 56864,
+   "name": "Thor",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2018,
+   "votes": 75,
+   "confidence": "medium"
+  },
+  {
+   "id": 97916,
+   "name": "Hunter",
+   "brand": "MAISON ASRAR",
+   "country": null,
+   "year": 2024,
+   "votes": 70,
+   "confidence": "low"
+  },
+  {
+   "id": 94168,
+   "name": "Expose Blanc",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 58,
+   "confidence": "medium"
+  },
+  {
+   "id": 139499,
+   "name": "Hawas Gold Digger",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 58,
+   "confidence": "medium"
+  },
+  {
+   "id": 57908,
+   "name": "Xchange Wonderman",
+   "brand": "Karen Low",
+   "country": "France",
+   "year": 2018,
+   "votes": 57,
+   "confidence": "medium"
+  },
+  {
+   "id": 107088,
+   "name": "Qannas",
+   "brand": "Le Falconé Perfumes",
+   "country": null,
+   "year": 2023,
+   "votes": 51,
+   "confidence": "medium"
+  },
+  {
+   "id": 64362,
+   "name": "Ultramen",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2019,
+   "votes": 49,
+   "confidence": "medium"
+  },
+  {
+   "id": 102960,
+   "name": "Touche Pour Homme",
+   "brand": "Rue Broca",
+   "country": null,
+   "year": 2025,
+   "votes": 47,
+   "confidence": "low"
+  },
+  {
+   "id": 98554,
+   "name": "Eternal Meadows",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 46,
+   "confidence": "low"
+  },
+  {
+   "id": 62265,
+   "name": "Varens D'Orient Nomad",
+   "brand": "Ulric de Varens",
+   "country": "France",
+   "year": 2017,
+   "votes": 28,
+   "confidence": "low"
+  },
+  {
+   "id": 115140,
+   "name": "Odyssey Spectra Blue Edition",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 28,
+   "confidence": "low"
+  },
+  {
+   "id": 93499,
+   "name": "Ocean Azure",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2024,
+   "votes": 27,
+   "confidence": "low"
+  },
+  {
+   "id": 106701,
+   "name": "Palm Dubai",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 21,
+   "confidence": "low"
+  }
+ ]
+}

@@ -90,8 +90,10 @@ export function Turntable({ ids, cx = 540, cy = 1240, rx = 400, ry = 120, h = 38
 
 // ------------------------------------------------------------------------------------------------ mini stacks
 /** Towers of real mini bottles (`ids` cycle through), column c gets heights[c] bottles; builds from `at`. */
-export function MiniStacks({ ids, heights, at = 0, x = 90, floor = 1300, gap = 100, bh = 70, labels }: {
+export function MiniStacks({ ids, heights, at = 0, x = 90, floor = 1300, gap = 100, bh = 70, labels, columns }: {
   ids: (number | string)[]; heights: number[]; at?: number; x?: number; floor?: number; gap?: number; bh?: number; labels?: string[]
+  /** the exact bottles of each column (e.g. that year's real twins); otherwise `ids` cycle */
+  columns?: (number | string)[][]
 }) {
   const frame = useCurrentFrame()
   let k = 0
@@ -100,7 +102,7 @@ export function MiniStacks({ ids, heights, at = 0, x = 90, floor = 1300, gap = 1
       {heights.map((n, c) => (
         <div key={c}>
           {Array.from({ length: n }, (_, j) => {
-            const id = ids[(c * 3 + j) % ids.length]
+            const id = columns?.[c]?.[j] ?? ids[(c * 3 + j) % ids.length]
             k++
             const t0 = at + c * 4 + j * 1.2
             const p = out3(interpolate(frame, [t0, t0 + 10], [0, 1], clamp))

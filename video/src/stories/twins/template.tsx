@@ -1,0 +1,391 @@
+// "The most-copied" series template, on the format of the Aventus video (the owner's best performer: "the structure +
+// the popularity of the fragrance"), with the owner's notes of 2026-12-03:
+// - every twin on screen is a different real twin from the catalogue (perfume_dupes, any confidence, good or bad);
+// - short (45-55 s), content pace (fast-paced voice, tempo 1.25), and the video ENDS on the comment ask: no end card.
+// Beats: hook (N real twins + the bottle) -> reveal (name, houses, countries on the globe) -> origin (year, perfumer, the
+// two notes that define it) -> 1-2 fact peaks (photos / creator clips full screen) -> twist (the twin with more ratings,
+// or a fact peak) -> yearly (each year's real twins stacked) -> app (all N, ranked) -> CTA (last frame).
+// Each episode passes a TwinsCfg: its data (scripts/fetch_assets.py story_twins), voice lines, captions and cue words.
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from 'remotion'
+import { Watermark } from '../../engine/components/chrome'
+import { DustBurst } from '../../engine/components/dust'
+import { LightGlobe } from '../../engine/components/globe'
+import { Lines, type Card } from '../../engine/components/lines'
+import { ImageReel, type Shot } from '../../engine/components/photo'
+import { Plinth } from '../../engine/components/props'
+import { CommentBox, FollowButton, MiniStacks, PhoneMock } from '../../engine/components/showcase'
+import { Bottle, Stage, aspect, useDrop } from '../../engine/components/studio'
+import { font } from '../../engine/fonts'
+import { Sfx, useCue, type Beat } from '../../engine/story'
+import { ember, sand } from '../../engine/theme'
+
+const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const
+const out3 = (t: number) => 1 - Math.pow(1 - t, 3)
+const inOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
+const ramp = (f: number, a: number, b: number, e = inOut) => e(interpolate(f, [a, b], [0, 1], clamp))
+const fmt = (n: number) => n.toLocaleString('en-US')
+
+export const COUNTRY: Record<string, [number, number]> = {
+  UAE: [25.2, 55.27], UK: [51.5, -0.13], Spain: [40.42, -3.7], Brazil: [-23.55, -46.63], USA: [40.71, -74], Pakistan: [24.86, 67.0], France: [48.86, 2.35],
+  Italy: [45.46, 9.19], Poland: [52.23, 21.01], 'Arabia saudi': [24.71, 46.68], India: [19.08, 72.88], Sweden: [59.33, 18.07],
+}
+const COUNTRY_NAME: Record<string, string> = { 'Arabia saudi': 'Saudi Arabia' }
+
+export interface TwinRow { id: number; name: string; brand: string; country: string | null; year: number | null; votes: number; confidence: string }
+export interface TwinsData {
+  catalog_count: number
+  original: { id: number; name: string; brand: string; year: number; gender: string; votes: number }
+  gender_rank: number; twins: number; twin_houses: number; twin_countries: number; by_country: Record<string, number>
+  first_twin_year: number | null; per_year: Record<string, number>; copied_rank: number; more_copied: number
+  top_twin: TwinRow; top_twin_beats_original: boolean; twin_list: TwinRow[]
+}
+
+/** a time on a beat's line: a cue word (+ offset), or a frame */
+export interface At { cue?: string; nth?: number; offset?: number; at?: number }
+function useAt(a: At | undefined, fallback = 0) {
+  const c = useCue(a?.cue ?? '\u0000', a?.at ?? fallback, { nth: a?.nth ?? 1 })
+  return (a?.cue ? c : a?.at ?? fallback) + (a?.offset ?? 0)
+}
+
+export interface PeakShot extends Omit<Shot, 'at'> { when: At }
+export interface Pill { text: string; when: At; top?: number }
+export interface PeakCfg {
+  id: string
+  lines: Card[]
+  /** full-screen photos / clips cut on their words; without shots the scene is the studio with the bottle */
+  shots?: PeakShot[]
+  pills?: Pill[]
+  /** bottles dropped on the stage at their words (studio peaks) */
+  bottles?: { id: number; x: number; h: number; when: At; label?: string }[]
+  dust?: At
+  sfx?: { src: string; when: At; volume?: number; dur?: number }[]
+  enter?: 'cut' | 'blur'
+}
+
+export interface TwinsCfg {
+  data: TwinsData
+  script: Record<string, string>
+  home: [number, number]
+  hook: { num: At; thisOne: At; lines: Card[] }
+  reveal: { name: At; twins: At; houses: At; countries: At; lines: Card[] }
+  origin: { year: string; when: At; perfumer?: string; perfumerAt?: At; notes: { img: string; label: string; when: At }[]; lines: Card[] }
+  peaks: PeakCfg[]
+  /** the twin with more ratings than the original (when the data has it) */
+  twist?: { twin: At; ratings: At; win: At; lines: Card[]; names: [string, string] }
+  yearly: { start: At; lines: Card[]; label: string }
+  app: { screen: string; dupes: string; scrollTo: number; all: At; card: At; lines: Card[] }
+  cta: { comment: At; posted: At; follow?: At; text: string; lines: Card[] }
+}
+
+const plateOn = (shots?: PeakShot[]) => !!shots?.length
+
+// ------------------------------------------------------------------------------------------------ the wall of real twins
+function TwinWall({ ids, at, focusAt, cols = 7, top = 650, h = 112 }: { ids: number[]; at: number; focusAt: number; cols?: number; top?: number; h?: number }) {
+  const frame = useCurrentFrame()
+  const focus = ramp(frame, focusAt - 6, focusAt + 8)
+  const gapX = 900 / cols
+  return (
+    <>
+      {ids.map((id, i) => {
+        const c = i % cols
+        const r = Math.floor(i / cols)
+        const t0 = at + i * 1.1
+        const p = ramp(frame, t0, t0 + 8, out3)
+        if (p <= 0) return null
+        const w = h * aspect(id)
+        return <Img key={id} src={staticFile(`img/cut/${id}.png`)} style={{ position: 'absolute', left: 90 + gapX * (c + 0.5) - w / 2, top: top + r * (h + 18) + (1 - p) * -40, width: w, height: h,
+          opacity: p * (1 - focus * 0.6), filter: `drop-shadow(0 5px 5px rgba(60,40,20,.22)) blur(${focus * 3}px)` }} />
+      })}
+    </>
+  )
+}
+
+export function twinsBeats(cfg: TwinsCfg): Beat[] {
+  const D = cfg.data
+  const O = D.original.id
+  const twinIds = D.twin_list.map((t) => t.id)
+
+  function Hook() {
+    const frame = useCurrentFrame()
+    const cNum = useAt(cfg.hook.num, 8)
+    const cThis = useAt(cfg.hook.thisOne, 70)
+    const count = Math.round(D.twins * ramp(frame, cNum, cNum + 18, out3))
+    const rows = Math.ceil(D.twins / 7)
+    const h = rows > 5 ? 100 : 112
+    return (
+      <Stage from="neutral" to="warm" t={0.2}>
+        <TwinWall ids={twinIds} at={cNum - 4} focusAt={cThis} h={h} />
+        <Bottle id={O} x={540} floor={1560} h={500} reflection={0.2} opacity={ramp(frame, 0, 5)} />
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 1590, textAlign: 'center', fontFamily: font.sans, fontWeight: 750, fontSize: 60, color: sand[900], fontVariantNumeric: 'tabular-nums',
+          opacity: ramp(frame, cNum - 4, cNum + 4) }}>{count} <span style={{ fontSize: 32, fontWeight: 600, color: sand[600] }}>twins</span></div>
+        <Lines cards={cfg.hook.lines} />
+        <Watermark />
+        <Sfx at={2} src="glass-set-down" volume={0.35} />
+        <Sfx at={cNum - 4} src="ticks" volume={0.25} dur={Math.round(D.twins * 1.1) + 8} />
+      </Stage>
+    )
+  }
+
+  function Reveal({ dur }: { dur: number }) {
+    const frame = useCurrentFrame()
+    const cName = useAt(cfg.reveal.name, 10)
+    const cTwins = useAt(cfg.reveal.twins, 50)
+    const cHouses = useAt(cfg.reveal.houses, 80)
+    const cCountries = useAt(cfg.reveal.countries, 110)
+    const countries = (Object.entries(D.by_country) as [string, number][]).filter(([c]) => COUNTRY[c])
+    const d = useDrop(cName + 2, 300, 12)
+    return (
+      <Stage from="warm" to="neutral" t={0.3}>
+        <div style={{ position: 'absolute', left: 0, top: 600 }}>
+          <LightGlobe width={1080} height={940} views={[{ at: 0, lat: 30, lon: 10, dist: 3.7 }, { at: dur, lat: 24, lon: 18, dist: 4.4 }]}
+            pins={[{ lat: cfg.home[0], lon: cfg.home[1], at: 4, label: D.original.brand, big: true },
+              ...countries.slice(0, 5).map(([c, n], i) => ({ lat: COUNTRY[c][0], lon: COUNTRY[c][1], at: cCountries - 8 + i * 4, label: `${COUNTRY_NAME[c] ?? c} ${n}` }))]}
+            routes={countries.filter(([c]) => COUNTRY[c][0] !== cfg.home[0]).map(([c], i) => ({ from: cfg.home, to: COUNTRY[c], at: cHouses - 10 + i * 5, dur: 22, lift: 0.3 }))} />
+        </div>
+        {d.visible && <Bottle id={O} x={880} floor={1500} h={300} lift={d.lift} scaleY={d.scaleY} reflection={0.15} />}
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 1560, display: 'flex', justifyContent: 'center', gap: 16 }}>
+          {([[`${D.twins}`, 'twins', cTwins], [`${D.twin_houses}`, 'houses', cHouses], [`${D.twin_countries}`, 'countries', cCountries]] as [string, string, number][]).map(([n, l, at]) => {
+            const p = ramp(frame, at - 4, at + 8, out3)
+            return (
+              <span key={l} style={{ padding: '14px 26px', borderRadius: 24, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', opacity: p, transform: `translateY(${(1 - p) * 30}px)` }}>
+                <b style={{ fontFamily: font.sans, fontWeight: 750, fontSize: 50, color: ember[600], fontVariantNumeric: 'tabular-nums' }}>{n}</b>
+                <span style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 28, color: sand[600], marginLeft: 10 }}>{l}</span>
+              </span>
+            )
+          })}
+        </div>
+        <DustBurst x={880} y={1300} start={cName + 2} count={180} radius={240} />
+        <Lines cards={cfg.reveal.lines} />
+        <Watermark />
+        <Sfx at={cName} src="impact-deep" volume={0.3} />
+        <Sfx at={cName + 2} src="glass-set-down" volume={0.4} />
+        <Sfx at={cHouses - 10} src="whoosh-air" volume={0.22} />
+        <Sfx at={cTwins} src="pop" volume={0.3} />
+        <Sfx at={cCountries} src="pop" volume={0.3} />
+      </Stage>
+    )
+  }
+
+  function Origin() {
+    const frame = useCurrentFrame()
+    const cYear = useAt(cfg.origin.when, 10)
+    const cPerf = useAt(cfg.origin.perfumerAt, 60)
+    const n0 = useAt(cfg.origin.notes[0]?.when, 90)
+    const n1 = useAt(cfg.origin.notes[1]?.when, 120)
+    const d = useDrop(cYear + 2, 320, 12)
+    const note = (i: number, at: number) => {
+      const n = cfg.origin.notes[i]
+      if (!n) return null
+      const p = ramp(frame, at - 8, at + 6, out3)
+      const x = i === 0 ? 70 : 730
+      return (
+        <div key={i} style={{ position: 'absolute', left: x, top: 880 + (1 - p) * 80, width: 280, textAlign: 'center', opacity: p }}>
+          <Img src={staticFile(n.img)} style={{ width: 260, height: 260, borderRadius: 999, objectFit: 'cover', boxShadow: '0 30px 40px -24px rgba(60,40,20,.55)', border: '8px solid #fff' }} />
+          <div style={{ marginTop: 12, fontFamily: font.sans, fontWeight: 700, fontSize: 34, color: sand[900] }}>{n.label}</div>
+        </div>
+      )
+    }
+    return (
+      <Stage from="neutral" to="warm" t={0.4}>
+        <Plinth x={540} top={1360} w={380} h={220} name={cfg.origin.year} nameSize={40} at={0} />
+        {d.visible && <Bottle id={O} x={540} floor={1362} h={440} lift={d.lift} scaleY={d.scaleY} reflection={0} />}
+        {cfg.origin.perfumer && (
+          <div style={{ position: 'absolute', left: 0, right: 0, top: 1640, textAlign: 'center', opacity: ramp(frame, cPerf - 4, cPerf + 8, out3) }}>
+            <span style={{ display: 'inline-block', padding: '12px 28px', borderRadius: 999, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 34, color: sand[900] }}>by {cfg.origin.perfumer}</span>
+          </div>
+        )}
+        {note(0, n0)}
+        {note(1, n1)}
+        <DustBurst x={540} y={1150} start={cYear + 2} count={180} radius={260} />
+        <Lines cards={cfg.origin.lines} />
+        <Watermark />
+        <Sfx at={cYear + 2} src="glass-set-down" volume={0.45} />
+        <Sfx at={n0} src="pop" volume={0.3} />
+        <Sfx at={n1} src="pop" volume={0.3} />
+      </Stage>
+    )
+  }
+
+  function makePeak(pk: PeakCfg) {
+    function Peak({ dur }: { dur: number }) {
+      const frame = useCurrentFrame()
+      // a fixed number of hooks per peak: resolve every timed thing up front
+      const shotAts = (pk.shots ?? []).map((s) => s.when)
+      const pillAts = (pk.pills ?? []).map((p) => p.when)
+      const bottleAts = (pk.bottles ?? []).map((b) => b.when)
+      const sfxAts = (pk.sfx ?? []).map((s) => s.when)
+      const all = [...shotAts, ...pillAts, ...bottleAts, ...sfxAts, pk.dust]
+      // eslint-disable-next-line react-hooks/rules-of-hooks
+      const times = all.map((a) => useAt(a, 0))
+      let k = 0
+      const tShots = shotAts.map(() => times[k++])
+      const tPills = pillAts.map(() => times[k++])
+      const tBottles = bottleAts.map(() => times[k++])
+      const tSfx = sfxAts.map(() => times[k++])
+      const tDust = times[k]
+      const photo = plateOn(pk.shots)
+      const body = (
+        <>
+          {(pk.bottles ?? []).map((b, i) => {
+            const at = tBottles[i]
+            const p = ramp(frame, at - 2, at + 10, out3)
+            return p > 0 ? (
+              <div key={i}>
+                <Bottle id={b.id} x={b.x} floor={1400} h={b.h} reflection={0.14} opacity={p} lift={(1 - p) * 200} />
+                {b.label && <div style={{ position: 'absolute', left: b.x - 170, width: 340, top: 1430, textAlign: 'center', fontFamily: font.sans, fontWeight: 700, fontSize: 30, color: sand[800], opacity: p }}>{b.label}</div>}
+              </div>
+            ) : null
+          })}
+          {(pk.pills ?? []).map((pl, i) => {
+            const p = ramp(frame, tPills[i] - 4, tPills[i] + 8, out3)
+            return (
+              <div key={'p' + i} style={{ position: 'absolute', left: 0, right: 0, top: pl.top ?? 1520, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 30}px) scale(${0.9 + 0.1 * p})` }}>
+                <span style={{ display: 'inline-block', padding: '16px 32px', borderRadius: 999, background: 'rgba(253,250,245,.94)', boxShadow: '0 24px 40px -22px rgba(30,20,10,.55)', fontFamily: font.sans,
+                  fontWeight: 700, fontSize: 40, color: sand[900], fontVariantNumeric: 'tabular-nums' }}>{pl.text}</span>
+              </div>
+            )
+          })}
+          {pk.dust && <DustBurst x={540} y={1150} start={tDust} count={220} radius={320} />}
+          <Lines plate={photo} cards={pk.lines} />
+          <Watermark chip={photo} />
+          {(pk.sfx ?? []).map((s, i) => <Sfx key={'s' + i} at={tSfx[i]} src={s.src} volume={s.volume ?? 0.3} dur={s.dur} />)}
+        </>
+      )
+      if (photo) {
+        const shots: Shot[] = (pk.shots ?? []).map((s, i) => ({ ...s, at: tShots[i] }))
+        return (
+          <AbsoluteFill style={{ background: '#fbf8f3' }}>
+            <ImageReel end={dur} shots={shots} />
+            {body}
+          </AbsoluteFill>
+        )
+      }
+      return (
+        <Stage from="warm" to="neutral" t={0.3}>
+          {!pk.bottles?.length && <Bottle id={O} x={540} floor={1400} h={480} reflection={0.18} opacity={ramp(frame, 0, 8)} />}
+          {body}
+        </Stage>
+      )
+    }
+    Peak.displayName = `Peak_${pk.id}`
+    return Peak
+  }
+
+  function Twist() {
+    const t = cfg.twist!
+    const frame = useCurrentFrame()
+    const cTwin = useAt(t.twin, 40)
+    const cRatings = useAt(t.ratings, 90)
+    const cWin = useAt(t.win, 130)
+    const TW = D.top_twin.id
+    const d = useDrop(cTwin + 2, 340, 12)
+    const run = ramp(frame, cRatings - 6, cRatings + 30, out3)
+    const win = ramp(frame, cWin - 4, cWin + 8, out3)
+    const col = (x: number, votes: number, label: string, hot: boolean) => (
+      <div style={{ position: 'absolute', left: x - 220, width: 440, top: 1340, textAlign: 'center', opacity: ramp(frame, cRatings - 8, cRatings + 2) }}>
+        <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: 72, letterSpacing: '-0.04em', color: hot && win > 0.5 ? ember[600] : sand[900], fontVariantNumeric: 'tabular-nums' }}>{fmt(Math.round(votes * run))}</div>
+        <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 28, color: sand[600] }}>ratings · {label}</div>
+      </div>
+    )
+    return (
+      <Stage from="warm" split>
+        <Plinth x={300} top={1150} w={330} h={170} at={0} />
+        <Bottle id={O} x={300} floor={1152} h={380} reflection={0} opacity={ramp(frame, 0, 8)} />
+        <Plinth x={780} top={1150} w={330} h={170} at={cTwin - 6} />
+        {d.visible && <Bottle id={TW} x={780} floor={1152} h={380} lift={d.lift} scaleY={d.scaleY} reflection={0} />}
+        {col(300, D.original.votes, t.names[0], false)}
+        {col(780, D.top_twin.votes, t.names[1], true)}
+        <div style={{ position: 'absolute', left: 640, top: 690, opacity: win, transform: `scale(${0.8 + 0.2 * win}) rotate(-4deg)` }}>
+          <span style={{ display: 'inline-block', padding: '12px 26px', borderRadius: 999, background: ember[500], color: '#fff', fontFamily: font.sans, fontWeight: 750, fontSize: 36, fontVariantNumeric: 'tabular-nums' }}>
+            +{fmt(D.top_twin.votes - D.original.votes)}
+          </span>
+        </div>
+        <DustBurst x={780} y={950} start={cWin} count={200} radius={260} />
+        <Lines cards={t.lines} />
+        <Watermark />
+        <Sfx at={cTwin + 2} src="glass-set-down" volume={0.45} />
+        <Sfx at={cRatings - 6} src="counter-run" volume={0.3} dur={36} />
+        <Sfx at={cWin} src="stamp-thud" volume={0.4} />
+      </Stage>
+    )
+  }
+
+  function Yearly() {
+    const frame = useCurrentFrame()
+    const cStart = useAt(cfg.yearly.start, 20)
+    const years = Object.keys(D.per_year).sort()
+    const columns = years.map((y) => D.twin_list.filter((t) => String(t.year) === y).map((t) => t.id))
+    const heights = columns.map((c) => c.length)
+    const gap = Math.min(100, 860 / years.length)
+    const x0 = 540 - ((years.length - 1) * gap) / 2
+    const tall = Math.max(...heights)
+    const bh = Math.min(66, 560 / (tall * 0.9))
+    const build = (years.length - 1) * 4 + tall * 1.2 + 10
+    return (
+      <Stage from="neutral" to="warm" t={0.3}>
+        <MiniStacks ids={twinIds} columns={columns} heights={heights} at={cStart - 4} x={x0} floor={1460} gap={gap} bh={bh} labels={years.map((y) => `'${y.slice(2)}`)} />
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 1540, textAlign: 'center', opacity: ramp(frame, cStart, cStart + 10, out3) }}>
+          <span style={{ display: 'inline-block', padding: '12px 28px', borderRadius: 999, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 32, color: sand[900] }}>{cfg.yearly.label}</span>
+        </div>
+        <Lines cards={cfg.yearly.lines} />
+        <Watermark />
+        <Sfx at={cStart - 4} src="ticks" volume={0.25} dur={Math.round(build)} />
+      </Stage>
+    )
+  }
+
+  function App() {
+    const frame = useCurrentFrame()
+    const cAll = useAt(cfg.app.all, 40)
+    const cCard = useAt(cfg.app.card, 70)
+    const ph = ramp(frame, 0, 16, out3)
+    const card = ramp(frame, cCard - 10, cCard + 4, out3)
+    return (
+      <Stage from="warm">
+        <div style={{ position: 'absolute', left: 80, top: 600, transform: `translateY(${(1 - ph) * 200}px) rotate(${(1 - ph) * -6}deg)`, opacity: ph }}>
+          <PhoneMock w={450} screen={cfg.app.screen} stops={[[0, 0], [cAll - 12, 0], [cAll + 12, cfg.app.scrollTo]]} />
+        </div>
+        <Img src={staticFile(cfg.app.dupes)} style={{ position: 'absolute', left: 500, top: 980, width: 540, borderRadius: 22, boxShadow: '0 30px 50px -28px rgba(60,40,20,.5)', opacity: card,
+          transform: `translateX(${(1 - card) * 60}px)` }} />
+        <Lines cards={cfg.app.lines} />
+        <Watermark />
+        <Sfx at={cAll + 12} src="tick" volume={0.4} />
+        <Sfx at={cCard} src="pop" volume={0.3} />
+      </Stage>
+    )
+  }
+
+  // the last beat: the video ends on the comment ask (owner, 2026-12-03)
+  function Cta() {
+    const cComment = useAt(cfg.cta.comment, 10)
+    const cPosted = useAt(cfg.cta.posted, 50)
+    const cFollow = useAt(cfg.cta.follow, 80)
+    return (
+      <Stage from="warm">
+        <Bottle id={D.top_twin.id} x={300} floor={1500} h={280} reflection={0.15} />
+        <Bottle id={O} x={780} floor={1500} h={300} reflection={0.15} />
+        <CommentBox x={90} y={800} w={900} word={cfg.cta.text} at={cComment} post={cPosted} handle="@you" />
+        {cfg.cta.follow && <FollowButton x={540} y={1600} at={cFollow - 8} tap={cFollow + 6} />}
+        <Lines cards={cfg.cta.lines} />
+        <Watermark />
+        <Sfx at={cPosted} src="pop" volume={0.35} />
+        {cfg.cta.follow && <Sfx at={cFollow + 6} src="tick" volume={0.45} />}
+      </Stage>
+    )
+  }
+
+  const S = cfg.script
+  const beats: Beat[] = [
+    { id: 'hook', dur: 30, Comp: Hook, vo: S.hook },
+    { id: 'reveal', dur: 30, Comp: Reveal, enter: 'blur', enterDur: 8, vo: S.reveal },
+    { id: 'origin', dur: 30, Comp: Origin, enter: 'blur', enterDur: 8, vo: S.origin },
+    ...cfg.peaks.map((pk): Beat => ({ id: pk.id, dur: 30, Comp: makePeak(pk), enter: pk.enter ?? 'blur', enterDur: 8, vo: S[pk.id] })),
+  ]
+  if (cfg.twist) beats.push({ id: 'twist', dur: 30, Comp: Twist, enter: 'blur', enterDur: 8, vo: S.twist })
+  beats.push(
+    { id: 'yearly', dur: 30, Comp: Yearly, enter: 'blur', enterDur: 8, vo: S.yearly },
+    { id: 'app', dur: 30, Comp: App, enter: 'blur', enterDur: 8, vo: S.app },
+    { id: 'cta', dur: 30, Comp: Cta, enter: 'blur', enterDur: 8, vo: S.cta },
+  )
+  return beats
+}

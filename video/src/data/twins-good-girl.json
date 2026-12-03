@@ -1,0 +1,413 @@
+{
+ "generated": "2026-12-03",
+ "catalog_count": 140297,
+ "original": {
+  "id": 39681,
+  "name": "Good Girl",
+  "brand": "Carolina Herrera",
+  "year": 2016,
+  "gender": "women",
+  "votes": 25832
+ },
+ "gender_rank": 10,
+ "twins": 29,
+ "twin_houses": 24,
+ "twin_countries": 9,
+ "by_country": {
+  "UAE": 14,
+  "Spain": 4,
+  "France": 3,
+  "Brazil": 2,
+  "Poland": 1,
+  "USA": 1,
+  "Sweden": 1,
+  "Arabia saudi": 1,
+  "India": 1
+ },
+ "first_twin_year": 2017,
+ "per_year": {
+  "2017": 1,
+  "2018": 6,
+  "2019": 2,
+  "2020": 5,
+  "2021": 2,
+  "2022": 3,
+  "2023": 2,
+  "2024": 3
+ },
+ "copied_rank": 9,
+ "more_copied": 8,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 82793,
+  "name": "Qimmah for Women",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2022,
+  "votes": 1440,
+  "confidence": "high"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 78576,
+   "name": "Good Girl Blush",
+   "year": 2023,
+   "twins": 6
+  },
+  {
+   "id": 88937,
+   "name": "Good Girl Blush Elixir Eau de Parfum",
+   "year": 2024,
+   "twins": 2
+  },
+  {
+   "id": 48103,
+   "name": "Good Girl Légère",
+   "year": 2018,
+   "twins": 1
+  },
+  {
+   "id": 120291,
+   "name": "Good Girl Jasmine Absolute",
+   "year": 2025,
+   "twins": 1
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 82793,
+   "name": "Qimmah for Women",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 1440,
+   "confidence": "high"
+  },
+  {
+   "id": 53193,
+   "name": "Miss Dream",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2018,
+   "votes": 804,
+   "confidence": "high"
+  },
+  {
+   "id": 50186,
+   "name": "Deep Garden 2018",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2018,
+   "votes": 798,
+   "confidence": "high"
+  },
+  {
+   "id": 64211,
+   "name": "Bint Hooran",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": null,
+   "votes": 662,
+   "confidence": "high"
+  },
+  {
+   "id": 64215,
+   "name": "Dirham Wardi",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": null,
+   "votes": 558,
+   "confidence": "medium"
+  },
+  {
+   "id": 51826,
+   "name": "Rawaa",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2018,
+   "votes": 464,
+   "confidence": "high"
+  },
+  {
+   "id": 73740,
+   "name": "Fruity Almond",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": 2022,
+   "votes": 358,
+   "confidence": "medium"
+  },
+  {
+   "id": 92195,
+   "name": "Deep Garden 2023",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2023,
+   "votes": 345,
+   "confidence": "medium"
+  },
+  {
+   "id": 63694,
+   "name": "Intimate",
+   "brand": "Women Secret",
+   "country": "Spain",
+   "year": 2020,
+   "votes": 230,
+   "confidence": "medium"
+  },
+  {
+   "id": 92075,
+   "name": "Azeezah",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 199,
+   "confidence": "medium"
+  },
+  {
+   "id": 64576,
+   "name": "Shagaf Al Ward",
+   "brand": "Al Wataniah",
+   "country": "UAE",
+   "year": null,
+   "votes": 175,
+   "confidence": "medium"
+  },
+  {
+   "id": 49342,
+   "name": "Shaghaf Pour Femme",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2018,
+   "votes": 156,
+   "confidence": "medium"
+  },
+  {
+   "id": 92517,
+   "name": "B.A.D. Femme",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 140,
+   "confidence": "medium"
+  },
+  {
+   "id": 52256,
+   "name": "The Pride of Armaf For Women",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "votes": 126,
+   "confidence": "medium"
+  },
+  {
+   "id": 59388,
+   "name": "Sonnet",
+   "brand": "Ajmal",
+   "country": "UAE",
+   "year": null,
+   "votes": 119,
+   "confidence": "medium"
+  },
+  {
+   "id": 51230,
+   "name": "Dear Iris",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2018,
+   "votes": 95,
+   "confidence": "low"
+  },
+  {
+   "id": 87096,
+   "name": "Attitude",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 92,
+   "confidence": "low"
+  },
+  {
+   "id": 104214,
+   "name": "She's a Goodie",
+   "brand": "Fine'ry.",
+   "country": null,
+   "year": 2024,
+   "votes": 75,
+   "confidence": "low"
+  },
+  {
+   "id": 61021,
+   "name": "Fairy Land",
+   "brand": "Adopt Parfums",
+   "country": "France",
+   "year": 2019,
+   "votes": 74,
+   "confidence": "low"
+  },
+  {
+   "id": 55896,
+   "name": "Ishraq Gold",
+   "brand": "Orientica",
+   "country": "UAE",
+   "year": 2018,
+   "votes": 65,
+   "confidence": "low"
+  },
+  {
+   "id": 92556,
+   "name": "Personal Muse",
+   "brand": "H&M",
+   "country": "Sweden",
+   "year": 2024,
+   "votes": 44,
+   "confidence": "low"
+  },
+  {
+   "id": 104880,
+   "name": "Moonlit",
+   "brand": "Ahmed Al Maghribi",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 42,
+   "confidence": "low"
+  },
+  {
+   "id": 66519,
+   "name": "Pink Breeze",
+   "brand": "ALREHAB PERFUMES",
+   "country": "Arabia saudi",
+   "year": 2021,
+   "votes": 41,
+   "confidence": "low"
+  },
+  {
+   "id": 69287,
+   "name": "Be Seduced Girl",
+   "brand": "Johan B",
+   "country": "France",
+   "year": 2020,
+   "votes": 40,
+   "confidence": "low"
+  },
+  {
+   "id": 96201,
+   "name": "My Trip Three",
+   "brand": "We Pink",
+   "country": "Brazil",
+   "year": 2024,
+   "votes": 26,
+   "confidence": "low"
+  },
+  {
+   "id": 57212,
+   "name": "Dhébora",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2017,
+   "votes": 23,
+   "confidence": "low"
+  },
+  {
+   "id": 61632,
+   "name": "Romantic Dream",
+   "brand": "Paris Elysees",
+   "country": "India",
+   "year": 2019,
+   "votes": 22,
+   "confidence": "low"
+  },
+  {
+   "id": 71754,
+   "name": "Cuba Trouble",
+   "brand": "Cuba Paris",
+   "country": "France",
+   "year": 2021,
+   "votes": 20,
+   "confidence": "low"
+  },
+  {
+   "id": 120566,
+   "name": "Classy Chic Girl",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 16,
+   "confidence": "low"
+  }
+ ]
+}

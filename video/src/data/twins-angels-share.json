@@ -1,0 +1,458 @@
+{
+ "generated": "2026-12-03",
+ "catalog_count": 140297,
+ "original": {
+  "id": 62615,
+  "name": "Angels' Share",
+  "brand": "By Kilian",
+  "year": 2020,
+  "gender": "unisex",
+  "votes": 23723
+ },
+ "gender_rank": 5,
+ "twins": 36,
+ "twin_houses": 27,
+ "twin_countries": 5,
+ "by_country": {
+  "UAE": 16,
+  "Spain": 4,
+  "USA": 3,
+  "Brazil": 1,
+  "Sweden": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 2,
+  "2021": 2,
+  "2022": 3,
+  "2023": 14,
+  "2024": 9,
+  "2025": 3
+ },
+ "copied_rank": 6,
+ "more_copied": 5,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 75805,
+  "name": "Khamrah",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2022,
+  "votes": 30398,
+  "confidence": "high"
+ },
+ "top_twin_beats_original": true,
+ "flankers": [
+  {
+   "id": 101629,
+   "name": "Angels' Share Paradis",
+   "year": 2025,
+   "twins": 5
+  },
+  {
+   "id": 113083,
+   "name": "Angels' Share On The Rocks",
+   "year": 2025,
+   "twins": 4
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 75805,
+   "name": "Khamrah",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 30398,
+   "confidence": "high"
+  },
+  {
+   "id": 88175,
+   "name": "Khamrah Qahwa",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 16072,
+   "confidence": "low"
+  },
+  {
+   "id": 91883,
+   "name": "Sharaf Blend",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 2294,
+   "confidence": "medium"
+  },
+  {
+   "id": 79100,
+   "name": "Sand Desert At Sunset",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2023,
+   "votes": 2042,
+   "confidence": "high"
+  },
+  {
+   "id": 95138,
+   "name": "Kismet Magic",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 1865,
+   "confidence": "high"
+  },
+  {
+   "id": 79015,
+   "name": "Kismet Angel",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 1763,
+   "confidence": "high"
+  },
+  {
+   "id": 94022,
+   "name": "Royal Blend",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 1184,
+   "confidence": "high"
+  },
+  {
+   "id": 99814,
+   "name": "Sand Desert At Sunset Intense",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2024,
+   "votes": 825,
+   "confidence": "medium"
+  },
+  {
+   "id": 95180,
+   "name": "Cocktail Intense",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 632,
+   "confidence": "medium"
+  },
+  {
+   "id": 90146,
+   "name": "Pistachio Infusion",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2024,
+   "votes": 337,
+   "confidence": "high"
+  },
+  {
+   "id": 84763,
+   "name": "Nocturnal Life",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2023,
+   "votes": 329,
+   "confidence": "high"
+  },
+  {
+   "id": 82900,
+   "name": "Emir Fire Your Desire",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 312,
+   "confidence": "high"
+  },
+  {
+   "id": 90695,
+   "name": "Sweet Heaven",
+   "brand": "Gulf Orchid",
+   "country": null,
+   "year": 2024,
+   "votes": 270,
+   "confidence": "medium"
+  },
+  {
+   "id": 105330,
+   "name": "Golden Elixir Reserve",
+   "brand": "Riiffs Perfumes",
+   "country": null,
+   "year": 2024,
+   "votes": 222,
+   "confidence": "medium"
+  },
+  {
+   "id": 100861,
+   "name": "Golden Elixir",
+   "brand": "Riiffs Perfumes",
+   "country": null,
+   "year": 2024,
+   "votes": 199,
+   "confidence": "low"
+  },
+  {
+   "id": 89737,
+   "name": "Sweet From Heaven",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2023,
+   "votes": 167,
+   "confidence": "medium"
+  },
+  {
+   "id": 109555,
+   "name": "Zikra",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 161,
+   "confidence": "medium"
+  },
+  {
+   "id": 93001,
+   "name": "Heavens Speak",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "votes": 160,
+   "confidence": "medium"
+  },
+  {
+   "id": 102990,
+   "name": "Vanilla So Sweet",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 160,
+   "confidence": "low"
+  },
+  {
+   "id": 100256,
+   "name": "Tonka Gold",
+   "brand": "Atralia",
+   "country": null,
+   "year": 2024,
+   "votes": 155,
+   "confidence": "medium"
+  },
+  {
+   "id": 65897,
+   "name": "Angelic Elixir",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "votes": 146,
+   "confidence": "medium"
+  },
+  {
+   "id": 107337,
+   "name": "Mystic Dream",
+   "brand": "Lou De Pre",
+   "country": null,
+   "year": 2025,
+   "votes": 118,
+   "confidence": "medium"
+  },
+  {
+   "id": 89777,
+   "name": "Drunk Apple Pie",
+   "brand": "ESSNCE",
+   "country": "Sweden",
+   "year": 2023,
+   "votes": 114,
+   "confidence": "low"
+  },
+  {
+   "id": 92035,
+   "name": "Celerio Epic",
+   "brand": "Dumont",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 106,
+   "confidence": "low"
+  },
+  {
+   "id": 92431,
+   "name": "Portrait - Revival",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 90,
+   "confidence": "low"
+  },
+  {
+   "id": 118225,
+   "name": "La Fede Intoxicate",
+   "brand": "Khadlaj Perfumes",
+   "country": null,
+   "year": null,
+   "votes": 80,
+   "confidence": "medium"
+  },
+  {
+   "id": 121572,
+   "name": "Game of Spades Diamond",
+   "brand": "Jo Milano Paris",
+   "country": null,
+   "year": 2020,
+   "votes": 68,
+   "confidence": "medium"
+  },
+  {
+   "id": 120691,
+   "name": "Ikhtiyari",
+   "brand": "Sahari",
+   "country": null,
+   "year": 2023,
+   "votes": 66,
+   "confidence": "low"
+  },
+  {
+   "id": 97151,
+   "name": "Ambery Oakwood",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": 2024,
+   "votes": 63,
+   "confidence": "low"
+  },
+  {
+   "id": 103369,
+   "name": "Aariz Intense",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 63,
+   "confidence": "low"
+  },
+  {
+   "id": 119273,
+   "name": "Heaven's Reserve",
+   "brand": "House of Thêom",
+   "country": null,
+   "year": 2025,
+   "votes": 62,
+   "confidence": "low"
+  },
+  {
+   "id": 100021,
+   "name": "Enigma Deux",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 54,
+   "confidence": "low"
+  },
+  {
+   "id": 96117,
+   "name": "Oud Old Fashioned",
+   "brand": "Orientica Premium",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 39,
+   "confidence": "low"
+  },
+  {
+   "id": 120455,
+   "name": "Aphrodite",
+   "brand": "Mykonos",
+   "country": null,
+   "year": null,
+   "votes": 32,
+   "confidence": "low"
+  },
+  {
+   "id": 106870,
+   "name": "Malikat al Malika",
+   "brand": "Shaikh Mohd Saeed",
+   "country": null,
+   "year": 2025,
+   "votes": 27,
+   "confidence": "low"
+  },
+  {
+   "id": 104246,
+   "name": "Just for Love",
+   "brand": "Emper",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 16,
+   "confidence": "low"
+  }
+ ]
+}

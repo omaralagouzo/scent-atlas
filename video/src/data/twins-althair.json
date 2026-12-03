@@ -1,0 +1,361 @@
+{
+ "generated": "2026-12-03",
+ "catalog_count": 140297,
+ "original": {
+  "id": 84109,
+  "name": "Althaïr",
+  "brand": "Parfums de Marly",
+  "year": 2023,
+  "gender": "men",
+  "votes": 11692
+ },
+ "gender_rank": 60,
+ "twins": 27,
+ "twin_houses": 24,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 12,
+  "Brazil": 2,
+  "Spain": 1,
+  "USA": 1
+ },
+ "first_twin_year": 2023,
+ "per_year": {
+  "2023": 4,
+  "2024": 5,
+  "2025": 14,
+  "2026": 2
+ },
+ "copied_rank": 14,
+ "more_copied": 13,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 94713,
+  "name": "Liquid Brun",
+  "brand": "French Avenue",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 14529,
+  "confidence": "high"
+ },
+ "top_twin_beats_original": true,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 94713,
+   "name": "Liquid Brun",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 14529,
+   "confidence": "high"
+  },
+  {
+   "id": 123526,
+   "name": "Liquid Brun Limited Edition",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 1322,
+   "confidence": "high"
+  },
+  {
+   "id": 106802,
+   "name": "Island Vanilla Dunes",
+   "brand": "Khadlaj Perfumes",
+   "country": null,
+   "year": 2025,
+   "votes": 1105,
+   "confidence": "high"
+  },
+  {
+   "id": 98242,
+   "name": "Art Of Nature II",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 617,
+   "confidence": "high"
+  },
+  {
+   "id": 109081,
+   "name": "Historic Sahara",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 440,
+   "confidence": "high"
+  },
+  {
+   "id": 107603,
+   "name": "Classic Stone",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 254,
+   "confidence": "low"
+  },
+  {
+   "id": 109900,
+   "name": "Nude Coral Diamond",
+   "brand": "Ibrahim Al Qurashi",
+   "country": null,
+   "year": 2024,
+   "votes": 187,
+   "confidence": "low"
+  },
+  {
+   "id": 89280,
+   "name": "Agha",
+   "brand": "Bujairami",
+   "country": null,
+   "year": 2023,
+   "votes": 172,
+   "confidence": "medium"
+  },
+  {
+   "id": 98713,
+   "name": "Monarque",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 156,
+   "confidence": "high"
+  },
+  {
+   "id": 115532,
+   "name": "Lutfah Light in the Heart",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 122,
+   "confidence": "medium"
+  },
+  {
+   "id": 112321,
+   "name": "Brûlée",
+   "brand": "Ahmed Al Maghribi",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 119,
+   "confidence": "low"
+  },
+  {
+   "id": 104408,
+   "name": "Al Dirgham Special Edition",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 103,
+   "confidence": "medium"
+  },
+  {
+   "id": 109928,
+   "name": "PERSEVIRON",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 94,
+   "confidence": "medium"
+  },
+  {
+   "id": 129078,
+   "name": "Domus",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2025,
+   "votes": 78,
+   "confidence": "medium"
+  },
+  {
+   "id": 134748,
+   "name": "Hawas Overdose",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 73,
+   "confidence": "medium"
+  },
+  {
+   "id": 105086,
+   "name": "Radiant Echo",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2025,
+   "votes": 72,
+   "confidence": "low"
+  },
+  {
+   "id": 121373,
+   "name": "Rebel",
+   "brand": "Assaf",
+   "country": null,
+   "year": 2023,
+   "votes": 57,
+   "confidence": "low"
+  },
+  {
+   "id": 100034,
+   "name": "Masterpiece",
+   "brand": "MAISON ASRAR",
+   "country": null,
+   "year": 2024,
+   "votes": 53,
+   "confidence": "medium"
+  },
+  {
+   "id": 117126,
+   "name": "Martin",
+   "brand": "We Pink",
+   "country": "Brazil",
+   "year": 2025,
+   "votes": 49,
+   "confidence": "low"
+  },
+  {
+   "id": 120497,
+   "name": "Habibi King",
+   "brand": "Bidaya Parfums",
+   "country": null,
+   "year": 2025,
+   "votes": 42,
+   "confidence": "low"
+  },
+  {
+   "id": 94230,
+   "name": "Falcon",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 34,
+   "confidence": "low"
+  },
+  {
+   "id": 121117,
+   "name": "On The Rocks",
+   "brand": "Mykonos",
+   "country": null,
+   "year": null,
+   "votes": 34,
+   "confidence": "low"
+  },
+  {
+   "id": 120728,
+   "name": "Seville",
+   "brand": "Rayhaan",
+   "country": null,
+   "year": 2025,
+   "votes": 25,
+   "confidence": "low"
+  },
+  {
+   "id": 121273,
+   "name": "Elite VIP",
+   "brand": "Aurora Scents",
+   "country": null,
+   "year": 2025,
+   "votes": 17,
+   "confidence": "low"
+  },
+  {
+   "id": 123467,
+   "name": "Luminous Sahara",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 13,
+   "confidence": "low"
+  },
+  {
+   "id": 111044,
+   "name": "Atelier",
+   "brand": "Camara Perfumes",
+   "country": null,
+   "year": 2023,
+   "votes": 11,
+   "confidence": "medium"
+  },
+  {
+   "id": 135314,
+   "name": "Legacy",
+   "brand": "Bujairami",
+   "country": null,
+   "year": 2026,
+   "votes": 9,
+   "confidence": "low"
+  }
+ ]
+}
