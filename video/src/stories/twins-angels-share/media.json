@@ -1,0 +1,111 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-03): TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle); photos are brand packshots, campaign stills and Wikimedia Commons files, saved by hand to public/img/twins-angels-share/ (sources below; the owner's rule: the best image for the line, non-commercial storytelling). Files are not committed.",
+ "clips": [
+  {
+   "id": "as-kilian-1",
+   "url": "https://www.tiktok.com/@kilianparis/video/7701409144330390816",
+   "start": 1.1,
+   "dur": 2.2,
+   "credit": "@kilianparis"
+  },
+  {
+   "id": "as-kilian-2",
+   "url": "https://www.tiktok.com/@kilianparis/video/7700691441089056033",
+   "start": 2.0,
+   "dur": 4.0,
+   "credit": "@kilianparis"
+  },
+  {
+   "id": "as-kilian-3",
+   "url": "https://www.tiktok.com/@kilianparis/video/7701409144330390816",
+   "start": 17.0,
+   "dur": 2.9,
+   "credit": "@kilianparis"
+  },
+  {
+   "id": "as-kilian-4",
+   "url": "https://www.tiktok.com/@kilianparis/video/7647586491169885473",
+   "start": 9.4,
+   "dur": 4.2,
+   "credit": "@kilianparis"
+  },
+  {
+   "id": "as-creator-1",
+   "url": "https://www.tiktok.com/@thebluntnose/video/7497065336915905838",
+   "start": 9.0,
+   "dur": 3.5,
+   "credit": "@thebluntnose"
+  },
+  {
+   "id": "as-creator-2",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7221251258483510534",
+   "start": 15.15,
+   "dur": 2.5,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "as-creator-3",
+   "url": "https://www.tiktok.com/@christopherleefragrances/video/7533366076806106398",
+   "start": 1.4,
+   "dur": 2.0,
+   "credit": "@christopherleefragrances"
+  },
+  {
+   "id": "as-vs-1",
+   "url": "https://www.tiktok.com/@maxaoudfragrance/video/7311364580431678753",
+   "start": 50.4,
+   "dur": 2.8,
+   "credit": "@maxaoudfragrance"
+  },
+  {
+   "id": "as-vs-2",
+   "url": "https://www.tiktok.com/@heleciawill/video/7537472642631224607",
+   "start": 27.9,
+   "dur": 2.8,
+   "credit": "@heleciawill"
+  }
+ ],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "as-img-1-hero-packshot",
+   "source": "https://www.cultbeauty.co.uk/p/kilian-angels-share-50ml/13311386 (file https://static.thcdn.com/productimg/original/13311386-1425059978695084.jpg)",
+   "credit": "Kilian Paris product image via Cult Beauty"
+  },
+  {
+   "file": "as-img-2-hero-open",
+   "source": "https://www.cultbeauty.co.uk/p/kilian-angels-share-50ml/13311386 (file .../13311386-4375059978760586.jpg)",
+   "credit": "Kilian Paris product image via Cult Beauty"
+  },
+  {
+   "file": "as-img-3-hero-oak",
+   "source": "https://www.cultbeauty.co.uk/p/kilian-angels-share-50ml/13311386 (file .../13311386-1035059978599864.jpg)",
+   "credit": "Kilian Paris campaign image via Cult Beauty"
+  },
+  {
+   "file": "as-img-4-khamrah",
+   "source": "https://www.lattafa-usa.com/products/khamrah (file https://www.lattafa-usa.com/cdn/shop/files/Khamrah-1_0ffa4f52-30e3-4dea-9399-9bae4b8cb4af.png)",
+   "credit": "Lattafa (official US store)"
+  },
+  {
+   "file": "as-img-5-cognac-cellar",
+   "source": "https://commons.wikimedia.org/wiki/File:Cognackeller.jpg",
+   "credit": "TobiToaster / Wikimedia Commons"
+  },
+  {
+   "file": "as-img-6-cognac-glass",
+   "source": "https://commons.wikimedia.org/wiki/File:Cognac_glass.jpg",
+   "credit": "Archaeodontosaurus / Wikimedia Commons"
+  },
+  {
+   "file": "as-img-7-kilian-hennessy-grandfather",
+   "source": "https://commons.wikimedia.org/wiki/File:Kilian_Hennessy.jpg",
+   "credit": "Josephjp12 / Wikimedia Commons"
+  },
+  {
+   "file": "as-img-8-kilian-founder",
+   "source": "https://www.tiktok.com/@kilianparis/video/7684342118046895393 (frame at 2.98 s)",
+   "credit": "@kilianparis (Kilian Paris, official)"
+  }
+ ]
+}

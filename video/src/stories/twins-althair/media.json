@@ -1,0 +1,126 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-03): TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle); photos are brand packshots, campaign stills and Wikimedia Commons files, saved by hand to public/img/twins-althair/ (sources below; the owner's rule: the best image for the line, non-commercial storytelling). Files are not committed.",
+ "clips": [
+  {
+   "id": "al-pdm-1",
+   "url": "https://www.tiktok.com/@parfumsdemarly_paris/video/7404897523120311559",
+   "start": 4.2,
+   "dur": 3.7,
+   "credit": "@parfumsdemarly_paris"
+  },
+  {
+   "id": "al-pdm-2",
+   "url": "https://www.tiktok.com/@parfumsdemarly_paris/video/7277786458079989010",
+   "start": 0.0,
+   "dur": 2.25,
+   "credit": "@parfumsdemarly_paris"
+  },
+  {
+   "id": "al-pdm-3",
+   "url": "https://www.tiktok.com/@parfumsdemarly_paris/video/7409722247402786066",
+   "start": 15.6,
+   "dur": 3.0,
+   "credit": "@parfumsdemarly_paris"
+  },
+  {
+   "id": "al-creator-1",
+   "url": "https://www.tiktok.com/@colognecollection/video/7277278165255392545",
+   "start": 24.6,
+   "dur": 3.2,
+   "credit": "@colognecollection"
+  },
+  {
+   "id": "al-creator-2",
+   "url": "https://www.tiktok.com/@colognecollection/video/7277278165255392545",
+   "start": 11.2,
+   "dur": 3.6,
+   "credit": "@colognecollection"
+  },
+  {
+   "id": "al-brun-1",
+   "url": "https://www.tiktok.com/@perdana.indra/video/7428841478614551813",
+   "start": 41.5,
+   "dur": 3.3,
+   "credit": "@perdana.indra"
+  },
+  {
+   "id": "al-brun-2",
+   "url": "https://www.tiktok.com/@magia.orientuperf/video/7463476338045848854",
+   "start": 19.0,
+   "dur": 3.0,
+   "credit": "@magia.orientuperf"
+  },
+  {
+   "id": "al-vs-1",
+   "url": "https://www.tiktok.com/@ayodejia/video/7473244709389978935",
+   "start": 186.0,
+   "dur": 3.6,
+   "credit": "@ayodejia"
+  },
+  {
+   "id": "al-vs-2",
+   "url": "https://www.tiktok.com/@anthonystylez_/video/7561974319216200990",
+   "start": 1.2,
+   "dur": 2.2,
+   "credit": "@anthonystylez_"
+  }
+ ],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "al-img-hero",
+   "source": "https://us.parfums-de-marly.com/products/althair (cdn file Parfum_Althair_200ml_Face_MIDDLE_CENTERED_WITH_SHADOW.png)",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "al-img-vanilla-bottle",
+   "source": "https://us.parfums-de-marly.com/products/althair",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "al-img-emblem-1743",
+   "source": "https://us.parfums-de-marly.com/products/althair",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "al-img-notes-vanilla-blossom",
+   "source": "https://us.parfums-de-marly.com/products/althair",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "al-img-blazon-sketch",
+   "source": "https://us.parfums-de-marly.com/pages/la-maison",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "al-img-marly-horse-1",
+   "source": "https://commons.wikimedia.org/wiki/File:Marly_horse_Louvre_MR1802.jpg",
+   "credit": "Photo Marie-Lan Nguyen / Wikimedia Commons, CC BY 2.5; sculpture Guillaume Coustou (1739-45), Louvre MR 1802"
+  },
+  {
+   "file": "al-img-marly-horse-2",
+   "source": "https://commons.wikimedia.org/wiki/File:Marly_horse_Louvre_MR1803.jpg",
+   "credit": "Photo Marie-Lan Nguyen / Wikimedia Commons, CC BY 2.5; sculpture Guillaume Coustou, Louvre MR 1803"
+  },
+  {
+   "file": "al-img-marly-concorde",
+   "source": "https://commons.wikimedia.org/wiki/File:Chevaux_de_Marly_-_Place_de_la_Concorde,_Paris.jpg",
+   "credit": "Asticoco / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "file": "al-img-liquid-brun",
+   "source": "https://frenchavenue.com/products/liquid-brun",
+   "credit": "French Avenue / Fragrance World"
+  },
+  {
+   "file": "al-img-liquid-brun-box",
+   "source": "https://frenchavenue.com/products/liquid-brun",
+   "credit": "French Avenue / Fragrance World"
+  },
+  {
+   "file": "al-img-vanilla-pods",
+   "source": "https://commons.wikimedia.org/wiki/File:Vanille_de_Madagascar_-Black_Gold_21-25cm_bourbon.JPG",
+   "credit": "Alphaomega1010 / Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-03): TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle); photos are brand packshots, campaign stills and Wikimedia Commons files, saved by hand to public/img/twins-ultra-male/ (sources below; the owner's rule: the best image for the line, non-commercial storytelling). Files are not committed.",
+ "clips": [
+  {
+   "id": "um-jpg-1",
+   "url": "https://www.tiktok.com/@jeanpaulgaultier/video/7516454025416494358",
+   "start": 13.25,
+   "dur": 3.0,
+   "credit": "@jeanpaulgaultier"
+  },
+  {
+   "id": "um-jpg-2",
+   "url": "https://www.tiktok.com/@jeanpaulgaultier/video/7524657656720526615",
+   "start": 27.5,
+   "dur": 2.45,
+   "credit": "@jeanpaulgaultier"
+  },
+  {
+   "id": "um-jpg-3",
+   "url": "https://www.tiktok.com/@jeanpaulgaultier/video/7524657656720526615",
+   "start": 31.2,
+   "dur": 2.2,
+   "credit": "@jeanpaulgaultier"
+  },
+  {
+   "id": "um-creator-1",
+   "url": "https://www.tiktok.com/@tito.scents/video/7637345487657372936",
+   "start": 36.25,
+   "dur": 3.0,
+   "credit": "@tito.scents"
+  },
+  {
+   "id": "um-vs-1",
+   "url": "https://www.tiktok.com/@tito.scents/video/7637345487657372936",
+   "start": 2.75,
+   "dur": 3.0,
+   "credit": "@tito.scents"
+  },
+  {
+   "id": "um-vs-2",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7349185111927098667",
+   "start": 38.25,
+   "dur": 3.0,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "um-9pm-1",
+   "url": "https://www.tiktok.com/@karl_the_creator/video/7697930279561760022",
+   "start": 2.1,
+   "dur": 3.0,
+   "credit": "@karl_the_creator"
+  }
+ ],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "um-bottle-hero",
+   "source": "https://eu.lookfantastic.com/p/jean-paul-gaultier-le-male-ultra-eau-de-toilette-125ml/11817753/ (file https://static.thcdn.com/productimg/original/11817753-1224925750608365.jpg)",
+   "credit": "Jean Paul Gaultier product packshot via Lookfantastic"
+  },
+  {
+   "file": "um-packshot-png",
+   "source": "https://www.jeanpaulgaultier.com/us/en/p/range-le-male/ultra-male-eau-de-toilette-intense-000000000065119981",
+   "credit": "Jean Paul Gaultier (official site)"
+  },
+  {
+   "file": "um-notes",
+   "source": "JPG Ultra Male product page (ingredients visual)",
+   "credit": "Jean Paul Gaultier (official site)"
+  },
+  {
+   "file": "um-wave",
+   "source": "JPG Ultra Male product page",
+   "credit": "Jean Paul Gaultier (official site)"
+  },
+  {
+   "file": "9pm-product",
+   "source": "https://uae.afnan.com/products/9pm (file https://uae.afnan.com/cdn/shop/products/9PM-Product-01.jpg)",
+   "credit": "Afnan Perfumes (official store)"
+  },
+  {
+   "file": "lemale-can",
+   "source": "https://www.tiktok.com/@jeanpaulgaultier/video/7524657656720526615 (frame at 6.4 s)",
+   "credit": "@jeanpaulgaultier (official)"
+  },
+  {
+   "file": "lemale-ingredients",
+   "source": "https://www.jeanpaulgaultier.com/us/en/fragrances/range-le-male/le-male-eau-de-toilette",
+   "credit": "Jean Paul Gaultier (official site)"
+  },
+  {
+   "file": "lemale-family",
+   "source": "https://www.tiktok.com/@jeanpaulgaultier/video/7524657656720526615 (frame at 32.3 s)",
+   "credit": "@jeanpaulgaultier (official)"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-03): TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle); photos are brand packshots, campaign stills and Wikimedia Commons files, saved by hand to public/img/twins-sauvage/ (sources below; the owner's rule: the best image for the line, non-commercial storytelling). Files are not committed.",
+ "clips": [
+  {
+   "id": "sv-dior-1",
+   "url": "https://www.tiktok.com/@diorbeauty/video/7548820639914691862",
+   "start": 0.0,
+   "dur": 3.0,
+   "credit": "@diorbeauty"
+  },
+  {
+   "id": "sv-dior-2",
+   "url": "https://www.tiktok.com/@diorbeauty/video/7552882948916186390",
+   "start": 4.4,
+   "dur": 3.0,
+   "credit": "@diorbeauty"
+  },
+  {
+   "id": "sv-dior-3",
+   "url": "https://www.tiktok.com/@dior/video/7296157392193080608",
+   "start": 17.4,
+   "dur": 1.5,
+   "credit": "@dior"
+  },
+  {
+   "id": "sv-creator-1",
+   "url": "https://www.tiktok.com/@redolessence/video/7696942629291904269",
+   "start": 3.8,
+   "dur": 2.3,
+   "credit": "@redolessence"
+  },
+  {
+   "id": "sv-creator-2",
+   "url": "https://www.tiktok.com/@jeremyfragrance/video/7561350226351574327",
+   "start": 1.0,
+   "dur": 3.0,
+   "credit": "@jeremyfragrance"
+  },
+  {
+   "id": "sv-vs-1",
+   "url": "https://www.tiktok.com/@smooth_scentsza/video/7334810045395307782",
+   "start": 17.3,
+   "dur": 3.0,
+   "credit": "@smooth_scentsza"
+  },
+  {
+   "id": "sv-vs-2",
+   "url": "https://www.tiktok.com/@colognetalk/video/7517743773468658974",
+   "start": 1.4,
+   "dur": 2.0,
+   "credit": "@colognetalk"
+  }
+ ],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "sv-img-bottle-edt",
+   "source": "https://www.tendance-parfums.com/media/catalog/product/d/i/dior-parfum-sauvage-3348901250146-1.jpg (retailer page https://www.tendance-parfums.com/en/parfum/culture/parfumeurs/francois-demachy)",
+   "credit": "Parfums Christian Dior official packshot, via Tendance Parfums"
+  },
+  {
+   "file": "sv-img-desert-rock",
+   "source": "https://www.tiktok.com/@diorbeauty/video/7548820639914691862 (frame at 1.2 s)",
+   "credit": "Dior Beauty"
+  },
+  {
+   "file": "sv-img-desert-scrub",
+   "source": "https://www.tiktok.com/@diorbeauty/video/7548821097987198230 (frame at 5.0 s)",
+   "credit": "Dior Beauty"
+  },
+  {
+   "file": "sv-img-edp-sunrise",
+   "source": "https://www.tiktok.com/@diorbeauty/video/7543650239983619351 (frame at 5.2 s)",
+   "credit": "Dior Beauty"
+  },
+  {
+   "file": "sv-img-wanted",
+   "source": "https://www.tiktok.com/@diorbeauty/video/7552882948916186390 (frame at 5.0 s)",
+   "credit": "Dior Beauty"
+  },
+  {
+   "file": "sv-img-note-citrus",
+   "source": "https://www.tiktok.com/@diorbeauty/video/7609987692331355414 (frame at 4.7 s)",
+   "credit": "Dior Beauty"
+  },
+  {
+   "file": "sv-img-demachy",
+   "source": "https://fragrancefoundation.org.uk/francois-demanchy (squarespace original)",
+   "credit": "Dior Parfums press portrait, via The Fragrance Foundation UK"
+  },
+  {
+   "file": "sv-img-demachy-lab",
+   "source": "https://www.elle.be/fr/wp-content/uploads/2021/02/dior_demachy.jpg (article https://www.elle.be/fr/?p=324461, 24 Feb 2021)",
+   "credit": "(c) Dior Parfums via ELLE Belgium"
+  },
+  {
+   "file": "sv-img-depp-2015",
+   "source": "https://i.ytimg.com/vi/h6vQGWMMris/maxresdefault.jpg (YouTube upload 'Dior Sauvage - Johnny Depp - Official Advertising'; uploader not confirmed as Dior)",
+   "credit": "Dior / dir. Jean-Baptiste Mondino (2015 film frame)"
+  },
+  {
+   "file": "sv-img-desert-2015",
+   "source": "https://i.ytimg.com/vi/mk7GahVMHpo/maxresdefault.jpg (YouTube 'Dior Sauvage - The new fragrance Official')",
+   "credit": "Dior / dir. Jean-Baptiste Mondino (2015)"
+  }
+ ]
+}

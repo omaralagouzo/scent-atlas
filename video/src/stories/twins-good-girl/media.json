@@ -1,0 +1,97 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-03): TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle); photos are brand packshots, campaign stills and Wikimedia Commons files, saved by hand to public/img/twins-good-girl/ (sources below; the owner's rule: the best image for the line, non-commercial storytelling). Files are not committed.",
+ "clips": [
+  {
+   "id": "gg-ch-1",
+   "url": "https://www.tiktok.com/@carolinaherreraofficial/video/7558896961781239073",
+   "start": 6.5,
+   "dur": 3.5,
+   "credit": "@carolinaherreraofficial"
+  },
+  {
+   "id": "gg-ch-2",
+   "url": "https://www.tiktok.com/@carolinaherreraofficial/video/7475356172359306529",
+   "start": 7.75,
+   "dur": 2.05,
+   "credit": "@carolinaherreraofficial"
+  },
+  {
+   "id": "gg-ch-3",
+   "url": "https://www.tiktok.com/@carolinaherreraofficial/video/7683597109341228320",
+   "start": 2.5,
+   "dur": 3.3,
+   "credit": "@carolinaherreraofficial"
+  },
+  {
+   "id": "gg-creator-1",
+   "url": "https://www.tiktok.com/@colognecollection/video/7365893369450564896",
+   "start": 1.0,
+   "dur": 3.5,
+   "credit": "@colognecollection"
+  },
+  {
+   "id": "gg-creator-2",
+   "url": "https://www.tiktok.com/@natalietolve/video/7434953959451692330",
+   "start": 4.0,
+   "dur": 3.0,
+   "credit": "@natalietolve"
+  },
+  {
+   "id": "gg-vs-1",
+   "url": "https://www.tiktok.com/@recycldstardust/video/7374949892114091310",
+   "start": 5.0,
+   "dur": 2.5,
+   "credit": "@recycldstardust"
+  },
+  {
+   "id": "gg-vs-2",
+   "url": "https://www.tiktok.com/@beautyglowgirl/video/7450776440963943713",
+   "start": 7.5,
+   "dur": 2.4,
+   "credit": "@beautyglowgirl"
+  }
+ ],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "gg-img-hero-blue",
+   "source": "https://www.carolinaherrera.com/ww/en/editorial/fragrances-good-girl (file: medias.carolinaherrera.com/.../10703156707358.jpg)",
+   "credit": "Carolina Herrera / Puig (official product image)"
+  },
+  {
+   "file": "gg-img-hero-ledge",
+   "source": "https://www.carolinaherrera.com/ww/en/editorial/fragrances-good-girl (CH-GG-EDP-2-1x1.jpg)",
+   "credit": "Carolina Herrera / Puig (official)"
+  },
+  {
+   "file": "gg-img-notes-jasmine-tonka",
+   "source": "https://www.carolinaherrera.com/ww/en/editorial/fragrances-good-girl (INGR-GG.jpg)",
+   "credit": "Carolina Herrera / Puig (official ingredient visual)"
+  },
+  {
+   "file": "gg-img-karlie-bottle",
+   "source": "https://www.carolinaherrera.com/ww/en/editorial/fragrances-good-girl (11053522583582.jpg)",
+   "credit": "Carolina Herrera / Puig campaign with Karlie Kloss"
+  },
+  {
+   "file": "gg-img-karlie-campaign",
+   "source": "https://www.carolinaherrera.com/ww/en/editorial/fragrances-good-girl (11950781333534.jpg)",
+   "credit": "Carolina Herrera / Puig campaign with Karlie Kloss"
+  },
+  {
+   "file": "gg-img-carolina-herrera",
+   "source": "https://commons.wikimedia.org/wiki/File:Carolina_Herrera_alt.jpg",
+   "credit": "Photograph by Christopher Peterson (christopherpeterson.com); retouch by Wilfredor; CC BY 2.0"
+  },
+  {
+   "file": "gg-img-tuberose",
+   "source": "https://commons.wikimedia.org/wiki/File:Tuberose_flower.jpg",
+   "credit": "SKsiddhartthan, CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "file": "gg-img-cacao",
+   "source": "https://commons.wikimedia.org/wiki/File:Cacao-pod-k4636-14.jpg",
+   "credit": "Keith Weller, USDA ARS (public domain, US government work)"
+  }
+ ]
+}
