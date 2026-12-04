@@ -406,6 +406,17 @@ Every episode of a series:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-04. Behind the Nose #2: Fragrance Flan (first video in the safe-zone layout).**
+  - Owner: full top-to-bottom visuals fight the Reels / TikTok layout (dead space, the apps' caption and buttons
+    cover the bottom and right), and captions shouldn't transcribe the voice (the apps auto-caption it). So clips
+    and photos play in a rounded `FramedReel` card in `SAFE_BOX` on the studio stage, and each caption is 1-5 words
+    of emphasis (`big('Hawas Boa', 'Hawas')`), many lines with none.
+  - Research corrected the brief: "Amwaj Outlands" is Amouage Outlands, his favourite, not what made him popular (his
+    formats did; his first million views came from Byredo Mojave Ghost Absolu); his Rasasi release is Hawas Boa
+    (creative direction, 150,000 bottles). His day job is not stated anywhere public, so the video doesn't claim one.
+  - Steer around a creator's live disputes (his with Amouage): say only what's safe (it's his favourite).
+  - Mask contact details in profile captures (his management email), as with bio lines that break a rule.
+
 - **2026-12-03. The most-copied series: five episodes on the Aventus format (Sauvage, Angels' Share, Ultra Male,
   Althaïr, Good Girl).**
   - Owner: Aventus did really well (structure + a hugely popular bottle), but viewers left at the mid-video

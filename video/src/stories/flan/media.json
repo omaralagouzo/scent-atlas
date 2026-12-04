@@ -1,0 +1,216 @@
+{
+ "_doc": "Third-party media for Behind the Nose Ep 2 (2026-12-04): his own TikTok @fragranceflan clips (credited on screen), re-fetched by scripts/fetch_media.py; stills (Rasasi and Amouage packshots, YouTube thumbnails, profile captures with the management email masked) saved by hand to public/img/flan/. Avoided: anything about the Amouage dispute, his pricing comments, the 2025 personal-story video; clips with crude or negative overlays. Files are not committed.",
+ "clips": [
+  {
+   "id": "fl-slide-1",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7518869780560874807",
+   "start": 9.6,
+   "dur": 2.0,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-slide-2",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7515893761491111199",
+   "start": 11.8,
+   "dur": 2.2,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-slide-3",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7579010675121327415",
+   "start": 17.8,
+   "dur": 2.2,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-slide-4",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7582229099163192590",
+   "start": 23.9,
+   "dur": 2.0,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-slide-5",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7626776271195852045",
+   "start": 17.8,
+   "dur": 2.4,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-rasasi-1",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7690609236061064462",
+   "start": 3.1,
+   "dur": 2.0,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-rasasi-2",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7690609236061064462",
+   "start": 18.3,
+   "dur": 3.7,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-rasasi-3",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7690609236061064462",
+   "start": 14.15,
+   "dur": 2.5,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-rasasi-4",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7690609236061064462",
+   "start": 86.4,
+   "dur": 2.5,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-rasasi-5",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7690609236061064462",
+   "start": 129.3,
+   "dur": 3.3,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-amwaj-1",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7526620129178766606",
+   "start": 5.35,
+   "dur": 3.9,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-amwaj-2",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7526620129178766606",
+   "start": 17.4,
+   "dur": 3.0,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-amwaj-3",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7526620129178766606",
+   "start": 55.15,
+   "dur": 3.4,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-talk-1",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7603452418717699342",
+   "start": 0.0,
+   "dur": 4.4,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-talk-2",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7680252354599439629",
+   "start": 55.95,
+   "dur": 3.45,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-talk-3",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7696583788104617230",
+   "start": 13.05,
+   "dur": 1.85,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-talk-4",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7681725404322876685",
+   "start": 88.15,
+   "dur": 3.85,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-talk-5",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7551138841311202574",
+   "start": 0.0,
+   "dur": 2.95,
+   "credit": "@fragranceflan"
+  },
+  {
+   "id": "fl-setup-1",
+   "url": "https://www.tiktok.com/@fragranceflan/video/7609017868172266765",
+   "start": 7.4,
+   "dur": 3.0,
+   "credit": "@fragranceflan"
+  }
+ ],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "fl-img-boa-bottle",
+   "source": "https://rasasistore.com/cdn/shop/files/Boa_1.jpg (product page https://rasasistore.com/products/hawas-for-him-boa-limited-edition)",
+   "credit": "Rasasi Perfumes 1979 (official store)"
+  },
+  {
+   "file": "fl-img-boa-bottle-box",
+   "source": "https://rasasistore.com/cdn/shop/files/Boa_2.jpg",
+   "credit": "Rasasi Perfumes 1979"
+  },
+  {
+   "file": "fl-img-boa-lifestyle",
+   "source": "https://rasasistore.com/cdn/shop/files/Boa_5.jpg",
+   "credit": "Rasasi Perfumes 1979"
+  },
+  {
+   "file": "fl-img-boa-notes",
+   "source": "https://rasasistore.com/cdn/shop/files/Hawas_For_Him_-_Boa.png",
+   "credit": "Rasasi Perfumes 1979"
+  },
+  {
+   "file": "fl-img-outlands",
+   "source": "https://amouage.com/cdn/shop/files/Amouage_Essences_CS_Photo_Outlands_1.jpg (https://amouage.com/products/new-outlands)",
+   "credit": "Amouage"
+  },
+  {
+   "file": "fl-img-tiktok-header",
+   "source": "https://www.tiktok.com/@fragranceflan",
+   "credit": "TikTok / @fragranceflan"
+  },
+  {
+   "file": "fl-img-youtube-header",
+   "source": "https://m.youtube.com/@FragranceFlan",
+   "credit": "YouTube / FragranceFlan"
+  },
+  {
+   "file": "fl-img-yt-made-a-fragrance",
+   "source": "https://i.ytimg.com/vi/RpZvrwFKXGQ/maxresdefault.jpg (https://www.youtube.com/watch?v=RpZvrwFKXGQ)",
+   "credit": "FragranceFlan (YouTube)"
+  },
+  {
+   "file": "fl-img-yt-every-hawas",
+   "source": "https://i.ytimg.com/vi/fjg0CeG-se0/maxresdefault.jpg",
+   "credit": "FragranceFlan (YouTube)"
+  },
+  {
+   "file": "fl-img-yt-15-lv",
+   "source": "https://i.ytimg.com/vi/qCvTnDIJN0E/maxresdefault.jpg",
+   "credit": "FragranceFlan (YouTube)"
+  },
+  {
+   "file": "fl-img-yt-top-50",
+   "source": "https://i.ytimg.com/vi/vUJS4UrED9A/maxresdefault.jpg",
+   "credit": "FragranceFlan (YouTube)"
+  },
+  {
+   "file": "fl-img-yt-every-amouage",
+   "source": "https://i.ytimg.com/vi/O14tr1gqgdA/maxresdefault.jpg",
+   "credit": "FragranceFlan (YouTube)"
+  },
+  {
+   "file": "fl-img-yt-first-longform",
+   "source": "https://i.ytimg.com/vi/tY11VZikAwk/maxresdefault.jpg",
+   "credit": "FragranceFlan (YouTube)"
+  },
+  {
+   "file": "fl-img-yt-shopping-with-noel",
+   "source": "https://i.ytimg.com/vi/XL0LhreENnY/maxresdefault.jpg",
+   "credit": "FragranceFlan (YouTube)"
+  },
+  {
+   "file": "fl-img-tt-outlands-frame",
+   "source": "https://www.tiktok.com/@fragranceflan/video/7526620129178766606 (frame at 7.6s)",
+   "credit": "@fragranceflan (TikTok)"
+  }
+ ]
+}

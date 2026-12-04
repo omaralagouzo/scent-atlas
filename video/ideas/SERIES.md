@@ -197,7 +197,7 @@ How an episode is made: `.claude/skills/scent-atlas-video/SKILL.md` (sections 2-
 | # | Episode | Hook draft | Angle |
 |---|---|---|---|
 | 1 | Jeremy Fragrance (made) | This is Jeremy Fragrance. Millions of people let this man decide what they smell like. | Made 2026-12-02 (story jeremy-fragrance, v4 on the owner's notes): opens on his dance clip + name; boy band (video still, single sleeve), A&F in Hawaii (Fierce), first review 2014, FiFi 2018 + push-ups, POWER montage in his voice, TikTok profile, his taste (D&G The One, Aventus, clones, never too strong), Office for Men by Morillas, 6,000 blind buyers, EUR 25k -> 780k. |
-| 2 | Fragrance Flan (owner's pick, check spelling) | Draft after research: the moment their channel took off. | Origin story, style, signature recommendations. |
+| 2 | Fragrance Flan (made) | If a bottle just slid across the table... you are watching Fragrance Flan. | Made 2026-12-04 (story flan, first in the safe-zone card layout with emphasis-only captions): the table slide; Ciaran Flanagan, UK-born, US-based, started spring 2025; NPR six weeks in; formats (Yes or No, Best and worst), 1.7M views; 435K / 14.9M / 147K; amber yes, lavender no; Outlands his favourite (9.9); dupes: a twist over a copy; Rasasi Hawas Boa, 150,000 bottles, sold out; day job not confirmed (not said). |
 | 3 | Calcolone (owner's pick, check spelling) | Draft after research: the moment their channel took off. | Origin story, style, signature recommendations. |
 | 4 | Demi Rawling | Draft after research: from her first video to a household name in fragrance. | Her path, her signature taste, her community. |
 | 5 | Gents Scents | Draft after research: the reviewer many people learned fragrance from. | Origin, teaching style, signature scents. |

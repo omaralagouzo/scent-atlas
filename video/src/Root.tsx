@@ -23,6 +23,7 @@ import { beats as twinsAngelsShare } from './stories/twins-angels-share'
 import { beats as twinsUltraMale } from './stories/twins-ultra-male'
 import { beats as twinsAlthair } from './stories/twins-althair'
 import { beats as twinsGoodGirl } from './stories/twins-good-girl'
+import { beats as flan } from './stories/flan'
 
 type Props = { vo: boolean; bed: boolean; durs: Record<string, number>; cues: Record<string, VoWord[]>; voTag?: string }
 
@@ -87,6 +88,7 @@ export function Root() {
       {storyComposition('twins-ultra-male', twinsUltraMale)}
       {storyComposition('twins-althair', twinsAlthair)}
       {storyComposition('twins-good-girl', twinsGoodGirl)}
+      {storyComposition('flan', flan)}
     </>
   )
 }
