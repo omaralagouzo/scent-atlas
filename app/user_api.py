@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 import threading
 from dataclasses import dataclass
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
 from fastapi.responses import RedirectResponse
@@ -375,7 +375,8 @@ def make_router(ctx: Ctx) -> APIRouter:
             new = True
         else:
             signed_in(user)
-        r = RedirectResponse("/#/collection?welcome=1" if new else "/#/notes", status_code=303)
+        # new members start their shelf; returning members land on their own profile
+        r = RedirectResponse("/#/collection?welcome=1" if new else f"/#/u/{quote(user['username'])}", status_code=303)
         r.delete_cookie(google_auth.STATE_COOKIE, path="/api/auth/google", secure=cookie_is_secure(request, settings))
         start_session(r, request, user["id"])
         return r

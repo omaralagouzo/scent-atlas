@@ -99,6 +99,9 @@ const CHAPTERS: Chapter[] = [
   },
 ]
 const LAST = CHAPTERS.length - 1
+const profileHref = (username: string) => `#/u/${encodeURIComponent(username)}`
+/** set while the sign-up dialog is open from this page, so the new member lands on their shelf, not their profile */
+let joining = false
 const pad = (n: number) => String(n).padStart(2, '0')
 
 // scenes travel through depth in the direction of travel: in from behind-and-ahead, out towards the viewer's back
@@ -201,11 +204,12 @@ export default function Welcome({ params }: ViewProps) {
     if (problem === 'email_exists') authDialog.open({ mode: 'login', reason: AUTH_PROBLEMS.email_exists })
     else toast(AUTH_PROBLEMS[problem] || AUTH_PROBLEMS.google_failed, { duration: 6000 })
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
-  // the bare site address (no #/...) is the front door: members go straight into the app, everyone else lands here
+  // the welcome page is for signed-out visitors only: a member (already signed in, or just signed in here, e.g. through
+  // the "you already have an account" dialog above) goes to their profile. Sign-up from this page heads to the shelf.
   const [bare] = useState(() => !location.hash || location.hash === '#' || location.hash === '#/')
   useEffect(() => {
-    if (bare && loaded && user) location.replace('#/notes')
-  }, [bare, loaded, user])
+    if (loaded && user && !joining) location.replace(profileHref(user.username))
+  }, [loaded, user])
 
   useEffect(() => {
     for (const src of ALL_IMAGES) {
@@ -220,7 +224,7 @@ export default function Welcome({ params }: ViewProps) {
     }
   }, [])
 
-  if (bare && (!loaded || user)) return <div className="h-svh" />
+  if (user || (bare && !loaded)) return <div className="h-svh" />
   return (
     <MotionConfig reducedMotion="user">
       <Story />
@@ -297,15 +301,16 @@ function Story() {
 
   const signUp = async () => {
     setUserPaused(true)
+    joining = true
     const ok = await authDialog.open({ mode: 'signup', reason: 'Build your shelf, rank your favourites and add friends.' })
+    joining = false
     if (ok) go('/collection')
     else setUserPaused(false)
   }
+  // a successful sign-in needs nothing here: Welcome sees the member and sends them to their profile
   const signIn = async () => {
     setUserPaused(true)
-    const ok = await authDialog.open({ mode: 'login' })
-    if (ok) go('/notes')
-    else setUserPaused(false)
+    if (!(await authDialog.open({ mode: 'login' }))) setUserPaused(false)
   }
 
   // swipe: a flick or a drag past ~70px changes chapter; holding pauses the story

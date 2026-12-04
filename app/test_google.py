@@ -67,7 +67,7 @@ def test_google_new_account_then_returning(gapp, monkeypatch):
     # coming back signs in to the same account
     c3 = TestClient(gapp)
     r = google_round_trip(c3, monkeypatch)
-    assert r.headers["location"] == "/#/notes" and c3.get("/api/me").json()["user"]["id"] == me["id"]
+    assert r.headers["location"] == "/#/u/maya" and c3.get("/api/me").json()["user"]["id"] == me["id"]
 
 
 def test_google_username_collision_and_no_newsletter(gapp, monkeypatch):
