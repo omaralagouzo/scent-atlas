@@ -26,6 +26,8 @@ export interface Shot {
   credit?: string
   /** for a clip: where it's from, shown after the handle */
   platform?: string
+  /** for a clip: play its own sound at this volume (default muted) */
+  volume?: number
 }
 
 /** One photo filling the frame from `from` to `to` (local frames), moving slowly. */
@@ -102,5 +104,37 @@ export function FullClip({ src, from = 0, to, focus = ['50% 50%', '50% 50%'], zo
       {grade > 0 && <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(253,250,245,.9) 0%, rgba(253,250,245,0) 30%, rgba(253,250,245,0) 100%)', opacity: grade * 5 }} />}
       {credit && <ClipCredit credit={credit} platform={platform} />}
     </AbsoluteFill>
+  )
+}
+
+/** The middle of the frame that Reels / TikTok leave clear: below our captions, above their caption + UI, left of
+ * their action buttons (owner, 2026-12-04: full top-to-bottom visuals don't work with the apps' layout). */
+export const SAFE_BOX = { x: 130, y: 600, w: 800, h: 940 }
+
+/**
+ * A run of shots (photos or clips) inside a rounded card in the safe middle of the frame, on the studio stage, instead
+ * of full screen. Shots cut on their words like ImageReel; the current shot's creator handle sits inside the card.
+ */
+export function FramedReel({ shots, end, box = SAFE_BOX, radius = 44, xfade = 4, at = 0, tilt = 0 }: {
+  shots: Shot[]; end: number; box?: { x: number; y: number; w: number; h: number }; radius?: number; xfade?: number; at?: number; tilt?: number
+}) {
+  const frame = useCurrentFrame()
+  const p = inOut(interpolate(frame, [at, at + 12], [0, 1], clamp))
+  const cur = [...shots].reverse().find((s) => frame >= s.at)
+  return (
+    <div style={{ position: 'absolute', left: box.x, top: box.y, width: box.w, height: box.h, borderRadius: radius, overflow: 'hidden', background: '#efe9e1',
+      boxShadow: '0 50px 80px -40px rgba(40,25,10,.5), 0 14px 30px -16px rgba(40,25,10,.35)', opacity: p, transform: `translateY(${(1 - p) * 80}px) scale(${0.96 + 0.04 * p}) rotate(${tilt}deg)` }}>
+      {shots.map((s, i) => {
+        const to = i + 1 < shots.length ? shots[i + 1].at + xfade : end
+        const fadeIn = i === 0 ? 0 : xfade
+        return s.src.endsWith('.mp4')
+          ? <FullClip key={i} src={s.src} from={s.at} to={to} focus={s.focus} zoom={s.zoom ?? [1.0, 1.04]} fadeIn={fadeIn} grade={0} volume={s.volume} />
+          : <FullBleed key={i} src={s.src} from={s.at} to={to} focus={s.focus} zoom={s.zoom} contain={s.contain} fill={s.fill} fadeIn={fadeIn} grade={0} />
+      })}
+      {cur?.credit && (
+        <div style={{ position: 'absolute', left: 22, bottom: 22, padding: '8px 18px', borderRadius: 999, background: 'rgba(253,250,245,.9)', fontFamily: font.sans, fontWeight: 650, fontSize: 26,
+          color: sand[900], whiteSpace: 'nowrap' }}>{cur.credit}{cur.platform !== '' ? ` · ${cur.platform ?? 'TikTok'}` : ''}</div>
+      )}
+    </div>
   )
 }

@@ -221,6 +221,9 @@ Every episode of a series:
 
 **Text and transitions**
 - `Lines` (`lines.tsx`): kinetic captions.
+  - **Captions emphasise, they don't transcribe** (owner, 2026-12-04: the apps already auto-caption the voice). A
+    card holds only the words worth stressing: a name, a number, the twist ("AMWAJ", "1.2M", "a day job?"), 1-5
+    words, landing on their word. Many lines get no card at all.
   - A small lead-in, then big caps that snap into focus, and a marker highlight wipes in behind them.
   - The highlight colour means something: the accord's own colour (app palette) for accords, ember-soft for the
     twist, sand for numbers.
@@ -281,6 +284,10 @@ Every episode of a series:
   only when there are more slots than twins. A dupe is whatever the catalogue lists as one, good or bad, even when
   its notes differ or miss a few: never filter twins by note similarity.
 - **Layout:**
+  - **Visuals don't fill the frame top to bottom** (owner, 2026-12-04: it fights the Reels / TikTok layout, whose
+    caption, buttons and progress bar cover the bottom and right). Photos and clips go in a rounded card in the safe
+    middle (`FramedReel`, `SAFE_BOX` x 130-930, y 600-1540) on the studio stage, with breathing room around it.
+    `FullBleed` / `ImageReel` full screen only for one short signature moment, if at all.
   - Keep what matters inside y 250-1520, x 72-1008.
   - Captions sit at the top (~y 300-560), the visual in the middle, and nothing crosses a caption.
   - Big caption words at 84-170px depending on length. **Text never leaves the frame** (owner, 2026-12-01):
