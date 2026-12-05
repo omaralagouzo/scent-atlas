@@ -69,6 +69,7 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
 | `twins-althair` | The most-copied series (27 twins in under 3 years; Marly horses, Fragrantica 2023, $400; twist: Liquid Brun out-rates it) | v1 rendered 2026-12-03 (47 s), sent for review |
 | `twins-good-girl` | The most-copied series, women's (29 twins; the stiletto, 4 years / 600 tests, US #1 Dec 2023; Lattafa, La Rive, Zara) | v1 rendered 2026-12-03 (42 s), sent for review |
 | `flan` | Behind the Nose #2 × safe-zone card layout (his clips and stills in a FramedReel), emphasis-only captions (the table slide, NPR, his formats, profile counts, taste yes/no, Outlands, Hawas Boa sold out, the app on Outlands) | v1 rendered 2026-12-04, sent for review |
+| `aromatix` | Line guide × drawn animation (blurred lineup open, cartoon Neeb with his head cutout, progress rail, note photos + drawn arrows, occasion cards, his clips, Platine Blanc reveal + ratings chart) | v1 rendered 2026-12-05 (~97 s), sent for review |
 | `dust-demo`, `lab` | samplers / scratch bench | not posts |
 
 The first three are not being re-rendered; new videos use the current look.

@@ -1,0 +1,206 @@
+{
+ "_doc": "Third-party media for 'Which Aromatix should you get?' (2026-12-05): Neeb's own TikTok @aromatix.neeb clips (credited on screen), re-fetched by scripts/fetch_media.py; his head cutouts (neeb-cut-*.png, rembg on frames of his own videos) and official bottle packshots (shoparomatix.com, Emirates Oud UK) saved by hand to public/img/aromatix/; the bottles on screen are the catalogue cutouts (scripts/cutout.py). Files are not committed.",
+ "clips": [
+  {
+   "id": "an-neeb-1",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7452032720781184302",
+   "start": 32.6,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-reveal-1",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7429774604408786218",
+   "start": 13.0,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-neeb-2",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7469139481166155050",
+   "start": 22.3,
+   "dur": 3.0,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-neeb-8",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7457993033838071082",
+   "start": 21.8,
+   "dur": 3.2,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-spray-1",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7512762943449107758",
+   "start": 10.6,
+   "dur": 3.2,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-neeb-3",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7505072803058650410",
+   "start": 16.5,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-neeb-4",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7641330627161132301",
+   "start": 4.3,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-neeb-5",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7614628105600191758",
+   "start": 59.4,
+   "dur": 3.0,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-neeb-6",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7535262379328818487",
+   "start": 11.0,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-unbox-1",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7603496588694113549",
+   "start": 2.8,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-frost-1",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7603869738992815374",
+   "start": 15.5,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-neeb-7",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7601316311351741709",
+   "start": 23.5,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-lineup-1",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7591259407212743967",
+   "start": 10.5,
+   "dur": 3.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "an-ora-1",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7687397246383443230",
+   "start": 1.0,
+   "dur": 3.0,
+   "credit": "@aromatix.neeb"
+  }
+ ],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "carnal-desire",
+   "source": "https://shoparomatix.com/products/carnal-desire-aromatix",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "royal-taboo",
+   "source": "https://shoparomatix.com/products/royal-taboo-aromatix-x-french-avenue",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "platine-blanc",
+   "source": "https://shoparomatix.com/products/platine-blanc-aromatix-x-french-avenue",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "x-xandal",
+   "source": "https://shoparomatix.com/products/x-xandal-aromatix-x-french-avenue-vanilla-fragrance",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "forbidden-fruit",
+   "source": "https://shoparomatix.com/products/forbidden-fruit-by-aromatix-x-french-avenue",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "magnetiq",
+   "source": "https://shoparomatix.com/products/magnetiq-by-aromatix-x-french-avenue",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "sun-kissed",
+   "source": "https://shoparomatix.com/products/sun-kissed-by-aromatix-x-french-avenue",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "teas-me",
+   "source": "https://shoparomatix.com/products/teas-me-by-aromatix-x-french-avenue",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "naughty-dates",
+   "source": "https://shoparomatix.com/products/naughty-dates-by-aromatix-x-french-avenue-perfume",
+   "credit": "shoparomatix.com (Neeb's store)"
+  },
+  {
+   "file": "frostbite",
+   "source": "https://emiratesoud.co.uk/products/aromatix-frostbite-french-avenue",
+   "credit": "Emirates Oud UK (retailer)"
+  },
+  {
+   "file": "roza",
+   "source": "https://emiratesoud.co.uk/products/aromatix-roza-french-avenue",
+   "credit": "Emirates Oud UK (retailer)"
+  },
+  {
+   "file": "ora",
+   "source": "https://emiratesoud.co.uk/products/aromatix-ora-french-avenue",
+   "credit": "Emirates Oud UK (retailer)"
+  },
+  {
+   "file": "memento-mori",
+   "source": "https://emiratesoud.co.uk/products/memento-mori-perfume-aromatix-x-french-avenue",
+   "credit": "Emirates Oud UK (retailer)"
+  },
+  {
+   "file": "lineup-10",
+   "source": "composite of the 10 PNGs above",
+   "credit": "our composite of official packshots"
+  },
+  {
+   "file": "combo-cd-rt",
+   "source": "https://shoparomatix.com/products/aromatix",
+   "credit": "shoparomatix.com"
+  },
+  {
+   "file": "combo-pb-sk",
+   "source": "https://shoparomatix.com/products/aromatix-platine-blanc-sun-kissed",
+   "credit": "shoparomatix.com"
+  },
+  {
+   "file": "combo-pb-tm",
+   "source": "https://shoparomatix.com/products/platine-blanc-teas-me",
+   "credit": "shoparomatix.com"
+  },
+  {
+   "file": "frostbite-with-box",
+   "source": "https://emiratesoud.co.uk/products/aromatix-frostbite-french-avenue",
+   "credit": "Emirates Oud UK"
+  },
+  {
+   "file": "x-xandal-with-box",
+   "source": "https://shoparomatix.com/products/x-xandal-aromatix-x-french-avenue-vanilla-fragrance",
+   "credit": "shoparomatix.com"
+  },
+  {
+   "file": "new-bottle-reveal",
+   "source": "https://www.tiktok.com/@aromatix.neeb/video/7666353004194450701",
+   "credit": "@aromatix.neeb"
+  }
+ ]
+}

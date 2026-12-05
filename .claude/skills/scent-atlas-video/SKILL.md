@@ -274,6 +274,16 @@ Every episode of a series:
 - `ImageReel`: a list of shots (`src`, `at`, `focus`, `zoom`, `contain`) cross-fading on cue words.
 - `Lines plate`: a frosted card behind each caption so it reads on any photo. `Watermark chip`: the logo on a pill.
 
+**Drawn animation** (`doodle.tsx`, owner 2026-12-05: "cartoon frame by frame animations, almost drawn")
+- `Doodle`: shapes from primitives (line, poly, circle, ellipse, rect, arc) in a 200 box whose lines *boil* (re-jittered
+  12 times a second) and draw themselves on; flat fills slightly off the line. `ICONS`: office, party, plane (crossed
+  out), date, cold, sun, daily, cocktail, tea, fire, heart, crown, sparkle, gym.
+- `OccasionCard`: a doodle + "best for / whatever you do / in his words" + a stamped label ("never at the gym").
+- `CartoonGuy`: a real person's head cutout (rembg PNG) on a drawn, boiling body with poses (idle, wave, point,
+  shrug, thumbs, present) switched frame by frame; `talkHeads` + `talk` windows flap a closed / open mouth pair on
+  their quotes. `SpeechBubble`: a drawn bubble.
+- `Lineup` (`lineup.tsx`): a brand's line on a two-tier glass shelf; `blur` for a mystery, `focus` for one bottle.
+
 **Signature** (`dust.tsx`, `dusttext.tsx`)
 - `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
 - Ember only, never glowing, 2-3 moments a video.
@@ -405,6 +415,21 @@ Every episode of a series:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-05. "Which Aromatix should you get?" (the whole line, cartoon Neeb).**
+  - Owner brief: the whole line, where each bottle shines and its prominent notes; open on the blurred lineup ("have
+    you heard the name Aromatix?"), twist to Neeb ("you might think we mean Neeb"), then "the last one will surprise
+    you"; rehooks must be about fragrance, not generic ("too sweet? the next three smell like summer", "the three he'd
+    wear every day"). Free format: built a drawn-animation kit (boiling doodles, occasion cards, a cartoon of Neeb with
+    his real head) and a per-bottle layout: emphasis caption, a progress rail of all ten, three note photos with drawn
+    arrows, the bottle sliding in, his own clip, the cartoon mouthing his quotes, an occasion card.
+  - The surprise came from data: Platine Blanc is credited to Neeb as perfumer (Fragrantica, our catalogue) and is the
+    highest-rated of the ten (4.36). A ratings chart of close values needs a baseline (`RankBars base`, `decimals`).
+  - Occasions in the creator's own words (his TikToks, transcribed by the research agent), never invented; he rejects
+    clones, so "compared to" only where he says it (Royal Taboo ~ Creed Centaurus).
+  - Ten products run long (~97 s at tempo 1.3 with trimmed lines). For a line of more than ~6, keep every product
+    line to one note trio + one occasion.
+  - Head cutouts: crop the cutout to the chin and give `CartoonGuy` its aspect so the drawn body shows below it.
 
 - **2026-12-04. Behind the Nose #2: Fragrance Flan (first video in the safe-zone layout).**
   - Owner: full top-to-bottom visuals fight the Reels / TikTok layout (dead space, the apps' caption and buttons
