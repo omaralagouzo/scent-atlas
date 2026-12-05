@@ -127,8 +127,8 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
 8. **Render + QA** (section 10): full render, QA, a 1-fps contact sheet of the whole video, and a darkest-frame
    check.
 9. **Deliver.**
-   - Send the MP4 and the posting package: caption (the script as prose plus the CTA), a pinned comment, exactly
-     **5 hashtags**, accounts to tag, clip and photo credits.
+   - Send the MP4 and the posting package: caption (the script as prose plus the CTA) and the accounts to tag, with
+     handles checked on the brand's own site. **No hashtags** (owner, 2026-12-05: "they don't matter").
    - When asked for the caption, give it ready to paste in a code block.
 10. **Close the loop.** Mandatory, the same session, before saying "done":
     - **Lessons:** add an entry to the log (section 12): what changed, what broke, owner feedback in their words.
