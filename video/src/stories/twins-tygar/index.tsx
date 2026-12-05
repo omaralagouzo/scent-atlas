@@ -18,7 +18,7 @@ export const beats = twinsBeats({
     lines: revealLines('Bvlgari Tygar', 'Bvlgari', 28, 'Twenty-eight', 'from 23 houses, all since 2020.', HL.amber) },
   // beat: origin
   origin: { year: '2016', when: { cue: 'twenty', offset: 4 }, perfumer: 'Jacques Cavallier', perfumerAt: { cue: 'Jacques' },
-    notes: [{ img: 'img/notes/grapefruit.jpg', label: 'Grapefruit', when: { cue: 'grapefruit' } }, { img: 'img/notes/ambroxan.jpg', label: 'Ambergris', when: { cue: 'ambergris' } }],
+    notes: [{ img: 'img/notes/grapefruit.jpg', label: 'Grapefruit', when: { cue: 'grapefruit' } }, { img: 'img/notes/ambergris.jpg', label: 'Ambergris', when: { cue: 'ambergris' } }],
     lines: [
       { segs: [{ t: 'It launched in', cue: 'It' }, { t: '2016.', big: true, hl: HL.num, cue: 'twenty' }], size: 150 },
       { segs: [{ t: 'Bursting grapefruit,', big: true, hl: HL.citrus, cue: 'Bursting' }, { t: 'over ambergris.', big: true, hl: HL.amber, cue: 'over', br: true }], size: 120 },
