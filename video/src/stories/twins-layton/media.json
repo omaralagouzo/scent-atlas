@@ -1,0 +1,118 @@
+{
+ "_doc": "Third-party media for 'twins-layton' (most-copied series, 2026-12-05): TikTok clips (official @parfumsdemarly_paris + creators, credited on screen) and three segments of the brand's own 'Beyond Layton' film (direct mp4 from us.parfums-de-marly.com/products/layton, 16:9 1920x1080) re-fetched by scripts/fetch_media.py; photos are official packshots/campaign images from us.parfums-de-marly.com and stills of the 'Beyond Layton' film (subtitle band cropped), saved by hand to public/img/twins-layton/. Files are not committed.",
+ "clips": [
+  {
+   "id": "ly-pdm-1",
+   "url": "https://www.tiktok.com/@parfumsdemarly_paris/video/7127255761687743746",
+   "start": 0.0,
+   "dur": 2.6,
+   "credit": "@parfumsdemarly_paris"
+  },
+  {
+   "id": "ly-pdm-2",
+   "url": "https://www.tiktok.com/@parfumsdemarly_paris/video/7261664334529531137",
+   "start": 8.3,
+   "dur": 2.9,
+   "credit": "@parfumsdemarly_paris"
+  },
+  {
+   "id": "ly-pdm-excl",
+   "url": "https://www.tiktok.com/@parfumsdemarly_paris/video/7470888657109536018",
+   "start": 5.8,
+   "dur": 1.65,
+   "credit": "@parfumsdemarly_paris"
+  },
+  {
+   "id": "ly-film-dandies",
+   "url": "https://us.parfums-de-marly.com/cdn/shop/videos/c/vp/b541920a197148308610ec9f23d49990/b541920a197148308610ec9f23d49990.HD-1080p-7.2Mbps-81594449.mp4",
+   "start": 7.5,
+   "dur": 2.4,
+   "credit": "Parfums de Marly"
+  },
+  {
+   "id": "ly-film-apple",
+   "url": "https://us.parfums-de-marly.com/cdn/shop/videos/c/vp/b541920a197148308610ec9f23d49990/b541920a197148308610ec9f23d49990.HD-1080p-7.2Mbps-81594449.mp4",
+   "start": 13.4,
+   "dur": 2.2,
+   "credit": "Parfums de Marly"
+  },
+  {
+   "id": "ly-film-bottle",
+   "url": "https://us.parfums-de-marly.com/cdn/shop/videos/c/vp/b541920a197148308610ec9f23d49990/b541920a197148308610ec9f23d49990.HD-1080p-7.2Mbps-81594449.mp4",
+   "start": 27.25,
+   "dur": 3.35,
+   "credit": "Parfums de Marly"
+  },
+  {
+   "id": "ly-creator-1",
+   "url": "https://www.tiktok.com/@warrentafah/video/7397575063668641067",
+   "start": 19.9,
+   "dur": 2.5,
+   "credit": "@warrentafah"
+  },
+  {
+   "id": "ly-vs-1",
+   "url": "https://www.tiktok.com/@colognetalk/video/7213109213210496298",
+   "start": 0.0,
+   "dur": 2.6,
+   "credit": "@colognetalk"
+  },
+  {
+   "id": "ly-twin-1",
+   "url": "https://www.tiktok.com/@schoolofscent/video/7343295848769457440",
+   "start": 20.5,
+   "dur": 3.3,
+   "credit": "@schoolofscent"
+  },
+  {
+   "id": "ly-excl-creator",
+   "url": "https://www.tiktok.com/@redolessence/video/7417226820669541663",
+   "start": 45.6,
+   "dur": 3.0,
+   "credit": "@redolessence"
+  }
+ ],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "ly-img-hero",
+   "source": "https://us.parfums-de-marly.com/products/layton (cdn file LAYTON-PERFUME-125-PACK1-1X1_CENTERED_3.png, transparent)",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "ly-img-notes-lavender",
+   "source": "https://us.parfums-de-marly.com/products/layton (cdn file LAYTON-PERFUME-125-PACK3, transparent)",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "ly-img-bottle-detail",
+   "source": "https://us.parfums-de-marly.com/products/layton (cdn file LAYTON-PERFUME-125-PACK2, transparent)",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "ly-img-campaign-cobalt",
+   "source": "https://us.parfums-de-marly.com/products/layton (cdn file Plan_de_travail_1.jpg)",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "ly-img-film-dandies",
+   "source": "'Beyond Layton' film on https://us.parfums-de-marly.com/products/layton (frame 8.6 s)",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "ly-img-film-gentleman",
+   "source": "'Beyond Layton' film on https://us.parfums-de-marly.com/products/layton (frame 9.3 s)",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "ly-img-film-apple",
+   "source": "'Beyond Layton' film on https://us.parfums-de-marly.com/products/layton (frame 14.2 s)",
+   "credit": "Parfums de Marly"
+  },
+  {
+   "file": "ly-img-film-title",
+   "source": "'Beyond Layton' film on https://us.parfums-de-marly.com/products/layton (frame 33.0 s)",
+   "credit": "Parfums de Marly"
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "generated": "2026-12-05",
+ "catalog_count": 140297,
+ "original": {
+  "id": 9099,
+  "name": "Bleu de Chanel",
+  "brand": "Chanel",
+  "year": 2010,
+  "gender": "men",
+  "votes": 21277
+ },
+ "gender_rank": 21,
+ "twins": 27,
+ "twin_houses": 18,
+ "twin_countries": 9,
+ "by_country": {
+  "UAE": 10,
+  "Brazil": 4,
+  "UK": 3,
+  "Spain": 2,
+  "Poland": 2,
+  "USA": 2,
+  "India": 1,
+  "France": 1,
+  "Turkey": 1
+ },
+ "first_twin_year": 2013,
+ "per_year": {
+  "2013": 1,
+  "2014": 1,
+  "2015": 2,
+  "2016": 2,
+  "2017": 5,
+  "2018": 1,
+  "2019": 1,
+  "2020": 2,
+  "2021": 1,
+  "2022": 3,
+  "2023": 1
+ },
+ "copied_rank": 14,
+ "more_copied": 13,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 27708,
+  "name": "Tag-Him",
+  "brand": "Armaf",
+  "country": "UAE",
+  "year": null,
+  "votes": 872,
+  "confidence": "high"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 25967,
+   "name": "Bleu de Chanel Eau de Parfum",
+   "year": 2014,
+   "twins": 14
+  },
+  {
+   "id": 49912,
+   "name": "Bleu de Chanel Parfum",
+   "year": 2018,
+   "twins": 4
+  },
+  {
+   "id": 113429,
+   "name": "Bleu de Chanel L'Exclusif",
+   "year": 2025,
+   "twins": 3
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 27708,
+   "name": "Tag-Him",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "votes": 872,
+   "confidence": "high"
+  },
+  {
+   "id": 62360,
+   "name": "Navy Black 2020",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2020,
+   "votes": 522,
+   "confidence": "medium"
+  },
+  {
+   "id": 73206,
+   "name": "Amber Oud Bleu Edition",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 403,
+   "confidence": "high"
+  },
+  {
+   "id": 90658,
+   "name": "Ventana Marine",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "votes": 233,
+   "confidence": "medium"
+  },
+  {
+   "id": 104882,
+   "name": "Blue by Ahmed",
+   "brand": "Ahmed Al Maghribi",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 233,
+   "confidence": "medium"
+  },
+  {
+   "id": 47791,
+   "name": "Voyage Bleu",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2015,
+   "votes": 200,
+   "confidence": "medium"
+  },
+  {
+   "id": 62642,
+   "name": "Ironstone",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2017,
+   "votes": 194,
+   "confidence": "medium"
+  },
+  {
+   "id": 56503,
+   "name": "Amórgos",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2017,
+   "votes": 165,
+   "confidence": "medium"
+  },
+  {
+   "id": 35281,
+   "name": "Vodka Night",
+   "brand": "Paris Elysees",
+   "country": "India",
+   "year": 2015,
+   "votes": 144,
+   "confidence": "medium"
+  },
+  {
+   "id": 96205,
+   "name": "Like A Boss",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2022,
+   "votes": 138,
+   "confidence": "medium"
+  },
+  {
+   "id": 92619,
+   "name": "Blue de Chance",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 137,
+   "confidence": "medium"
+  },
+  {
+   "id": 74420,
+   "name": "Cuba Shadow",
+   "brand": "Cuba Paris",
+   "country": "France",
+   "year": 2018,
+   "votes": 136,
+   "confidence": "medium"
+  },
+  {
+   "id": 68064,
+   "name": "Shades Blue",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2016,
+   "votes": 113,
+   "confidence": "medium"
+  },
+  {
+   "id": 64587,
+   "name": "The Blue",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2019,
+   "votes": 86,
+   "confidence": "medium"
+  },
+  {
+   "id": 53262,
+   "name": "Haramain Signature Silver",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": null,
+   "votes": 71,
+   "confidence": "low"
+  },
+  {
+   "id": 107353,
+   "name": "Citrus Ginger",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": 2023,
+   "votes": 67,
+   "confidence": "low"
+  },
+  {
+   "id": 70386,
+   "name": "Musk Collection",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 39,
+   "confidence": "low"
+  },
+  {
+   "id": 52263,
+   "name": "Marjan Silver",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2016,
+   "votes": 36,
+   "confidence": "low"
+  },
+  {
+   "id": 59232,
+   "name": "Dylan",
+   "brand": "Verset Parfums",
+   "country": "UK",
+   "year": null,
+   "votes": 32,
+   "confidence": "low"
+  },
+  {
+   "id": 76605,
+   "name": "Blue",
+   "brand": "Yodeyma",
+   "country": null,
+   "year": 2017,
+   "votes": 29,
+   "confidence": "low"
+  },
+  {
+   "id": 74004,
+   "name": "Unic",
+   "brand": "New Brand Parfums",
+   "country": "USA",
+   "year": 2017,
+   "votes": 28,
+   "confidence": "low"
+  },
+  {
+   "id": 30884,
+   "name": "Atlantica Odyssey",
+   "brand": "Dilís Parfum",
+   "country": "Turkey",
+   "year": 2013,
+   "votes": 27,
+   "confidence": "medium"
+  },
+  {
+   "id": 23937,
+   "name": "America Look",
+   "brand": "Milton Lloyd",
+   "country": "UK",
+   "year": null,
+   "votes": 19,
+   "confidence": "low"
+  },
+  {
+   "id": 36399,
+   "name": "No 6 by Raphael",
+   "brand": "Milton Lloyd",
+   "country": "UK",
+   "year": 2014,
+   "votes": 16,
+   "confidence": "low"
+  },
+  {
+   "id": 33269,
+   "name": "Best",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": null,
+   "votes": 12,
+   "confidence": "medium"
+  },
+  {
+   "id": 43989,
+   "name": "Blue Aire de Sevilla",
+   "brand": "Instituto Español",
+   "country": "Spain",
+   "year": null,
+   "votes": 12,
+   "confidence": "low"
+  },
+  {
+   "id": 61054,
+   "name": "Essences 26",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2017,
+   "votes": 10,
+   "confidence": "low"
+  }
+ ]
+}

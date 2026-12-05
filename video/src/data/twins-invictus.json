@@ -1,0 +1,500 @@
+{
+ "generated": "2026-12-05",
+ "catalog_count": 140297,
+ "original": {
+  "id": 18471,
+  "name": "Invictus",
+  "brand": "Rabanne",
+  "year": 2013,
+  "gender": "men",
+  "votes": 15589
+ },
+ "gender_rank": 37,
+ "twins": 37,
+ "twin_houses": 21,
+ "twin_countries": 9,
+ "by_country": {
+  "UAE": 13,
+  "Spain": 12,
+  "France": 2,
+  "UK": 2,
+  "India": 1,
+  "Poland": 1,
+  "USA": 1,
+  "Brazil": 1,
+  "Turkey": 1
+ },
+ "first_twin_year": 2014,
+ "per_year": {
+  "2014": 3,
+  "2015": 4,
+  "2016": 2,
+  "2017": 5,
+  "2018": 1,
+  "2019": 1,
+  "2020": 5,
+  "2022": 6,
+  "2023": 2,
+  "2024": 1,
+  "2025": 1
+ },
+ "copied_rank": 4,
+ "more_copied": 3,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 46890,
+  "name": "Hawas for Him",
+  "brand": "Rasasi",
+  "country": "UAE",
+  "year": 2015,
+  "votes": 11389,
+  "confidence": "medium"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 78575,
+   "name": "Invictus Victory Elixir",
+   "year": 2023,
+   "twins": 11
+  },
+  {
+   "id": 34506,
+   "name": "Invictus Aqua",
+   "year": 2016,
+   "twins": 5
+  },
+  {
+   "id": 65177,
+   "name": "Invictus Victory",
+   "year": 2021,
+   "twins": 5
+  },
+  {
+   "id": 54323,
+   "name": "Invictus Legend",
+   "year": 2019,
+   "twins": 4
+  },
+  {
+   "id": 90433,
+   "name": "Invictus Parfum",
+   "year": 2024,
+   "twins": 4
+  },
+  {
+   "id": 103462,
+   "name": "Invictus Victory Absolu",
+   "year": 2025,
+   "twins": 2
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 46890,
+   "name": "Hawas for Him",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2015,
+   "votes": 11389,
+   "confidence": "medium"
+  },
+  {
+   "id": 89050,
+   "name": "Hawas Ice",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 8416,
+   "confidence": "low"
+  },
+  {
+   "id": 75902,
+   "name": "Hayaati",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 2279,
+   "confidence": "high"
+  },
+  {
+   "id": 73023,
+   "name": "Nitro Red",
+   "brand": "Dumont",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 1634,
+   "confidence": "medium"
+  },
+  {
+   "id": 66011,
+   "name": "Najdia",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 1550,
+   "confidence": "medium"
+  },
+  {
+   "id": 39163,
+   "name": "Zara Seoul 532-8 Sinsa Dong Gangnam-Gu",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2015,
+   "votes": 1036,
+   "confidence": "high"
+  },
+  {
+   "id": 43906,
+   "name": "Zara Night Pour Homme II",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2017,
+   "votes": 1001,
+   "confidence": "medium"
+  },
+  {
+   "id": 72332,
+   "name": "Seoul 532-8 Sinsa Dong Gangnam - Gu",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2022,
+   "votes": 576,
+   "confidence": "medium"
+  },
+  {
+   "id": 72327,
+   "name": "Blue Spirit",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2022,
+   "votes": 555,
+   "confidence": "medium"
+  },
+  {
+   "id": 39159,
+   "name": "Zara W/END till 8:00 PM",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2016,
+   "votes": 383,
+   "confidence": "medium"
+  },
+  {
+   "id": 104555,
+   "name": "Nitro Red Intensely",
+   "brand": "Dumont",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 310,
+   "confidence": "low"
+  },
+  {
+   "id": 28870,
+   "name": "Zara Seoul",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2014,
+   "votes": 302,
+   "confidence": "medium"
+  },
+  {
+   "id": 45119,
+   "name": "Aura",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2015,
+   "votes": 288,
+   "confidence": "medium"
+  },
+  {
+   "id": 35283,
+   "name": "Vodka Brasil Yellow",
+   "brand": "Paris Elysees",
+   "country": "India",
+   "year": 2015,
+   "votes": 281,
+   "confidence": "high"
+  },
+  {
+   "id": 62639,
+   "name": "Brave Man",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2017,
+   "votes": 267,
+   "confidence": "medium"
+  },
+  {
+   "id": 89896,
+   "name": "Oud Najdia",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 266,
+   "confidence": "medium"
+  },
+  {
+   "id": 59364,
+   "name": "Zara Seoul 532-8 Sinsa Dong Gangnam-Gu Summer",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2020,
+   "votes": 260,
+   "confidence": "low"
+  },
+  {
+   "id": 43468,
+   "name": "Man Blue Spirit",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2017,
+   "votes": 248,
+   "confidence": "medium"
+  },
+  {
+   "id": 92617,
+   "name": "Victorioso",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 232,
+   "confidence": "medium"
+  },
+  {
+   "id": 56292,
+   "name": "Seoul 532-8 Sinsa Dong Gangnam-Gu Winter",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2019,
+   "votes": 230,
+   "confidence": "low"
+  },
+  {
+   "id": 42716,
+   "name": "UDV Flash for Men",
+   "brand": "Ulric de Varens",
+   "country": "France",
+   "year": null,
+   "votes": 218,
+   "confidence": "low"
+  },
+  {
+   "id": 62261,
+   "name": "Cuba Winner",
+   "brand": "Cuba Paris",
+   "country": "France",
+   "year": 2017,
+   "votes": 205,
+   "confidence": "medium"
+  },
+  {
+   "id": 23918,
+   "name": "Colour Me Black",
+   "brand": "Milton Lloyd",
+   "country": "UK",
+   "year": null,
+   "votes": 89,
+   "confidence": "medium"
+  },
+  {
+   "id": 59116,
+   "name": "Invincible",
+   "brand": "New Brand Parfums",
+   "country": "USA",
+   "year": 2018,
+   "votes": 73,
+   "confidence": "medium"
+  },
+  {
+   "id": 43985,
+   "name": "Poseidon Sport",
+   "brand": "Instituto Español",
+   "country": "Spain",
+   "year": null,
+   "votes": 58,
+   "confidence": "medium"
+  },
+  {
+   "id": 64461,
+   "name": "Bucephalus X",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "votes": 54,
+   "confidence": "low"
+  },
+  {
+   "id": 87317,
+   "name": "Hayaati",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 52,
+   "confidence": "low"
+  },
+  {
+   "id": 98892,
+   "name": "Hayaati",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 43,
+   "confidence": "low"
+  },
+  {
+   "id": 28878,
+   "name": "Zara EST 1975 Denim Couture",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2014,
+   "votes": 41,
+   "confidence": "medium"
+  },
+  {
+   "id": 77793,
+   "name": "Penthouse Ginza",
+   "brand": "Rue Broca",
+   "country": null,
+   "year": 2020,
+   "votes": 38,
+   "confidence": "low"
+  },
+  {
+   "id": 42868,
+   "name": "Rich Man",
+   "brand": "Paris Bleu Parfums",
+   "country": null,
+   "year": null,
+   "votes": 37,
+   "confidence": "low"
+  },
+  {
+   "id": 59235,
+   "name": "Ceix For Him",
+   "brand": "Verset Parfums",
+   "country": "UK",
+   "year": null,
+   "votes": 28,
+   "confidence": "low"
+  },
+  {
+   "id": 110994,
+   "name": "Vamos Crescent",
+   "brand": "Camara Perfumes",
+   "country": null,
+   "year": 2023,
+   "votes": 27,
+   "confidence": "medium"
+  },
+  {
+   "id": 41966,
+   "name": "Zara Unshakable",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2016,
+   "votes": 24,
+   "confidence": "low"
+  },
+  {
+   "id": 106286,
+   "name": "Invicto",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 23,
+   "confidence": "low"
+  },
+  {
+   "id": 56661,
+   "name": "Sérifos",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2017,
+   "votes": 19,
+   "confidence": "low"
+  },
+  {
+   "id": 31023,
+   "name": "Vivat",
+   "brand": "Dilís Parfum",
+   "country": "Turkey",
+   "year": 2014,
+   "votes": 6,
+   "confidence": "low"
+  }
+ ]
+}

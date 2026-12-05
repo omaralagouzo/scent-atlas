@@ -1,0 +1,373 @@
+{
+ "generated": "2026-12-05",
+ "catalog_count": 140297,
+ "original": {
+  "id": 41222,
+  "name": "Tygar",
+  "brand": "Bvlgari",
+  "year": 2016,
+  "gender": "men",
+  "votes": 4599
+ },
+ "gender_rank": 200,
+ "twins": 28,
+ "twin_houses": 23,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 14,
+  "USA": 2,
+  "Spain": 1,
+  "Egypt": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 1,
+  "2021": 2,
+  "2022": 5,
+  "2023": 11,
+  "2024": 4,
+  "2025": 4,
+  "2026": 1
+ },
+ "copied_rank": 11,
+ "more_copied": 10,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 70839,
+  "name": "Turathi Blue",
+  "brand": "Afnan",
+  "country": "UAE",
+  "year": 2021,
+  "votes": 8305,
+  "confidence": "medium"
+ },
+ "top_twin_beats_original": true,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 70839,
+   "name": "Turathi Blue",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 8305,
+   "confidence": "medium"
+  },
+  {
+   "id": 76764,
+   "name": "Théorème Homme",
+   "brand": "Rue Broca",
+   "country": null,
+   "year": 2022,
+   "votes": 1388,
+   "confidence": "medium"
+  },
+  {
+   "id": 81763,
+   "name": "Al Qiam Silver",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 852,
+   "confidence": "high"
+  },
+  {
+   "id": 95133,
+   "name": "Sceptre Bronzite",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 643,
+   "confidence": "high"
+  },
+  {
+   "id": 83135,
+   "name": "Odyssey Tyrant Special Edition",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 449,
+   "confidence": "low"
+  },
+  {
+   "id": 108888,
+   "name": "Majesty",
+   "brand": "MAISON ASRAR",
+   "country": null,
+   "year": 2025,
+   "votes": 369,
+   "confidence": "medium"
+  },
+  {
+   "id": 85095,
+   "name": "Ta'weel",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 302,
+   "confidence": "low"
+  },
+  {
+   "id": 112548,
+   "name": "Shuhrah Elixir",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 247,
+   "confidence": "low"
+  },
+  {
+   "id": 87084,
+   "name": "Private Key To My Life",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 230,
+   "confidence": "low"
+  },
+  {
+   "id": 107708,
+   "name": "Black Obsidian",
+   "brand": "Aurora Scents",
+   "country": null,
+   "year": 2025,
+   "votes": 169,
+   "confidence": "low"
+  },
+  {
+   "id": 77867,
+   "name": "Caballo Pour Homme",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 168,
+   "confidence": "low"
+  },
+  {
+   "id": 83048,
+   "name": "Junoon Oud",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 168,
+   "confidence": "low"
+  },
+  {
+   "id": 106599,
+   "name": "Najma",
+   "brand": "Mawwal Arabia",
+   "country": null,
+   "year": 2024,
+   "votes": 158,
+   "confidence": "low"
+  },
+  {
+   "id": 92584,
+   "name": "Treasure",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 91,
+   "confidence": "low"
+  },
+  {
+   "id": 103876,
+   "name": "Viking Cairo",
+   "brand": "Bharara",
+   "country": "USA",
+   "year": 2024,
+   "votes": 91,
+   "confidence": "low"
+  },
+  {
+   "id": 113923,
+   "name": "North Stag Expressions I Un",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 68,
+   "confidence": "medium"
+  },
+  {
+   "id": 131604,
+   "name": "Aaron Levine",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2026,
+   "votes": 55,
+   "confidence": "low"
+  },
+  {
+   "id": 106425,
+   "name": "Athar",
+   "brand": "Dyrose",
+   "country": null,
+   "year": 2021,
+   "votes": 51,
+   "confidence": "medium"
+  },
+  {
+   "id": 75219,
+   "name": "Aqua",
+   "brand": "Naseem",
+   "country": null,
+   "year": 2022,
+   "votes": 46,
+   "confidence": "low"
+  },
+  {
+   "id": 105586,
+   "name": "Stellar Musk",
+   "brand": "Khadlaj Perfumes",
+   "country": null,
+   "year": 2023,
+   "votes": 42,
+   "confidence": "low"
+  },
+  {
+   "id": 102004,
+   "name": "Empire Crown",
+   "brand": "Khadlaj Perfumes",
+   "country": null,
+   "year": 2024,
+   "votes": 41,
+   "confidence": "low"
+  },
+  {
+   "id": 107873,
+   "name": "Vie Ciel",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 34,
+   "confidence": "low"
+  },
+  {
+   "id": 85131,
+   "name": "EYES",
+   "brand": "Athena Fragrances",
+   "country": "Egypt",
+   "year": 2023,
+   "votes": 21,
+   "confidence": "low"
+  },
+  {
+   "id": 86108,
+   "name": "Enter The Tiger",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "votes": 20,
+   "confidence": "low"
+  },
+  {
+   "id": 103391,
+   "name": "Nashwa",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 20,
+   "confidence": "low"
+  },
+  {
+   "id": 104499,
+   "name": "Bavaria The Gemstone Lapurd",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 20,
+   "confidence": "low"
+  },
+  {
+   "id": 120895,
+   "name": "Griffin",
+   "brand": "Mad Parfumeur",
+   "country": null,
+   "year": 2025,
+   "votes": 19,
+   "confidence": "low"
+  },
+  {
+   "id": 97318,
+   "name": "Tanzanite Amber",
+   "brand": "Riiffs Perfumes",
+   "country": null,
+   "year": 2023,
+   "votes": 9,
+   "confidence": "low"
+  }
+ ]
+}

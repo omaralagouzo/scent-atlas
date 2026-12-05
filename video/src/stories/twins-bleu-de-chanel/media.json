@@ -1,0 +1,24 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-05): TikTok clips re-fetched by scripts/fetch_media.py (muted, credited on screen with the handle); photos saved by hand to public/img/twins-bleu-de-chanel/ (sources below; files are not committed). Windows checked frame by frame: brand clips carry Chanel's own small white subtitles (positive), creator windows carry no judging overlay (the @scentiment window ends before his 40-42 s 'better and more original choices?' card).",
+ "clips": [
+  {"id": "bc-brand-edp-water", "url": "https://www.tiktok.com/@chanel.beauty/video/7672069124482190625", "start": 0.0, "dur": 3.0, "credit": "@chanel.beauty"},
+  {"id": "bc-brand-color", "url": "https://www.tiktok.com/@chanel.beauty/video/7695428619652435233", "start": 8.8, "dur": 2.4, "credit": "@chanel.beauty"},
+  {"id": "bc-brand-four", "url": "https://www.tiktok.com/@chanel.beauty/video/7695072715543301408", "start": 6.3, "dur": 2.1, "credit": "@chanel.beauty"},
+  {"id": "bc-brand-scorsese", "url": "https://www.tiktok.com/@chanel.beauty/video/7372916766181231904", "start": 4.3, "dur": 3.0, "credit": "@chanel.beauty"},
+  {"id": "bc-brand-lexclusif", "url": "https://www.tiktok.com/@chanel.beauty/video/7631988632382967062", "start": 9.9, "dur": 2.1, "credit": "@chanel.beauty"},
+  {"id": "bc-creator-jeremy", "url": "https://www.tiktok.com/@jeremyfragrance/video/7397417523429395745", "start": 3.8, "dur": 3.0, "credit": "@jeremyfragrance"},
+  {"id": "bc-creator-scentiment", "url": "https://www.tiktok.com/@scentiment/video/7125020054747385094", "start": 5.5, "dur": 3.0, "credit": "@scentiment"}
+ ],
+ "images": [],
+ "photo_sources": [
+  {"file": "bc-img-bottle-edt", "source": "https://www.chanel.com/images/w_0.51,h_0.51,c_crop/q_auto:best,f_png/w_2000/bleu-de-chanel-eau-de-toilette-spray-3-4fl-oz--packshot-default-107460-9564920184862.jpg (transparent PNG, product page https://www.chanel.com/us/fragrance/p/107460/bleu-de-chanel-eau-de-toilette-spray/)", "credit": "CHANEL official packshot"},
+  {"file": "bc-img-bottle-edp", "source": "https://www.chanel.com/images/w_0.51,h_0.51,c_crop/q_auto:best,f_png/w_2000/bleu-de-chanel-eau-de-parfum-spray-3-4fl-oz--packshot-default-107360-9564894232606.jpg (transparent PNG)", "credit": "CHANEL official packshot"},
+  {"file": "bc-img-bottle-parfum", "source": "https://www.chanel.com/images/w_0.51,h_0.51,c_crop/q_auto:best,f_png/w_2000/bleu-de-chanel-parfum-spray-3-4fl-oz--packshot-default-107180-9564892200990.jpg (transparent PNG, product page https://www.chanel.com/us/fragrance/p/107180/bleu-de-chanel-parfum-spray/)", "credit": "CHANEL official packshot"},
+  {"file": "bc-img-bottle-lexclusif", "source": "https://www.chanel.com/images/w_0.51,h_0.51,c_crop/q_auto:best,f_png/w_2000/bleu-de-chanel-l-exclusif-parfum-spray-5-4fl-oz--packshot-default-107230-9586135498782.jpg (transparent PNG, product page https://www.chanel.com/us/fragrance/p/107230/bleu-de-chanel-lexclusif-parfum-spray/)", "credit": "CHANEL official packshot"},
+  {"file": "bc-img-edp-water", "source": "https://www.tiktok.com/@chanel.beauty/video/7672069124482190625 (frame at 1.5 s)", "credit": "CHANEL Beauty"},
+  {"file": "bc-img-elordi-2026", "source": "https://www.tiktok.com/@chanel.beauty/video/7631988632382967062 (frame at 4.6 s)", "credit": "CHANEL Beauty"},
+  {"file": "bc-img-chalamet-2024", "source": "https://i.ytimg.com/vi/mR1fQeRqUEY/maxresdefault.jpg (CHANEL YouTube 'BLEU DE CHANEL, the Martin Scorsese film starring Timothée Chalamet.'; pillarbox cropped)", "credit": "CHANEL / dir. Martin Scorsese (2024)"},
+  {"file": "bc-img-scorsese-chalamet-set", "source": "https://i.ytimg.com/vi/RLkWcOJb9os/maxresdefault.jpg (CHANEL YouTube 'behind the scenes of the Martin Scorsese film')", "credit": "CHANEL"},
+  {"file": "bc-img-ulliel-2010", "source": "https://i.ytimg.com/vi/nW335RrXUDM/maxresdefault.jpg (CHANEL YouTube 'BLEU de CHANEL, the 2010 short film with Gaspard Ulliel')", "credit": "CHANEL / dir. Martin Scorsese (2010)"}
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "generated": "2026-12-05",
+ "catalog_count": 140297,
+ "original": {
+  "id": 81642,
+  "name": "Le Male Elixir",
+  "brand": "Jean Paul Gaultier",
+  "year": 2023,
+  "gender": "men",
+  "votes": 26052
+ },
+ "gender_rank": 9,
+ "twins": 15,
+ "twin_houses": 13,
+ "twin_countries": 2,
+ "by_country": {
+  "UAE": 10,
+  "Brazil": 1
+ },
+ "first_twin_year": 2024,
+ "per_year": {
+  "2024": 8,
+  "2025": 6
+ },
+ "copied_rank": 51,
+ "more_copied": 50,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 97995,
+  "name": "The Kingdom For Men",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 3050,
+  "confidence": "high"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 101529,
+   "name": "Le Male Elixir Absolu",
+   "year": 2025,
+   "twins": 7
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 97995,
+   "name": "The Kingdom For Men",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 3050,
+   "confidence": "high"
+  },
+  {
+   "id": 95265,
+   "name": "Rayhaan Elixir",
+   "brand": "Rayhaan",
+   "country": null,
+   "year": 2024,
+   "votes": 1471,
+   "confidence": "high"
+  },
+  {
+   "id": 110808,
+   "name": "Hawas Elixir",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 1386,
+   "confidence": "high"
+  },
+  {
+   "id": 102026,
+   "name": "Club De Nuit Lionheart Man",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 804,
+   "confidence": "high"
+  },
+  {
+   "id": 100252,
+   "name": "Elixir",
+   "brand": "Atralia",
+   "country": null,
+   "year": 2024,
+   "votes": 291,
+   "confidence": "medium"
+  },
+  {
+   "id": 103817,
+   "name": "Modhesh Aura",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 146,
+   "confidence": "medium"
+  },
+  {
+   "id": 103482,
+   "name": "Urban Man Elixir",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 116,
+   "confidence": "medium"
+  },
+  {
+   "id": 103119,
+   "name": "Charisma Pour Homme",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 94,
+   "confidence": "medium"
+  },
+  {
+   "id": 98646,
+   "name": "Homine Elixir",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2024,
+   "votes": 67,
+   "confidence": "medium"
+  },
+  {
+   "id": 105231,
+   "name": "Virilis",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 63,
+   "confidence": "medium"
+  },
+  {
+   "id": 128508,
+   "name": "Glacier Gold",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 55,
+   "confidence": "medium"
+  },
+  {
+   "id": 107081,
+   "name": "Muharib Alpha",
+   "brand": "Le Falconé Perfumes",
+   "country": null,
+   "year": 2024,
+   "votes": 42,
+   "confidence": "medium"
+  },
+  {
+   "id": 118224,
+   "name": "La Fede Intoxicate Blue Elixir",
+   "brand": "Khadlaj Perfumes",
+   "country": null,
+   "year": null,
+   "votes": 34,
+   "confidence": "low"
+  },
+  {
+   "id": 115524,
+   "name": "Habib",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 19,
+   "confidence": "low"
+  },
+  {
+   "id": 101171,
+   "name": "Champion Money",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 7,
+   "confidence": "low"
+  }
+ ]
+}

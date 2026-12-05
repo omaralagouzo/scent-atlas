@@ -31,6 +31,7 @@ video/
                        full-screen photos with Ken Burns moves, for photo-led videos); see the skill, section 5
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
   src/stories/twins/   the most-copied series template (twinsBeats + shared captions); each twins-<id>/ is a config
+                       (studio peaks take `wall` = one house's real twins dropping in, e.g. Invictus's 11 from Zara)
   src/stories/althair-hooks/  trial-reel intros: five hook + super hook pairs spliced onto twins-althair from `origin`;
                        althair-hook-<a..e>/ hold only script.ts (voice: original clips copied, `--only hook,super`)
   src/data/            story data JSON (generated, committed so the composition builds)

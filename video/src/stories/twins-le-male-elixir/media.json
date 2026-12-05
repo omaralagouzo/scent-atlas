@@ -1,0 +1,22 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-05): TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle); photos are Jean Paul Gaultier official packshots and campaign visuals, a frame of the official TikTok (tin can) and a YouTube thumbnail of the 2023 campaign film, saved by hand to public/img/twins-le-male-elixir/ (sources below; non-commercial storytelling). Files are not committed.",
+ "clips": [
+  {"id": "le-brand-1", "url": "https://www.tiktok.com/@jeanpaulgaultier/video/7436438752387403041", "start": 1.0, "dur": 3.0, "credit": "@jeanpaulgaultier"},
+  {"id": "le-brand-2", "url": "https://www.tiktok.com/@jeanpaulgaultier/video/7628971344650145046", "start": 7.5, "dur": 2.9, "credit": "@jeanpaulgaultier"},
+  {"id": "le-can-1", "url": "https://www.tiktok.com/@jeanpaulgaultier/video/7525858662313626902", "start": 7.0, "dur": 2.0, "credit": "@jeanpaulgaultier"},
+  {"id": "le-creator-1", "url": "https://www.tiktok.com/@privateblends/video/7407245380800335109", "start": 2.0, "dur": 2.6, "credit": "@privateblends"},
+  {"id": "le-kingdom-1", "url": "https://www.tiktok.com/@privateblends/video/7407245380800335109", "start": 13.0, "dur": 3.25, "credit": "@privateblends"},
+  {"id": "le-vs-1", "url": "https://www.tiktok.com/@privateblends/video/7407245380800335109", "start": 24.0, "dur": 3.0, "credit": "@privateblends"},
+  {"id": "le-absolu-1", "url": "https://www.tiktok.com/@fragmental.uk/video/7466084811052961056", "start": 25.0, "dur": 3.5, "credit": "@fragmental.uk"}
+ ],
+ "images": [],
+ "photo_sources": [
+  {"file": "le-img-hero", "source": "https://www.jeanpaulgaultier.com/us/en/fragrances/range-le-male/le-male-elixir-parfum (file https://medias.jeanpaulgaultier.com/medias/sys_master/images/h88/h29/9614892105758/9614892040222/9614892040222.png, transparent PNG 1120x1400)", "credit": "Jean Paul Gaultier (official site)"},
+  {"file": "le-img-hero-alt", "source": "same product page (file https://medias.jeanpaulgaultier.com/medias/sys_master/images/he7/ha2/9614890336286/9614890270750/9614890270750.png, transparent PNG, three-quarter angle)", "credit": "Jean Paul Gaultier (official site)"},
+  {"file": "le-img-notes", "source": "same product page, ingredients visual (lavender, tonka, benzoin/amber) (file .../h00/h25/11055415984158/01-JPG-INGR-DIENTS-LE-M-LE-ELIXIR-4x5.jpg)", "credit": "Jean Paul Gaultier (official site)"},
+  {"file": "le-img-campaign", "source": "same product page, header campaign visual (file .../ha4/hbc/10688840040478/Header-pdp-le-male-elixir-jean-paul-gaultier.png)", "credit": "Jean Paul Gaultier (official site)"},
+  {"file": "le-img-family", "source": "same product page, triptych 3: Le Male family line-up (file .../hda/hc9/10688840400926/Tryptique-3-le-male-elixir-jean-paul-gaultier.png)", "credit": "Jean Paul Gaultier (official site)"},
+  {"file": "le-img-can", "source": "https://www.tiktok.com/@jeanpaulgaultier/video/7525858662313626902 (frame at 7.2 s: the Le Male Elixir tin can)", "credit": "@jeanpaulgaultier (official)"},
+  {"file": "le-img-film", "source": "https://www.youtube.com/watch?v=cl0UKXk29Mk (thumbnail https://i.ytimg.com/vi/cl0UKXk29Mk/maxresdefault.jpg; 2023 campaign film, uploaded by Sept Casting)", "credit": "Jean Paul Gaultier 2023 campaign film"}
+ ]
+}

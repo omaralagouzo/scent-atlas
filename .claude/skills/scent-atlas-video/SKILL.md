@@ -255,6 +255,8 @@ Every episode of a series:
 - `Gauge`: a furnace dial that counts up and turns ember-to-red ("540 °C").
 - `GiftBox`: a white box with a red ribbon whose lid lifts off (lift a `Bottle` out of it).
 - `PriceTag`: a hanging paper tag ("€3,000").
+- `twinsBeats` peaks (`stories/twins/template.tsx`) take `wall: { ids, when, cols, h, top }`: a wall of real twins (one
+  house's) dropping in on a word, replacing the hero bottle.
 - `RankBars`: a short ranking as growing bars; `hidden` rows stay frosted (a mystery for the comments) until `revealAt`
   (the answer sharpens in), `hot` = ours.
 - `IntensityCurve`: how strong a smell feels over time (a flat "everyone else" line, a fading "you" line, re-spray
@@ -429,6 +431,18 @@ Every episode of a series:
   - Frame 0 of every intro shows the bottles already standing (no fade-in from an empty stage); a still at frame 0
     caught four intros opening empty.
   - Whisper hears "Althaïr" as "Al Dair" on some takes; re-take until it reads "Altaïr" (the original's take).
+
+- **2026-12-05. The most-copied series, batch 2 (Invictus, Bleu de Chanel, Le Male Elixir, Layton, Tygar).**
+  - Owner brief after the Althaïr episode did extremely well: five more hugely popular men's bottles with copies, "one
+    video for each", same format. Same template (`twinsBeats`), same length (42-46 s), the comment ask last.
+  - The catalogue gave each episode its own peak beyond fame: 11 of Invictus's 37 twins are Zara's (a new `wall` option
+    on studio peaks drops one house's real twins); Le Male Elixir is the most-rated perfume released since 2023; Layton
+    is #8 most-rated unisex; Tygar's twin Turathi Blue (~AED 65) has nearly twice its ratings (the twist beat).
+  - The hook's hero bottle faded in over 5 frames, so frame 0 was an empty stage in every episode of the template: it
+    now stands from frame 0 (rule 11). Check frame 0 on every stills sheet.
+  - A brand clip with burned-in subtitles that say the line (Chanel's "the last shade of blue before becoming black")
+    gets no caption card of ours: two copies of the same words read as clutter.
+  - 16:9 film clips (Layton's) go in `contain`; they read small, so keep them to one shot per peak.
 
 - **2026-12-05. "Which Aromatix should you get?" (the whole line, cartoon Neeb).**
   - Owner brief: the whole line, where each bottle shines and its prominent notes; open on the blurred lineup ("have

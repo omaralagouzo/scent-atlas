@@ -1,0 +1,26 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series: Bvlgari Le Gemme Tygar, researched 2026-12-05): TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle); photos are brand/retailer packshots, frames from Bvlgari's official TikTok and a Wikimedia Commons file, saved by hand to public/img/twins-tygar/ (sources below; non-commercial storytelling). Files are not committed.",
+ "clips": [
+  {"id": "ty-brand-1", "url": "https://www.tiktok.com/@bvlgari/video/7598222895659289858", "start": 3.5, "dur": 2.8, "credit": "@bvlgari"},
+  {"id": "ty-brand-gem", "url": "https://www.tiktok.com/@bvlgari/video/7598222895659289858", "start": 7.9, "dur": 3.0, "credit": "@bvlgari"},
+  {"id": "ty-brand-duo", "url": "https://www.tiktok.com/@bvlgari/video/7598222895659289858", "start": 11.6, "dur": 3.0, "credit": "@bvlgari"},
+  {"id": "ty-creator-tygar", "url": "https://www.tiktok.com/@calcologne/video/7478072032744246558", "start": 15.5, "dur": 3.0, "credit": "@calcologne"},
+  {"id": "ty-creator-turathi", "url": "https://www.tiktok.com/@calcologne/video/7478072032744246558", "start": 6.2, "dur": 3.0, "credit": "@calcologne"},
+  {"id": "ty-vs-1", "url": "https://www.tiktok.com/@calcologne/video/7478072032744246558", "start": 42.5, "dur": 3.0, "credit": "@calcologne"},
+  {"id": "ty-afnan-1", "url": "https://www.tiktok.com/@afnanperfumes/video/7399515690606120197", "start": 0.0, "dur": 1.9, "credit": "@afnanperfumes"},
+  {"id": "ty-creator-2", "url": "https://www.tiktok.com/@thefragrantlawyer/video/7425405681349463302", "start": 9.6, "dur": 2.8, "credit": "@thefragrantlawyer"}
+ ],
+ "images": [],
+ "photo_sources": [
+  {"file": "ty-img-bottle", "source": "https://prodheadless.atgwasl.com/on/demandware.static/-/Sites-bloomingdales-master-catalog/default/dw3329cb4d/sfcc-new-blm-production/2/1/7/5/3/217530140_IN.jpg (retailer page https://bloomingdales.ae/bvlgari-le-gemme-tygar-eau-de-parfum-217530140.html)", "credit": "Bvlgari official packshot, via Bloomingdale's UAE"},
+  {"file": "ty-img-bottle-cut", "source": "ty-img-bottle.jpg, white background removed by hand (transparent PNG)", "credit": "Bvlgari official packshot, via Bloomingdale's UAE"},
+  {"file": "ty-img-bottle-box", "source": "https://prodheadless.atgwasl.com/on/demandware.static/-/Sites-bloomingdales-master-catalog/default/dw434a2a6c/sfcc-new-blm-production/2/1/7/5/3/217530140_FR.jpg (same retailer page)", "credit": "Bvlgari official packshot, via Bloomingdale's UAE"},
+  {"file": "ty-img-cap", "source": "https://www.tiktok.com/@bvlgari/video/7598222895659289858 (frame at 8.6 s; 720x1280)", "credit": "Bvlgari"},
+  {"file": "ty-img-flatlay", "source": "https://www.tiktok.com/@bvlgari/video/7598222895659289858 (frame at 4.0 s; 720x1280)", "credit": "Bvlgari"},
+  {"file": "ty-img-plate", "source": "https://www.tiktok.com/@bvlgari/video/7598222895659289858 (frame at 0.3 s; 720x1280)", "credit": "Bvlgari"},
+  {"file": "ty-img-tigers-eye", "source": "https://commons.wikimedia.org/wiki/File:Tiger%27s_eye.jpg (original https://upload.wikimedia.org/wikipedia/commons/b/be/Tiger%27s_eye.jpg)", "credit": "Marek Novotnak, CC BY-SA 4.0 (also GFDL), via Wikimedia Commons"},
+  {"file": "ty-img-turathi-blue", "source": "https://cdn.shopify.com/s/files/1/0655/0473/9421/files/Turathi_Blue-1.png (official page https://afnan.com/products/turathi-blue-homme)", "credit": "Afnan Perfumes official packshot"},
+  {"file": "ty-img-turathi-blue-cut", "source": "ty-img-turathi-blue.png, light grey background removed by hand (transparent PNG)", "credit": "Afnan Perfumes official packshot"},
+  {"file": "ty-img-turathi-blue-box", "source": "https://cdn.shopify.com/s/files/1/0655/0473/9421/files/Turathi_Blue-3.png (JPEG data; official page https://afnan.com/products/turathi-blue-homme)", "credit": "Afnan Perfumes official packshot"}
+ ]
+}

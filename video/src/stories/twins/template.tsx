@@ -57,6 +57,8 @@ export interface PeakCfg {
   pills?: Pill[]
   /** bottles dropped on the stage at their words (studio peaks) */
   bottles?: { id: number; x: number; h: number; when: At; label?: string }[]
+  /** a wall of real twins (e.g. one house's) dropping in one by one at their word, instead of the hero bottle */
+  wall?: { ids: number[]; when: At; cols?: number; h?: number; top?: number }
   dust?: At
   sfx?: { src: string; when: At; volume?: number; dur?: number }[]
   enter?: 'cut' | 'blur'
@@ -115,7 +117,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     return (
       <Stage from="neutral" to="warm" t={0.2}>
         <TwinWall ids={twinIds} at={cNum - 4} focusAt={cThis} h={h} />
-        <Bottle id={O} x={540} floor={1560} h={500} reflection={0.2} opacity={ramp(frame, 0, 5)} />
+        <Bottle id={O} x={540} floor={1560} h={500} reflection={0.2} opacity={1} />
         <div style={{ position: 'absolute', left: 0, right: 0, top: 1590, textAlign: 'center', fontFamily: font.sans, fontWeight: 750, fontSize: 60, color: sand[900], fontVariantNumeric: 'tabular-nums',
           opacity: ramp(frame, cNum - 4, cNum + 4) }}>{count} <span style={{ fontSize: 32, fontWeight: 600, color: sand[600] }}>twins</span></div>
         <Lines cards={cfg.hook.lines} />
@@ -215,7 +217,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
       const pillAts = (pk.pills ?? []).map((p) => p.when)
       const bottleAts = (pk.bottles ?? []).map((b) => b.when)
       const sfxAts = (pk.sfx ?? []).map((s) => s.when)
-      const all = [...shotAts, ...pillAts, ...bottleAts, ...sfxAts, pk.dust]
+      const all = [...shotAts, ...pillAts, ...bottleAts, ...sfxAts, pk.dust, pk.wall?.when]
       // eslint-disable-next-line react-hooks/rules-of-hooks
       const times = all.map((a) => useAt(a, 0))
       let k = 0
@@ -223,7 +225,8 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
       const tPills = pillAts.map(() => times[k++])
       const tBottles = bottleAts.map(() => times[k++])
       const tSfx = sfxAts.map(() => times[k++])
-      const tDust = times[k]
+      const tDust = times[k++]
+      const tWall = times[k]
       const photo = plateOn(pk.shots)
       const body = (
         <>
@@ -263,7 +266,8 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
       }
       return (
         <Stage from="warm" to="neutral" t={0.3}>
-          {!pk.bottles?.length && <Bottle id={O} x={540} floor={1400} h={480} reflection={0.18} opacity={ramp(frame, 0, 8)} />}
+          {pk.wall && <TwinWall ids={pk.wall.ids} at={tWall} focusAt={1e9} cols={pk.wall.cols} h={pk.wall.h} top={pk.wall.top} />}
+          {!pk.bottles?.length && <Bottle id={O} x={540} floor={1400} h={480} reflection={0.18} opacity={ramp(frame, 0, 8) * (pk.wall ? 1 - ramp(frame, tWall - 10, tWall) : 1)} />}
           {body}
         </Stage>
       )

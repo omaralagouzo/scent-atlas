@@ -1,0 +1,22 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-05): TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle); photos are brand packshots, campaign film frames and the design patent drawing, saved by hand to public/img/twins-invictus/ (sources below; the owner's rule: the best image for the line, non-commercial storytelling). Files are not committed. Avoid the 2013 film's draped-women shots (goddess imagery) and the @rabanne minotaur sculpture video (mythological).",
+ "clips": [
+  {"id": "iv-brand-1", "url": "https://www.tiktok.com/@rabanne/video/7538473745225157910", "start": 0.0, "dur": 3.0, "credit": "@rabanne"},
+  {"id": "iv-brand-2", "url": "https://www.tiktok.com/@rabanne/video/7575272767227022595", "start": 2.5, "dur": 3.0, "credit": "@rabanne"},
+  {"id": "iv-brand-3", "url": "https://www.tiktok.com/@rabanne/video/7578980953830280470", "start": 1.4, "dur": 3.0, "credit": "@rabanne"},
+  {"id": "iv-creator-1", "url": "https://www.tiktok.com/@jeremyfragrance/video/7423543513964465441", "start": 2.3, "dur": 1.7, "credit": "@jeremyfragrance"},
+  {"id": "iv-hawas-1", "url": "https://www.tiktok.com/@jeremyfragrance/video/7411212540639776032", "start": 1.0, "dur": 3.0, "credit": "@jeremyfragrance"},
+  {"id": "iv-hawas-2", "url": "https://www.tiktok.com/@redolessence/video/7626466666351840525", "start": 24.2, "dur": 3.0, "credit": "@redolessence"},
+  {"id": "iv-vs-1", "url": "https://www.tiktok.com/@etern.decants/video/7515948598085930247", "start": 1.8, "dur": 2.9, "credit": "@etern.decants"}
+ ],
+ "images": [],
+ "photo_sources": [
+  {"file": "iv-img-bottle", "source": "https://www.sephora.com/productimages/sku/s1605898-main-zoom.jpg?imwidth=2000 (product page https://www.sephora.com/product/invictus-P389110), cropped to the bottle", "credit": "Rabanne official packshot, via Sephora"},
+  {"file": "iv-img-campaign-2013", "source": "https://i.ytimg.com/vi/2Bj7uMW1keY/maxresdefault.jpg (YouTube 'Invictus by Paco Rabanne - Nick Youngquest - TV Spot'; uploader Perfumatica, not the brand)", "credit": "Paco Rabanne / dir. Alexandre Courtes (2013 film frame)"},
+  {"file": "iv-img-campaign-title", "source": "https://images-cdn.ispot.tv/ad/IL_V/paco-rabanne-invictus-the-new-fragrance-featuring-nick-youngquest-song-by-kanye-west-large-5.jpg (https://www.ispot.tv/ad/IL_V/...)", "credit": "Paco Rabanne 2013 film frame, via iSpot.tv"},
+  {"file": "iv-img-patent", "source": "US design patent USD715151S 'Container', Cedric Ragot / Puig France, granted 2014-10-14; Fig. 1 via https://patentsonthesolesofyourshoes.blogspot.com/2024/03/oh-patents-invictus-by-paco-rabanne.html", "credit": "USPTO (US D715,151)"},
+  {"file": "iv-img-mosaic", "source": "https://www.tiktok.com/@rabanne/video/7575272767227022595 (frame at 13.5 s)", "credit": "Rabanne x Justin Bateman"},
+  {"file": "iv-img-rocks", "source": "https://www.tiktok.com/@rabanne/video/7538473745225157910 (frame at 1.5 s)", "credit": "Rabanne"},
+  {"file": "iv-img-vs-hawas", "source": "https://www.tiktok.com/@etern.decants/video/7515948598085930247 (frame at 4.4 s)", "credit": "@etern.decants"}
+ ]
+}

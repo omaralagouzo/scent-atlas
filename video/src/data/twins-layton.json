@@ -1,0 +1,289 @@
+{
+ "generated": "2026-12-05",
+ "catalog_count": 140297,
+ "original": {
+  "id": 39314,
+  "name": "Layton",
+  "brand": "Parfums de Marly",
+  "year": 2016,
+  "gender": "unisex",
+  "votes": 19086
+ },
+ "gender_rank": 8,
+ "twins": 18,
+ "twin_houses": 16,
+ "twin_countries": 3,
+ "by_country": {
+  "UAE": 9,
+  "Brazil": 2,
+  "USA": 2
+ },
+ "first_twin_year": 2019,
+ "per_year": {
+  "2019": 1,
+  "2020": 1,
+  "2021": 2,
+  "2022": 4,
+  "2023": 4,
+  "2024": 2,
+  "2025": 2
+ },
+ "copied_rank": 33,
+ "more_copied": 32,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 70748,
+  "name": "Détour Noir",
+  "brand": "Al Haramain Perfumes",
+  "country": "UAE",
+  "year": 2021,
+  "votes": 5247,
+  "confidence": "high"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 46633,
+   "name": "Layton Exclusif",
+   "year": 2017,
+   "twins": 3
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 70748,
+   "name": "Détour Noir",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 5247,
+   "confidence": "high"
+  },
+  {
+   "id": 78001,
+   "name": "Royal Bleu",
+   "brand": "Orientica Premium",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 489,
+   "confidence": "high"
+  },
+  {
+   "id": 62723,
+   "name": "Lord Town",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2019,
+   "votes": 340,
+   "confidence": "medium"
+  },
+  {
+   "id": 78036,
+   "name": "Xclusif Oud Bleu",
+   "brand": "Orientica Premium",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 268,
+   "confidence": "high"
+  },
+  {
+   "id": 119178,
+   "name": "Azure Velvet",
+   "brand": "Khadlaj Perfumes",
+   "country": null,
+   "year": 2025,
+   "votes": 233,
+   "confidence": "medium"
+  },
+  {
+   "id": 95630,
+   "name": "Royal Paragon",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 213,
+   "confidence": "medium"
+  },
+  {
+   "id": 61291,
+   "name": "Loyal Agar",
+   "brand": "Luxodor",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 186,
+   "confidence": "medium"
+  },
+  {
+   "id": 78107,
+   "name": "Détour Rouge",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 174,
+   "confidence": "low"
+  },
+  {
+   "id": 113924,
+   "name": "North Stag Expressions II Deux",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 166,
+   "confidence": "medium"
+  },
+  {
+   "id": 79500,
+   "name": "Bleu",
+   "brand": "Bharara",
+   "country": "USA",
+   "year": 2021,
+   "votes": 149,
+   "confidence": "medium"
+  },
+  {
+   "id": 98711,
+   "name": "Rugir",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 139,
+   "confidence": "medium"
+  },
+  {
+   "id": 73115,
+   "name": "Lion",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2022,
+   "votes": 117,
+   "confidence": "medium"
+  },
+  {
+   "id": 98265,
+   "name": "Leyden",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 70,
+   "confidence": "medium"
+  },
+  {
+   "id": 121374,
+   "name": "King",
+   "brand": "Assaf",
+   "country": null,
+   "year": 2023,
+   "votes": 56,
+   "confidence": "medium"
+  },
+  {
+   "id": 86976,
+   "name": "Stallion",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 45,
+   "confidence": "low"
+  },
+  {
+   "id": 136420,
+   "name": "Date Night",
+   "brand": "Bujairami",
+   "country": null,
+   "year": 2025,
+   "votes": 41,
+   "confidence": "low"
+  },
+  {
+   "id": 106592,
+   "name": "Janah",
+   "brand": "Mawwal Arabia",
+   "country": null,
+   "year": 2024,
+   "votes": 24,
+   "confidence": "low"
+  },
+  {
+   "id": 119721,
+   "name": "Trono",
+   "brand": "Mad Parfumeur",
+   "country": null,
+   "year": null,
+   "votes": 11,
+   "confidence": "low"
+  }
+ ]
+}
