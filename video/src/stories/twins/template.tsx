@@ -243,7 +243,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
           {(pk.pills ?? []).map((pl, i) => {
             const p = ramp(frame, tPills[i] - 4, tPills[i] + 8, out3)
             return (
-              <div key={'p' + i} style={{ position: 'absolute', left: 0, right: 0, top: pl.top ?? 1520, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 30}px) scale(${0.9 + 0.1 * p})` }}>
+              <div key={'p' + i} style={{ position: 'absolute', left: 0, right: 0, top: pl.top ?? (photo ? 1400 : 1520), textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 30}px) scale(${0.9 + 0.1 * p})` }}>
                 <span style={{ display: 'inline-block', padding: '16px 32px', borderRadius: 999, background: 'rgba(253,250,245,.94)', boxShadow: '0 24px 40px -22px rgba(30,20,10,.55)', fontFamily: font.sans,
                   fontWeight: 700, fontSize: 40, color: sand[900], fontVariantNumeric: 'tabular-nums' }}>{pl.text}</span>
               </div>
