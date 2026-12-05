@@ -243,6 +243,7 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ('Most-copied: Carolina Herrera Good Girl (made)', 'Twenty-nine perfumes... all trying to smell like this one shoe.', 'Made 2026-12-03 (story twins-good-girl): 29 twins / 9 countries; Turner & Bisch 2016, jasmine + tonka; heel: 4 years, 600 tests; best-selling perfume in the US, Dec 2023; Lattafa, La Rive, Zara; a twin every year since 2017.'),
         ('Most-copied: Emporio Armani Stronger With You', "Draft: only ten twins so far, a small wall; needs its own twist (the owner's suggestion, 2026-12-03).", 'Catalogue: SWY 10 twins, SWY Intensely 10 (Khamrah Qahwa, low confidence).'),
         ('Most-copied: YSL Y Eau de Parfum', 'Draft: fourteen perfumes... all trying to smell like this one bottle.', 'Catalogue: 14 twins; top twin Lattafa Fakhar Black.'),
+        ("Which Aromatix should you get? (made)", "Have you heard the name Aromatix before?", "Made 2026-12-05 (story aromatix): the whole Aromatix x French Avenue line, notes and occasions in Neeb's words, cartoon Neeb, the surprise: Platine Blanc, credited to Neeb, the highest-rated of the ten."),
     ],
     "note": [
         ("Vanilla", "The world's favourite perfume note is pollinated by hand.", "Madagascar, curing, perfumes built on it."),
@@ -338,7 +339,7 @@ def main() -> None:
             out.append({
                 "id": iid, "series": key, "series_name": s["name"], "episode": n, "title": title.replace(" (made)", "").replace(" (made, pilot)", ""),
                 "hook": hook, "angle": angle, "app": s["app"], "cta_word": s["cta"],
-                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge", "Why you stop smelling your own perfume": "nose-blind", "The most-copied perfumes": "most-copied", "Chanel No 5": "chanel-no5", "Jeremy Fragrance": "jeremy-fragrance", "Musk": "musk", "Fragrance Flan": "flan", "Most-copied: Dior Sauvage": "twins-sauvage", "Most-copied: Kilian Angels' Share": "twins-angels-share", "Most-copied: JPG Ultra Male": "twins-ultra-male", "Most-copied: PDM Althaïr": "twins-althair", "Most-copied: Carolina Herrera Good Girl": "twins-good-girl"}.get(title.split(" (")[0])),
+                "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge", "Why you stop smelling your own perfume": "nose-blind", "The most-copied perfumes": "most-copied", "Chanel No 5": "chanel-no5", "Jeremy Fragrance": "jeremy-fragrance", "Musk": "musk", "Which Aromatix should you get?": "aromatix", "Fragrance Flan": "flan", "Most-copied: Dior Sauvage": "twins-sauvage", "Most-copied: Kilian Angels' Share": "twins-angels-share", "Most-copied: JPG Ultra Male": "twins-ultra-male", "Most-copied: PDM Althaïr": "twins-althair", "Most-copied: Carolina Herrera Good Girl": "twins-good-girl"}.get(title.split(" (")[0])),
                 "priority": PRIORITY.index(key) + 1, "notes": prev.get("notes", ""), "added_by": "claude", "added": prev.get("added", "2026-11-30"),
             })
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

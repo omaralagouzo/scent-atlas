@@ -1859,6 +1859,23 @@
   "added": "2026-11-30"
  },
  {
+  "id": "NUMBERS-20",
+  "series": "numbers",
+  "series_name": "The Numbers",
+  "episode": 20,
+  "title": "Which Aromatix should you get?",
+  "hook": "Have you heard the name Aromatix before?",
+  "angle": "Made 2026-12-05 (story aromatix): the whole Aromatix x French Avenue line, notes and occasions in Neeb's words, cartoon Neeb, the surprise: Platine Blanc, credited to Neeb, the highest-rated of the ten.",
+  "app": "the matching search / filter in the app (accords, notes, years)",
+  "cta_word": "DATA (or the topic word)",
+  "status": "rendered",
+  "story": "aromatix",
+  "priority": 4,
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
   "id": "NOTE-01",
   "series": "note",
   "series_name": "One Note",
