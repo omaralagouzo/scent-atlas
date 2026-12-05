@@ -433,6 +433,11 @@ Every episode of a series:
     guide. Head cutouts stop at the jaw (mask the neck off), and nothing may sit on a product: notes row, bottle and
     card each get their own band (y 720-910 / 1020-1350 / 1390-1610), arrows stop short of the bottle, and a side clip
     never pushes the bottle off centre (it leaves when the clip ends).
+  - Owner on v2: a "the last one will surprise you" tease must hide the last product completely: a flat grey
+    silhouette with a "?" (`Lineup hidden`), also in the progress rail until its turn (blur is not enough). Don't blur
+    the line in the open: keep it visible, with the name (AROMATIX) and the creator's face fixed at the top from frame 0
+    and a glitching compass whose needle can't settle between the name, the face and the line until the voice decides.
+    No pasted promo clip over the open (the red-bottle logo reveal was removed).
 
 - **2026-12-04. Behind the Nose #2: Fragrance Flan (first video in the safe-zone layout).**
   - Owner: full top-to-bottom visuals fight the Reels / TikTok layout (dead space, the apps' caption and buttons

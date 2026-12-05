@@ -7,7 +7,7 @@
 import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame } from 'remotion'
 import data from '../../data/aromatix.json'
 import { Watermark } from '../../engine/components/chrome'
-import { CartoonGuy, Doodle, ICONS, INK, OccasionCard, SpeechBubble, type Prim } from '../../engine/components/doodle'
+import { Doodle, ICONS, INK, OccasionCard, SpeechBubble, type Prim } from '../../engine/components/doodle'
 import { DustBurst } from '../../engine/components/dust'
 import { Lineup } from '../../engine/components/lineup'
 import { Lines, type Card } from '../../engine/components/lines'
@@ -76,7 +76,8 @@ function Rail({ index }: { index: number }) {
         const lift = cur ? ramp(frame, 0, 10, out3) : 0
         const w = h * aspect(id)
         return <Img key={id} src={staticFile(`img/cut/${id}.png`)} style={{ position: 'absolute', left: 540 + (i - 4.5) * gap - w / 2, top: 600 - lift * 14, width: w, height: h,
-          opacity: cur ? 1 : i < index ? 0.55 : 0.28, transform: `scale(${1 + 0.25 * lift})`, filter: cur ? 'drop-shadow(0 8px 10px rgba(40,25,10,.3))' : 'grayscale(.3)' }} />
+          opacity: cur ? 1 : i < index ? 0.55 : 0.28, transform: `scale(${1 + 0.25 * lift})`,
+          filter: i === 9 && index < 9 ? 'grayscale(1) contrast(0) brightness(1.05)' : cur ? 'drop-shadow(0 8px 10px rgba(40,25,10,.3))' : 'grayscale(.3)' }} />
       })}
       <div style={{ position: 'absolute', left: 540 + (index - 4.5) * gap - 24, top: 690, width: 48, height: 6, borderRadius: 3, background: ember[500] }} />
     </>
@@ -163,92 +164,124 @@ function makeBottle(spec: BottleSpec) {
   return Scene
 }
 
-// ------------------------------------------------------------------------------------------------ 1. hook: the blurred line
-function Hook() {
-  const cA = useCue('Aromatix', 35)
+// ------------------------------------------------------------------------------------------------ 1-4. the intro: a glitching compass
+// (owner, 2026-12-05) The line stays visible from frame 0 with the last bottle a flat grey silhouette (the surprise
+// must stay a surprise); "AROMATIX" sits at the top from the first frame with Neeb's face cut out next to it; between
+// the name, the face and the line, a compass whose needle keeps glitching and can't settle on one of them, until the
+// voice decides: the face ("you might think we mean Neeb"), the line ("his own fragrance line"), the grey bottle
+// ("the last one will surprise you").
+const SHELF = { y: 1440, h: 230, gap: 160, top: 4 }
+const LAST_X = 540 + 2.5 * SHELF.gap
+const COMPASS: [number, number] = [540, 770]
+const TARGETS = { name: [330, 390] as [number, number], face: [880, 400] as [number, number], line: [540, 1300] as [number, number], last: [LAST_X, 1350] as [number, number] }
+const angTo = (t: [number, number]) => (Math.atan2(t[1] - COMPASS[1], t[0] - COMPASS[0]) * 180) / Math.PI
+type Mode = 'hook' | 'neeb' | 'line' | 'which'
+const GLITCH: (keyof typeof TARGETS)[] = ['name', 'face', 'line', 'face', 'name', 'line', 'line', 'name', 'face']
+
+/** where the needle points at `frame`, and whether it just jumped (for the glitch) */
+function needle(mode: Mode, frame: number, c: Record<string, number>): { ang: number; jump: number; on: keyof typeof TARGETS | null } {
+  const glitch = (f: number) => {
+    const step = Math.floor(f / 7)
+    const t = GLITCH[step % GLITCH.length]
+    return { ang: angTo(TARGETS[t]) + Math.sin(f * 2.3) * 7, jump: f % 7 < 2 ? 1 : 0, on: null }
+  }
+  const settle = (t: keyof typeof TARGETS, f0: number) => {
+    const k = interpolate(frame, [f0, f0 + 6, f0 + 10], [0, 1.08, 1], clamp)
+    return { ang: angTo(TARGETS[t]) + Math.sin(frame * 0.5) * 1.5 * k, jump: frame - f0 < 3 ? 1 : 0, on: t }
+  }
+  if (mode === 'hook') return glitch(frame)
+  if (mode === 'neeb') {
+    if (frame < c.neeb) return glitch(frame)
+    if (frame >= c.ax && frame < c.ax + 16) return { ...glitch(frame), ang: angTo(TARGETS[frame % 8 < 4 ? 'name' : 'face']) }
+    return settle('face', frame >= c.ax + 16 ? c.ax + 16 : c.neeb)
+  }
+  if (mode === 'line') {
+    if (frame < c.own - 6) return settle('face', -20)
+    return settle('line', c.own - 6)
+  }
+  // which: sweeping the shelf, then the grey bottle
+  if (frame < c.last - 4) return { ang: angTo(TARGETS.line) + Math.sin(frame * 0.22) * 34, jump: 0, on: 'line' }
+  return settle('last', c.last - 4)
+}
+
+function Compass({ ang, jump }: { ang: number; jump: number }) {
+  const [cx, cy] = COMPASS
+  const r = 118
+  const ticks: Prim[] = Array.from({ length: 12 }, (_, i) => { const a = (i / 12) * Math.PI * 2; return { t: 'line', a: [100 + 76 * Math.cos(a), 100 + 76 * Math.sin(a)], b: [100 + 88 * Math.cos(a), 100 + 88 * Math.sin(a)], w: 4 } as Prim })
+  const ring: Prim[] = [{ t: 'circle', c: [100, 100], r: 92, fill: '#fffaf2', w: 7 }, ...ticks]
+  const hand = (dx: number, color: string, o: number) => (
+    <div style={{ position: 'absolute', left: cx - r + dx, top: cy - r, width: r * 2, height: r * 2, transform: `rotate(${ang}deg)`, opacity: o }}>
+      <div style={{ position: 'absolute', left: r - 6, top: r - 9, width: r * 0.95, height: 18, borderRadius: 9, background: color, clipPath: 'polygon(0 30%, 88% 0, 100% 50%, 88% 100%, 0 70%)' }} />
+      <div style={{ position: 'absolute', left: r - r * 0.55, top: r - 6, width: r * 0.55, height: 12, borderRadius: 6, background: '#b8aea2' }} />
+    </div>
+  )
   return (
-    <Stage from="warm" to="neutral" t={0.2}>
-      <Lineup ids={IDS} at={-40} y={1380} h={260} gap={160} blur={12} top={4} />
-      <Doodle prims={QMARK} x={540} y={980} size={300} at={2} draw={14} amp={3} seed={4} />
-      <Lines cards={[big('Aromatix?', 'Aromatix', HL.gold, 170)]} />
-      <Watermark />
-      <Sfx at={2} src="whoosh-air" volume={0.3} />
-      <Sfx at={cA} src="impact-deep" volume={0.3} />
-    </Stage>
+    <>
+      <Doodle prims={ring} x={cx} y={cy} size={r * 2.3} amp={1.6} seed={31} />
+      {jump > 0 && hand(-9, 'rgba(255,40,80,.55)', 1)}
+      {jump > 0 && hand(9, 'rgba(40,200,255,.55)', 1)}
+      {hand(0, ember[600], 1)}
+      <div style={{ position: 'absolute', left: cx - 16, top: cy - 16, width: 32, height: 32, borderRadius: 99, background: INK, border: '5px solid #fffaf2' }} />
+    </>
   )
 }
 
-// ------------------------------------------------------------------------------------------------ 2. "you might think we mean Neeb"
-function Neeb() {
-  const frame = useCurrentFrame()
-  const cNeeb = useCue('Neeb', 31)
-  const cAx = useCue('Aromatix', 78)
-  const tag = ramp(frame, cAx - 4, cAx + 8, out3)
-  return (
-    <Stage from="warm" to="neutral" t={0.2}>
-      <Lineup ids={IDS} at={-40} y={1380} h={260} gap={160} blur={16} top={4} />
-      <AbsoluteFill style={{ background: 'rgba(251,248,243,.45)' }} />
-      <CartoonGuy head={HEAD} headAspect={1.29} x={540} y={1060} scale={2.1} at={cNeeb - 6} poses={[{ at: 0, pose: 'wave' }]} shirt={ember[300]} />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1500, textAlign: 'center', opacity: tag, transform: `rotate(-3deg) scale(${0.8 + 0.2 * tag})` }}>
-        <span style={{ display: 'inline-block', padding: '14px 34px', borderRadius: 999, background: INK, color: '#fff', fontFamily: font.sans, fontWeight: 750, fontSize: 44 }}>{NEEB}</span>
-      </div>
-      <Lines cards={[big('Neeb?', 'Neeb', HL.gold, 170)]} />
-      <Watermark />
-      <Sfx at={cNeeb - 6} src="pop" volume={0.4} />
-      <Sfx at={cAx} src="card-swipe" volume={0.3} />
-    </Stage>
-  )
+function makeIntro(mode: Mode) {
+  function Intro() {
+    const frame = useCurrentFrame()
+    const c = {
+      aromatix: useCue('Aromatix', 35), neeb: useCue('Neeb', 31), ax: useCue('Aromatix', 78), own: useCue('own', 50),
+      french: useCue('French', 95), sixty: useCue('sixty', 194), which: useCue('which', 17), last: useCue('last', 135),
+    }
+    const n = needle(mode, frame, c)
+    const shake = n.jump ? Math.sin(frame * 9.1) * 5 : 0
+    const hot = (t: keyof typeof TARGETS) => (n.on === t ? 1 : 0)
+    const lineGlow = mode === 'line' ? ramp(frame, c.own - 6, c.own + 8) : mode === 'which' ? 0.4 : 0
+    const facePop = hot('face') ? interpolate(frame, [c.neeb, c.neeb + 5, c.neeb + 10], [1, 1.12, 1.05], clamp) : 1
+    const pill = mode === 'line' ? ramp(frame, c.french - 4, c.french + 8, out3) : 0
+    return (
+      <Stage from="warm" to="neutral" t={0.2}>
+        <AbsoluteFill style={{ transform: `translate(${shake}px, ${-shake * 0.5}px)` }}>
+          {/* the name, from the first frame */}
+          <div style={{ position: 'absolute', left: 70, top: 300, width: 640, textAlign: 'center', fontFamily: font.sans, fontWeight: 800, fontSize: 134, letterSpacing: '-0.04em', color: INK,
+            textShadow: n.jump ? '-5px 0 rgba(255,40,80,.5), 5px 0 rgba(40,200,255,.5)' : undefined, transform: `scale(${hot('name') ? 1.04 : 1})` }}>AROMATIX</div>
+          {/* his face, cut out, next to it */}
+          <Img src={staticFile(HEAD)} style={{ position: 'absolute', left: 770, top: 250, width: 230, transform: `rotate(${Math.sin(frame * 0.08) * 3}deg) scale(${facePop})`,
+            filter: `drop-shadow(0 16px 18px rgba(40,25,10,.35))${hot('face') ? ' drop-shadow(0 0 14px rgba(232,120,60,.55))' : ''}` }} />
+          {mode === 'neeb' && (
+            <div style={{ position: 'absolute', left: 700, width: 380, top: 570, textAlign: 'center', opacity: ramp(frame, c.ax - 2, c.ax + 8, out3) }}>
+              <span style={{ display: 'inline-block', padding: '10px 24px', borderRadius: 999, background: INK, color: '#fff', fontFamily: font.sans, fontWeight: 750, fontSize: 32 }}>{NEEB}</span>
+            </div>
+          )}
+          <Compass ang={n.ang} jump={n.jump} />
+          <Lineup ids={IDS} at={-60} y={SHELF.y} h={SHELF.h} gap={SHELF.gap} top={SHELF.top} hidden={[9]} glow={lineGlow} />
+          <Doodle prims={QMARK} x={LAST_X} y={1340} size={110} at={0} draw={1} seed={9} amp={2.5} />
+          {mode === 'line' && (
+            <>
+              <div style={{ position: 'absolute', left: 0, right: 0, top: 1490, textAlign: 'center', opacity: pill, transform: `translateY(${(1 - pill) * 30}px)` }}>
+                <span style={{ display: 'inline-block', padding: '12px 30px', borderRadius: 999, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 750, fontSize: 36, color: INK, letterSpacing: '0.06em' }}>AROMATIX × FRENCH AVENUE</span>
+              </div>
+              <PriceTag x={770} y={700} text="≈ $60 each" at={c.sixty} size={38} rot={8} />
+              <DustBurst x={540} y={1300} start={c.own + 6} count={220} radius={420} />
+            </>
+          )}
+          {mode === 'which' && <SpeechBubble x={720} y={900} w={330} at={c.last} text="the last one will surprise you" size={32} tail="right" />}
+        </AbsoluteFill>
+        <Watermark />
+        {mode === 'hook' && <Sfx at={0} src="ticks" volume={0.18} dur={70} />}
+        {mode === 'neeb' && <><Sfx at={0} src="ticks" volume={0.16} dur={c.neeb} /><Sfx at={c.neeb} src="stamp-thud" volume={0.3} /></>}
+        {mode === 'line' && <><Sfx at={c.own - 6} src="whoosh-air" volume={0.3} /><Sfx at={c.own + 6} src="shimmer" volume={0.25} /><Sfx at={c.sixty} src="pop" volume={0.3} /></>}
+        {mode === 'which' && <><Sfx at={c.which} src="tick" volume={0.35} /><Sfx at={c.last - 4} src="stamp-thud" volume={0.3} /><Sfx at={c.last} src="riser-soft" volume={0.22} dur={28} fade={8} /></>}
+      </Stage>
+    )
+  }
+  Intro.displayName = `Intro_${mode}`
+  return Intro
 }
-
-// ------------------------------------------------------------------------------------------------ 3. it's his own line
-function Line() {
-  const frame = useCurrentFrame()
-  const cOwn = useCue('own', 50)
-  const cFrench = useCue('French', 95)
-  const cBottles = useCue('bottles', 168)
-  const cSixty = useCue('sixty', 194)
-  const sharp = ramp(frame, cOwn - 4, cOwn + 16)
-  const pill = ramp(frame, cFrench - 4, cFrench + 8, out3)
-  return (
-    <Stage from="warm" to="neutral" t={0.2}>
-      <Lineup ids={IDS} at={-40} y={1400} h={260} gap={160} blur={16 * (1 - sharp)} top={4} />
-      <FramedReel shots={[{ src: CL('an-reveal-1'), at: 0, credit: NEEB }]} end={240} at={-6} box={{ x: 290, y: 600, w: 500, h: 470 }} radius={36} />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1460, textAlign: 'center', opacity: pill, transform: `translateY(${(1 - pill) * 30}px)` }}>
-        <span style={{ display: 'inline-block', padding: '12px 30px', borderRadius: 999, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 750, fontSize: 36, color: INK, letterSpacing: '0.06em' }}>AROMATIX × FRENCH AVENUE</span>
-      </div>
-      <PriceTag x={880} y={880} text="≈ $60 each" at={cSixty} size={40} rot={8} />
-      <DustBurst x={540} y={1250} start={cOwn + 6} count={240} radius={420} />
-      <Lines cards={[big('his own line', 'own', HL.twist, 160), big('these bottles', 'these', HL.gold, 150)]} />
-      <Watermark />
-      <Sfx at={cOwn} src="shimmer" volume={0.3} />
-      <Sfx at={cBottles} src="glass-set-down" volume={0.3} />
-      <Sfx at={cSixty} src="pop" volume={0.3} />
-    </Stage>
-  )
-}
-
-// ------------------------------------------------------------------------------------------------ 4. which one? the last one will surprise you
-function Which() {
-  const frame = useCurrentFrame()
-  const cWhich = useCue('which', 17)
-  const cLast = useCue('last', 135)
-  const hide = ramp(frame, cLast - 6, cLast + 4)
-  // the last bottle on the shelf (Platine Blanc) goes dark: the mystery
-  const lastX = 540 + (5 - (6 - 1) / 2) * 160
-  return (
-    <Stage from="warm" to="neutral" t={0.2}>
-      <Lineup ids={IDS} at={-40} y={1400} h={260} gap={160} top={4} />
-      <div style={{ position: 'absolute', left: lastX - 90, top: 1120, width: 180, height: 290, borderRadius: 20, background: `rgba(43,38,34,${0.85 * hide})`, filter: 'blur(6px)' }} />
-      {hide > 0.3 && <Doodle prims={QMARK} x={lastX} y={1250} size={170} at={cLast} draw={10} seed={9} />}
-      <Doodle prims={QMARK} x={540} y={820} size={260} at={0} draw={14} amp={3} seed={5} />
-      <SpeechBubble x={430} y={880} w={560} at={cLast} text="the last one will surprise you" size={40} tail="right" />
-      <Lines cards={[big('Which one?', 'which', HL.gold, 170)]} />
-      <Watermark />
-      <Sfx at={cWhich} src="tick" volume={0.4} />
-      <Sfx at={cLast} src="riser-soft" volume={0.25} dur={30} fade={8} />
-    </Stage>
-  )
-}
+const Hook = makeIntro('hook')
+const Neeb = makeIntro('neeb')
+const Line = makeIntro('line')
+const Which = makeIntro('which')
 
 // ------------------------------------------------------------------------------------------------ the ten
 const Carnal = makeBottle({ index: 0, clip: CL('an-neeb-1'),
@@ -380,8 +413,8 @@ const b = (id: string, Comp: Beat['Comp'], enter: Beat['enter'] = 'blur', dur = 
 export const beats: Beat[] = [
   { id: 'hook', dur: 30, Comp: Hook, vo: script.hook },
   b('neeb', Neeb, 'cut'),
-  b('line', Line),
-  b('which', Which),
+  b('line', Line, 'cut'),
+  b('which', Which, 'cut'),
   b('carnal', Carnal, 'cut'), b('taboo', Taboo, 'cut'), b('xandal', Xandal, 'cut'), b('sunkissed', SunKissed, 'cut'), b('forbidden', Forbidden, 'cut'),
   b('teasme', TeasMe, 'cut'), b('naughty', Naughty, 'cut'), b('magnetiq', Magnetiq, 'cut'), b('frostbite', Frostbite, 'cut'),
   b('platine', Platine, 'cut'),
