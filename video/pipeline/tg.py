@@ -97,7 +97,14 @@ def api(method: str, params: dict | None = None, files: dict[str, Path] | None =
         with urllib.request.urlopen(req, timeout=timeout) as r:
             out = json.load(r)
     except urllib.error.HTTPError as e:
-        out = json.loads(e.read() or b"{}")
+        try:
+            out = json.loads(e.read() or b"{}")
+        except ValueError:
+            out = {}
+        if e.code >= 500 or e.code == 429 or not out:   # gateway page / overload: transient, the poll loop retries
+            raise ConnectionError(f"{method}: HTTP {e.code}") from None
+    except ValueError:   # truncated or non-JSON 200 body
+        raise ConnectionError(f"{method}: unreadable response") from None
     if not out.get("ok"):
         raise RuntimeError(f"{method}: {out.get('description', out)}")   # the token is never in the message
     return out["result"]
