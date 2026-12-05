@@ -186,21 +186,25 @@ export function OccasionCard({ icon, label, at, x = 540, y = 1420, tone = 'light
 // ------------------------------------------------------------------------------------------------ the cartoon character
 export type Pose = 'idle' | 'wave' | 'point-left' | 'point-right' | 'shrug' | 'thumbs' | 'present'
 const ARMS: Record<Pose, { l: P[]; r: P[] }> = {
-  idle: { l: [[60, 70], [40, 130], [46, 186]], r: [[140, 70], [160, 130], [154, 186]] },
-  wave: { l: [[60, 70], [40, 130], [46, 186]], r: [[140, 70], [184, 40], [196, -20]] },
-  'point-left': { l: [[60, 70], [0, 76], [-70, 60]], r: [[140, 70], [160, 130], [154, 186]] },
-  'point-right': { l: [[60, 70], [40, 130], [46, 186]], r: [[140, 70], [200, 76], [270, 60]] },
-  shrug: { l: [[60, 70], [10, 100], [0, 50]], r: [[140, 70], [190, 100], [200, 50]] },
-  thumbs: { l: [[60, 70], [40, 130], [46, 186]], r: [[140, 70], [196, 110], [196, 40]] },
-  present: { l: [[60, 70], [-10, 110], [-60, 100]], r: [[140, 70], [210, 110], [260, 100]] },
+  idle: { l: [[38, 80], [18, 140], [26, 196]], r: [[162, 80], [182, 140], [174, 196]] },
+  wave: { l: [[38, 80], [18, 140], [26, 196]], r: [[162, 80], [206, 46], [214, -14]] },
+  'point-left': { l: [[38, 80], [-24, 84], [-90, 66]], r: [[162, 80], [182, 140], [174, 196]] },
+  'point-right': { l: [[38, 80], [18, 140], [26, 196]], r: [[162, 80], [224, 84], [290, 66]] },
+  shrug: { l: [[38, 80], [-10, 106], [-20, 54]], r: [[162, 80], [210, 106], [220, 54]] },
+  thumbs: { l: [[38, 80], [18, 140], [26, 196]], r: [[162, 80], [220, 116], [218, 44]] },
+  present: { l: [[38, 80], [-30, 116], [-84, 104]], r: [[162, 80], [230, 116], [284, 104]] },
 }
 
 /**
  * A cartoon of a real person: their head cutout (a transparent PNG) on a drawn, boiling body that bobs and switches
  * poses frame by frame (`poses`: [{ at, pose }]). Pops in at `at`. (x, y) = the neck, `scale` 1 = a 200 px wide body.
  */
-export function CartoonGuy({ head, x, y, scale = 1.6, at = 0, poses = [{ at: 0, pose: 'idle' }], shirt = ember[300], headW = 190, headDy = -150, flip = false }: {
-  head: string; x: number; y: number; scale?: number; at?: number; poses?: { at: number; pose: Pose }[]; shirt?: string; headW?: number; headDy?: number; flip?: boolean
+export function CartoonGuy({ head, x, y, scale = 1.6, at = 0, poses = [{ at: 0, pose: 'idle' }], shirt = ember[300], headW = 150, headAspect = 1.35, flip = false, talkHeads, talk = [] }: {
+  head: string; x: number; y: number; scale?: number; at?: number; poses?: { at: number; pose: Pose }[]; shirt?: string; headW?: number
+  /** the head cutout's height / width (it sits on the neck, chin just over the collar) */
+  headAspect?: number; flip?: boolean
+  /** [mouth closed, mouth open] head cutouts swapped frame by frame inside the `talk` windows ([from, to] frames) */
+  talkHeads?: [string, string]; talk?: [number, number][]
 }) {
   const frame = useCurrentFrame()
   if (frame < at) return null
@@ -212,15 +216,17 @@ export function CartoonGuy({ head, x, y, scale = 1.6, at = 0, poses = [{ at: 0, 
   const bob = Math.sin(b * 0.9) * 3
   const arms = ARMS[pose]
   const body: Prim[] = [
-    { t: 'poly', pts: [[60, 64], [140, 64], [158, 200], [42, 200]], close: true, fill: shirt },
-    { t: 'arc', c: [100, 62], r: 18, a0: 0.2, a1: Math.PI - 0.2 },
+    { t: 'poly', pts: [[44, 70], [80, 60], [120, 60], [156, 70], [172, 210], [28, 210]], close: true, fill: shirt },
+    { t: 'arc', c: [100, 58], r: 20, a0: 0.25, a1: Math.PI - 0.25 },
     { t: 'poly', pts: arms.l, w: 9 }, { t: 'poly', pts: arms.r, w: 9 },
     { t: 'circle', c: arms.l[2], r: 9, fill: '#e9c7a8' }, { t: 'circle', c: arms.r[2], r: 9, fill: '#e9c7a8' },
   ]
   return (
     <div style={{ position: 'absolute', left: x - 100 * scale, top: y - 60 * scale + bob, width: 200 * scale, height: 260 * scale, transform: `scale(${pop * snap}) scaleX(${flip ? -1 : 1})`, transformOrigin: '50% 100%' }}>
       <Doodle prims={body} x={100 * scale} y={130 * scale} size={200 * scale} at={at} draw={8} amp={2.6} seed={7} width={7} />
-      <Img src={staticFile(head)} style={{ position: 'absolute', left: (100 * scale) - (headW * scale) / 2, top: 60 * scale + headDy * scale + Math.sin(b * 1.3) * 2, width: headW * scale,
+      <Img src={staticFile(talkHeads && talk.some(([f0, f1]) => frame >= f0 && frame < f1) ? talkHeads[boilStep(frame) % 3 === 0 ? 0 : 1] : head)} style={{ position: 'absolute', left: (100 * scale) - (headW * scale) / 2,
+        // the neck sits at (100, 92) of the container (scale 1); the chin overlaps the collar a little
+        top: 104 * scale - headW * headAspect * scale + Math.sin(b * 1.3) * 2, width: headW * scale,
         transform: `rotate(${Math.sin(b * 0.7) * 3}deg) scaleX(${flip ? -1 : 1})`, filter: 'drop-shadow(0 8px 10px rgba(40,25,10,.25))' }} />
     </div>
   )

@@ -388,8 +388,10 @@ export function PriceTag({ x, y, text, at, rot = 8, size = 40 }: { x: number; y:
  * a frosted blur (a mystery the viewer can guess in the comments) until `revealAt` (the answer sharpens in); `hot` marks
  * the row the story is about.
  */
-export function RankBars({ rows, at, x = 90, y = 800, w = 900, rowH = 130, max }: {
+export function RankBars({ rows, at, x = 90, y = 800, w = 900, rowH = 130, max, base = 0, decimals = 0 }: {
   rows: { label: string; sub?: string; value: number; hot?: boolean; hidden?: boolean; revealAt?: number; img?: string }[]; at: number; x?: number; y?: number; w?: number; rowH?: number; max?: number
+  /** bars start at this value (for close values, e.g. ratings 3.8-4.4); `decimals` for the labels */
+  base?: number; decimals?: number
 }) {
   const frame = useCurrentFrame()
   const top = max ?? Math.max(...rows.map((r) => r.value))
@@ -399,7 +401,7 @@ export function RankBars({ rows, at, x = 90, y = 800, w = 900, rowH = 130, max }
         const t0 = at + i * 7
         const a = out3(interpolate(frame, [t0 - 8, t0 + 4], [0, 1], clamp))
         const g = inOut(interpolate(frame, [t0, t0 + 24], [0, 1], clamp))
-        const bw = (w - 260) * (r.value / top) * g
+        const bw = (w - 260) * ((r.value - base) / (top - base)) * g
         const rv = r.revealAt !== undefined ? out3(interpolate(frame, [r.revealAt - 4, r.revealAt + 10], [0, 1], clamp)) : 0
         const veil = r.hidden ? 1 - rv : 0
         return (
@@ -411,7 +413,7 @@ export function RankBars({ rows, at, x = 90, y = 800, w = 900, rowH = 130, max }
             {veil > 0.01 && <div style={{ position: 'absolute', left: 90, top: -8, fontFamily: font.sans, fontWeight: 750, fontSize: 44, color: sand[700], opacity: veil }}>?</div>}
             <div style={{ position: 'absolute', left: 90, top: 50, height: 34, width: Math.max(bw, 6), borderRadius: 8, background: r.hot ? `linear-gradient(90deg, ${ember[300]}, #b3122b)` : sand[300] }} />
             <div style={{ position: 'absolute', left: 90 + bw + 16, top: 44, fontFamily: font.sans, fontWeight: 750, fontSize: 40, color: r.hot ? '#a3122a' : sand[700], fontVariantNumeric: 'tabular-nums',
-              opacity: g }}>{Math.round(r.value * g)}</div>
+              opacity: g }}>{decimals ? (base + (r.value - base) * g).toFixed(decimals) : Math.round(r.value * g)}</div>
           </div>
         )
       })}

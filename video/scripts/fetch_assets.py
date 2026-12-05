@@ -599,10 +599,22 @@ def story_twins(db: sqlite3.Connection, pid: int, base: str) -> dict:
     }
 
 
+def story_aromatix(db: sqlite3.Connection, api: str) -> dict:
+    """Which Aromatix should you get? (owner brief 2026-12-05): the ten Aromatix x French Avenue bottles in the catalogue,
+    release order, ratings (the highest-rated is the video's surprise) and perfumer credits. Notes and occasions are cited
+    in script.ts (shoparomatix.com, Neeb's own videos)."""
+    rows = [{"id": r[0], "name": r[1], "year": r[2], "rating": round(r[3] or 0, 2), "votes": r[4] or 0, "perfumers": r[5]} for r in db.execute(
+        "select id, name, year, rating, rating_count, perfumers from perfumes where brand='Aromatix X French Avenue' order by year, id")]
+    for t in rows:
+        download(f"https://fimgs.net/mdimg/perfume/o.{t['id']}.jpg", IMG / "p" / f"{t['id']}.jpg")
+    return {"generated": time.strftime("%Y-%m-%d"), "line": rows, "count": len(rows),
+            "top_rated": max(rows, key=lambda t: t["rating"])["name"] if rows else None}
+
+
 TWIN_EPISODES = {"twins-sauvage": (31861, "Sauvage"), "twins-angels-share": (62615, "Angels"), "twins-ultra-male": (30947, "Ultra Male"),
                  "twins-althair": (84109, "Alth"), "twins-good-girl": (39681, "Good Girl")}
 
-STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk,
+STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk, "aromatix": story_aromatix,
            **{k: (lambda db, api, _p=v[0], _b=v[1]: story_twins(db, _p, _b)) for k, v in TWIN_EPISODES.items()}}
 
 

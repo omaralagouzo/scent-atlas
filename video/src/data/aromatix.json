@@ -1,0 +1,87 @@
+{
+ "generated": "2026-12-05",
+ "line": [
+  {
+   "id": 99330,
+   "name": "Royal Taboo",
+   "year": 2024,
+   "rating": 4.08,
+   "votes": 391,
+   "perfumers": "[]"
+  },
+  {
+   "id": 99331,
+   "name": "Carnal Desire",
+   "year": 2024,
+   "rating": 4.08,
+   "votes": 583,
+   "perfumers": "[]"
+  },
+  {
+   "id": 104625,
+   "name": "X Xandal",
+   "year": 2025,
+   "rating": 4.15,
+   "votes": 710,
+   "perfumers": "[]"
+  },
+  {
+   "id": 106068,
+   "name": "Platine Blanc",
+   "year": 2025,
+   "rating": 4.36,
+   "votes": 1293,
+   "perfumers": "[\"Muneeb Alwazeer\"]"
+  },
+  {
+   "id": 117529,
+   "name": "Magnetiq",
+   "year": 2025,
+   "rating": 4.12,
+   "votes": 622,
+   "perfumers": "[]"
+  },
+  {
+   "id": 117530,
+   "name": "Sun Kissed",
+   "year": 2025,
+   "rating": 4.29,
+   "votes": 613,
+   "perfumers": "[]"
+  },
+  {
+   "id": 117531,
+   "name": "Forbidden Fruit",
+   "year": 2025,
+   "rating": 4.15,
+   "votes": 653,
+   "perfumers": "[]"
+  },
+  {
+   "id": 117532,
+   "name": "Teas Me",
+   "year": 2025,
+   "rating": 4.01,
+   "votes": 532,
+   "perfumers": "[]"
+  },
+  {
+   "id": 122285,
+   "name": "Naughty Dates",
+   "year": 2025,
+   "rating": 3.82,
+   "votes": 267,
+   "perfumers": "[\"Shinichiro Oba\"]"
+  },
+  {
+   "id": 123532,
+   "name": "Frostbite",
+   "year": 2025,
+   "rating": 4.11,
+   "votes": 629,
+   "perfumers": "[]"
+  }
+ ],
+ "count": 10,
+ "top_rated": "Platine Blanc"
+}
