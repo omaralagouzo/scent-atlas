@@ -438,6 +438,8 @@ Every episode of a series:
     the line in the open: keep it visible, with the name (AROMATIX) and the creator's face fixed at the top from frame 0
     and a glitching compass whose needle can't settle between the name, the face and the line until the voice decides.
     No pasted promo clip over the open (the red-bottle logo reveal was removed).
+    No ticking bed under a visual glitch (owner: "that annoying sound"): the glitch stays silent, one sound only when
+    the needle locks.
 
 - **2026-12-04. Behind the Nose #2: Fragrance Flan (first video in the safe-zone layout).**
   - Owner: full top-to-bottom visuals fight the Reels / TikTok layout (dead space, the apps' caption and buttons

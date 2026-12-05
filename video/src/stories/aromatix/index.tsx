@@ -268,8 +268,7 @@ function makeIntro(mode: Mode) {
           {mode === 'which' && <SpeechBubble x={720} y={900} w={330} at={c.last} text="the last one will surprise you" size={32} tail="right" />}
         </AbsoluteFill>
         <Watermark />
-        {mode === 'hook' && <Sfx at={0} src="ticks" volume={0.18} dur={70} />}
-        {mode === 'neeb' && <><Sfx at={0} src="ticks" volume={0.16} dur={c.neeb} /><Sfx at={c.neeb} src="stamp-thud" volume={0.3} /></>}
+        {mode === 'neeb' && <Sfx at={c.neeb} src="stamp-thud" volume={0.3} />}
         {mode === 'line' && <><Sfx at={c.own - 6} src="whoosh-air" volume={0.3} /><Sfx at={c.own + 6} src="shimmer" volume={0.25} /><Sfx at={c.sixty} src="pop" volume={0.3} /></>}
         {mode === 'which' && <><Sfx at={c.which} src="tick" volume={0.35} /><Sfx at={c.last - 4} src="stamp-thud" volume={0.3} /><Sfx at={c.last} src="riser-soft" volume={0.22} dur={28} fade={8} /></>}
       </Stage>
