@@ -7,10 +7,11 @@
 import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame } from 'remotion'
 import data from '../../data/aromatix.json'
 import { Watermark } from '../../engine/components/chrome'
-import { CartoonGuy, Doodle, ICONS, INK, OccasionCard, SpeechBubble, type Pose, type Prim } from '../../engine/components/doodle'
+import { CartoonGuy, Doodle, ICONS, INK, OccasionCard, SpeechBubble, type Prim } from '../../engine/components/doodle'
 import { DustBurst } from '../../engine/components/dust'
 import { Lineup } from '../../engine/components/lineup'
 import { Lines, type Card } from '../../engine/components/lines'
+import { FramedReel } from '../../engine/components/photo'
 import { CommentBox, PhoneMock, PriceTag, RankBars } from '../../engine/components/showcase'
 import { Bottle, Stage, aspect } from '../../engine/components/studio'
 import { font } from '../../engine/fonts'
@@ -25,8 +26,8 @@ const ramp = (f: number, a: number, b: number, e = inOut) => e(interpolate(f, [a
 const HL = { gold: '#f2d6a8', num: '#e6dccd', twist: ember[200], mint: '#cfe7d6', blue: '#cfe0ef' }
 const N = (s: string) => `img/notes/${s}.jpg`
 const CL = (s: string) => `clips/aromatix/${s}.mp4`
-const HEAD = 'img/aromatix/neeb-cut-1.png'
-const TALK: [string, string] = ['img/aromatix/neeb-cut-2.png', 'img/aromatix/neeb-cut-3.png']
+// his head (cut at the jaw, no neck), only in the opening (owner, 2026-12-05: the cartoon at the very beginning only)
+const HEAD = 'img/aromatix/neeb-head.png'
 const NEEB = '@aromatix.neeb'
 
 /** the ten, in the order the video walks them (the surprise last); tint = the bottle's colour */
@@ -46,6 +47,15 @@ const QMARK: Prim[] = [
   { t: 'poly', pts: [[60, 70], [70, 34], [104, 18], [140, 30], [150, 62], [132, 92], [104, 108], [100, 140]], w: 14, color: ember[500] },
   { t: 'circle', c: [100, 176], r: 9, fill: ember[500], w: 10, color: ember[500] },
 ]
+/** a drawn arrow from a to b, in frame coordinates (a Doodle box around the two points) */
+function ArrowDoodle({ a, b, at, seed }: { a: [number, number]; b: [number, number]; at: number; seed: number }) {
+  const size = Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1])) + 60
+  const cx = (a[0] + b[0]) / 2
+  const cy = (a[1] + b[1]) / 2
+  const k = 200 / size
+  const toBox = (p: [number, number]): [number, number] => [100 + (p[0] - cx) * k, 100 + (p[1] - cy) * k]
+  return <Doodle prims={ARROW(toBox(a), toBox(b))} x={cx} y={cy} size={size} at={at} draw={8} seed={seed} width={6 / Math.max(0.6, k * 0.9)} />
+}
 const ARROW = (a: [number, number], b: [number, number]): Prim[] => {
   const ang = Math.atan2(b[1] - a[1], b[0] - a[0])
   const h1: [number, number] = [b[0] - 22 * Math.cos(ang - 0.5), b[1] - 22 * Math.sin(ang - 0.5)]
@@ -77,7 +87,7 @@ interface NoteSpec { img: string; label: string; cue: string; nth?: number }
 interface OccSpec { icon: keyof typeof ICONS; label: string; cue: string; nth?: number; tone?: 'light' | 'warn'; prefix?: string }
 interface BottleSpec {
   index: number; captions: Card[]; notes: NoteSpec[]; occasions: OccSpec[]
-  clip?: string; talk?: { from: string; to: string }[]; poses?: { cue: string; nth?: number; pose: Pose }[]; extra?: (t: Record<string, number>) => React.ReactNode
+  clip?: string; extra?: (t: Record<string, number>) => React.ReactNode
   cues?: { key: string; cue: string; nth?: number }[]
 }
 
@@ -96,49 +106,48 @@ function makeBottle(spec: BottleSpec) {
     const T = useCues([
       ...spec.notes.map((n, i) => ({ key: 'n' + i, cue: n.cue, nth: n.nth })),
       ...spec.occasions.map((o, i) => ({ key: 'o' + i, cue: o.cue, nth: o.nth })),
-      ...(spec.talk ?? []).flatMap((t, i) => [{ key: 'tf' + i, cue: t.from }, { key: 'tt' + i, cue: t.to }]),
-      ...(spec.poses ?? []).map((p, i) => ({ key: 'p' + i, cue: p.cue, nth: p.nth })),
       ...(spec.cues ?? []),
     ])
     const slide = ramp(frame, 0, 14, out3)
-    const noteX = [210, 540, 870]
+    // layout (owner, 2026-12-05: nothing on top of the bottle): notes row y 720-910, bottle y 1020-1350, card below
+    const noteX = [200, 540, 880]
+    const bx = 540
     return (
       <Stage from="warm" to="neutral" t={0.15}>
         <AbsoluteFill style={{ background: `radial-gradient(ellipse 80% 45% at 50% 62%, ${L.tint}38, transparent 70%)` }} />
         <Rail index={spec.index} />
         {/* the bottle slides in across the table */}
         <div style={{ position: 'absolute', inset: 0, transform: `translateX(${(1 - slide) * 760}px) rotate(${(1 - slide) * 6}deg)`, transformOrigin: '50% 70%' }}>
-          <Bottle id={L.id} x={540} floor={1330} h={400} reflection={0.2} />
+          <Bottle id={L.id} x={bx} floor={1350} h={330} reflection={0.18} />
         </div>
-        {/* three note photos, each with a hand-drawn arrow to the bottle */}
+        {/* three note photos above, each with a drawn arrow that stops short of the bottle */}
         {spec.notes.map((n, i) => {
           const at = T['n' + i]
           const p = ramp(frame, at - 6, at + 6, out3)
           if (p <= 0) return null
           const x = noteX[i]
+          const end: [number, number] = [bx + (x - bx) * 0.32, 990]
           return (
             <div key={i}>
-              <div style={{ position: 'absolute', left: x - 95, top: 730 + (1 - p) * 40, width: 190, textAlign: 'center', opacity: p, transform: `scale(${0.7 + 0.3 * p})` }}>
-                <Img src={staticFile(n.img)} style={{ width: 150, height: 150, borderRadius: 999, objectFit: 'cover', border: '6px solid #fff', boxShadow: '0 20px 30px -18px rgba(40,25,10,.55)' }} />
-                <div style={{ marginTop: 4, fontFamily: font.sans, fontWeight: 750, fontSize: 30, color: INK, lineHeight: 1.05 }}>{n.label}</div>
+              <div style={{ position: 'absolute', left: x - 95, top: 720 + (1 - p) * 40, width: 190, textAlign: 'center', opacity: p, transform: `scale(${0.7 + 0.3 * p})` }}>
+                <Img src={staticFile(n.img)} style={{ width: 136, height: 136, borderRadius: 999, objectFit: 'cover', border: '6px solid #fff', boxShadow: '0 20px 30px -18px rgba(40,25,10,.55)' }} />
+                <div style={{ marginTop: 4, fontFamily: font.sans, fontWeight: 750, fontSize: 28, color: INK, lineHeight: 1.05 }}>{n.label}</div>
               </div>
-              {i !== 1 && <Doodle prims={ARROW([i === 0 ? 70 : 130, 20], [i === 0 ? 150 : 50, 120])} x={x + (i === 0 ? 90 : -90)} y={1010} size={150} at={at + 2} draw={8} seed={i + spec.index * 3} />}
+              {Math.abs(x - bx) > 60 && <ArrowDoodle a={[x + (bx - x) * 0.18, 925]} b={end} at={at + 2} seed={i + spec.index * 3} />}
             </div>
           )
         })}
         {spec.clip && (
           <Sequence from={6} durationInFrames={100} layout="none">
-            <div style={{ position: 'absolute', left: 790, top: 930, transform: `rotate(6deg) translateY(${(1 - ramp(frame, 6, 18, out3)) * 300}px)`, opacity: 1 - ramp(frame, 96, 106) }}>
+            <div style={{ position: 'absolute', left: 775, top: 950, transform: `rotate(5deg) translateY(${(1 - ramp(frame, 6, 18, out3)) * 300}px)`, opacity: 1 - ramp(frame, 96, 106) }}>
               <PhoneMock w={230} video={spec.clip} at={0} credit={NEEB} />
             </div>
           </Sequence>
         )}
-        <CartoonGuy head={HEAD} talkHeads={TALK} talk={(spec.talk ?? []).map((_, i) => [T['tf' + i], T['tt' + i] + 8] as [number, number])} x={170} y={1130} scale={0.95} at={4}
-          poses={[{ at: 0, pose: 'idle' as Pose }, ...(spec.poses ?? []).map((p, i) => ({ at: T['p' + i], pose: p.pose }))]} shirt={L.tint} />
         {spec.occasions.map((o, i) => {
           const at = T['o' + i]
           const next = spec.occasions[i + 1] ? T['o' + (i + 1)] : 99999
-          return frame < next - 2 ? <OccasionCard key={i} icon={o.icon} label={o.label} at={at} y={1450} tone={o.tone} prefix={o.prefix} /> : null
+          return frame < next - 2 ? <OccasionCard key={i} icon={o.icon} label={o.label} at={at} y={1500} tone={o.tone} prefix={o.prefix} /> : null
         })}
         {spec.extra?.(T)}
         <Lines cards={spec.captions} />
@@ -179,7 +188,7 @@ function Neeb() {
     <Stage from="warm" to="neutral" t={0.2}>
       <Lineup ids={IDS} at={-40} y={1380} h={260} gap={160} blur={16} top={4} />
       <AbsoluteFill style={{ background: 'rgba(251,248,243,.45)' }} />
-      <CartoonGuy head={HEAD} x={540} y={1060} scale={2.1} at={cNeeb - 6} poses={[{ at: 0, pose: 'wave' }]} shirt={ember[300]} />
+      <CartoonGuy head={HEAD} headAspect={1.29} x={540} y={1060} scale={2.1} at={cNeeb - 6} poses={[{ at: 0, pose: 'wave' }]} shirt={ember[300]} />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1500, textAlign: 'center', opacity: tag, transform: `rotate(-3deg) scale(${0.8 + 0.2 * tag})` }}>
         <span style={{ display: 'inline-block', padding: '14px 34px', borderRadius: 999, background: INK, color: '#fff', fontFamily: font.sans, fontWeight: 750, fontSize: 44 }}>{NEEB}</span>
       </div>
@@ -203,7 +212,7 @@ function Line() {
   return (
     <Stage from="warm" to="neutral" t={0.2}>
       <Lineup ids={IDS} at={-40} y={1400} h={260} gap={160} blur={16 * (1 - sharp)} top={4} />
-      <CartoonGuy head={HEAD} x={540} y={790} scale={1.15} at={0} poses={[{ at: 0, pose: 'wave' }, { at: cOwn, pose: 'present' }]} shirt={ember[300]} />
+      <FramedReel shots={[{ src: CL('an-reveal-1'), at: 0, credit: NEEB }]} end={240} at={-6} box={{ x: 290, y: 600, w: 500, h: 470 }} radius={36} />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1460, textAlign: 'center', opacity: pill, transform: `translateY(${(1 - pill) * 30}px)` }}>
         <span style={{ display: 'inline-block', padding: '12px 30px', borderRadius: 999, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 750, fontSize: 36, color: INK, letterSpacing: '0.06em' }}>AROMATIX × FRENCH AVENUE</span>
       </div>
@@ -231,8 +240,8 @@ function Which() {
       <Lineup ids={IDS} at={-40} y={1400} h={260} gap={160} top={4} />
       <div style={{ position: 'absolute', left: lastX - 90, top: 1120, width: 180, height: 290, borderRadius: 20, background: `rgba(43,38,34,${0.85 * hide})`, filter: 'blur(6px)' }} />
       {hide > 0.3 && <Doodle prims={QMARK} x={lastX} y={1250} size={170} at={cLast} draw={10} seed={9} />}
-      <CartoonGuy head={HEAD} x={300} y={830} scale={1.1} at={0} poses={[{ at: 0, pose: 'shrug' }, { at: cLast - 4, pose: 'point-right' }]} shirt={ember[300]} />
-      <SpeechBubble x={470} y={660} w={540} at={cLast} text="the last one will surprise you" size={40} />
+      <Doodle prims={QMARK} x={540} y={820} size={260} at={0} draw={14} amp={3} seed={5} />
+      <SpeechBubble x={430} y={880} w={560} at={cLast} text="the last one will surprise you" size={40} tail="right" />
       <Lines cards={[big('Which one?', 'which', HL.gold, 170)]} />
       <Watermark />
       <Sfx at={cWhich} src="tick" volume={0.4} />
@@ -245,58 +254,48 @@ function Which() {
 const Carnal = makeBottle({ index: 0, clip: CL('an-neeb-1'),
   captions: [big('Carnal Desire', 'Carnal', HL.twist, 150), big('never at the gym', 'never', HL.gold, 140)],
   notes: [{ img: N('raspberry'), label: 'Raspberry', cue: 'raspberry' }, { img: N('cotton-candy'), label: 'Cotton candy', cue: 'cotton' }, { img: N('oud'), label: 'Oud', cue: 'oud' }],
-  occasions: [{ icon: 'cold', label: 'cold-weather nights', cue: 'special' }, { icon: 'gym', label: 'the gym', cue: 'never', tone: 'warn', prefix: 'never at' }],
-  poses: [{ cue: 'never', pose: 'shrug' }] })
+  occasions: [{ icon: 'cold', label: 'cold-weather nights', cue: 'special' }, { icon: 'gym', label: 'the gym', cue: 'never', tone: 'warn', prefix: 'never at' }] })
 
 const Taboo = makeBottle({ index: 1, clip: CL('an-neeb-8'),
   captions: [big('Royal Taboo', 'Royal', HL.gold, 150), lead('his', 'his', '"compliment magnet"', 'compliment', HL.twist, 120), lead('he compares it to', 'He', 'Creed Centaurus', 'Creed', HL.num, 130)],
   notes: [{ img: N('cardamom'), label: 'Cardamom', cue: 'cardamom' }, { img: N('tobacco'), label: 'Tobacco', cue: 'tobacco' }, { img: N('vanilla'), label: 'Vanilla', cue: 'vanilla' }],
-  occasions: [{ icon: 'date', label: 'autumn date nights', cue: 'Autumn' }],
-  talk: [{ from: 'compliment', to: 'magnet' }], poses: [{ cue: 'compliment', pose: 'thumbs' }] })
+  occasions: [{ icon: 'date', label: 'autumn date nights', cue: 'Autumn' }] })
 
 const Xandal = makeBottle({ index: 2, clip: CL('an-neeb-3'),
   captions: [big('X Xandal', 'Ex', HL.gold, 160), big('Too sweet?', 'Too', HL.twist, 160)],
   notes: [{ img: N('vanilla'), label: 'Vanilla', cue: 'vanilla' }, { img: N('rum'), label: 'Rum', cue: 'rum' }, { img: N('chocolate'), label: 'Chocolate truffle', cue: 'chocolate' }],
-  occasions: [{ icon: 'cold', label: 'winter nights out', cue: 'Winter' }, { icon: 'sun', label: 'next: summer', cue: 'summer', prefix: 'coming up' }],
-  poses: [{ cue: 'Too', pose: 'shrug' }, { cue: 'next', pose: 'point-right' }] })
+  occasions: [{ icon: 'cold', label: 'winter nights out', cue: 'Winter' }, { icon: 'sun', label: 'next: summer', cue: 'summer', prefix: 'coming up' }] })
 
 const SunKissed = makeBottle({ index: 3, clip: CL('an-neeb-4'),
   captions: [big('Sun Kissed', 'Sun', HL.gold, 160), big('every vacation', 'every', HL.mint, 150)],
   notes: [{ img: N('pomelo'), label: 'Pomelo', cue: 'pomelo' }, { img: N('bitter-orange'), label: 'Bitter orange', cue: 'bitter' }, { img: N('aperol'), label: 'Spritz accord', cue: 'spritz' }],
-  occasions: [{ icon: 'sun', label: 'every vacation', cue: 'every', prefix: 'he packs it for' }],
-  poses: [{ cue: 'He', pose: 'thumbs' }] })
+  occasions: [{ icon: 'sun', label: 'every vacation', cue: 'every', prefix: 'he packs it for' }] })
 
 const Forbidden = makeBottle({ index: 4,
   captions: [big('Forbidden Fruit', 'Forbidden', HL.twist, 150), { segs: [{ t: 'in his words', cue: 'In' }, { t: '"fruit bubblegum"', big: true, hl: HL.gold, cue: 'fruit', nth: 2, br: true }], size: 130 }],
   notes: [{ img: N('red-apple'), label: 'Red apple', cue: 'red' }, { img: N('peach'), label: 'Peach', cue: 'peach' }, { img: N('amber'), label: 'Amber vanilla', cue: 'amber' }],
-  occasions: [{ icon: 'cocktail', label: 'luxury yacht vibes', cue: 'luxury', prefix: 'in his words' }],
-  talk: [{ from: 'words', to: 'vibes' }], poses: [{ cue: 'In', pose: 'present' }] })
+  occasions: [{ icon: 'cocktail', label: 'luxury yacht vibes', cue: 'luxury', prefix: 'in his words' }] })
 
 const TeasMe = makeBottle({ index: 5,
   captions: [big('Teas Me', 'Teas', HL.mint, 170), big('(yes, like tea)', 'Yes', HL.num, 120)],
   notes: [{ img: N('black-tea'), label: 'Black tea', cue: 'Black' }, { img: N('ginger'), label: 'Ginger', cue: 'ginger' }, { img: N('lime'), label: 'Lime', cue: 'lime' }],
-  occasions: [{ icon: 'crown', label: 'rich man vibes', cue: 'Rich', prefix: 'in his words' }],
-  talk: [{ from: 'Rich', to: 'it.' }], poses: [{ cue: 'Rich', pose: 'present' }] })
+  occasions: [{ icon: 'crown', label: 'rich man vibes', cue: 'Rich', prefix: 'in his words' }] })
 
 const Naughty = makeBottle({ index: 6, clip: CL('an-neeb-7'),
   captions: [big('Naughty Dates', 'Naughty', HL.twist, 150), big('a dessert', 'dessert', HL.gold, 150), big("the 3 he'd wear every day", 'Now', HL.mint, 120)],
   notes: [{ img: N('dates'), label: 'Dates', cue: 'dates', nth: 2 }, { img: N('caramel'), label: 'Caramel', cue: 'caramel' }, { img: N('coffee'), label: 'Coffee', cue: 'coffee' }],
-  occasions: [{ icon: 'heart', label: 'a Dubai date pudding', cue: 'pudding', prefix: 'inspired by' }, { icon: 'daily', label: 'the everyday three', cue: 'Now', prefix: 'coming up' }],
-  poses: [{ cue: 'Now', pose: 'point-right' }] })
+  occasions: [{ icon: 'heart', label: 'a Dubai date pudding', cue: 'pudding', prefix: 'inspired by' }, { icon: 'daily', label: 'the everyday three', cue: 'Now', prefix: 'coming up' }] })
 
 const Magnetiq = makeBottle({ index: 7, clip: CL('an-neeb-5'),
   captions: [big('Magnetiq', 'Magnetiq', HL.blue, 170), lead('his', 'His', '"perfect everyday"', 'perfect', HL.gold, 130)],
   notes: [{ img: N('clean-notes'), label: 'Fresh laundry', cue: 'fresh' }, { img: N('lavender'), label: 'Lavender', cue: 'lavender' }, { img: N('iris'), label: 'Iris', cue: 'iris' }],
-  occasions: [{ icon: 'daily', label: 'gym · office · date', cue: 'gym', prefix: 'every day:' }],
-  talk: [{ from: 'His', to: 'everyday' }], poses: [{ cue: 'His', pose: 'thumbs' }] })
+  occasions: [{ icon: 'daily', label: 'gym · office · date', cue: 'gym', prefix: 'every day:' }] })
 
 const Frostbite = makeBottle({ index: 8, clip: CL('an-frost-1'),
   captions: [big('Frostbite', 'Frostbite', HL.blue, 170), lead('in his words', 'Like', '"a fresh haircut"', 'fresh', HL.mint, 130), lead('out of 5,500 bottles', 'Out', 'his top 5 of all time', 'top', HL.twist, 120)],
   notes: [{ img: N('mango'), label: 'Mango', cue: 'mango' }, { img: N('blueberry'), label: 'Blueberry', cue: 'blueberry' }, { img: N('lavender'), label: 'Lavender', cue: 'lavender' }],
   occasions: [{ icon: 'office', label: 'school · the office', cue: 'school' }, { icon: 'crown', label: 'his top 5, ever', cue: 'top', prefix: 'of 5,500 bottles' }],
-  talk: [{ from: 'Like', to: 'haircut' }], poses: [{ cue: 'Like', pose: 'thumbs' }, { cue: 'top', pose: 'present' }],
-  cues: [{ key: 'top', cue: 'top' }],
-  extra: (T) => <Doodle prims={ICONS.crown} x={170} y={880} size={130} at={T.top} draw={10} seed={11} /> })
+  cues: [{ key: 'top', cue: 'top' }] })
 
 // ------------------------------------------------------------------------------------------------ 10. the surprise: Platine Blanc
 const Phase1 = makeBottle({ index: 9, clip: CL('an-spray-1'), captions: [],
@@ -317,9 +316,8 @@ function Platine({ dur }: { dur: number }) {
         <Stage from="warm" to="neutral" t={0.3} style={{ opacity: phase2 }}>
           <AbsoluteFill style={{ background: `radial-gradient(ellipse 80% 45% at 50% 62%, ${P.tint}44, transparent 70%)` }} />
           <div style={{ opacity: 1 - phase3, filter: phase3 > 0 ? `blur(${phase3 * 10}px)` : undefined }}>
-            <Bottle id={P.id} x={720} floor={1380} h={480} reflection={0.2} />
-            <CartoonGuy head={HEAD} x={300} y={1060} scale={1.5} at={T.perf - 6} poses={[{ at: 0, pose: 'shrug' }, { at: T.neeb, pose: 'thumbs' }]} shirt={P.tint} />
-            <Doodle prims={ICONS.crown} x={300} y={690} size={170} at={T.neeb} draw={10} seed={21} />
+            <Bottle id={P.id} x={540} floor={1380} h={480} reflection={0.2} />
+            <Doodle prims={ICONS.crown} x={540} y={800} size={190} at={T.neeb} draw={10} seed={21} />
             <div style={{ position: 'absolute', left: 0, right: 0, top: 1460, textAlign: 'center', opacity: ramp(frame, T.neeb - 2, T.neeb + 8, out3), transform: `rotate(-3deg) scale(${interpolate(frame, [T.neeb - 2, T.neeb + 4, T.neeb + 10], [1.6, 0.95, 1], clamp)})` }}>
               <span style={{ display: 'inline-block', padding: '16px 34px', borderRadius: 18, border: `6px solid ${ember[600]}`, background: '#fff', fontFamily: font.sans, fontWeight: 800, fontSize: 44, color: ember[600] }}>PERFUMER: MUNEEB ALWAZEER</span>
             </div>

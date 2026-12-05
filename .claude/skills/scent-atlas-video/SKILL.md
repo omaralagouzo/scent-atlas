@@ -429,7 +429,10 @@ Every episode of a series:
     clones, so "compared to" only where he says it (Royal Taboo ~ Creed Centaurus).
   - Ten products run long (~97 s at tempo 1.3 with trimmed lines). For a line of more than ~6, keep every product
     line to one note trio + one occasion.
-  - Head cutouts: crop the cutout to the chin and give `CartoonGuy` its aspect so the drawn body shows below it.
+  - Owner on v1: the cartoon was "way too much": a creator's cartoon is a cameo for the opening only, never a recurring
+    guide. Head cutouts stop at the jaw (mask the neck off), and nothing may sit on a product: notes row, bottle and
+    card each get their own band (y 720-910 / 1020-1350 / 1390-1610), arrows stop short of the bottle, and a side clip
+    never pushes the bottle off centre (it leaves when the clip ends).
 
 - **2026-12-04. Behind the Nose #2: Fragrance Flan (first video in the safe-zone layout).**
   - Owner: full top-to-bottom visuals fight the Reels / TikTok layout (dead space, the apps' caption and buttons
