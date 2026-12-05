@@ -22,6 +22,7 @@ import { beats as twinsSauvage } from './stories/twins-sauvage'
 import { beats as twinsAngelsShare } from './stories/twins-angels-share'
 import { beats as twinsUltraMale } from './stories/twins-ultra-male'
 import { beats as twinsAlthair } from './stories/twins-althair'
+import { hookVariants as althairHooks } from './stories/althair-hooks'
 import { beats as twinsGoodGirl } from './stories/twins-good-girl'
 import { beats as flan } from './stories/flan'
 import { beats as axLab } from './stories/ax-lab'
@@ -89,6 +90,7 @@ export function Root() {
       {storyComposition('twins-angels-share', twinsAngelsShare)}
       {storyComposition('twins-ultra-male', twinsUltraMale)}
       {storyComposition('twins-althair', twinsAlthair)}
+      {Object.entries(althairHooks).map(([k, b]) => storyComposition(`althair-hook-${k}`, b))}
       {storyComposition('twins-good-girl', twinsGoodGirl)}
       {storyComposition('flan', flan)}
       {storyComposition('ax-lab', axLab)}

@@ -416,6 +416,20 @@ Every episode of a series:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-05. Trial reels: five new intros on the Althaïr twins video** (`althair-hooks`, `althair-hook-a`…`e`).
+  - Owner: Althaïr "did extremely well"; post it again as trial reels (non-followers) with five different visual hooks +
+    super hooks, the rest of the video unchanged. Built as variants: two new intro beats (`hook`, `super`, a `cut`
+    between them so the scene carries on) + the original beats from `origin` on (`althair.slice(...)`); each variant's
+    voice folder gets the original clips copied and only `hook,super` recorded (`voiceover.mts --only`).
+  - The super hook must end on the name, because the original `origin` line starts "It launched…".
+  - The best new angles came from the catalogue again: twins within an original's first three years (Althaïr 23, the
+    most of any perfume; Sauvage 7; BR540 2) and the most-copied release since 2021 (Althaïr 27 > Sauvage Elixir 24).
+    Other angles: a shell game ("one of these is the original"), the industry line ("you've made it when everyone makes
+    their own version"), the viewer's shelf ("got a vanilla from French Avenue, Lattafa or Afnan?").
+  - Frame 0 of every intro shows the bottles already standing (no fade-in from an empty stage); a still at frame 0
+    caught four intros opening empty.
+  - Whisper hears "Althaïr" as "Al Dair" on some takes; re-take until it reads "Altaïr" (the original's take).
+
 - **2026-12-05. "Which Aromatix should you get?" (the whole line, cartoon Neeb).**
   - Owner brief: the whole line, where each bottle shines and its prominent notes; open on the blurred lineup ("have
     you heard the name Aromatix?"), twist to Neeb ("you might think we mean Neeb"), then "the last one will surprise
