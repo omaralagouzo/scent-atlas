@@ -286,6 +286,13 @@ Every episode of a series:
   their quotes. `SpeechBubble`: a drawn bubble.
 - `Lineup` (`lineup.tsx`): a brand's line on a two-tier glass shelf; `blur` for a mystery, `focus` for one bottle.
 
+**Behind the Nose kit** (`stories/nose/kit.tsx`, 2026-12-06): every creator episode is a list of kit beats.
+- `reelBeat` (their clips and stills in a `FramedReel` card, cut on cue words; `pills` sit at y 1410, above the clip
+  credit; `stamp`, `dust`, `note`), `seriesBeat`, `montageBeat` (cold open and catchphrase hits in their own voice,
+  the word stamped; words over 18 characters shrink to 96 px), `profileBeat` (a cropped stats strip of their profile,
+  `srcW` = its pixel width, rings on the counts), `tasteBeat` (note chips with yes / no), `shelfBeat` (their bottles
+  as cutouts), `appBeat` (smells-like in the phone), `ctaBeat` (the ask, the last beat).
+
 **Signature** (`dust.tsx`, `dusttext.tsx`)
 - `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
 - Ember only, never glowing, 2-3 moments a video.
@@ -443,6 +450,26 @@ Every episode of a series:
   - A brand clip with burned-in subtitles that say the line (Chanel's "the last shade of blue before becoming black")
     gets no caption card of ours: two copies of the same words read as clutter.
   - 16:9 film clips (Layton's) go in `contain`; they read small, so keep them to one shot per peak.
+
+- **2026-12-06. Behind the Nose #3-#7: Noel Deyzel, Top Frag, ScentTakes, Jaysmellys, Andrés Croxatto (five at once).**
+  - Owner brief: "just like we did a video for Flan". Built the Flan layout once as a kit (`stories/nose/kit.tsx`) so
+    each episode is a short config of beats; five research agents ran in parallel (facts, clips, stills, profile
+    captures, catalogue ids, an avoid list each), then script → voice → Whisper → cue check → stills → render.
+  - Every episode opens cold on the creator's own voice (`montageBeat`: "If you're new to smelling good…", "Frag off.
+    Go.", "Top 10 longest lasting…", "rizz in a bottle", "¡espectacular!"), then the narrator names them.
+  - Profile captures read too small as a whole header in the card: crop to the handle + stats strip (`srcW` = its
+    width) and ring the counts; keep the masked bio out of the crop.
+  - A catchphrase in the middle of a clip: Whisper word timestamps, then cut a tight copy (`stk-iec-*`, listed in
+    media.json with the shifted start) so the montage hit starts on the phrase.
+  - Rule 2 again: Top Frag's favourite inspired scent carries a myth name on its label and in their caption, so the
+    beat shows the original it is inspired by and says only "Velixir's take on California Dream".
+  - Stills found: a YouTube thumbnail cover-cropped to "AGRANCES… FOR EVE" (use `contain` for every 16:9 thumbnail),
+    pills sitting on the clip credit (moved to y 1410), montage words wrapping onto the card (shorter words, or 96 px).
+  - Disk: every render leaves a ~0.9 GB webpack bundle in /tmp (95 of them filled the disk mid-render). Delete
+    `/tmp/remotion-webpack-bundle-*` only when no render is running: deleting a live bundle kills that render
+    ("Error loading image… Failed 3 times").
+  - Names: ScentTakes' surname is on her award card, but an unverified link to another person of that name exists,
+    so the voice never says it; Top Frag's hosts' names are not public.
 
 - **2026-12-05. "Which Aromatix should you get?" (the whole line, cartoon Neeb).**
   - Owner brief: the whole line, where each bottle shines and its prominent notes; open on the blurred lineup ("have

@@ -1,0 +1,160 @@
+{
+  "_doc": "Third-party media for Behind the Nose: ScentTakes (Michelle Behennah, @scenttakes), researched 2026-12-06: her own TikTok clips (credited on screen), re-fetched by scripts/fetch_media.py. audio:true = her 'in my entire collection' line (stk-count-1, stk-marfa-collection, stk-chanel-comete, stk-paris-bottle) and the hook line. Stills saved by hand to public/img/scenttakes/ (credits.jsonl): profile captures (email not shown), YouTube thumbnails, ScentXplore award card, Kurkdjian and Selena Gomez photo-post covers, bottle packshots. Avoided: other creators' faces (Eau Yes Daddy, Rafa), the Selena interview's health and engagement remarks, dupe/'same thing' lines, sponsored-ad clips. Files are not committed.",
+  "clips": [
+    {
+      "id": "stk-hook-top10",
+      "url": "https://www.tiktok.com/@scenttakes/video/7496980685165530414",
+      "start": 0.0,
+      "dur": 3.2,
+      "credit": "@scenttakes",
+      "audio": true
+    },
+    {
+      "id": "stk-count-10",
+      "url": "https://www.tiktok.com/@scenttakes/video/7496980685165530414",
+      "start": 10.2,
+      "dur": 2.6,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-count-1",
+      "url": "https://www.tiktok.com/@scenttakes/video/7496980685165530414",
+      "start": 163.6,
+      "dur": 4.0,
+      "credit": "@scenttakes",
+      "audio": true
+    },
+    {
+      "id": "stk-first-post",
+      "url": "https://www.tiktok.com/@scenttakes/video/7374810854438538538",
+      "start": 3.2,
+      "dur": 2.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-compliments-2024",
+      "url": "https://www.tiktok.com/@scenttakes/video/7409065182346956062",
+      "start": 29.0,
+      "dur": 3.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-bianco-latte",
+      "url": "https://www.tiktok.com/@scenttakes/video/7409065182346956062",
+      "start": 92.0,
+      "dur": 3.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-100k-thanks",
+      "url": "https://www.tiktok.com/@scenttakes/video/7498474313176075562",
+      "start": 6.0,
+      "dur": 3.2,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-collection-1",
+      "url": "https://www.tiktok.com/@scenttakes/video/7443176906285108526",
+      "start": 0.0,
+      "dur": 3.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-collection-2",
+      "url": "https://www.tiktok.com/@scenttakes/video/7443176906285108526",
+      "start": 12.0,
+      "dur": 3.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-spray",
+      "url": "https://www.tiktok.com/@scenttakes/video/7492569089815383342",
+      "start": 40.3,
+      "dur": 3.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-fav-brand",
+      "url": "https://www.tiktok.com/@scenttakes/video/7531842368731909389",
+      "start": 5.0,
+      "dur": 3.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-vanilla-1",
+      "url": "https://www.tiktok.com/@scenttakes/video/7593806493686713613",
+      "start": 93.8,
+      "dur": 2.8,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-marfa-collection",
+      "url": "https://www.tiktok.com/@scenttakes/video/7708826309291429134",
+      "start": 112.9,
+      "dur": 3.0,
+      "credit": "@scenttakes",
+      "audio": true
+    },
+    {
+      "id": "stk-chanel-comete",
+      "url": "https://www.tiktok.com/@scenttakes/video/7710008102971641101",
+      "start": 20.0,
+      "dur": 3.9,
+      "credit": "@scenttakes",
+      "audio": true
+    },
+    {
+      "id": "stk-chanel-no5",
+      "url": "https://www.tiktok.com/@scenttakes/video/7710008102971641101",
+      "start": 86.0,
+      "dur": 3.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-paris-awards",
+      "url": "https://www.tiktok.com/@scenttakes/video/7680963761988996366",
+      "start": 0.0,
+      "dur": 3.5,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-paris-bottle",
+      "url": "https://www.tiktok.com/@scenttakes/video/7680963761988996366",
+      "start": 23.8,
+      "dur": 2.8,
+      "credit": "@scenttakes",
+      "audio": true
+    },
+    {
+      "id": "stk-selena-talk",
+      "url": "https://www.tiktok.com/@scenttakes/video/7536266797058755895",
+      "start": 282.2,
+      "dur": 4.0,
+      "credit": "@scenttakes"
+    },
+    {
+      "id": "stk-iec-marfa",
+      "url": "https://www.tiktok.com/@scenttakes/video/7708826309291429134",
+      "start": 114.35,
+      "dur": 1.55,
+      "credit": "@scenttakes",
+      "audio": true
+    },
+    {
+      "id": "stk-iec-comete",
+      "url": "https://www.tiktok.com/@scenttakes/video/7710008102971641101",
+      "start": 22.6,
+      "dur": 1.35,
+      "credit": "@scenttakes",
+      "audio": true
+    },
+    {
+      "id": "stk-iec-paris",
+      "url": "https://www.tiktok.com/@scenttakes/video/7680963761988996366",
+      "start": 25.05,
+      "dur": 1.45,
+      "credit": "@scenttakes",
+      "audio": true
+    }
+  ]
+}

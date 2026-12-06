@@ -1,0 +1,149 @@
+{
+ "_doc": "Third-party media for Behind the Nose: Jaysmellys (2026-12-06): his own TikTok @jaysmellys clips (credited on screen), re-fetched by scripts/fetch_media.py; audio kept only on his 'in a bottle' lines and 'This is our bottle of Blonde Amber'. Stills (brand packshots, YouTube thumbnails, frames from his TikToks, profile captures with the management email masked) saved by hand to public/img/jaysmellys/ with credits.jsonl. Avoided: his 'fragrances I hate' / worst-of videos, crude lines, clips with TJTalksScents or other people's faces, the 2025 personal-story video, non-fragrance lifestyle videos. Files are not committed.",
+ "clips": [
+  {
+   "id": "js-rizz",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7501641733722082582",
+   "start": 0.0,
+   "dur": 1.6,
+   "credit": "@jaysmellys",
+   "audio": true
+  },
+  {
+   "id": "js-swy-parfum",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7501641733722082582",
+   "start": 9.6,
+   "dur": 2.0,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-first-azzaro",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7279004413379775776",
+   "start": 2.0,
+   "dur": 2.2,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-first-azzaro-2",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7279004413379775776",
+   "start": 37.5,
+   "dur": 2.0,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-turn",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7394016073135246625",
+   "start": 0.3,
+   "dur": 2.5,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-date-night",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7390054058637282592",
+   "start": 20.5,
+   "dur": 2.3,
+   "credit": "@jaysmellys",
+   "audio": true
+  },
+  {
+   "id": "js-holiday",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7399691159838215457",
+   "start": 24.45,
+   "dur": 1.95,
+   "credit": "@jaysmellys",
+   "audio": true
+  },
+  {
+   "id": "js-event",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7400882955360488736",
+   "start": 0.3,
+   "dur": 2.5,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-event-2",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7400882955360488736",
+   "start": 25.8,
+   "dur": 2.0,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-top10-intro",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7565965192899595542",
+   "start": 0.0,
+   "dur": 2.2,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-ingenious-ginger",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7565965192899595542",
+   "start": 26.8,
+   "dur": 1.6,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-musk-therapy",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7565965192899595542",
+   "start": 76.9,
+   "dur": 1.6,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-apple-brandy",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7469869218637417761",
+   "start": 24.0,
+   "dur": 1.8,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-blonde-amber-unbox",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7521805726591765782",
+   "start": 37.3,
+   "dur": 2.5,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-blonde-amber-bottle",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7521805726591765782",
+   "start": 41.0,
+   "dur": 1.6,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-blonde-amber-ours",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7521805726591765782",
+   "start": 85.85,
+   "dur": 2.5,
+   "credit": "@jaysmellys",
+   "audio": true
+  },
+  {
+   "id": "js-lost-in-paris",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7634600273951984918",
+   "start": 42.55,
+   "dur": 1.6,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-collection-intro",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7571160260807789846",
+   "start": 0.0,
+   "dur": 2.0,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-collection",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7571160260807789846",
+   "start": 86.0,
+   "dur": 3.0,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-300k",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7608637274087165186",
+   "start": 0.0,
+   "dur": 2.5,
+   "credit": "@jaysmellys"
+  }
+ ]
+}

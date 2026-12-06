@@ -1,0 +1,149 @@
+{
+ "_doc": "Third-party media for Behind the Nose: Top Frag (researched 2026-12-06): clips from their own TikTok @topfrag.official (credited on screen), re-fetched by scripts/fetch_media.py; the four tf-say-* clips keep their sound (each series opens with its name shouted). Stills (YouTube thumbnails, bottle-in-hand frames from their Top 10 video, profile captures with the contact email masked) saved by hand to public/img/topfrag/ with credits.jsonl. Avoided: 'Speaking Out' and 'Can fragrance influencers be trusted' videos, roast/hot-take videos, the Mosque/Dump Frag Wars, captions with Creed misspelt 'Crood', other creators' faces. Files are not committed.",
+ "clips": [
+  {
+   "id": "tf-say-fragoff",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7562596314865863954",
+   "start": 0.0,
+   "dur": 2.0,
+   "credit": "@topfrag.official",
+   "audio": true
+  },
+  {
+   "id": "tf-say-fragwars",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7697926996709362965",
+   "start": 0.0,
+   "dur": 1.8,
+   "credit": "@topfrag.official",
+   "audio": true
+  },
+  {
+   "id": "tf-say-lockedin",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7657089559800450321",
+   "start": 0.0,
+   "dur": 1.6,
+   "credit": "@topfrag.official",
+   "audio": true
+  },
+  {
+   "id": "tf-say-layerup",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7661560303145979152",
+   "start": 0.0,
+   "dur": 1.5,
+   "credit": "@topfrag.official",
+   "audio": true
+  },
+  {
+   "id": "tf-fragoff-1",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7617419132140588305",
+   "start": 0.3,
+   "dur": 2.5,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-fragoff-2",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7617419132140588305",
+   "start": 52.8,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-fragoff-3",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7609255974431477008",
+   "start": 2.0,
+   "dur": 2.5,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-fragoff-win",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7609255974431477008",
+   "start": 88.6,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-first-video",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7562226476360240402",
+   "start": 6.6,
+   "dur": 2.4,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-bestlv",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7697926996709362965",
+   "start": 1.9,
+   "dur": 2.6,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-blind-unboxing",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7654498475022748944",
+   "start": 9.0,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-top10-intro",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7714275379866832148",
+   "start": 0.8,
+   "dur": 2.4,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-top10-imagination",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7714275379866832148",
+   "start": 163.8,
+   "dur": 2.6,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-top10-animalique",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7714275379866832148",
+   "start": 169.2,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-top10-calidream",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7714275379866832148",
+   "start": 36.6,
+   "dur": 2.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-top10-myriad",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7714275379866832148",
+   "start": 102.3,
+   "dur": 2.8,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-top10-santal",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7714275379866832148",
+   "start": 142.3,
+   "dur": 2.2,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-persephone",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7674541605579279637",
+   "start": 21.2,
+   "dur": 2.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-rayhaan",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7696919160613244166",
+   "start": 0.0,
+   "dur": 2.6,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-100k",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7702744102030380294",
+   "start": 0.3,
+   "dur": 2.2,
+   "credit": "@topfrag.official"
+  }
+ ]
+}

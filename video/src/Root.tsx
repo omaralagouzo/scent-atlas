@@ -27,6 +27,11 @@ import { beats as twinsBleu } from './stories/twins-bleu-de-chanel'
 import { beats as twinsLeMaleElixir } from './stories/twins-le-male-elixir'
 import { beats as twinsLayton } from './stories/twins-layton'
 import { beats as twinsTygar } from './stories/twins-tygar'
+import { beats as jaysmellys } from './stories/jaysmellys'
+import { beats as topfrag } from './stories/topfrag'
+import { beats as noelDeyzel } from './stories/noel-deyzel'
+import { beats as scenttakes } from './stories/scenttakes'
+import { beats as andresperfumeman } from './stories/andresperfumeman'
 import { hookVariants as althairHooks } from './stories/althair-hooks'
 import { beats as twinsGoodGirl } from './stories/twins-good-girl'
 import { beats as flan } from './stories/flan'
@@ -100,6 +105,11 @@ export function Root() {
       {storyComposition('twins-le-male-elixir', twinsLeMaleElixir)}
       {storyComposition('twins-layton', twinsLayton)}
       {storyComposition('twins-tygar', twinsTygar)}
+      {storyComposition('jaysmellys', jaysmellys)}
+      {storyComposition('topfrag', topfrag)}
+      {storyComposition('noel-deyzel', noelDeyzel)}
+      {storyComposition('scenttakes', scenttakes)}
+      {storyComposition('andresperfumeman', andresperfumeman)}
       {Object.entries(althairHooks).map(([k, b]) => storyComposition(`althair-hook-${k}`, b))}
       {storyComposition('twins-good-girl', twinsGoodGirl)}
       {storyComposition('flan', flan)}

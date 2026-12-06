@@ -1,0 +1,162 @@
+{
+ "_doc": "Third-party media for Behind the Nose Ep 3 (2026-12-06): Noel Deyzel's own fragrance TikTok @noeldeyzel_fragrance (credited on screen), re-fetched by scripts/fetch_media.py; stills (Amouage and Orto Parisi packshots, YouTube thumbnails of @noeldeyzelfragrances, profile captures with the management email masked) saved by hand to public/img/noel-deyzel/ with credits.jsonl. Avoided: the 2026 account suspension / Nobilis dispute, the WhatsApp-fragrance video, steroid/health topics from the fitness channel, price overlays, clips with crude captions, Jeremy Fragrance meet-up (other face + religious pendant). nd-my-decision keeps his voice ('Decision is my decision'). Files are not committed.",
+ "clips": [
+  {
+   "id": "nd-new-to-smelling-good-1",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7524720496756247822",
+   "start": 0.0,
+   "dur": 1.45,
+   "credit": "@noeldeyzel_fragrance",
+   "audio": true
+  },
+  {
+   "id": "nd-new-to-smelling-good-2",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7578223601594273038",
+   "start": 0.0,
+   "dur": 1.25,
+   "credit": "@noeldeyzel_fragrance",
+   "audio": true
+  },
+  {
+   "id": "nd-welcome",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7518377411570830605",
+   "start": 1.6,
+   "dur": 2.6,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-welcome-flan",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7518377411570830605",
+   "start": 7.2,
+   "dur": 2.8,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-50k",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7518533078394981687",
+   "start": 7.0,
+   "dur": 2.6,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-origin-fahrenheit",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7518747804089486647",
+   "start": 11.6,
+   "dur": 3.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-gym-ysl",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7521090439231884557",
+   "start": 7.6,
+   "dur": 1.6,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-gym-sniff",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7521090439231884557",
+   "start": 18.6,
+   "dur": 3.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-legday",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7522564804070985015",
+   "start": 11.0,
+   "dur": 2.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-outlands-bottle",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7539307579164429623",
+   "start": 12.3,
+   "dur": 2.2,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-outlands-spray",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7539307579164429623",
+   "start": 25.2,
+   "dur": 3.6,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-outlands-crowd",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7539307579164429623",
+   "start": 45.4,
+   "dur": 2.4,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-outlands-after",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7539307579164429623",
+   "start": 60.0,
+   "dur": 3.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-decision-fav",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7682440288018763021",
+   "start": 3.2,
+   "dur": 2.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-decision-spray",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7682440288018763021",
+   "start": 39.4,
+   "dur": 3.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-my-decision",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7668716312348183821",
+   "start": 72.4,
+   "dur": 3.2,
+   "credit": "@noeldeyzel_fragrance",
+   "audio": true
+  },
+  {
+   "id": "nd-top5",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7619403385300634894",
+   "start": 0.6,
+   "dur": 2.4,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-orto-unbox",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7678388706868301087",
+   "start": 9.2,
+   "dur": 3.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-orto-bergamask",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7678388706868301087",
+   "start": 35.8,
+   "dur": 2.6,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-boa",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7698400772966321439",
+   "start": 8.0,
+   "dur": 3.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-riiffs-lunar",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7713323552308464910",
+   "start": 2.8,
+   "dur": 3.0,
+   "credit": "@noeldeyzel_fragrance"
+  },
+  {
+   "id": "nd-armani",
+   "url": "https://www.tiktok.com/@noeldeyzel_fragrance/video/7551832674671906103",
+   "start": 5.1,
+   "dur": 1.7,
+   "credit": "@noeldeyzel_fragrance"
+  }
+ ]
+}

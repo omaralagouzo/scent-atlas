@@ -91,7 +91,7 @@ export function reelBeat(id: string, vo: string, cfg: ReelCfg, first = false): B
       <Stage from="warm" to="neutral" t={0.2}>
         <FramedReel shots={shots} end={dur} at={first ? 0 : -12} box={box} />
         {cfg.note && <Note x={150} y={1180} w={780} rot={-2} at={noteT} quote={cfg.note.quote} by={cfg.note.by} />}
-        {(cfg.pills ?? []).map((p, i) => <Pill key={i} text={p.text} at={pillT[i]} top={p.top} tone={p.tone} />)}
+        {(cfg.pills ?? []).map((p, i) => <Pill key={i} text={p.text} at={pillT[i]} top={p.top ?? 1410} tone={p.tone} />)}
         {cfg.stamp && <Stamp text={cfg.stamp.text} at={stampT} top={cfg.stamp.top} />}
         {cfg.dust && <DustBurst x={540} y={1240} start={dustT} count={200} radius={300} />}
         <Lines cards={cfg.lines} />
@@ -128,8 +128,8 @@ export function seriesBeat(vo: string, cfg: { episode: number; name: At; clip: s
 }
 
 // ------------------------------------------------------------------------------------------------ their page today
-/** profile captures sliding in, with ember rings on the counts (ring boxes in the capture's own pixels at 1030 wide) */
-export interface ProfileCard { src: string; when: At; top: number; width?: number; rings: { x: number; y: number; w: number; h: number; when: At }[] }
+/** profile captures sliding in, with ember rings on the counts (ring boxes in the capture's own pixels) */
+export interface ProfileCard { src: string; when: At; top: number; width?: number; /** the capture's pixel width (ring boxes are in its pixels) */ srcW?: number; rings: { x: number; y: number; w: number; h: number; when: At }[] }
 export function profileBeat(vo: string, cfg: { cards: ProfileCard[]; lines: Card[]; sfx?: { src: string; when: At; volume?: number; dur?: number }[] }): Beat {
   function Profile() {
     const frame = useCurrentFrame()
@@ -141,7 +141,7 @@ export function profileBeat(vo: string, cfg: { cards: ProfileCard[]; lines: Card
       <Stage from="neutral" to="warm" t={0.3}>
         {cfg.cards.map((c, i) => {
           const W = c.width ?? 900
-          const s = W / 1030
+          const s = W / (c.srcW ?? 1030)
           const p = ramp(frame, cardT[i] - 8, cardT[i] + 6, out3)
           return (
             <div key={i} style={{ position: 'absolute', left: 540 - W / 2, top: c.top, width: W, opacity: p, transform: `translateY(${(1 - p) * 160}px)` }}>
@@ -231,7 +231,7 @@ export function shelfBeat(id: string, vo: string, cfg: { bottles: { id: number; 
 
 // ------------------------------------------------------------------------------------------------ catchphrase montage (their voice)
 /** a run of short hits of them saying it, each with the word stamped; plays the clips' own sound (media.json "audio": true) */
-export function montageBeat(id: string, cfg: { hits: { src: string; len: number; zoom?: [number, number]; focus?: string }[]; word: string; credit: string; vo?: string }): Beat {
+export function montageBeat(id: string, cfg: { hits: { src: string; len: number; zoom?: [number, number]; focus?: string; word?: string }[]; word: string; credit: string; vo?: string }): Beat {
   const total = cfg.hits.reduce((a, h) => a + h.len, 0)
   function Montage() {
     const frame = useCurrentFrame()
@@ -251,8 +251,8 @@ export function montageBeat(id: string, cfg: { hits: { src: string; len: number;
           const last = i === hits.length - 1
           return p > 0 ? (
             <div key={'t' + i} style={{ position: 'absolute', left: 60, right: 60, top: 330, textAlign: 'center', opacity: p, transform: `scale(${s}) rotate(${i % 2 ? 3 : -3}deg)` }}>
-              <span style={{ fontFamily: font.sans, fontWeight: 800, fontSize: last ? 130 : 104, letterSpacing: '-0.03em', color: '#fff', WebkitTextStroke: `4px ${ember[600]}`,
-                textShadow: '0 12px 30px rgba(0,0,0,.35)' }}>{cfg.word}</span>
+              <span style={{ fontFamily: font.sans, fontWeight: 800, fontSize: (h.word ?? cfg.word).length > 18 ? 96 : last ? 130 : 110, lineHeight: 1.05, letterSpacing: '-0.03em', color: ember[600],
+                textShadow: '0 4px 0 #fff, 0 16px 34px rgba(60,30,10,.25)' }}>{h.word ?? cfg.word}</span>
             </div>
           ) : null
         })}
@@ -295,7 +295,7 @@ export function ctaBeat(vo: string, cfg: { comment: At; text: string; clip: stri
       <Stage from="warm">
         <Particles kind="mist" count={30} seed={8} start={0} area={[100, 700, 980, 1400]} opacity={0.5} />
         <CommentBox x={90} y={660} w={900} word={cfg.text} at={cComment} post={cComment + 26} handle="@you" />
-        <FramedReel shots={[{ src: cfg.clip, at: 0, credit: cfg.credit }]} end={160} at={-12} box={{ x: 290, y: 960, w: 500, h: 560 }} radius={36} />
+        <FramedReel shots={[{ src: cfg.clip, at: 0, credit: cfg.credit }]} end={160} at={-12} box={{ x: 300, y: 1000, w: 480, h: 540 }} radius={36} />
         <Lines cards={cfg.lines} />
         <Watermark />
         <Sfx at={cComment + 26} src="pop" volume={0.35} />

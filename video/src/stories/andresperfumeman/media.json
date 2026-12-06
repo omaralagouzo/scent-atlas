@@ -1,0 +1,150 @@
+{
+ "_doc": "Third-party media for Behind the Nose: Andrés Croxatto (@andresperfumeman, 2026-12-06): his own TikTok clips (credited on screen), re-fetched by scripts/fetch_media.py; 'audio' clips carry his catchphrases ('Señores', 'espectacular', 'wow'). Stills (YouTube thumbnails of @AndresPerfumeMan, Croxatto packshots, fimgs bottle photos, profile captures) saved by hand to public/img/andresperfumeman/ with credits.jsonl. Avoided: the 'No compres estos perfumes' / 'don't buy' videos and anything negative about a brand, the AliExpress video, religious and family/personal-life material (incl. his ACI Prensa interview and 'Los perfumes de Jesús' video), the 'attract women' framing. ap-morillas shows perfumer Alberto Morillas (his podcast guest). Files are not committed.",
+ "clips": [
+  {
+   "id": "ap-hello-senores",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7488387171418705174",
+   "start": 0.0,
+   "dur": 1.6,
+   "credit": "@andresperfumeman",
+   "audio": true
+  },
+  {
+   "id": "ap-espectacular-1",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7298792839108922656",
+   "start": 45.9,
+   "dur": 1.8,
+   "credit": "@andresperfumeman",
+   "audio": true
+  },
+  {
+   "id": "ap-espectacular-2",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7287237795666562336",
+   "start": 41.98,
+   "dur": 2.0,
+   "credit": "@andresperfumeman",
+   "audio": true
+  },
+  {
+   "id": "ap-wow",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7359504871675940128",
+   "start": 33.5,
+   "dur": 1.4,
+   "credit": "@andresperfumeman",
+   "audio": true
+  },
+  {
+   "id": "ap-costa-azzurra",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7287237795666562336",
+   "start": 54.3,
+   "dur": 4.0,
+   "credit": "@andresperfumeman",
+   "audio": true
+  },
+  {
+   "id": "ap-terre-hermes",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7287237795666562336",
+   "start": 23.6,
+   "dur": 2.6,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-costa-beast",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7186696130468662534",
+   "start": 36.0,
+   "dur": 2.5,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-acqua-di-gio-2022",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7107687408501624069",
+   "start": 20.5,
+   "dur": 3.0,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-adg-favourite-2026",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7713259660375002401",
+   "start": 38.5,
+   "dur": 3.0,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-collection-shelves",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7297303586302741792",
+   "start": 6.0,
+   "dur": 3.0,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-first-impression-box",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7298792839108922656",
+   "start": 0.8,
+   "dur": 2.4,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-blotter-sniff",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7298792839108922656",
+   "start": 55.6,
+   "dur": 2.2,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-zara-all",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7444129678786301216",
+   "start": 36.6,
+   "dur": 2.4,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-axe-all",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7585601055438769430",
+   "start": 0.5,
+   "dur": 2.5,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-oud-my-bottle",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7476159390341434646",
+   "start": 24.5,
+   "dur": 2.5,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-oud-macro",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7476159390341434646",
+   "start": 30.0,
+   "dur": 2.5,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-oud-thanks",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7504721227378887958",
+   "start": 8.0,
+   "dur": 2.2,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-oud-750-units",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7504721227378887958",
+   "start": 15.5,
+   "dur": 3.0,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-morillas",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7709921045091765526",
+   "start": 4.0,
+   "dur": 3.0,
+   "credit": "@andresperfumeman"
+  },
+  {
+   "id": "ap-podcast-host",
+   "url": "https://www.tiktok.com/@andresperfumeman/video/7709921045091765526",
+   "start": 31.0,
+   "dur": 2.5,
+   "credit": "@andresperfumeman"
+  }
+ ]
+}
