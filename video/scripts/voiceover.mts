@@ -29,7 +29,9 @@ const pronRaw: Record<string, Pron> = JSON.parse(readFileSync(path.join(root, 'p
 // eleven_v4 reads IPA between slashes: use it when the entry has one; other models get the respelling
 let useIpa = false
 const sayOf = (p: Pron) => (typeof p === 'string' ? p : (useIpa && p.ipa) || p.say || '')
-const pronFor = () => Object.fromEntries(Object.entries(pronRaw).map(([w, p]) => [w, sayOf(p)]).filter(([, v]) => v))
+// a story can opt out of house entries (voice.pron: false, or a list of words to skip) to keep a name in plain English
+let skipPron: (w: string) => boolean = () => false
+const pronFor = () => Object.fromEntries(Object.entries(pronRaw).filter(([w]) => !skipPron(w)).map(([w, p]) => [w, sayOf(p)]).filter(([, v]) => v))
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 function forVoice(line: string) {
   let out = line
@@ -59,7 +61,10 @@ if (args.includes('--say')) {
   process.exit(0)
 }
 
-const mod = (await import(path.join(root, 'src/stories', story, 'script.ts'))) as { script: Record<string, string>; voice?: { model?: string; voiceId?: string; tempo?: number } }
+const mod = (await import(path.join(root, 'src/stories', story, 'script.ts'))) as { script: Record<string, string>; voice?: { model?: string; voiceId?: string; tempo?: number; pron?: false | string[] } }
+const pronOpt = mod.voice?.pron
+if (pronOpt === false) skipPron = () => true
+else if (Array.isArray(pronOpt)) skipPron = (w) => pronOpt.some((x) => x.toLowerCase() === w.toLowerCase())
 // tempo > 1 speeds the delivery up after generation (pitch kept, timings scaled): v3 ignores most speed settings
 const tempo = mod.voice?.tempo ?? 1
 const script = mod.script

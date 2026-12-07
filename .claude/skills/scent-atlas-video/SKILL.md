@@ -407,8 +407,11 @@ in the video"). Every post gets a designed cover, never a frame of the video:
   - One clip per beat in `public/vo/<id>/` (committed, paid once). Re-record one line with `--only <beat>`.
   - After every take: Whisper read-back, then `python3 scripts/cuecheck.py <story>` (every cue lands on its word).
   - Years before "…" get clipped; a year needs ~0.6s.
-- **Names to watch:** Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit, Le Male (IPA `/mal/`),
-  Bujairami (IPA in the file).
+- **Names to watch:** Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit, Bujairami (IPA in the file).
+  - **Brand names in plain English, no French accent** (owner, 2026-12-07): "Jean Paul Gaultier Le Male Elixir", Elixir
+    in English. The `/mal/` IPA entry was removed: mid-sentence, v4 read the markup aloud ("Le slash mal slash
+    Elixir"). Whisper every name-bearing line *without* `initial_prompt` first: a prompt hides spoken markup.
+  - A story can skip the house entries: `voice = { …, pron: false }` (or a list of words to skip).
   - Kurkdjian: the plain spelling reads "koor-jahn" (close to the French); two IPA tries were worse. Whisper only
     hears it with `initial_prompt`. "So Francis" blended into "Sir Francis": put a word before the name.
   - Asher is non-rhotic: "flaw" is heard as "floor" (use "imperfection").
@@ -484,6 +487,14 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-07. Le Male Elixir v2 (owner: "the pronunciation is weird… pronounced with dashes in between the name").**
+  - Cause: the house IPA for "Male" (`/mal/`) was inserted into the line and eleven_v4 read the slashes aloud in two
+    lines ("Le slash mal slash Elixir", "lee.com slash mal slash elixir"). Whisper with a name prompt had hidden it.
+  - Fix: the entry is gone, the story sets `pron: false`, and the three name lines were re-taken (the best of three
+    takes kept, by Whisper). The full mix now reads "Jean Paul Gaultier Le Male Elixir". Other Le Male mentions
+    (Jeremy, Ultra Male, sugar era) were checked: no spoken markup.
+  - Rule: brand names in plain English, without an accent (section 7).
 
 - **2026-12-07. The Studio: every video lands on the owner's private posting site, with a designed cover.**
   - Owner: one private link, one password set on the first visit; every post (main + trial reels) to save, caption to

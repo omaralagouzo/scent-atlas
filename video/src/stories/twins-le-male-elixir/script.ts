@@ -8,11 +8,13 @@
 //   bottle is the torso in gold with an amber striped top, its can gold-striped (JPG US; lifereport.net 2023-09-11).
 // - Puig FY2023: Le Male Elixir among "the successful launches"; Gaultier the fastest-growing brand (Moodie Davitt 2024-03-07).
 
-export const voice = { model: 'eleven_v4', tempo: 1.25 } // content pace (playbook rule 15)
+// pron: false = no house IPA (the French /mal/ made the name slow and accented); the owner wants plain English
+// (2026-12-07): "Jean Paul Gaultier Le Male Elixir", Elixir in English, no accent, no gaps between the words.
+export const voice = { model: 'eleven_v4', tempo: 1.25, pron: false as const } // content pace (playbook rule 15)
 
 export const script: Record<string, string> = {
   hook: '[intrigued, fast-paced] Fifteen perfumes... all trying to smell like this one bottle.',
-  reveal: "[excited, fast-paced] It's Jean Paul Gaultier Le Male Elixir. Fifteen twins, from thirteen houses, in just two years.",
+  reveal: "[intrigued, fast-paced] It's Jean Paul Gaultier Le Male Elixir. Fifteen twins, from thirteen houses, in just two years.",
   origin: '[curious, fast-paced] It launched in twenty twenty-three, by Quentin Bisch. Lavender on top, and honey underneath.',
   can: "[intrigued, fast-paced] The sailor torso, and the tin can? They go back to nineteen ninety-five, to Francis Kurkdjian's first Le Male. Elixir turned them gold.",
   rank: '[excited, fast-paced] In under three years, it became the most-rated perfume released since twenty twenty-three, in our whole catalogue.',
