@@ -300,7 +300,7 @@ def robots():
 @app.get("/healthz")
 def healthz():
     S()
-    return {"ok": True}
+    return {"ok": True, "persistent": DATA.is_mount() or bool(os.environ.get("STUDIO_DISK_OK"))}
 
 
 # -- owner auth

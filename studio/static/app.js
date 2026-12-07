@@ -166,7 +166,7 @@ function cover(p, v, cls = '') {
 function statusBadge(p) {
   if (p.state === 'posted') return `<span class="badge posted">${I.check}Posted</span>`
   if (p.state === 'skipped') return '<span class="badge skipped">Skipped</span>'
-  return '<span class="badge ready">Ready</span>'
+  return ''
 }
 
 function postCard(p, i = 0) {
@@ -546,7 +546,7 @@ function viewGrid() {
     <div class="ig-head"><div class="av"><img src="/static/icon.svg" alt=""></div>
       <div><b>Scent Atlas</b><div class="muted">${plural(posted.length, 'post')} on the feed · ${ready.length} ready</div></div></div>
     ${ready.length ? `<div class="row" style="margin:0 0 12px"><label class="muted" for="pick" style="font-size:13px;font-weight:600">Preview next:</label>
-      <select id="pick" class="in" style="flex:1;height:40px">${ready.map((p) => `<option value="${esc(p.id)}" ${pick && p.id === pick.id ? 'selected' : ''}>${esc(p.title)}${seriesLabel(p) ? ` · ${esc(seriesLabel(p))}` : ''}</option>`).join('')}</select></div>` : ''}
+      <select id="pick" class="in" style="flex:1 1 200px;min-width:0;height:40px">${ready.map((p) => `<option value="${esc(p.id)}" ${pick && p.id === pick.id ? 'selected' : ''}>${esc(p.title)}${seriesLabel(p) ? ` · ${esc(seriesLabel(p))}` : ''}</option>`).join('')}</select></div>` : ''}
     <p class="muted" style="font-size:13px;margin:0 0 12px">How your profile grid looks with the next post on top. Instagram crops covers to 3:4 here.</p>
     <div class="ig-grid">${cells.map(({ p, next }) => `<a class="cell ${next ? 'next' : ''}" href="#/p/${encodeURIComponent(p.id)}">${p.cover ? `<img src="${p.cover.url}" alt="" loading="lazy">` : `<div class="ph" style="position:absolute;inset:0;display:grid;place-items:center;font:400 18px/1 var(--serif);text-align:center;padding:8px">${esc(p.title)}</div>`}
       ${next ? '<span class="tg">NEXT</span>' : ''}<span class="rl">${I.reel}</span></a>`).join('') || '<p class="muted">Nothing posted yet.</p>'}</div>
