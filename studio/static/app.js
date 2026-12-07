@@ -2,7 +2,8 @@
 'use strict'
 
 const $app = document.getElementById('app')
-const S = { auth: null, board: null, filter: 'todo', series: 'all', q: '', variant: {}, files: new Map(), nextPick: null, showAll: {} }
+const mem = { get: (k, d) => { try { return localStorage.getItem(k) ?? d } catch { return d } }, set: (k, v) => { try { localStorage.setItem(k, v) } catch {} } }
+const S = { auth: null, board: null, filter: mem.get('studio.filter', 'todo'), series: mem.get('studio.series', 'all'), q: '', variant: {}, files: new Map(), nextPick: null, showAll: {} }
 
 /* ---------------------------------------------------------------- helpers */
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -60,6 +61,13 @@ async function copy(text, what = 'Copied') {
   }
   if (navigator.vibrate) navigator.vibrate(12)
   toast(what)
+  const b = document.activeElement
+  if (b && b.tagName === 'BUTTON' && !b.dataset.was) {
+    b.dataset.was = b.innerHTML
+    b.innerHTML = `${I.check}Copied`
+    b.classList.add('copied')
+    setTimeout(() => { b.innerHTML = b.dataset.was; delete b.dataset.was; b.classList.remove('copied') }, 1400)
+  }
 }
 
 async function api(path, opts = {}) {
@@ -99,6 +107,29 @@ function seriesLabel(p) {
   if (!s || p.series === 'standalone') return s?.name || ''
   return p.episode ? `${s.name} · ${p.episode}` : s.name
 }
+
+/** The board's order (series by their sort, newest episode first) under the current filter: prev/next follow it. */
+function boardList(filter = S.filter) {
+  const q = S.q.trim().toLowerCase()
+  const match = (p) => {
+    if (filter === 'todo' && allDone(p)) return false
+    if (filter === 'posted' && p.state !== 'posted') return false
+    if (S.series !== 'all' && p.series !== S.series) return false
+    if (q && !`${p.title} ${p.hook} ${p.caption} ${seriesLabel(p)}`.toLowerCase().includes(q)) return false
+    return true
+  }
+  const order = (S.board?.series || []).map((s) => s.id)
+  const rank = (k) => order.indexOf(k) + 1 || 99
+  return posts().filter(match).sort((a, b) => rank(a.series) - rank(b.series) || (b.episode ?? 0) - (a.episode ?? 0) || (b.made || '').localeCompare(a.made || ''))
+}
+function navFor(id) {
+  let list = boardList(), ctx = { todo: 'To post', posted: 'Posted', all: 'All' }[S.filter]
+  if (!list.some((p) => p.id === id)) { list = boardList('all'); ctx = 'All' }
+  if (!list.some((p) => p.id === id)) { list = posts(); ctx = 'All' }
+  const i = list.findIndex((p) => p.id === id)
+  return { i, n: list.length, prev: list[i - 1] || null, next: list[i + 1] || null, ctx, list }
+}
+const go = (p, dir) => { if (!p) return; S.navDir = dir; location.hash = `#/p/${encodeURIComponent(p.id)}` }
 
 /* ---------------------------------------------------------------- lock */
 function renderLock(err = '') {
@@ -192,15 +223,7 @@ function viewBoard() {
   const h = new Date().getHours()
   const greet = h < 5 ? 'Up late' : h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'
 
-  const q = S.q.trim().toLowerCase()
-  const match = (p) => {
-    if (S.filter === 'todo' && allDone(p)) return false
-    if (S.filter === 'posted' && p.state !== 'posted') return false
-    if (S.series !== 'all' && p.series !== S.series) return false
-    if (q && !`${p.title} ${p.hook} ${p.caption} ${seriesLabel(p)}`.toLowerCase().includes(q)) return false
-    return true
-  }
-  const shown = all.filter(match)
+  const shown = boardList()
   const counts = { todo: all.filter((p) => !allDone(p)).length, posted: posted.length, all: all.length }
   const sm = seriesMap()
   const order = (S.board.series || []).map((s) => s.id)
@@ -270,9 +293,9 @@ function viewBoard() {
 }
 
 function bindBoard() {
-  document.querySelectorAll('[data-filter]').forEach((b) => (b.onclick = () => { S.filter = b.dataset.filter; render() }))
+  document.querySelectorAll('[data-filter]').forEach((b) => (b.onclick = () => { S.filter = b.dataset.filter; mem.set('studio.filter', S.filter); render() }))
   document.querySelectorAll('[data-f]').forEach((b) => (b.onclick = (e) => { e.preventDefault(); S.filter = b.dataset.f; render(); document.querySelector('.controls')?.scrollIntoView({ behavior: 'smooth' }) }))
-  document.querySelectorAll('[data-series]').forEach((b) => (b.onclick = () => { S.series = b.dataset.series; render() }))
+  document.querySelectorAll('[data-series]').forEach((b) => (b.onclick = () => { S.series = b.dataset.series; mem.set('studio.series', S.series); render() }))
   const q = document.getElementById('q')
   if (q) q.oninput = () => {
     S.q = q.value
@@ -355,6 +378,7 @@ function viewPost(id) {
   const pct = Math.round((done / vs.length) * 100)
   const notes = openNotes(p)
   const win = winner(p)
+  const nav = navFor(p.id)
   const tags = p.tags || []
   const pinned = p.extra?.pinned_comment
   const cap = p.caption || ''
@@ -402,8 +426,11 @@ function viewPost(id) {
 
   const history = p.history.length ? `<dt>Earlier</dt><dd>${p.history.map((h) => `<a href="${h.url}" target="_blank">${esc(h.version || h.filename)}</a>`).join(' · ')}</dd>` : ''
   return shell('board', `
-  <a class="back" href="#/">${I.back}Board</a>
-  <div class="post">
+  <div class="pnav"><a class="back" href="#/">${I.back}Board</a>
+    <span class="pos num">${nav.i + 1} of ${nav.n}<span class="muted"> · ${nav.ctx}</span></span><span class="sp"></span>
+    <button class="navbtn" id="prevp" ${nav.prev ? '' : 'disabled'} aria-label="Previous post" title="Previous (←)">${I.back}</button>
+    <button class="navbtn" id="nextp" ${nav.next ? '' : 'disabled'} aria-label="Next post" title="Next (→)">${I.back.replace('<svg', '<svg style="transform:scaleX(-1)"')}</button></div>
+  <div class="post ${S.navDir ? `anim-${S.navDir}` : ''}">
     <div class="stage">
       <div class="player">${cur.video ? `<video id="vid" src="${cur.video.url}" poster="${cur.cover?.url || p.cover?.url || ''}" controls playsinline preload="metadata"></video>` : cur.cover ? `<img src="${cur.cover.url}" alt="">` : ''}</div>
       ${vs.length > 1 ? `<div class="vtabs">${vs.map((v) => `<button data-pick="${v.id}" class="${v.id === cur.id ? 'on' : ''}">${v.id === 'main' ? 'Main' : esc(v.label)}${v.state === 'posted' ? `<span class="ok">${I.check}</span>` : ''}</button>`).join('')}</div>` : ''}
@@ -419,7 +446,8 @@ function viewPost(id) {
         ${p.video?.duration ? `<span class="pill">${dur(p.video.duration)}</span>` : ''}${p.version ? `<span class="pill">${esc(p.version)}</span>` : ''}${p.made ? `<span class="pill">Made ${day(p.made)}</span>` : ''}
         ${notes.length ? `<span class="pill note">${plural(notes.length, 'open note')}</span>` : ''}</div></div>
 
-      <div class="box"><h3>Posting <span class="r ring" style="--p:${pct}"><b>${done}/${vs.length}</b></span></h3><div class="checklist">${checks}</div></div>
+      <div class="box"><h3>Posting <span class="r ring" style="--p:${pct}"><b>${done}/${vs.length}</b></span></h3><div class="checklist">${checks}</div>
+        ${done === vs.length && nav.next ? `<a class="btn primary block" style="margin-top:12px" href="#/p/${encodeURIComponent(nav.next.id)}" data-dir="l">All done · next: ${esc(nav.next.title)} →</a>` : ''}</div>
 
       <div class="box"><h3>Caption <span class="r muted num">${capLen} / 2,200</span></h3>
         <div class="caption" id="cap">${esc(cap)}</div>
@@ -445,6 +473,9 @@ function viewPost(id) {
       </dl>
       <div class="row" style="margin-top:14px"><button class="btn sm" id="skip">${p.state === 'skipped' ? 'Un-skip' : 'Skip this post'}</button>
       ${!isPhone() && vs.filter((v) => v.video).length > 1 ? `<button class="btn sm" id="dlall">${I.save}Download all ${vs.filter((v) => v.video).length}</button>` : ''}</div></div>
+      ${nav.next ? `<a class="nextcard" href="#/p/${encodeURIComponent(nav.next.id)}" data-dir="l">${nav.next.cover ? `<img src="${nav.next.cover.url}" alt="">` : ''}
+        <div><small>Next${nav.ctx !== 'All' ? ` · ${esc(nav.ctx.toLowerCase())}` : ''}</small><b>${esc(nav.next.title)}</b><span>${esc(seriesLabel(nav.next))}</span></div>
+        <i>${I.back.replace('<svg', '<svg style="transform:scaleX(-1)"')}</i></a>` : ''}
     </div>
   </div>`)
 }
@@ -470,6 +501,16 @@ function bindPost(id) {
   const vs = variants(p)
   const cur = vs.find((v) => v.id === S.variant[p.id]) || vs[0]
   const update = (np, msg) => { replacePost(np); render(); if (msg) toast(msg) }
+  const nav = navFor(p.id)
+  S.navDir = null
+  const pe = document.querySelector('.post')
+  pe?.addEventListener('animationend', () => pe.classList.remove('anim-l', 'anim-r'), { once: true })
+  document.getElementById('prevp').onclick = () => go(nav.prev, 'r')
+  document.getElementById('nextp').onclick = () => go(nav.next, 'l')
+  document.querySelectorAll('[data-dir]').forEach((a) => (a.onclick = () => { S.navDir = a.dataset.dir }))
+  if (nav.next?.cover) new Image().src = nav.next.cover.url
+  if (isPhone() && nav.n > 1 && !mem.get('studio.tip.swipe')) { mem.set('studio.tip.swipe', '1'); setTimeout(() => toast('Tip: swipe left or right for the next post'), 900) }
+  if (nav.prev?.cover) new Image().src = nav.prev.cover.url
   document.querySelectorAll('[data-pick]').forEach((b) => (b.onclick = () => {
     S.variant[p.id] = b.dataset.pick
     render()
@@ -485,7 +526,13 @@ function bindPost(id) {
     try {
       const np = await api(`/api/posts/${encodeURIComponent(p.id)}/state`, { json: { variant: vid, state: to } })
       const wasDone = allDone(p)
-      update(np, to === 'posted' ? `${v.name} posted` : `${v.name} back to ready`)
+      let msg = to === 'posted' ? `${v.name} posted` : `${v.name} back to ready`
+      if (to === 'posted') {
+        // move the player on to the next video still to post, so Save is one tap away
+        const nv = variants(np).find((x) => x.state === 'ready')
+        if (nv && vid === (S.variant[p.id] || 'main')) { S.variant[p.id] = nv.id; msg += ` · now ${nv.name}` }
+      }
+      update(np, msg)
       if (!wasDone && allDone(np) && np.state === 'posted') { confetti(); toast(np.trials.length ? 'All posted. Main and every trial reel.' : 'Posted!') }
     } catch (e) { b.classList.toggle('on'); toast(e.message) }
   }))
@@ -643,6 +690,33 @@ function render() {
 addEventListener('hashchange', () => {
   if (render.last === '/') S.boardY = scrollY
   route()
+})
+
+// swipe between posts on a phone, arrow keys (or j / k) on a computer, Esc back to the board
+let touch0 = null
+document.addEventListener('touchstart', (e) => {
+  touch0 = null
+  if (!location.hash.startsWith('#/p/') || e.touches.length > 1) return
+  if (e.target.closest('video, input, textarea, select, .scroll-x, .trials, .vtabs, .acts, .tags, .caption')) return
+  const t = e.touches[0]
+  touch0 = { x: t.clientX, y: t.clientY, t: Date.now() }
+}, { passive: true })
+document.addEventListener('touchend', (e) => {
+  if (!touch0) return
+  const t = e.changedTouches[0], dx = t.clientX - touch0.x, dy = t.clientY - touch0.y, fast = Date.now() - touch0.t < 650
+  touch0 = null
+  if (fast && Math.abs(dx) > 70 && Math.abs(dy) < Math.abs(dx) * 0.5) {
+    const nav = navFor(decodeURIComponent(location.hash.slice(4)))
+    if (dx < 0) go(nav.next, 'l'); else go(nav.prev, 'r')
+  }
+}, { passive: true })
+document.addEventListener('keydown', (e) => {
+  if (!location.hash.startsWith('#/p/') || e.metaKey || e.ctrlKey || e.altKey) return
+  if (/INPUT|TEXTAREA|SELECT|VIDEO/.test(document.activeElement?.tagName || '')) return
+  const nav = navFor(decodeURIComponent(location.hash.slice(4)))
+  if (e.key === 'ArrowRight' || e.key === 'j') go(nav.next, 'l')
+  else if (e.key === 'ArrowLeft' || e.key === 'k') go(nav.prev, 'r')
+  else if (e.key === 'Escape') location.hash = '#/'
 })
 
 async function load() {
