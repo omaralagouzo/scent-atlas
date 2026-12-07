@@ -85,6 +85,13 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
 16. **No background music.** Sound effects only, landing on the frame where their motion lands.
 17. **Numbers in Geist with tabular figures, never Geist Mono** (the slashed zero was rejected).
 
+**People**
+
+18. **Modest, brand-safe images of people** (owner, 2026-12-07: a ScentTakes clip with a bare shoulder was "not
+   aligned with our brand guidelines"). Every frame of every clip and photo of a person is checked: shoulders
+   covered, no low necklines, nothing see-through, no swimwear or gym-shirtless shots. Look at clips at 2 fps before
+   using them, not one frame; when a video has one such frame, skip the whole video.
+
 ## 2. The workflow, step by step
 
 0. **Pick the idea, and read the Studio first.**
@@ -223,14 +230,23 @@ Every episode of a series:
 - reuses the series' recurring set piece, so it feels like a show
 - ends with "Follow for episode N+1" folded into the CTA
 
-**Behind the Nose (creator episodes)** (owner, 2026-12-02):
+**Behind the Nose (creator episodes)** (owner, 2026-12-02; structure rewritten 2026-12-07):
+- **Who they are, not how big they are** (owner, 2026-12-07: ScentTakes v1 was "so focused on her numbers and
+  follower count… I don't care about that"). Research the person deeply: background, how they started, what they
+  love, their expeditions in the fragrance world (trips, houses, perfumers they met, things they made). **What they
+  love comes early** (by ~15 s), their journey fills the middle, and the numbers are a small cherry on top at the
+  end: one line, one profile card, no counters as the hook.
+- **Hooks and super hooks are where these episodes get boring:** never open on a view count. Open on the person
+  doing their thing plus the most retellable thing about them (a contrast, a first, an obsession: "she owns 300
+  perfumes and still can't live without one"), and make the super hook a question about them, not about their reach.
+  Draft 3-5 hook pairs and pick the strongest before recording.
 - **Visual aids on every story beat**, not only text and bottles: a still or clip of the thing being said, laid over
   the stage or full screen (the boy band's single cover and a clip of the band, an Abercrombie storefront on the globe
   stop, their earliest review at their youngest, the award night). Find media before writing the scene.
 - **Catchphrase montage:** cut 0.4-0.8 s of them saying it, several times in a row ("power, power, power…"), then
   say it became a meme.
-- **Show their page:** the top of their TikTok profile with the follower and like counts, when we say how big they
-  got.
+- **Show their page:** the top of their TikTok profile with the follower and like counts, once, near the end (the
+  cherry on top).
 - **Cover who they are as a nose**, not just what they released: background, how they blew up, and their taste:
   favourite fragrances (other people's), dupes yes or no, designer vs niche, their catchphrases and rating style.
 - Their own perfume and its numbers come late, as a peak, ending on "go check what it smells like" (the app).
