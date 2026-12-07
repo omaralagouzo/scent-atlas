@@ -87,7 +87,11 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
 
 ## 2. The workflow, step by step
 
-0. **Pick the idea.**
+0. **Pick the idea, and read the Studio first.**
+   - `cd video && python3 scripts/studio.py notes`: the owner's open notes on posted/ready videos (a change to a
+     video, a hook that's too slow). Act on them, re-publish, then `studio.py resolve <id> "what changed"`.
+   - `python3 scripts/studio.py results`: the numbers the owner logged per video and per trial hook (views, average
+     watch, skip rate). Write hooks like the ones that held people; the Studio crowns each test's winner.
    - Take the next `backlog` idea in `video/ideas/ideas.json` that the schedule needs (`SCHEDULE.md`), or the
      owner's brief.
    - For a series episode, read its series in `SERIES.md`: the promise line, the opener, the episode template.
@@ -126,10 +130,18 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
    - Tile them and look: overflowing captions, objects crossing captions, empty frames, names on screen.
 8. **Render + QA** (section 10): full render, QA, a 1-fps contact sheet of the whole video, and a darkest-frame
    check.
-9. **Deliver.**
-   - Send the MP4 and the posting package: caption (the script as prose plus the CTA) and the accounts to tag, with
-     handles checked on the brand's own site. **No hashtags** (owner, 2026-12-05: "they don't matter").
-   - When asked for the caption, give it ready to paste in a code block.
+9. **Deliver: chat AND the Studio, every time** (owner, 2026-12-07).
+   - **Cover:** add the post to `src/covers/index.ts` and render it (`node scripts/covers.mjs <id> --sheet`; section
+     5, Covers). A designed thumbnail, never a frame from the video, readable in the 3:4 grid crop.
+   - **Package:** write `video/posts/<id>.json` (`posts/README.md`): title, series + episode, version, video and
+     cover paths, hook, caption (the script as prose plus the CTA, ready to paste), tags (handles checked on the
+     brand's own site), comment prompt, notes, and `trials` when there are trial reels. **No hashtags** (owner,
+     2026-12-05: "they don't matter"). Trial reels share the main caption.
+   - **Publish:** `python3 scripts/studio.py publish <id>`. The Studio (the owner's private posting site,
+     https://scent-atlas-studio.onrender.com, `studio/`) shows it on the board with its video, cover, caption, tags
+     and trial reels; the owner saves the files from there and marks each one posted. A new version of a post keeps
+     its posted states and archives the old file. Re-running only uploads what changed.
+   - **Chat:** send the MP4 (SendUserFile) and the caption in a code block, as before, plus the Studio link.
 10. **Close the loop.** Mandatory, the same session, before saying "done":
     - **Lessons:** add an entry to the log (section 12): what changed, what broke, owner feedback in their words.
     - **Rules:** an owner correction becomes a rule in section 1, and contradicting lines elsewhere get fixed.
@@ -140,6 +152,22 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
     - **README:** list new engine pieces in `video/README.md` and section 5 here.
     - **Commit and push** (code, data, voice clips, new library sounds; never renders or keys).
     - **Owner feedback after delivery** means the same loop again: log it, promote it to a rule, re-render, re-send.
+
+**Trial reels (owner, 2026-12-07): on request, every post can get five.** The owner posts the main video on the
+feed and the trial reels (shown to non-followers) at the same time, then compares retention. Each trial reel is the
+same video with a **different hook and super hook**; everything from the third beat on is unchanged.
+- **Build:** `src/stories/<id>-hooks/index.tsx` holds the new intros (two beats each: `hook`, `super`) and exports
+  `hookVariants = {a: [...intro, ...rest], ...}` where `rest = beats.slice(beats.findIndex(b => b.id === '<third beat>'))`;
+  each `src/stories/<id>-hook-<x>/script.ts` = the new `hook` + `super` lines + the original's other lines. Register
+  them in `Root.tsx` like `althair-hook-*`. The template is `stories/althair-hooks` (2026-12-05).
+- **Voice:** copy the original's voice clips into each variant's folder and record only the new lines
+  (`voiceover.mts <id>-hook-<x> --only hook,super`). The super hook must hand over to the original third line.
+- **Five different angles, not five wordings:** a contrarian take, a shocking catalogue number, a question the
+  viewer answers in their head, the viewer's own shelf, a game ("one of these is the original"). Fragrance in the
+  first words and on screen at frame 0 (rule 11).
+- **Package:** list them in the post's `trials` (label A-E, `hook`, `super_hook`, `idea`: the angle in a few
+  words), publish the post again. The Studio shows them under the main video, with a posted switch each, and the
+  owner's numbers decide the winner; the next hooks learn from `studio.py results`.
 
 ## 3. How we write the script
 
@@ -297,6 +325,22 @@ Every episode of a series:
 - `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
 - Ember only, never glowing, 2-3 moments a video.
 
+**Covers** (`src/covers/`, owner 2026-12-07: "super engaging covers that are thumbnail-like… separate from the frames
+in the video"). Every post gets a designed cover, never a frame of the video:
+- `Cover.tsx` is the kit (a 1080x1920 still). Instagram crops covers to 3:4 (y 240-1680) on the grid and in Explore, so
+  everything that sells the click sits in y 260-1660 and reads at ~120 px wide: a 2-3 line headline (the twist word on
+  an ember block), ONE hero (a creator as a sticker cutout, a real bottle on the stage, the original vs its top twin),
+  at most one extra (a badge "9.7M", a speech bubble with their catchphrase, a neon "#1", the real twins as a blurred
+  crowd behind), the series tag, ember dust.
+- The headline is a curiosity hook that matches the video's own hook, not its title ("He tests cologne on leg day").
+  Same rules as the video: positive, no myth names, numbers from the catalogue or the script.
+- Add a cover: an entry in `src/covers/index.ts` (`COVERS[<post id>]`; series episodes reuse their series helper, e.g.
+  `twins(data, ep)`); a creator's face: an expressive frame of their clip (or a YouTube thumbnail) in
+  `src/covers/faces.json` (crop above captions and overlays; `u2net_human_seg` for people, `isnet-general-use` when they
+  hold a bottle), then `python3 scripts/cover_faces.py <key>`.
+- Render: `node scripts/covers.mjs <id> [--sheet]` -> `out/covers/<id>.jpg` (`--sheet` also writes `_sheet.jpg` and
+  `_grid.jpg`, the 3:4 crops). Look at the grid sheet: faces not cut by the 3:4 crop, no text touching the edges.
+
 **Rules for using the kit**
 - **Dupe walls show the real dupes** (owner, 2026-12-03): when a scene stacks a perfume's twins, every bottle is a
   different real twin from the catalogue (`perfume_dupes`), cut out, never the same few bottles repeated; repeat
@@ -424,6 +468,17 @@ Every episode of a series:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-07. The Studio: every video lands on the owner's private posting site, with a designed cover.**
+  - Owner: one private link, one password set on the first visit; every post (main + trial reels) to save, caption to
+    copy, "mark as posted" per video, grouped by series; covers that are "thumbnail-like" and not a frame; later,
+    analytics on the same data. Built as `studio/` (FastAPI + SQLite on a Render disk) + `scripts/studio.py` +
+    `video/posts/<id>.json` + `src/covers/`. Backfilled all 24 finished posts and Althaïr's five trial reels.
+  - Covers that work at 120 px: one hero (a creator sticker cutout or a standing bottle), a 2-3 line headline in
+    heavy Geist with the twist on an ember block, one supporting element (a number badge, a VS twin with its ratings),
+    everything inside y 260-1660 (Instagram's 3:4 grid crop).
+  - On a phone, saving goes through the share sheet (Save Video / straight to Instagram): the first tap downloads, the
+    second opens the sheet, because iOS only opens it straight from a tap.
 
 - **2026-12-05. Trial reels: five new intros on the Althaïr twins video** (`althair-hooks`, `althair-hook-a`…`e`).
   - Owner: Althaïr "did extremely well"; post it again as trial reels (non-followers) with five different visual hooks +

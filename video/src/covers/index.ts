@@ -1,0 +1,127 @@
+// Every post's cover (one entry per post id = its story id). The headline is a curiosity hook that fits the video's
+// own hook, not its title. Kit and layout rules: ./Cover.tsx. Faces: ./faces.json + scripts/cover_faces.py.
+// Render: node scripts/covers.mjs [ids…] -> out/covers/<id>.jpg
+import type { CoverProps } from './Cover'
+import althair from '../data/twins-althair.json'
+import sauvage from '../data/twins-sauvage.json'
+import angels from '../data/twins-angels-share.json'
+import ultra from '../data/twins-ultra-male.json'
+import goodGirl from '../data/twins-good-girl.json'
+import invictus from '../data/twins-invictus.json'
+import bleu from '../data/twins-bleu-de-chanel.json'
+import lme from '../data/twins-le-male-elixir.json'
+import layton from '../data/twins-layton.json'
+import tygar from '../data/twins-tygar.json'
+import mostCopied from '../data/most-copied.json'
+
+type TwinsData = { original: { id: number; name: string; votes: number }; twins: number; twin_list: { id: number }[]; top_twin: { id: number; name: string; votes: number }; top_twin_beats_original: boolean }
+
+const NOSE = 'Behind the Nose'
+const TWINS = 'The most-copied'
+const k = (n: number) => (n >= 10000 ? `${(n / 1000).toFixed(1)}K` : n.toLocaleString('en-US'))
+
+/** The most-copied series: the original standing in front of its real twins, or (when a twin has more ratings) the two face to face. */
+function twins(d: TwinsData, ep: number, hl = `${d.twins} perfumes\ncopy *this one*`): CoverProps {
+  if (d.top_twin_beats_original) {
+    return {
+      series: TWINS, ep, headline: `${d.twins} copies.\nOne has *more fans*`, disc: { y: 1230, r: 430 },
+      hero: { kind: 'vs', left: d.original.id, right: d.top_twin.id, h: 720, floor: 1530, labels: ['the original', 'the twin'],
+        notes: [`${k(d.original.votes)} ratings`, `${k(d.top_twin.votes)} ratings`] },
+    }
+  }
+  return {
+    series: TWINS, ep, headline: hl, disc: { y: 1230, r: 440 },
+    hero: { kind: 'bottle', id: d.original.id, h: 800, floor: 1630 },
+    extras: [{ kind: 'wall', ids: d.twin_list.map((t) => t.id), floor: 1560 }],
+  }
+}
+
+// twins of the Aventus list whose photos were never cut out (the video skipped them too)
+const NO_CUT = [77861, 53691, 102813, 25890, 82815, 58870, 45249, 91004, 62641, 52968, 26800]
+
+const AX = (n: string) => `img/aromatix/${n}.png`
+
+export const COVERS: Record<string, CoverProps> = {
+  // ---------------------------------------------------------------------------------------- Behind the Nose
+  'jeremy-fragrance': {
+    series: NOSE, ep: 1, kicker: 'This man decides', headline: 'what *millions*\nsmell like', disc: { y: 1230, r: 430 },
+    hero: { kind: 'face', key: 'jeremy', w: 1150, x: 520 },
+    extras: [{ kind: 'bubble', text: 'Power!', x: 850, y: 1010, rotate: 8, tail: 'left', size: 80 }],
+  },
+  flan: {
+    series: NOSE, ep: 2, kicker: 'One bottle slid across a table', headline: 'and the *internet*\nwas hooked', disc: { y: 1260, r: 420 },
+    hero: { kind: 'face', key: 'flan', w: 1160 },
+  },
+  'noel-deyzel': {
+    series: NOSE, ep: 3, kicker: '8M followers. A bodybuilder.', headline: 'He tests cologne\non *leg day*', disc: { y: 1270, r: 430 },
+    hero: { kind: 'face', key: 'noel', w: 1100, x: 520 },
+  },
+  topfrag: {
+    series: NOSE, ep: 4, kicker: 'Two guys. Two blotters. One sniff.', headline: 'First to name it\n*wins*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'face', key: 'topfrag', w: 1300, bottom: 1700, fade: 200 },
+    extras: [{ kind: 'bubble', text: 'Frag off. Go!', x: 540, y: 930, rotate: -4, tail: 'left', size: 70 }],
+  },
+  scenttakes: {
+    series: NOSE, ep: 5, kicker: 'Her countdown hit 3.4M views', headline: 'Her *#1* longest\nlasting perfume', disc: { y: 1260, r: 420 },
+    hero: { kind: 'face', key: 'scenttakes', w: 920, x: 500 },
+    extras: [{ kind: 'neon', text: '#1', x: 880, y: 1010, size: 230, rotate: 8 }],
+  },
+  jaysmellys: {
+    series: NOSE, ep: 6, kicker: 'His biggest video ever', headline: '*Rizz*\nin a bottle', size: 170, disc: { y: 1290, r: 420 },
+    hero: { kind: 'face', key: 'jaysmellys', w: 1150 },
+    extras: [{ kind: 'badge', big: '9.7M', small: 'views', x: 860, y: 1080, rotate: 8, size: 100 }],
+  },
+  andresperfumeman: {
+    series: NOSE, ep: 7, kicker: '59 of his 60 TikToks passed 1M', headline: 'That word?\n*¡Espectacular!*', disc: { y: 1270, r: 430 },
+    hero: { kind: 'face', key: 'andres', w: 1200 },
+  },
+
+  // ---------------------------------------------------------------------------------------- The most-copied
+  'twins-sauvage': twins(sauvage as TwinsData, 1),
+  'twins-angels-share': twins(angels as TwinsData, 2),
+  'twins-ultra-male': twins(ultra as TwinsData, 3),
+  'twins-althair': twins(althair as TwinsData, 4),
+  'twins-good-girl': twins(goodGirl as TwinsData, 5, `${goodGirl.twins} perfumes\ncopy *this shoe*`),
+  'twins-invictus': twins(invictus as TwinsData, 6),
+  'twins-bleu-de-chanel': twins(bleu as TwinsData, 7),
+  'twins-le-male-elixir': twins(lme as TwinsData, 8),
+  'twins-layton': twins(layton as TwinsData, 9),
+  'twins-tygar': twins(tygar as TwinsData, 10),
+
+  // ---------------------------------------------------------------------------------------- standalones
+  'most-copied': {
+    headline: `*${mostCopied.twins}* perfumes\ncopy this one`, disc: { y: 1200, r: 420 },
+    hero: { kind: 'bottle', id: 9828, h: 800, floor: 1630 },
+    extras: [{ kind: 'wall', ids: mostCopied.twin_list.map((t) => t.id).filter((id) => !NO_CUT.includes(id)), floor: 1560 }],
+  },
+  'baccarat-rouge': {
+    kicker: 'One of the most copied perfumes', headline: 'was meant for\nonly *250 bottles*', disc: { y: 1230, r: 420 },
+    hero: { kind: 'bottle', id: 33519, h: 830, floor: 1630 },
+    extras: [{ kind: 'bottle', id: 29224, h: 380, x: 880, floor: 1640, tilt: 6, blur: 1 }],
+  },
+  'chanel-no5': {
+    kicker: 'The most famous perfume on earth', headline: 'started as\n*sample No. 5*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 28711, h: 820, floor: 1630 },
+  },
+  'nose-blind': {
+    kicker: 'Wear Sauvage every day?', headline: 'Everyone knows.\n*Except you.*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 31861, h: 840, floor: 1630 },
+  },
+  musk: {
+    kicker: 'Most people have no idea', headline: 'musk came\nfrom *this*', disc: { y: 1280, r: 430 },
+    hero: { kind: 'face', key: 'musk-deer', w: 640, x: 560 },
+  },
+  nbdy: {
+    kicker: 'A perfume in a foam block, taped shut', headline: 'you open it\nwith *gloves*', disc: { y: 1240, r: 430 },
+    hero: { kind: 'object', src: 'img/cut/nbdy-block-open.png', w: 1000, y: 900, rotate: -4 },
+  },
+  aromatix: {
+    kicker: 'Ten bottles. One creator.', headline: 'Which one\nis *yours?*', disc: { y: 1240, r: 430 },
+    hero: { kind: 'stand', src: AX('platine-blanc'), aspect: 819 / 1162, h: 640, x: 540, floor: 1600 },
+    extras: [
+      { kind: 'stand', src: AX('royal-taboo'), aspect: 821 / 1172, h: 470, x: 240, floor: 1560, blur: 0.6 },
+      { kind: 'stand', src: AX('sun-kissed'), aspect: 815 / 1161, h: 470, x: 840, floor: 1560, blur: 0.6 },
+      { kind: 'sticker', key: 'img/aromatix/neeb-head.png', w: 270, x: 860, y: 860, rotate: 8 },
+    ],
+  },
+}

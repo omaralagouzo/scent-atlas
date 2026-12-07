@@ -1,0 +1,86 @@
+{
+  "_doc": "Cover heroes cut from a clip frame or a photo (scripts/cover_faces.py -> public/img/covers/<key>.png, sticker outline baked in). src: path under public/; t: seconds into a clip; crop: [x0, y0, x1, y1] in source pixels, applied before the cut (crop under captions and overlays); clear: [[x0, y0, x1, y1], ...] source-pixel boxes forced transparent after the cut (stray text); model: u2net_human_seg (people, default) or isnet-general-use (animals, objects).",
+  "jeremy": {
+    "src": "clips/jeremy-fragrance/jf-power-2.mp4",
+    "t": 0.3,
+    "crop": [
+      0,
+      60,
+      720,
+      660
+    ]
+  },
+  "flan": {
+    "src": "img/flan/fl-yt-made-a-fragrance.jpg",
+    "crop": [
+      110,
+      20,
+      1125,
+      720
+    ],
+    "model": "isnet-general-use",
+    "clear": [
+      [
+        740,
+        120,
+        1060,
+        240
+      ]
+    ]
+  },
+  "noel": {
+    "src": "clips/noel-deyzel/nd-gym-sniff.mp4",
+    "t": 0.9,
+    "crop": [
+      0,
+      300,
+      720,
+      1080
+    ]
+  },
+  "topfrag": {
+    "src": "clips/topfrag/tf-fragoff-3.mp4",
+    "t": 0.3,
+    "crop": [
+      0,
+      120,
+      720,
+      600
+    ]
+  },
+  "scenttakes": {
+    "src": "clips/scenttakes/stk-count-1.mp4",
+    "t": 2.8,
+    "crop": [
+      0,
+      140,
+      720,
+      1100
+    ]
+  },
+  "jaysmellys": {
+    "src": "clips/jaysmellys/js-swy-parfum.mp4",
+    "t": 0.9,
+    "crop": [
+      0,
+      90,
+      720,
+      830
+    ],
+    "model": "isnet-general-use"
+  },
+  "andres": {
+    "src": "clips/andresperfumeman/ap-wow.mp4",
+    "t": 0.5,
+    "crop": [
+      0,
+      640,
+      720,
+      1280
+    ]
+  },
+  "musk-deer": {
+    "src": "img/musk/musk-deer-1.jpg",
+    "model": "isnet-general-use"
+  }
+}

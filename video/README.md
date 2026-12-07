@@ -38,14 +38,19 @@ video/
                        bottles), appBeat (smells-like), ctaBeat; each creator episode is a short list of these beats
   src/stories/althair-hooks/  trial-reel intros: five hook + super hook pairs spliced onto twins-althair from `origin`;
                        althair-hook-<a..e>/ hold only script.ts (voice: original clips copied, `--only hook,super`)
+  src/covers/          post covers (thumbnails): Cover.tsx (the kit), index.ts (COVERS: one per post), faces.json
+                       (creator cutouts); render with scripts/covers.mjs, faces with scripts/cover_faces.py
   src/data/            story data JSON (generated, committed so the composition builds)
   scripts/
     fetch_assets.py    builds src/data/<story>.json + downloads bottle/note images (catalog DB + app API)
     record_app.cjs     scripted screen recording of the app -> public/rec/<flow>/ frames + taps
     capture_screens.cjs full-page phone captures for the Phone component -> public/screens/
     capture_like.cjs   a perfume page + its smells-like page as phone captures (capture_velixir.cjs: accounts, walls)
+    covers.mjs         renders post covers -> out/covers/<id>.jpg (bundles once; --sheet for contact sheets)
+    cover_faces.py     cuts creator faces for covers (sticker outline) -> public/img/covers/ (src/covers/faces.json)
     sfx.py             synthesises the free kit (tick, ticks, ...) + the music bed -> public/sfx/ (not committed)
     sfx_library.mts    the ElevenLabs sound library -> public/sfx-library/ (committed; never generate a sound twice)
+    studio.py          publishes posts/<id>.json + its video, cover and trial reels to the Studio (studio/); notes, results
     voiceover.mts      ElevenLabs narration, one clip per beat -> public/vo/<story>/ (committed, + durations)
     render.mjs         renders MP4 (one frame at a time, audio mastered to -14 LUFS, then QA) or still frames
     qa.py              blink / format / loudness checks on a render (runs after every render)

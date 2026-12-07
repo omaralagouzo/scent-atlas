@@ -1,6 +1,6 @@
 # Scent Atlas content engine: state, decisions and next steps
 
-Last updated 2026-11-30. Keep this file current: it is how a new session learns what exists. The detailed video
+Last updated 2026-12-07. Keep this file current: it is how a new session learns what exists. The detailed video
 rules and the lessons log live in `.claude/skills/scent-atlas-video/SKILL.md` (load that skill before touching a
 video).
 
@@ -17,10 +17,13 @@ video).
 | Stories (one folder per video) | `video/src/stories/<id>/` (`script.ts` = voice lines, `index.tsx` = scenes, `media.json` = third-party clips/images) | see section 3 |
 | Sound-effects library (ElevenLabs, generated once, reused) | `video/public/sfx-library/` + `scripts/sfx_library.mts` | 9 sounds |
 | Voiceover clips (paid, committed) | `video/public/vo/<story>[@take]/` | |
+| **Studio: the owner's private posting site** (every post + trial reels + cover, caption, tags, posted states, results per hook, notes for Claude) | `studio/` (README there), https://scent-atlas-studio.onrender.com; packages in `video/posts/`; `video/scripts/studio.py` | live 2026-12-07 |
+| Covers (designed thumbnails, 3:4-safe) | `video/src/covers/`, `video/scripts/covers.mjs` | all posts |
 | New-release discovery (research agents, owner approval) | `app/discovery.py`, `app/discovery_engine.py`, `app/discovery_api.py`, admin UI | runs every 3 days (section 4) |
 
 Not committed (re-created by scripts): bottle/note images, app recordings and screenshots, social clips, synth
-sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
+sounds, renders (`video/out/`). Final MP4s are sent in chat **and published to the Studio**, which keeps every
+version on its disk (since 2026-12-07).
 
 ## 2. Owner decisions (do not re-litigate)
 
@@ -39,7 +42,7 @@ sounds, renders (`video/out/`). Final MP4s were sent to the owner in chat.
   (PR #31 on dev, #32 on main): every `font-mono` number is Geist with tabular figures; verified live 2026-11-30.
 - **Clips from socials:** allowed, short (2-6 s), muted, always credited on screen. Brand's own clips first.
 - **Facts:** every number from the catalog/API or a cited source; single-source claims are attributed ("they say").
-- **Review flow:** each video goes to the owner on Telegram (video file + caption + hashtags + tags + comment
+- **Review flow (superseded 2026-12-07 by the Studio + chat):** each video went to the owner on Telegram (video file + caption + hashtags + tags + comment
   prompt). Approve → owner posts manually. Feedback (Telegram reply or a Claude session on the phone) → new version
   sent back. Pozy / auto-posting: not now.
 - **Bottle photos:** general web images are fine to use (owner).
@@ -107,6 +110,14 @@ The first three are not being re-rendered; new videos use the current look.
 - Network: unrestricted is simplest. If limited, allow at least: api.elevenlabs.io, api.telegram.org,
   fimgs.net, fonts.gstatic.com, fonts.googleapis.com, www.tiktok.com (+ its CDN hosts for yt-dlp), cdn.shopify.com,
   scent-atlas-dev.onrender.com, scent-atlas.onrender.com, and package registries.
+
+**Studio (`scent-atlas-studio`, `srv-dcb7lpc0916s73e1tag0`)**: Starter, Frankfurt, deploys the **`studio`** branch
+(`git push origin HEAD:studio`), 10 GB disk at `/var/data` (SQLite + videos; Render snapshots it daily). Env:
+`STUDIO_DATA=/var/data`, `STUDIO_PUBLISH_TOKEN` (the "Studio key"; the owner can copy it from the Studio's Settings).
+Cloud sessions send it through a **network secret** on the `scent-atlas` environment: host
+`scent-atlas-studio.onrender.com`, `Authorization: Bearer`. The owner's password is set on the first visit;
+`studio.py reset-password` clears it. Later: pull Instagram insights into the same database (the `metrics` table
+already holds the owner's numbers per post and per trial hook) and build the analytics dashboard on it.
 
 **Render (workspace "Omar", `tea-da289p4iu20c739kncn0`)**
 - `scent-atlas` (prod, branch `main`), `scent-atlas-dev` (branch `dev`, where the owner approves releases;
