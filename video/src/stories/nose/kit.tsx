@@ -166,13 +166,22 @@ export function profileBeat(vo: string, cfg: { cards: ProfileCard[]; lines: Card
 }
 
 // ------------------------------------------------------------------------------------------------ their taste: yes / no
-export function tasteBeat(id: string, vo: string, cfg: { chips: { img: string; label: string; yes: boolean; when: At }[]; lines: Card[] }): Beat {
-  function Taste() {
+/** `intro`: a framed clip on stage from frame 0 that steps aside (fades and shrinks) as the first chip lands, so the
+ *  stage is never empty while the voice leads in */
+export function tasteBeat(id: string, vo: string, cfg: { chips: { img: string; label: string; yes: boolean; when: At }[]; lines: Card[]; intro?: ReelShot[] }): Beat {
+  function Taste({ dur }: { dur: number }) {
     const frame = useCurrentFrame()
     const at = useAts(cfg.chips.map((c) => c.when))
+    const introT = useAts((cfg.intro ?? []).map((s) => s.when))
     const n = cfg.chips.length
+    const out = ramp(frame, at[0] - 14, at[0] + 2)
     return (
       <Stage from="warm">
+        {cfg.intro && out < 1 && (
+          <AbsoluteFill style={{ opacity: 1 - out, transform: `scale(${1 - 0.12 * out})` }}>
+            <FramedReel shots={cfg.intro.map(({ when: _w, ...s }, i) => ({ ...s, at: introT[i] }))} end={dur} at={-12} />
+          </AbsoluteFill>
+        )}
         {cfg.chips.map((c, i) => {
           const p = ramp(frame, at[i] - 8, at[i] + 6, out3)
           const x = i % 2 === 0 ? 150 : 590

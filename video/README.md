@@ -137,3 +137,10 @@ House rules (from docs/DESIGN.md):
 - No glows. Grain goes on brand surfaces only.
 - Keep content inside `SAFE` (y 250-1520): the platform UI covers the rest.
 - Every stat carries a source line.
+
+### 2026-12-07
+- `scripts/voiceover.mts`: a story can skip the house pronunciations with `voice = { …, pron: false }` (or a list of
+  words). The "Male" IPA entry is gone: eleven_v4 read its slashes aloud.
+- `src/stories/nose/kit.tsx`: `tasteBeat` takes `intro` (framed shots that hold the stage until the first chip).
+- `src/stories/scenttakes`: v2, person-first; `media-v2.json` lists the v2 clips, the excluded (revealing) media and the
+  two derived clips (her audio over her room: `stk-v2-addict-a/b`, made with ffmpeg from `stk-v2-addiction-vo.m4a`).

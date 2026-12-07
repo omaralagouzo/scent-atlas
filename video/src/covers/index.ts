@@ -62,9 +62,10 @@ export const COVERS: Record<string, CoverProps> = {
     extras: [{ kind: 'bubble', text: 'Frag off. Go!', x: 540, y: 930, rotate: -4, tail: 'left', size: 70 }],
   },
   scenttakes: {
-    series: NOSE, ep: 5, kicker: 'Her countdown hit 3.4M views', headline: 'Her *#1* longest\nlasting perfume', disc: { y: 1260, r: 420 },
+    // v2 (owner, 2026-12-07): person-first, no view counts
+    series: NOSE, ep: 5, kicker: 'Meet Michelle, ScentTakes', headline: '“I have a\n*perfume addiction*”', disc: { y: 1260, r: 420 },
     hero: { kind: 'face', key: 'scenttakes', w: 920, x: 500 },
-    extras: [{ kind: 'neon', text: '#1', x: 880, y: 1010, size: 230, rotate: 8 }],
+    extras: [{ kind: 'badge', big: '1,000', small: 'samples', x: 860, y: 1060, rotate: 8, size: 100 }],
   },
   jaysmellys: {
     series: NOSE, ep: 6, kicker: 'His biggest video ever', headline: '*Rizz*\nin a bottle', size: 170, disc: { y: 1290, r: 420 },

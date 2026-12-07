@@ -1,0 +1,244 @@
+{
+  "_doc": "v2 (person-first) media for Behind the Nose: ScentTakes, researched 2026-12-07. New clips are her own TikToks (credit @scenttakes), cut 720w/30fps like scripts/fetch_media.py. audio:true = her own spoken line, to be used only if the owner OKs her voice beyond the 'in my entire collection' catchphrase (default: mute and put the line in VO/captions). Every frame of every clip checked at 2 fps for the modesty guideline (fully covered, shoulders covered, no low neckline, nothing see-through). BANNED: TikTok 7409065182346956062 (stk-bianco-latte, stk-compliments-2024, stk-tt-bianco-latte-frame.jpg); 7586154811796524343 video (deep V neckline; its audio 'Hi, my name's Michelle, and I have a perfume addiction' is saved audio-only as stk-v2-addiction-vo.m4a); 7643385024116509965 (bathrobe/midriff); stk-chanel-no5 (V-neck). Reused v1 clips listed under 'reuse' passed the same 2 fps check.",
+  "clips": [
+    {
+      "id": "stk-v2-paris-panic",
+      "url": "https://www.tiktok.com/@scenttakes/video/7435760555790699822",
+      "start": 0.0,
+      "dur": 4.7,
+      "credit": "@scenttakes",
+      "note": "HOOK. 10 Nov 2024, packing for Paris: 'Only people who are really into perfume are going to understand my absolute panic right now.' White cable-knit crew-neck sweater.",
+      "audio": true
+    },
+    {
+      "id": "stk-v2-paris-bag",
+      "url": "https://www.tiktok.com/@scenttakes/video/7435760555790699822",
+      "start": 15.6,
+      "dur": 3.4,
+      "credit": "@scenttakes",
+      "note": "Her travel bag of perfumes ('here's my travel bag with all my fragrances in it'), same sweater."
+    },
+    {
+      "id": "stk-v2-room-pride",
+      "url": "https://www.tiktok.com/@scenttakes/video/7481043917983468843",
+      "start": 0.4,
+      "dur": 4.0,
+      "credit": "@scenttakes",
+      "note": "12 Mar 2025 scent-room tour: her, seated, white turtleneck, lit wall of bottles behind."
+    },
+    {
+      "id": "stk-v2-room-wide",
+      "url": "https://www.tiktok.com/@scenttakes/video/7481043917983468843",
+      "start": 5.0,
+      "dur": 4.0,
+      "credit": "@scenttakes",
+      "note": "Her line over the room wide shot: 'So here is my pride and joy, my scent room.' (5.1-8.9). No person in frame.",
+      "audio": true
+    },
+    {
+      "id": "stk-v2-room-build",
+      "url": "https://www.tiktok.com/@scenttakes/video/7441045586973003054",
+      "start": 4.4,
+      "dur": 5.0,
+      "credit": "@scenttakes",
+      "note": "25 Nov 2024, the room under construction: 'I have built myself a scent room. It's only about 70% done.' Green crew-neck sweater.",
+      "audio": true
+    },
+    {
+      "id": "stk-v2-room-shelves",
+      "url": "https://www.tiktok.com/@scenttakes/video/7441045586973003054",
+      "start": 19.0,
+      "dur": 3.0,
+      "credit": "@scenttakes",
+      "note": "Nov 2024 build: the new lit shelves, no person."
+    },
+    {
+      "id": "stk-v2-room-2026",
+      "url": "https://www.tiktok.com/@scenttakes/video/7654348868057894157",
+      "start": 0.0,
+      "dur": 2.6,
+      "credit": "@scenttakes",
+      "note": "22 Jun 2026 tour, 'Hi guys, I'm gonna give you a tour of my scent room' - grey crew-neck knit, jeans."
+    },
+    {
+      "id": "stk-v2-room-samples",
+      "url": "https://www.tiktok.com/@scenttakes/video/7654348868057894157",
+      "start": 76.0,
+      "dur": 5.0,
+      "credit": "@scenttakes",
+      "note": "22 Jun 2026: the sample drawers, 'I probably have a thousand samples in here' (78.6-80.7)."
+    },
+    {
+      "id": "stk-v2-saks",
+      "url": "https://www.tiktok.com/@scenttakes/video/7459963600329887019",
+      "start": 10.5,
+      "dur": 3.0,
+      "credit": "@scenttakes",
+      "note": "15 Jan 2025, Saks Beverly Hills fragrance hall: her with a bottle, green crew-neck knit. VO line (5.3-8.6): 'I've always found peace and comfort in fragrances.'"
+    },
+    {
+      "id": "stk-v2-saks-hall",
+      "url": "https://www.tiktok.com/@scenttakes/video/7459963600329887019",
+      "start": 4.0,
+      "dur": 4.0,
+      "credit": "@scenttakes",
+      "note": "Saks fragrance hall walk-through (no face), carries her line 'I've always found peace and comfort in fragrances' at 1.3-4.6 of the clip.",
+      "audio": true
+    },
+    {
+      "id": "stk-v2-london",
+      "url": "https://www.tiktok.com/@scenttakes/video/7378824726652898606",
+      "start": 0.0,
+      "dur": 3.5,
+      "credit": "@scenttakes",
+      "note": "10 Jun 2024 London: Union Jack, Selfridges sign. No person."
+    },
+    {
+      "id": "stk-v2-london-smell",
+      "url": "https://www.tiktok.com/@scenttakes/video/7378824726652898606",
+      "start": 22.5,
+      "dur": 4.5,
+      "credit": "@scenttakes",
+      "note": "Selfridges Dior counter: she sprays and smells Dior Riviera, belted trench coat."
+    },
+    {
+      "id": "stk-v2-travel-day",
+      "url": "https://www.tiktok.com/@scenttakes/video/7523505329829629197",
+      "start": 0.0,
+      "dur": 4.0,
+      "credit": "@scenttakes",
+      "note": "5 Jul 2025 'Today is the big travel day. We're going to Paris and Saint-Tropez.' Grey sweatshirt. (Avoid 16-19 s of the source: outfit lift.)"
+    },
+    {
+      "id": "stk-v2-turbulence",
+      "url": "https://www.tiktok.com/@scenttakes/video/7523505329829629197",
+      "start": 69.2,
+      "dur": 3.4,
+      "credit": "@scenttakes",
+      "note": "'I'm absolutely terrified of turbulence. Like, absolutely terrified.' Plane wing then her face, grey sweatshirt.",
+      "audio": true
+    },
+    {
+      "id": "stk-v2-paris-arrive",
+      "url": "https://www.tiktok.com/@scenttakes/video/7523505329829629197",
+      "start": 82.8,
+      "dur": 2.2,
+      "credit": "@scenttakes",
+      "note": "Arrival, Place Vendome, Paris. No close person."
+    },
+    {
+      "id": "stk-v2-guerlain-go",
+      "url": "https://www.tiktok.com/@scenttakes/video/7642355022340066574",
+      "start": 0.0,
+      "dur": 2.0,
+      "credit": "@scenttakes",
+      "note": "21 May 2026 'Come with me to Paris with Guerlain' - grey crew-neck sweater."
+    },
+    {
+      "id": "stk-v2-guerlain-first",
+      "url": "https://www.tiktok.com/@scenttakes/video/7644155339310370061",
+      "start": 11.4,
+      "dur": 4.2,
+      "credit": "@scenttakes",
+      "note": "26 May 2026 leaving Paris: 'It was my first proper brand trip, I've never actually done one of these before.' White crew tee (cap sleeves cover shoulders), jeans. Cut before the group photo at 21 s (other creators).",
+      "audio": true
+    },
+    {
+      "id": "stk-v2-nyc-sx",
+      "url": "https://www.tiktok.com/@scenttakes/video/7704840499210882317",
+      "start": 0.0,
+      "dur": 1.9,
+      "credit": "@scenttakes",
+      "note": "5 Nov 2026 'First day in New York for ScentXplore' - navy turtleneck, sunglasses."
+    },
+    {
+      "id": "stk-v2-nyc-scentbar",
+      "url": "https://www.tiktok.com/@scenttakes/video/7704840499210882317",
+      "start": 23.1,
+      "dur": 3.9,
+      "credit": "@scenttakes",
+      "note": "Scent Bar, SoHo: she smells new releases, navy turtleneck."
+    },
+    {
+      "id": "stk-v2-nyc-shelves",
+      "url": "https://www.tiktok.com/@scenttakes/video/7704840499210882317",
+      "start": 57.6,
+      "dur": 4.0,
+      "credit": "@scenttakes",
+      "note": "Scent Bar shelves by note family: 'gourmand', 'milky', 'chocolate' signs, her finger. No face."
+    }
+  ],
+  "audioOnly": [
+    {
+      "id": "stk-v2-addiction-vo",
+      "file": "public/clips/scenttakes/stk-v2-addiction-vo.m4a",
+      "url": "https://www.tiktok.com/@scenttakes/video/7586154811796524343",
+      "start": 0.0,
+      "dur": 15.6,
+      "credit": "@scenttakes",
+      "note": "21 Dec 2025, her voice only (video not usable): 'Hi, my name's Michelle, and I have a perfume addiction. And I know that about myself. I wake up in the morning and I think about perfume. I go on Fragrantica maybe 30 times a day. I make videos about perfume. And when I go to sleep at night, I'm thinking about perfume.' Ad for Scent Split decants later in the video - cut stops before it."
+    }
+  ],
+  "reuse": [
+    "stk-hook-top10",
+    "stk-count-10",
+    "stk-count-1",
+    "stk-marfa-collection",
+    "stk-iec-marfa",
+    "stk-paris-bottle",
+    "stk-iec-paris",
+    "stk-paris-awards",
+    "stk-spray",
+    "stk-collection-1",
+    "stk-collection-2",
+    "stk-100k-thanks",
+    "stk-first-post"
+  ],
+  "reuseNote": "v1 clips re-checked at 2 fps: these pass (crew/high necklines, covered shoulders, or bottle-only).",
+  "excluded": {
+    "stk-bianco-latte": "banned (owner)",
+    "stk-compliments-2024": "banned (owner)",
+    "stk-tt-bianco-latte-frame.jpg": "banned (owner)",
+    "stk-chanel-no5": "V-neck",
+    "stk-chanel-comete": "last 1 s is a black V-neck (frames 0-2.9 s bottle-only are fine if trimmed)",
+    "stk-iec-comete": "black V-neck",
+    "stk-fav-brand": "open-collar shirt, top buttons undone",
+    "stk-vanilla-1": "wide scoop neckline",
+    "stk-tt-absolute-aphrodisiac-frame.jpg": "wide scoop neckline",
+    "stk-yt-12-best-vanilla.jpg": "wide scoop neckline",
+    "TikTok 7586154811796524343 (video)": "deep V blouse; audio-only use",
+    "TikTok 7643385024116509965": "bathrobe / bare midriff",
+    "TikTok 7523505329829629197 16-19 s": "outfit lift"
+  },
+  "ownerCall": {
+    "stk-selena-talk": "beige shallow V-neck sweater, no cleavage; safe fallback = stk-rare-bottle.jpg + stk-yt-selena-rare.jpg",
+    "stk-selena-interview.jpg": "same sweater (photo with Selena Gomez)"
+  },
+  "stills": [
+    "stk-v2-paris-panic.jpg",
+    "stk-v2-room-portrait.jpg",
+    "stk-v2-scent-room.jpg",
+    "stk-v2-guerlain-trip.jpg",
+    "stk-v2-nyc-scentxplore.jpg",
+    "stk-award-scentxplore.jpg",
+    "stk-kurkdjian-jadore.jpg",
+    "stk-yt-kurkdjian-jadore-intense.jpg",
+    "stk-yt-selena-rare.jpg",
+    "stk-rare-bottle.jpg",
+    "stk-scentsplit-gourmand-edit.jpg",
+    "stk-scentsplit-summer-gourmands.jpg",
+    "stk-tt-marfa-frame.jpg",
+    "stk-tt-guidance-46-frame.jpg",
+    "stk-tt-chanel-comete-frame.jpg",
+    "stk-valaya-bottle.png",
+    "stk-tiktok-stats.png",
+    "stk-youtube-header.png"
+  ],
+  "derived": {
+    "_doc": "Clips made from the fetched ones (run in public/clips/scenttakes after fetching).",
+    "stk-v2-addict-a": "ffmpeg -i stk-v2-room-wide.mp4 -ss 0 -t 3.2 -i stk-v2-addiction-vo.m4a -map 0:v -map 1:a -t 3.2 -c:v copy -af afade=t=out:st=3.0:d=0.2 -c:a aac stk-v2-addict-a.mp4",
+    "stk-v2-addict-b": "ffmpeg -i stk-v2-room-shelves.mp4 -ss 7.95 -t 3.0 -i stk-v2-addiction-vo.m4a -map 0:v -map 1:a -t 3.0 -c:v copy -af afade=t=out:st=2.8:d=0.2 -c:a aac stk-v2-addict-b.mp4",
+    "stk-iec-count": "ffmpeg -ss 2.25 -i stk-count-1.mp4 -t 1.5 -c:v libx264 -crf 18 -c:a aac stk-iec-count.mp4",
+    "stk-v2-room-samples-b": "ffmpeg -ss 2.4 -i stk-v2-room-samples.mp4 -t 2.6 -an -c:v libx264 -crf 18 stk-v2-room-samples-b.mp4"
+  }
+}

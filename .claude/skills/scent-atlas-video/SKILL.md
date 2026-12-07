@@ -488,6 +488,22 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-07. Behind the Nose #5 ScentTakes v2 (owner: "remove any pictures of her where she's wearing revealing
+  clothes… it's so focused on her numbers and follower count… I want these videos to do extensive research into the
+  person, their background, how they started, what they love… the numbers can be a small cherry on top at the end").**
+  - Rules 18 and the Behind the Nose section (person-first) came from this. v1 opened on a 3.4M-view countdown and
+    spent three beats on views, followers and a giveaway; v2 opens on her in her scent room, says what she loves by
+    ~20 s, then her start, her room, her trips and milestones, and the followers in one 3 s line before the app.
+  - Better hooks for creator episodes: the creator's own relatable line beats a stat ("Only people who are really into
+    perfume are going to understand my absolute panic right now"), then their own confession as the super hook ("I
+    have a perfume addiction… Fragrantica 30 times a day"). The research agent drafts 3-5 hook pairs; none about counts.
+  - Modesty check: every clip and still at 2 fps with zooms on necklines; excluded media are listed in the story's
+    `media-v2.json` (`excluded`). A great line from a video we can't show can still play as audio over other footage of
+    them or their space (ffmpeg mux: the room shot + her audio), never over a different person.
+  - Burned-in subtitles in creator clips: crop them with `zoom` + `focus`, or trim the clip to the part whose subtitle
+    matches the voice (the samples clip opened on "samples that I don't like").
+  - `tasteBeat intro`: a framed clip holds the stage until the first chip lands (the v2 stills found 2 s of empty stage).
+
 - **2026-12-07. Le Male Elixir v2 (owner: "the pronunciation is weird… pronounced with dashes in between the name").**
   - Cause: the house IPA for "Male" (`/mal/`) was inserted into the line and eleven_v4 read the slashes aloud in two
     lines ("Le slash mal slash Elixir", "lee.com slash mal slash elixir"). Whisper with a name prompt had hidden it.
