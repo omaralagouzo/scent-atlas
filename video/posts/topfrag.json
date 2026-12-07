@@ -1,0 +1,29 @@
+{
+  "id": "topfrag",
+  "title": "Top Frag",
+  "series": "nose",
+  "episode": 4,
+  "made": "2026-12-06",
+  "story": "topfrag",
+  "version": "v1",
+  "video": "out/topfrag-v1.mp4",
+  "cover": "out/covers/topfrag.jpg",
+  "hook": "Two guys, two blotters, one sniff: first to name the perfume wins. That's Top Frag.",
+  "caption": "Two guys, two blotters, one sniff: first to name the perfume wins. That's Top Frag.\n\nTheir first videos went up in October 2025: blindfolds and a lineup of bottles. The very next day, a new game: Frag Off. Nearly 100K views, almost ten times anything else they'd posted. Frag Wars, Locked In, Layer Up: every game got its own battle cry. But Frag Off stayed king: 9 of their 10 biggest videos, up to 1.8M views.\n\nThen they challenged the owner of Rayhaan to a Frag Off on his own perfumes, for 50 bottles for their followers. Final score: 5-4. They won, and those 50 bottles became their 100K giveaway.\n\n111K followers and 4M likes, in just over a year. Their #1s: Louis Vuitton Imagination and Byredo Animalique.\n\nOpen Imagination in Scent Atlas and see what smells closest.\n\nWhich perfume could you name in one sniff? Comment it 👇\n\nBehind the Nose, Episode 4. Clips: @topfrag.official",
+  "tags": [
+    {
+      "handle": "@topfrag.official",
+      "who": "Top Frag (their clips)",
+      "required": true
+    },
+    {
+      "handle": "Rayhaan",
+      "who": "Rayhaan (the Frag Off bet)",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "Which perfume could you name in one sniff?",
+  "notes": "Neither host's name is public, so the video never says one. Their favourite inspired scent is shown as 'Velixir's take on California Dream' only (its own name is a mythological one).",
+  "trials": []
+}

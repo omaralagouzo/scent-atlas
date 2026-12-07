@@ -1,0 +1,22 @@
+{
+  "id": "twins-layton",
+  "title": "PDM Layton",
+  "series": "most-copied",
+  "episode": 9,
+  "made": "2026-12-05",
+  "story": "twins-layton",
+  "version": "v1",
+  "video": "out/twins-layton-v1.mp4",
+  "cover": "out/covers/twins-layton.jpg",
+  "hook": "18 perfumes… all trying to smell like this one bottle.",
+  "caption": "18 perfumes, all trying to smell like this one bottle. It's Parfums de Marly Layton: 18 twins, from 16 houses, in 3 countries. It launched in 2016, by Hamid Merati-Kashani, crisp apple, then lavender. The house says it was inspired by 18th-century gentlemen of taste, the spirit that later defined the French dandy. Not bad for a house born in 2009: today Layton is the 8th most-rated unisex perfume in our catalogue. The best-known twin, Al Haramain's Détour Noir, came in 2021, then 4 more in 2022 and 4 in 2023. Open Layton in Scent Atlas to see all 18, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@parfumsdemarly_paris",
+      "who": "Parfums de Marly (their clips)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": []
+}

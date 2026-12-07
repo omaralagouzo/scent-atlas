@@ -1,0 +1,58 @@
+[
+  {
+    "id": "nose",
+    "name": "Behind the Nose",
+    "promise": "This is Behind the Nose: the series on the people who made fragrance a conversation, and how they got here.",
+    "tagline": "the people behind the fragrance internet",
+    "sort": 1
+  },
+  {
+    "id": "most-copied",
+    "name": "The Most Copied",
+    "promise": "One original bottle, and every perfume trying to smell like it, ranked in Scent Atlas.",
+    "tagline": "one bottle, every twin it inspired",
+    "sort": 2
+  },
+  {
+    "id": "numbers",
+    "name": "The Numbers",
+    "promise": "This is The Numbers: what over a hundred and forty thousand perfumes tell us about the industry.",
+    "tagline": "what our data says about perfume",
+    "sort": 3
+  },
+  {
+    "id": "icon",
+    "name": "The Icon",
+    "promise": "This is The Icon: one legendary perfume, and the story inside the bottle.",
+    "tagline": "one legendary bottle, the whole story",
+    "sort": 4
+  },
+  {
+    "id": "science",
+    "name": "Scent Science",
+    "promise": "This is Scent Science: what's really happening between your perfume, your skin and your brain.",
+    "tagline": "what science says about how perfume works",
+    "sort": 5
+  },
+  {
+    "id": "note",
+    "name": "One Note",
+    "promise": "This is One Note: one ingredient, where it comes from, and the perfumes built on it.",
+    "tagline": "one ingredient, everything about it",
+    "sort": 6
+  },
+  {
+    "id": "rising",
+    "name": "Rising Houses",
+    "promise": "This is Rising Houses: the newer perfume brands taking over, and how they did it.",
+    "tagline": "the new names everyone's talking about",
+    "sort": 7
+  },
+  {
+    "id": "standalone",
+    "name": "Standalone",
+    "promise": "",
+    "tagline": "one-offs outside a series",
+    "sort": 99
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "most-copied",
+  "title": "The most-copied perfume (Aventus)",
+  "series": "numbers",
+  "episode": null,
+  "made": "2026-12-01",
+  "story": "most-copied",
+  "version": "v3",
+  "video": "out/most-copied-v3.mp4",
+  "cover": "out/covers/most-copied.jpg",
+  "hook": "82 perfumes… all trying to smell like this one bottle.",
+  "caption": "82 perfumes… all trying to smell like this one bottle.\n\nLast time, we asked which perfume has more twins than Baccarat Rouge 540. Here's the answer: Creed Aventus. Nothing in our catalogue of 140,297 perfumes has more twins: 82 of them, from 43 houses.\n\nIt launched in 2010, for Creed's 250th anniversary. Pineapple on top… and smoke underneath. 🍍\n\nFans say every batch smells a little different, smokier or fruitier. They hunt the codes, and the best early bottles resell for far more than new ones.\n\nIn 2020, Aventus alone was over a third of Creed's sales. Then Creed sold, for a reported €3.5 billion.\n\nThe twist: its most famous twin, Club de Nuit Intense Man, now has more ratings in our catalogue than Aventus itself.\n\nSo be honest: original, or twin? 👇\n\nThe copying never stopped: since 2013, someone has made a new one every single year.\n\nOpen Aventus in Scent Atlas and see all 82, ranked by how sure we are.\nComment the twin you think smells closest, and follow for the next one.",
+  "tags": [
+    {
+      "handle": "@creedfragrance",
+      "who": "Creed",
+      "required": true
+    },
+    {
+      "handle": "Armaf",
+      "who": "Armaf (Club de Nuit Intense Man, the twist)",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "pinned_comment": "Original or twin: which one is on your shelf? And which twin smells closest? 👇",
+  "notes": "Answers the Baccarat Rouge 540 cliffhanger, so post it after that one. Made before the 'comment ask only at the end' rule: it has a mid-video 'original, or twin?' question. Clip credits: @smelllikepat, @jackaroofragranceguru (TikTok).",
+  "trials": []
+}

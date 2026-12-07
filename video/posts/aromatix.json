@@ -1,0 +1,29 @@
+{
+  "id": "aromatix",
+  "title": "Which Aromatix should you get?",
+  "series": "numbers",
+  "episode": null,
+  "made": "2026-12-05",
+  "story": "aromatix",
+  "version": "v4",
+  "video": "out/aromatix-v4.mp4",
+  "cover": "out/covers/aromatix.jpg",
+  "hook": "Have you heard the name Aromatix before?",
+  "caption": "Have you heard the name Aromatix before? 👀\n\nNot just Neeb (@aromatix.neeb): it's his own fragrance line with French Avenue (@frenchavenueofficial). His notes, his taste, these bottles, about $60 each.\n\nWhere each one shines, in his words:\n❤️ Carnal Desire: raspberry, cotton candy, oud. Special nights in cold weather. Never at the gym.\n🤎 Royal Taboo: cardamom, tobacco, vanilla. His \"compliment magnet\", autumn date nights.\n🍫 X Xandal: vanilla, rum, chocolate truffle. Winter nights out.\n☀️ Sun Kissed: pomelo, bitter orange, a spritz accord. The one he packs for every vacation.\n🍑 Forbidden Fruit: red apple, peach, amber vanilla. \"Fruit bubblegum\", luxury yacht vibes.\n🍵 Teas Me: black tea, ginger, lime. \"Rich man vibes.\"\n🌴 Naughty Dates: dates, caramel, coffee. A Dubai date pudding in a bottle.\n🧲 Magnetiq: fresh laundry, lavender, iris. His perfect everyday.\n❄️ Frostbite: mango, blueberry, lavender. \"Like a fresh haircut\", and in his top 5 of all time.\n🍹 Platine Blanc: mint, lime, tonic. A virgin mojito… credited to Neeb himself as the perfumer, and the highest-rated Aromatix in our catalogue.\n\nAll ten are in Scent Atlas, with their notes and what smells closest.\nWhich one would you buy blind? Comment it 👇",
+  "tags": [
+    {
+      "handle": "@aromatix.neeb",
+      "who": "Neeb (his clips)",
+      "required": true
+    },
+    {
+      "handle": "@frenchavenueofficial",
+      "who": "French Avenue, who make the line",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which one would you buy blind?",
+  "pinned_comment": "Which Aromatix would you buy blind? 👇",
+  "notes": "97 s, the longest post. Drawn-animation style (cartoon Neeb). Clip credits: @aromatix.neeb (TikTok).",
+  "trials": []
+}

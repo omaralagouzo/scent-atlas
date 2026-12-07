@@ -1,0 +1,30 @@
+{
+  "id": "jeremy-fragrance",
+  "title": "Jeremy Fragrance",
+  "series": "nose",
+  "episode": 1,
+  "made": "2026-12-02",
+  "story": "jeremy-fragrance",
+  "version": "v4",
+  "video": "out/jeremy-fragrance-v4b.mp4",
+  "cover": "out/covers/jeremy-fragrance.jpg",
+  "hook": "This is Jeremy Fragrance. Millions of people let this man decide what they smell like.",
+  "caption": "This is Jeremy Fragrance. Millions of people let this man decide what they smell like. 🕺\n\nBehind the Nose, episode 1: the people who made fragrance a conversation.\n\nBefore fragrance, he sang as \"Jeremy Williams\" in a German boy band, Part Six. Then, on a trip to Hawaii, he walked into an Abercrombie & Fitch store sprayed with Fierce, and that's where, he says, he fell in love with perfume.\n\n2014: his first review, Le Male vs 1 Million. 2018: a Fragrance Foundation award in New York… and ten one-handed push-ups on stage.\n\nThen TikTok found him. POWER! 💥 Today: 9.9M followers and 221M likes.\n\nWhat he actually wears: his all-time #1 (besides his own brand) is D&G The One. On Creed Aventus: \"cool 100 years ago, and cool in 100 years.\" On clones: he reviews them, but says the original deserves the credit. His rule: a fragrance can never be too strong.\n\nThen he made his own: Office for Men, by Alberto Morillas (the nose behind Acqua di Giò). About 6,000 people bought it blind on Kickstarter, and a €25,000 goal raised €780,149.\n\nCurious what it smells like? Open Office for Men in Scent Atlas and see what smells closest.\nWhich fragrance creator should be episode 2? Comment their name 👇 and follow for the next episode.",
+  "tags": [
+    {
+      "handle": "@jeremyfragrance",
+      "who": "Jeremy Fragrance (his clips)",
+      "required": true
+    },
+    {
+      "handle": "@fragranceone",
+      "who": "his brand, Fragrance One",
+      "required": false,
+      "note": "unverified"
+    }
+  ],
+  "comment_prompt": "Which fragrance creator should be episode 2?",
+  "pinned_comment": "Who's episode 2? Drop the creator's name 👇",
+  "notes": "The episode stays on his fragrance career (2014-2023): it leaves out his recent political press and the religious line in his TikTok bio. The ask ('who should be episode 2?') is already answered: Flan. Version v4 is the audio-remastered render (file v4b).",
+  "trials": []
+}

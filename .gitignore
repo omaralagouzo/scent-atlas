@@ -36,3 +36,6 @@ pipeline/tagging/work/
 
 # merged catalogue copy with published discoveries (rebuilt at start)
 data/cache/
+
+# Studio data (SQLite + uploaded videos; lives on the Render disk in production)
+studio-data/

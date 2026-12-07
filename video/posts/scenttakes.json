@@ -1,0 +1,35 @@
+{
+  "id": "scenttakes",
+  "title": "ScentTakes",
+  "series": "nose",
+  "episode": 5,
+  "made": "2026-12-06",
+  "story": "scenttakes",
+  "version": "v1",
+  "video": "out/scenttakes-v1.mp4",
+  "cover": "out/covers/scenttakes.jpg",
+  "hook": "That countdown is ScentTakes. It got 3.4 million views, and in one month, her views went up almost ten times.",
+  "caption": "That countdown is ScentTakes. It got 3.4 million views, and in one month her views went up almost ten times.\n\nShe's British, based in LA, and her very first post, in May 2024, didn't even show her face. Just bottles. By that summer she owned close to 300 fragrances, mostly niche. Four days after the countdown she hit 100K followers, and said thanks with a $2,000 perfume giveaway.\n\nHer signature: neon countdowns in front of that wall, with the hours each one lasts on skin. And one phrase you'll hear a lot: \"…in my entire collection.\"\n\n526K followers and 7M likes. Orange blossom, neroli and gourmands: sweet, but elegant, never a kid's birthday cake. The one she could not live without: Bianco Latte. Since then she's interviewed Selena Gomez about Rare, and this year she was named Digital Voice of the Year.\n\nOpen Bianco Latte in Scent Atlas and see what smells closest.\n\nWhat's the longest-lasting perfume in your entire collection? Comment it 👇\n\nBehind the Nose, Episode 5. Clips: @scenttakes",
+  "tags": [
+    {
+      "handle": "@scenttakes",
+      "who": "ScentTakes (her clips)",
+      "required": true
+    },
+    {
+      "handle": "Giardini di Toscana",
+      "who": "Bianco Latte",
+      "required": false,
+      "note": "handle unverified"
+    },
+    {
+      "handle": "ScentXplore",
+      "who": "Digital Voice of the Year award",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "What's the longest-lasting perfume in your entire collection?",
+  "notes": "Her surname is never said (a different person shares the name). Her biggest view counts (36M, 15M) are paid #ad posts, so they are not presented as her hits.",
+  "trials": []
+}

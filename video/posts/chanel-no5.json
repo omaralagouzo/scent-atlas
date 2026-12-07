@@ -1,0 +1,24 @@
+{
+  "id": "chanel-no5",
+  "title": "Chanel No 5",
+  "series": "icon",
+  "episode": null,
+  "made": "2026-12-02",
+  "story": "chanel-no5",
+  "version": "v1",
+  "video": "out/chanel-no5-v1.mp4",
+  "cover": "out/covers/chanel-no5.jpg",
+  "hook": "The most famous perfume in the world… started as sample number five.",
+  "caption": "The most famous perfume in the world… started as sample number five.\n\nOf the 200 most-rated perfumes in our catalogue, every other one was born after 1984. This one? 1921.\n\nThe perfumer, Ernest Beaux, showed Coco Chanel two rows of samples. She picked number five, and kept the name. Its secret was a lab-made molecule: aldehydes, used in a dose that was bold for its time. And perfume followed: by the 1960s, one in three new perfumes in our catalogue had aldehydes.\n\nIts heart still grows near Grasse: Chanel says one small bottle holds about a thousand jasmine flowers, picked by hand at dawn. 🌼\n\nThe twist: the woman whose name is on the bottle owned just 10% of it. She fought for more for over 20 years, and in 1947 she settled for 2% of its sales.\n\nThen Marilyn Monroe was asked what she wore to bed. Her answer: Chanel No 5. And in 2004, its film became what Guinness lists as the most expensive TV commercial ever.\n\n105 years later, sample number five still sits among the most-rated perfumes on earth.\n\nOpen it in Scent Atlas and see which modern perfumes smell closest.\nComment the oldest perfume on your shelf, and follow for the next one.",
+  "tags": [
+    {
+      "handle": "@chanel.beauty",
+      "who": "Chanel Beauty (their clips)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "What's the oldest perfume on your shelf?",
+  "pinned_comment": "What's the oldest perfume you own, and how old is the bottle? 👇",
+  "notes": "Clip credits: @chanel.beauty, @channelnewsasia. Research dropped several famous myths on purpose (Monroe's \"five drops\", \"5 May 1921\", MoMA, \"a bottle every 30 seconds\").",
+  "trials": []
+}

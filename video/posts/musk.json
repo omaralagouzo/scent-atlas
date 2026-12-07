@@ -1,0 +1,24 @@
+{
+  "id": "musk",
+  "title": "Musk",
+  "series": "note",
+  "episode": null,
+  "made": "2026-12-02",
+  "story": "musk",
+  "version": "v3",
+  "video": "out/musk-v3-share.mp4",
+  "cover": "out/covers/musk.jpg",
+  "hook": "Most people have no idea what musk actually is.",
+  "caption": "Most people have no idea what musk actually is. (Not that Musk. 🚀)\n\nYou think \"clean laundry\". It started as the exact opposite: a pod from a small mountain deer… a deer with fangs. 🦌\n\nOne kilo took about 40 of them, and for centuries it was worth more than its weight in gold.\n\nA merchant on the Silk Road wrote home about 32 pods of it around the year 313. Empress Joséphine filled her rooms with it, and 40 years after she died, a perfumer wrote that her dressing room still smelled of musk.\n\nBy 1979 every musk deer species was protected. The rescue came from the strangest place: in 1888 a chemist trying to make a stronger explosive made the first synthetic musk by accident. Then Leopold Ružička found the real molecule, a giant ring of carbon, and later won a Nobel Prize.\n\nToday it's in your perfume, your shampoo and your fabric softener. That clean laundry smell? That's musk.\n\nIt's now the most-used note in Scent Atlas: in 52,432 perfumes. More than vanilla. More than rose.\n\nOpen musk in the Scent Atlas notes library and see every perfume built around it.\nComment your favourite musk perfume, and follow for the next one. 🤍",
+  "tags": [
+    {
+      "handle": "@narcisorodriguez",
+      "who": "the example in the comment box",
+      "required": false
+    }
+  ],
+  "comment_prompt": "What's your favourite musk perfume?",
+  "pinned_comment": "Which musk perfume is your favourite? Clean, skin, or dirty musk? 👇",
+  "notes": "Several photos are CC BY-SA: paste this credit block at the end of the caption or as the first comment.\n\nImages: Wikimedia Commons and Pexels.\nMusk deer: Nikolai Usik (CC BY-SA 3.0); Gurung pratap (CC BY-SA 4.0); Sangyam adventurer (CC BY-SA 4.0); H. Milne Edwards (public domain); \"Le Musc\" after Buffon, Univ. of Amsterdam (public domain).\nMusk pod: 乌拉跨氪 (CC BY-SA 3.0); Jacques de Sève / BnF (public domain).\nHimalayan forest: Anna Stavenskaya (CC BY-SA 4.0).\nElon Musk: Debbie Rowe / The Royal Society (CC BY-SA 3.0).\nCatalan Atlas caravan: Abraham Cresques, 1375 (public domain).\nJoséphine: François Gérard; Napoleon: Jacques-Louis David (public domain). Château de Malmaison: Jebulon (CC0).\nRoyal Institution laboratory: W. Tite & J. Basire, Wellcome Collection (CC BY 4.0). Nobel dynamite crate: Olecrab (CC BY 3.0).\nLeopold Ružička: ETH-Bibliothek Zürich, Bildarchiv (public domain).\nLaundry, towels, perfume (Pexels): Lena Shekhovtsova, ClickerHappy, Yaroslav Shuraev, Roman Odintsov, Lum3n, cottonbro studio, Karolina Grabowska (Kaboompics), RDNE Stock project, Alex Lo.\nFabric conditioner pour: No Revisions (Unsplash). Shampoo: Head & Shoulders product photo (P&G).\nLicences: creativecommons.org/licenses\n\nThe file is the lighter re-encode of v3 (same video, 76 MB instead of 127 MB).",
+  "trials": []
+}

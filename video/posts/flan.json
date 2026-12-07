@@ -1,0 +1,30 @@
+{
+  "id": "flan",
+  "title": "Fragrance Flan",
+  "series": "nose",
+  "episode": 2,
+  "made": "2026-12-04",
+  "story": "flan",
+  "version": "v1",
+  "video": "out/flan-v1.mp4",
+  "cover": "out/covers/flan.jpg",
+  "hook": "If a bottle just slid across the table… you are watching Fragrance Flan.",
+  "caption": "If a bottle just slid across the table… you're watching Fragrance Flan. 🫳🧴\n\nBehind the Nose, episode 2.\n\nCiaran Flanagan: born in the UK, based in the US, and he only started posting in spring 2025. Six weeks in, NPR was already quoting him in a story about dupes.\n\nHis formats did the work: Yes or No. Best and worst. If you want to smell like… His biggest videos passed 1.7M views. Today: 435K followers and 14.9M likes on TikTok, 147K on YouTube.\n\nHis taste? Amber and gourmands: yes. Lemony citrus and lavender: not for him. His favourite of all time: Amouage Outlands. A 9.9, repeating.\n\nOn dupes, he'd take a twist over a carbon copy, because you should smell fantastic, whatever the price.\n\nThis autumn, Rasasi gave him creative direction of Hawas Boa: 150,000 bottles, and his name isn't on it. \"This was about community.\" Rasasi's own store already shows it sold out.\n\nCurious what Outlands smells like, without the $475? Open it in Scent Atlas and see what smells closest.\nWhich fragrance creator should be episode 3? Comment their name 👇",
+  "tags": [
+    {
+      "handle": "@fragranceflan",
+      "who": "Fragrance Flan (his clips)",
+      "required": true
+    },
+    {
+      "handle": "@rasasiperfumes",
+      "who": "Rasasi (Hawas Boa)",
+      "required": false,
+      "note": "unverified"
+    }
+  ],
+  "comment_prompt": "Which fragrance creator should be episode 3?",
+  "pinned_comment": "Who's episode 3? Drop the creator's name 👇",
+  "notes": "Left out on purpose: a day job (nothing public names one) and his dispute with Amouage (Outlands is only called his favourite). His management email on the profile capture is covered.",
+  "trials": []
+}

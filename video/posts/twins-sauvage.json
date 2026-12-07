@@ -1,0 +1,24 @@
+{
+  "id": "twins-sauvage",
+  "title": "Dior Sauvage",
+  "series": "most-copied",
+  "episode": 1,
+  "made": "2026-12-03",
+  "story": "twins-sauvage",
+  "version": "v1",
+  "video": "out/twins-sauvage-v1.mp4",
+  "cover": "out/covers/twins-sauvage.jpg",
+  "hook": "37 perfumes… all trying to smell like this one bottle.",
+  "caption": "37 perfumes… all trying to smell like this one bottle. 💙\n\nDior Sauvage: 37 twins in our catalogue, from 26 houses in 8 countries. Only three perfumes have been copied more.\n\n2015, François Demachy: fresh bergamot on top, Ambroxan underneath.\n\nIn 2021 LVMH said it became the best-selling fragrance in the world, men's and women's combined, a first for a men's scent.\n\n\"When you're No. 1, everyone chases you.\" Even Sauvage Elixir already has 24 twins of its own.\n\nOpen Sauvage in Scent Atlas and see all 37, ranked by how sure we are.\nComment the twin you think smells closest 👇",
+  "tags": [
+    {
+      "handle": "@diorbeauty",
+      "who": "Dior Beauty (their clips)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "pinned_comment": "Which Sauvage twin is the closest? Salvo, Club de Nuit Urban Elixir, something else? 👇",
+  "notes": "Clip credits: @diorbeauty, @jeremyfragrance, @colognetalk, @redolessence (TikTok).",
+  "trials": []
+}

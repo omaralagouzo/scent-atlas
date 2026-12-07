@@ -1,0 +1,39 @@
+{
+  "id": "noel-deyzel",
+  "title": "Noel Deyzel",
+  "series": "nose",
+  "episode": 3,
+  "made": "2026-12-06",
+  "story": "noel-deyzel",
+  "version": "v1",
+  "video": "out/noel-deyzel-v1.mp4",
+  "cover": "out/covers/noel-deyzel.jpg",
+  "hook": "That voice? Noel Deyzel: a bodybuilder with 8 million followers, who tests his cologne on leg day.",
+  "caption": "If you're new to smelling good… you've probably met Noel Deyzel: a bodybuilder with 8 million followers who tests his cologne on leg day.\n\nIn June 2025 he opened a second page, just for fragrance, inspired by his friend Fragrance Flan. Seven hours later: 50,000 followers. His first fragrance? A friend's empty bottle of Dior Fahrenheit, topped up with water, just to catch a hint of it.\n\nHis signature test: spray, train, sniff. Leg day is \"the ultimate stress test.\" At one meet-and-greet he wore Amouage Outlands: over a thousand people, about a hundred compliments. His favourite of all time: Amouage Decision. \"Decision is my decision.\"\n\n2.1M followers and 47M likes on the fragrance page alone. This month he's hosting Riiffs' New York launch with Flan, and he says he's working on a fragrance of his own.\n\nOpen Decision in Scent Atlas and see what smells closest.\n\nWhich cologne would you trust on leg day? Comment it 👇\n\nBehind the Nose, Episode 3. Clips: @noeldeyzel_fragrance",
+  "tags": [
+    {
+      "handle": "@noeldeyzel_fragrance",
+      "who": "Noel Deyzel, fragrance page (his clips)",
+      "required": true
+    },
+    {
+      "handle": "@noeldeyzel_bodybuilder",
+      "who": "Noel Deyzel, main page",
+      "required": true
+    },
+    {
+      "handle": "@fragranceflan",
+      "who": "Fragrance Flan (named in it)",
+      "required": true
+    },
+    {
+      "handle": "Amouage",
+      "who": "Amouage (Decision, Outlands)",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "Which cologne would you trust on leg day?",
+  "notes": "The voice says the Riiffs New York launch (5-6 Dec 2026) is 'this month': post in December or the line dates. Left out on purpose: his October suspension and the dispute that followed.",
+  "trials": []
+}

@@ -1,0 +1,85 @@
+{
+  "id": "twins-althair",
+  "title": "PDM Althaïr",
+  "series": "most-copied",
+  "episode": 4,
+  "made": "2026-12-03",
+  "story": "twins-althair",
+  "version": "v1",
+  "video": "out/twins-althair-v1.mp4",
+  "cover": "out/covers/twins-althair.jpg",
+  "hook": "27 perfumes… all trying to smell like this one bottle.",
+  "caption": "27 perfumes… all trying to smell like this one bottle. 🐎\n\nParfums de Marly Althaïr: 27 twins in our catalogue, from 24 houses, in under three years.\n\n2023: Bourbon vanilla over praline. The horses and the 1743 on the bottle are a tribute to the Marly horses, carved for Louis XV.\n\nFragrantica readers voted it the best men's fragrance of 2023. Up to $400 a bottle.\n\nThe twist: French Avenue's Liquid Brun, about $35, now has more ratings in our catalogue than Althaïr itself. 14 new twins came out in 2025 alone.\n\nOpen Althaïr in Scent Atlas and see all 27, ranked by how sure we are.\nComment the twin you think smells closest 👇",
+  "tags": [
+    {
+      "handle": "@parfumsdemarly_paris",
+      "who": "Parfums de Marly (their clips)",
+      "required": true
+    },
+    {
+      "handle": "@frenchavenueofficial",
+      "who": "French Avenue (Liquid Brun, the twist)",
+      "required": true
+    },
+    {
+      "handle": "@colognecollection",
+      "who": "the creator whose clip plays over the horses",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "pinned_comment": "Liquid Brun or Althaïr? Which twin is the closest? 👇",
+  "notes": "Did extremely well (owner, 2026-12-05), so it got five trial reels. Photo: Marly horses (Louvre), Marie-Lan Nguyen, Wikimedia Commons (CC BY 2.5).\n\nOne caption for all five trial reels (only uses facts from the shared part of the video):\n\nParfums de Marly Althaïr: 27 twins from 24 houses, in under three years 🐎\n\nBourbon vanilla over praline, launched in 2023, voted Fragrantica readers' best men's fragrance of 2023, up to $400 a bottle.\nAnd French Avenue's Liquid Brun, about $35, now has more ratings in our catalogue than Althaïr itself.\n\nSee all 27, ranked by how close they are, in Scent Atlas.\nWhich twin do you think smells closest? 👇",
+  "trials": [
+    {
+      "id": "althair-hook-a",
+      "label": "A",
+      "story": "althair-hook-a",
+      "version": "v1",
+      "video": "out/althair-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Parfums de Marly Althaïr. And those two? Just two of its 27 twins.",
+      "idea": "shell game: three bottles shuffle, the original lifts out"
+    },
+    {
+      "id": "althair-hook-b",
+      "label": "B",
+      "story": "althair-hook-b",
+      "version": "v1",
+      "video": "out/althair-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Parfums de Marly Althaïr has been copied 27 times, by 24 houses, in under three years.",
+      "idea": "a copier light passes over the bottle and copies fan out around it"
+    },
+    {
+      "id": "althair-hook-c",
+      "label": "C",
+      "story": "althair-hook-c",
+      "version": "v1",
+      "video": "out/althair-hook-c-v1.mp4",
+      "hook": "In their first three years, Sauvage got 7 twins. Baccarat Rouge got 2.",
+      "super_hook": "Parfums de Marly Althaïr got 23. The fastest-copied perfume in our catalogue.",
+      "idea": "towers of real twins: Sauvage 7, Baccarat Rouge 2, a grey \"?\" that becomes 23"
+    },
+    {
+      "id": "althair-hook-d",
+      "label": "D",
+      "story": "althair-hook-d",
+      "version": "v1",
+      "video": "out/althair-hook-d-v1.mp4",
+      "hook": "Got a vanilla from French Avenue, Lattafa or Afnan? It might be a twin of this bottle.",
+      "super_hook": "Parfums de Marly Althaïr. 27 twins, from 24 houses, in under three years.",
+      "idea": "the viewer's shelf of twins, scanned and tagged, then the original drops in"
+    },
+    {
+      "id": "althair-hook-e",
+      "label": "E",
+      "story": "althair-hook-e",
+      "version": "v1",
+      "video": "out/althair-hook-e-v1.mp4",
+      "hook": "What's the most-copied perfume released since 2021? Not Sauvage Elixir. Not Kayali.",
+      "super_hook": "It's Parfums de Marly Althaïr. 27 twins, in under three years.",
+      "idea": "a ranking with a frosted #1 and a grey silhouette, revealed"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "baccarat-rouge",
+  "title": "Baccarat Rouge 540",
+  "series": "icon",
+  "episode": null,
+  "made": "2026-12-01",
+  "story": "baccarat-rouge",
+  "version": "v3",
+  "video": "out/baccarat-rouge-v3.mp4",
+  "cover": "out/covers/baccarat-rouge.jpg",
+  "hook": "One of the most copied perfumes on earth… was only meant to exist in 250 bottles.",
+  "caption": "One of the most copied perfumes on earth… was only meant to exist in 250 bottles.\n\nCrystal ones. Made for Baccarat's 250th birthday, at €3,000 each. And the number on the label isn't a code. It's a temperature: at 540°C, gold turns crystal red. 🔥\n\nThen one bottle went, as a gift, to the head of beauty at Neiman Marcus. Her question: can you make more? So the perfumer, Francis Kurkdjian, poured it into his own square bottle. The first batch was meant to last six months. It sold out in under a month.\n\nThen TikTok found it. It became the way to \"smell rich\": by one count, nearly 600 million views in a single year.\n\nAnd everyone wanted their own. Out of 140,297 perfumes in our catalogue, it has 54 known twins. Only one perfume has more. 👀\n\nAnd the original? Ten years later, it went back into crystal: 54 bottles a year, at $28,000 each.\n\nCurious which twin smells closest? Open it in Scent Atlas and see what smells like it, ranked.\nComment the word ROUGE and we'll send you the link. And follow for the next one.",
+  "tags": [
+    {
+      "handle": "@maisonfranciskurkdjian",
+      "who": "Maison Francis Kurkdjian",
+      "required": true
+    },
+    {
+      "handle": "@baccarat",
+      "who": "Baccarat",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Comment the word ROUGE and we will send you the link.",
+  "pinned_comment": "Only one perfume has more known twins than Baccarat Rouge 540. Guess which one 👇",
+  "notes": "Ends on 'only one perfume has more' twins: the Aventus video (most-copied) answers it, so post this one first. Clip credits: @maisonfranciskurkdjian, @briannaancheta, @jess.judith, @itsfragrancedave, @claracarral (TikTok).",
+  "trials": []
+}

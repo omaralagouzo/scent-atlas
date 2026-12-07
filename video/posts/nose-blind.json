@@ -1,0 +1,29 @@
+{
+  "id": "nose-blind",
+  "title": "Why you stop smelling your own perfume",
+  "series": "science",
+  "episode": null,
+  "made": "2026-12-01",
+  "story": "nose-blind",
+  "version": "v3",
+  "video": "out/nose-blind-v3.mp4",
+  "cover": "out/covers/nose-blind.jpg",
+  "hook": "If your signature scent is Sauvage… everyone in the room knows. Except you.",
+  "caption": "If your signature scent is Sauvage… everyone in the room knows. Except you. 👃\n\nAbout two minutes after you spray, your brain files it as background. So you spray again. And again.\n\nAnd Sauvage gets sprayed a lot: it's the most-rated men's perfume in our catalogue, and LVMH says it's the world's best-selling men's fragrance.\n\nSo be honest: how many sprays? 👇\n\nThose coffee beans at the perfume counter? In the one study that tested them, they did no better than plain air. ☕️\n\nThe woody, musky molecules in modern perfume bases are among the ones your brain tunes out the most. The molecule at the base of Sauvage is Ambroxan, and scientists found a gene that changes how good it smells to you.\n\nWear the same scent every day and it fades even more: in one study, two weeks with one scent dulled people to it for up to two more weeks.\n\nSo Sauvage didn't fade on you. Your nose just stopped telling you. Everyone else is still getting every spray.\n\nGive your nose something new: Scent Atlas shows what smells like Sauvage, and what layers well with it.\nComment your signature scent, and follow for the next one.",
+  "tags": [
+    {
+      "handle": "@dior",
+      "who": "Dior",
+      "required": true
+    },
+    {
+      "handle": "@diorbeauty",
+      "who": "Dior Beauty",
+      "required": true
+    }
+  ],
+  "comment_prompt": "What's your signature scent?",
+  "pinned_comment": "How many sprays of your signature do you really do? Be honest 👀",
+  "notes": "Made before the 'comment ask only at the end' rule: it has a mid-video 'how many sprays?' question. Clip credits: @comedicscents, @gentsscents, @fragranceadventures, @scentmethod (TikTok).",
+  "trials": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "jaysmellys",
+  "title": "Jaysmellys",
+  "series": "nose",
+  "episode": 6,
+  "made": "2026-12-06",
+  "story": "jaysmellys",
+  "version": "v2",
+  "video": "out/jaysmellys-v2.mp4",
+  "cover": "out/covers/jaysmellys.jpg",
+  "hook": "That's Jay, better known as Jaysmellys. And that line opens his biggest video ever: 9.7 million views.",
+  "caption": "That line opened his biggest video ever: 9.7 million views. This is Jaysmellys.\n\nHe films in London, and one of his very first videos (Sept 2023) was a blind buy: Azzaro Wanted By Night. Then, in July 2024: women's perfumes that men love, from cheap to expensive. 5.6M views. That same month he had about 40 bottles. Today? 550.\n\nDate night, holiday, rizz: with Jay, everything comes in a bottle. 334K followers on TikTok, 14M likes. Clean, fresh and versatile, plus his vanillas and gourmands. Clive Christian sent him his favourite, Blonde Amber. And his #1 out of 550 is Roja Lost in Paris: he traded a whole bottle for 10 ml of it.\n\nOpen it in Scent Atlas and see what smells closest.\n\nWhat's your signature, in a bottle? Comment it 👇\n\nBehind the Nose, Episode 6. Clips: @jaysmellys",
+  "tags": [
+    {
+      "handle": "@jaysmellys",
+      "who": "Jaysmellys (his clips)",
+      "required": true
+    },
+    {
+      "handle": "Clive Christian",
+      "who": "Blonde Amber",
+      "required": false,
+      "note": "handle unverified"
+    },
+    {
+      "handle": "Roja Parfums",
+      "who": "Lost in Paris",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "What's your signature, in a bottle?",
+  "notes": "v2: the YouTube thumbnail now shows whole.",
+  "trials": []
+}

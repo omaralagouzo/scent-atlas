@@ -1,0 +1,30 @@
+{
+  "id": "twins-angels-share",
+  "title": "Kilian Angels' Share",
+  "series": "most-copied",
+  "episode": 2,
+  "made": "2026-12-03",
+  "story": "twins-angels-share",
+  "version": "v1",
+  "video": "out/twins-angels-share-v1.mp4",
+  "cover": "out/covers/twins-angels-share.jpg",
+  "hook": "36 perfumes… all trying to smell like this one bottle.",
+  "caption": "36 perfumes… all trying to smell like this one bottle. 🥃\n\nKilian's Angels' Share: 36 twins in our catalogue, from 27 houses in 5 countries.\n\n2020: cognac on top, cinnamon underneath. The name is the cognac that evaporates from oak barrels, and its founder, Kilian Hennessy, comes from the cognac family.\n\nHe calls it his \"absolute top seller.\" About $285 for 50 ml.\n\nThe twist: Lattafa's Khamrah, around $45, now has more ratings in our catalogue than Angels' Share itself. And in 2023 alone, 14 new twins came out.\n\nOpen Angels' Share in Scent Atlas and see all 36, ranked by how sure we are.\nComment the twin you think smells closest 👇",
+  "tags": [
+    {
+      "handle": "@kilianparis",
+      "who": "Kilian Paris (their clips)",
+      "required": true
+    },
+    {
+      "handle": "@lattafaperfumes",
+      "who": "Lattafa (Khamrah, the twist)",
+      "required": false,
+      "note": "unverified"
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "pinned_comment": "Khamrah or the original? Which twin is the closest? 👇",
+  "notes": "Clip credits: @kilianparis, @tjtalksscents (TikTok). Photo: cognac glass by Archaeodontosaurus, Wikimedia Commons (CC BY-SA 3.0).",
+  "trials": []
+}
