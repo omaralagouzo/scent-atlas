@@ -553,7 +553,7 @@ def story_musk(db: sqlite3.Connection, api: str) -> dict:
 
 
 
-def story_twins(db: sqlite3.Connection, pid: int, base: str) -> dict:
+def story_twins(db: sqlite3.Connection, pid: int, base: str, curated: dict | None = None) -> dict:
     """The most-copied series ("N perfumes, all trying to smell like this one bottle", on the Aventus format): one
     original's twins (perfume_dupes: whatever the catalogue lists as a dupe / alternative, at any confidence, good or
     bad, notes alike or not), their houses, countries and years, the original's rank among the most-copied, the
@@ -563,6 +563,15 @@ def story_twins(db: sqlite3.Connection, pid: int, base: str) -> dict:
     twins = [{"id": r[0], "name": r[1], "brand": r[2], "country": r[3], "year": r[4], "votes": r[5] or 0, "confidence": r[6]} for r in db.execute(
         "select p.id, p.name, p.brand, p.country, p.year, p.rating_count, d.confidence from perfume_dupes d join perfumes p on p.id=d.perfume_id "
         "where d.target_id=? order by coalesce(p.rating_count,0) desc", (pid,))]
+    if curated:  # the researched list (scripts/twins_curate.py): community-called twins, in the catalogue or not
+        twins = []
+        for c in curated["twins"]:
+            row = db.execute("select name, brand, country, year, rating_count from perfumes where id=?", (c["id"],)).fetchone() if isinstance(c["id"], int) else None
+            twins.append({"id": c["id"], "name": c["name"], "brand": row[1] if row else c["brand"], "country": (row[2] if row and row[2] else c["country"]),
+                          "year": (row[3] if row and row[3] else c["year"]), "votes": (row[4] or 0) if row else 0, "confidence": c["verdict"]})
+            if not row and c.get("image_url"):
+                download(c["image_url"], IMG / "p" / f"{c['id']}.jpg")
+        twins.sort(key=lambda t: -t["votes"])
     by_country: dict = {}
     for t in twins:
         if t["country"]:
@@ -575,7 +584,7 @@ def story_twins(db: sqlite3.Connection, pid: int, base: str) -> dict:
     flankers = [{"id": r[0], "name": r[1], "year": r[2], "twins": r[3]} for r in db.execute(
         "select p.id, p.name, p.year, (select count(distinct perfume_id) from perfume_dupes where target_id=p.id) n from perfumes p "
         "where p.brand=? and p.name like ? and p.id<>? order by n desc limit 6", (o[2], base + "%", pid)) if r[3]]
-    for q in [pid] + [t["id"] for t in twins] + [r["id"] for r in ranking[:6]]:
+    for q in [pid] + [t["id"] for t in twins if isinstance(t["id"], int)] + [r["id"] for r in ranking[:6]]:
         download(f"https://fimgs.net/mdimg/perfume/o.{q}.jpg", IMG / "p" / f"{q}.jpg")
     top = twins[0] if twins else None
     return {
@@ -596,6 +605,8 @@ def story_twins(db: sqlite3.Connection, pid: int, base: str) -> dict:
         "top_twin_beats_original": bool(top and top["votes"] > (o[5] or 0)),
         "flankers": flankers,
         "twin_list": twins,
+        "curated": bool(curated),
+        "top3": (curated or {}).get("top3", []),
     }
 
 
@@ -611,14 +622,23 @@ def story_aromatix(db: sqlite3.Connection, api: str) -> dict:
             "top_rated": max(rows, key=lambda t: t["rating"])["name"] if rows else None}
 
 
+def curated_twins(story: str) -> dict | None:
+    """src/stories/<story>/twins.json, written by scripts/twins_curate.py from the episode's research (if any)."""
+    f = ROOT / "src" / "stories" / story / "twins.json"
+    return json.loads(f.read_text()) if f.exists() else None
+
+
 TWIN_EPISODES = {"twins-sauvage": (31861, "Sauvage"), "twins-angels-share": (62615, "Angels"), "twins-ultra-male": (30947, "Ultra Male"),
                  "twins-althair": (84109, "Alth"), "twins-good-girl": (39681, "Good Girl"),
                  "twins-invictus": (18471, "Invictus"), "twins-bleu-de-chanel": (9099, "Bleu de Chanel"), "twins-le-male-elixir": (81642, "Le Male Elixir"),
                  "twins-layton": (39314, "Layton"), "twins-tygar": (41222, "Tygar"),
-                 "twins-ysl-y": (50757, "Y ")}
+                 "twins-ysl-y": (50757, "Y "),
+                 "twins-swy-intensely": (52802, "Emporio Armani Stronger With You"), "twins-imagination": (67370, "Imagination"),
+                 "twins-adg-profumo": (29727, "Acqua di Gio Profumo"), "twins-myslf": (84094, "MYSLF"), "twins-erba-pura": (55157, "Erba"),
+                 "twins-one-million": (3747, "1 Million"), "twins-tobacco-vanille": (1825, "Tobacco"), "twins-dior-homme-intense": (13016, "Dior Homme")}
 
 STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk, "aromatix": story_aromatix,
-           **{k: (lambda db, api, _p=v[0], _b=v[1]: story_twins(db, _p, _b)) for k, v in TWIN_EPISODES.items()}}
+           **{k: (lambda db, api, _p=v[0], _b=v[1], _k=k: story_twins(db, _p, _b, curated_twins(_k))) for k, v in TWIN_EPISODES.items()}}
 
 
 def main() -> None:

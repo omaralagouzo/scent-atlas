@@ -1,0 +1,281 @@
+{
+ "generated": "2026-12-08",
+ "catalog_count": 140297,
+ "original": {
+  "id": 52802,
+  "name": "Emporio Armani Stronger With You Intensely",
+  "brand": "Giorgio Armani",
+  "year": 2019,
+  "gender": "men",
+  "votes": 26525
+ },
+ "gender_rank": 8,
+ "twins": 13,
+ "twin_houses": 13,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 9,
+  "Spain": 2,
+  "Poland": 1,
+  "Brazil": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 2,
+  "2021": 1,
+  "2022": 2,
+  "2023": 2,
+  "2024": 2,
+  "2025": 3,
+  "2026": 1
+ },
+ "copied_rank": 63,
+ "more_copied": 62,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 101124,
+  "name": "Asad Bourbon",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 6463,
+  "confidence": "likely"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 45258,
+   "name": "Emporio Armani Stronger With You",
+   "year": 2017,
+   "twins": 10
+  },
+  {
+   "id": 63355,
+   "name": "Emporio Armani Stronger With You Leather",
+   "year": 2020,
+   "twins": 4
+  },
+  {
+   "id": 76171,
+   "name": "Emporio Armani Stronger With You Oud",
+   "year": 2022,
+   "twins": 4
+  },
+  {
+   "id": 102519,
+   "name": "Emporio Armani Stronger With You Sandalwood",
+   "year": 2025,
+   "twins": 4
+  },
+  {
+   "id": 100895,
+   "name": "Emporio Armani Stronger With You Parfum",
+   "year": 2025,
+   "twins": 3
+  },
+  {
+   "id": 79699,
+   "name": "Emporio Armani Stronger With You Amber",
+   "year": 2023,
+   "twins": 2
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 101124,
+   "name": "Asad Bourbon",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 6463,
+   "confidence": "likely"
+  },
+  {
+   "id": 74546,
+   "name": "Heroic Man",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2022,
+   "votes": 661,
+   "confidence": "likely"
+  },
+  {
+   "id": 62480,
+   "name": "CR7 Game On",
+   "brand": "Cristiano Ronaldo",
+   "country": "Spain",
+   "year": 2020,
+   "votes": 521,
+   "confidence": "likely"
+  },
+  {
+   "id": 130122,
+   "name": "The Real Commander",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2026,
+   "votes": 133,
+   "confidence": "likely"
+  },
+  {
+   "id": 120258,
+   "name": "Your Touch Intense",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 123,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 111045,
+   "name": "Contra For You",
+   "brand": "Camara Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 111,
+   "confidence": "likely"
+  },
+  {
+   "id": 70428,
+   "name": "Elegant Opulence",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2021,
+   "votes": 61,
+   "confidence": "likely"
+  },
+  {
+   "id": 101316,
+   "name": "Hypnotic Amber",
+   "brand": "Xeena",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 47,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 96184,
+   "name": "Al Fares",
+   "brand": "Gulf Orchid",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 44,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 126929,
+   "name": "Proud of You Intense",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 39,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 123810,
+   "name": "The Rock Intensely",
+   "brand": "Bujairami",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 17,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-riiffs-wonder-of-you-pour-homme",
+   "name": "Wonder of You pour Homme",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-rue-broca-afnan-hooked-intensely-hooked-pour-homme",
+   "name": "Hooked Intensely (Hooked Pour Homme)",
+   "brand": "Rue Broca (Afnan)",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 0,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  120258,
+  126929,
+  "x-riiffs-wonder-of-you-pour-homme"
+ ]
+}

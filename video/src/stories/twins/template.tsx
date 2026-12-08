@@ -31,13 +31,13 @@ export const COUNTRY: Record<string, [number, number]> = {
 }
 const COUNTRY_NAME: Record<string, string> = { 'Arabia saudi': 'Saudi Arabia' }
 
-export interface TwinRow { id: number; name: string; brand: string; country: string | null; year: number | null; votes: number; confidence: string }
+export interface TwinRow { id: number | string; name: string; brand: string; country: string | null; year: number | null; votes: number; confidence: string }
 export interface TwinsData {
   catalog_count: number
   original: { id: number; name: string; brand: string; year: number; gender: string; votes: number }
   gender_rank: number; twins: number; twin_houses: number; twin_countries: number; by_country: Record<string, number>
   first_twin_year: number | null; per_year: Record<string, number>; copied_rank: number; more_copied: number
-  top_twin: TwinRow; top_twin_beats_original: boolean; twin_list: TwinRow[]
+  top_twin: TwinRow; top_twin_beats_original: boolean; twin_list: TwinRow[]; curated?: boolean; top3?: (number | string | null)[]
 }
 
 /** a time on a beat's line: a cue word (+ offset), or a frame */
@@ -56,9 +56,9 @@ export interface PeakCfg {
   shots?: PeakShot[]
   pills?: Pill[]
   /** bottles dropped on the stage at their words (studio peaks) */
-  bottles?: { id: number; x: number; h: number; when: At; label?: string }[]
+  bottles?: { id: number | string; x: number; h: number; when: At; label?: string; leave?: At }[]
   /** a wall of real twins (e.g. one house's) dropping in one by one at their word, instead of the hero bottle */
-  wall?: { ids: number[]; when: At; cols?: number; h?: number; top?: number }
+  wall?: { ids: (number | string)[]; when: At; cols?: number; h?: number; top?: number }
   dust?: At
   sfx?: { src: string; when: At; volume?: number; dur?: number }[]
   enter?: 'cut' | 'blur'
@@ -77,7 +77,7 @@ export interface TwinsCfg {
   /** how many peaks play before the origin beat (default 0: origin right after the reveal) */
   originAfter?: number
   /** the favourite twins on a podium (owner 2026-12-08: the original's story, then the twins people love most) */
-  favs?: { id?: string; picks: { id: number; name: string; house: string; when: At; place: 1 | 2 | 3 }[]; lines: Card[] }
+  favs?: { id?: string; picks: { id: number | string; name: string; house: string; when: At; place: 1 | 2 | 3; tag?: string }[]; lines: Card[] }
   /** the twin with more ratings than the original (when the data has it) */
   twist?: { twin: At; ratings: At; win: At; lines: Card[]; names: [string, string] }
   /** each year's twins stacked (optional since 2026-12-08: the favourites podium can replace it) */
@@ -89,7 +89,7 @@ export interface TwinsCfg {
 const plateOn = (shots?: PeakShot[]) => !!shots?.length
 
 // ------------------------------------------------------------------------------------------------ the wall of real twins
-function TwinWall({ ids, at, focusAt, cols = 7, top = 650, h = 112 }: { ids: number[]; at: number; focusAt: number; cols?: number; top?: number; h?: number }) {
+function TwinWall({ ids, at, focusAt, cols = 7, top = 650, h = 112 }: { ids: (number | string)[]; at: number; focusAt: number; cols?: number; top?: number; h?: number }) {
   const frame = useCurrentFrame()
   const focus = ramp(frame, focusAt - 6, focusAt + 8)
   const gapX = 900 / cols
@@ -223,14 +223,16 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
       const shotAts = (pk.shots ?? []).map((s) => s.when)
       const pillAts = (pk.pills ?? []).map((p) => p.when)
       const bottleAts = (pk.bottles ?? []).map((b) => b.when)
+      const leaveAts = (pk.bottles ?? []).map((b) => b.leave ?? { at: 1e6 })
       const sfxAts = (pk.sfx ?? []).map((s) => s.when)
-      const all = [...shotAts, ...pillAts, ...bottleAts, ...sfxAts, pk.dust, pk.wall?.when]
+      const all = [...shotAts, ...pillAts, ...bottleAts, ...leaveAts, ...sfxAts, pk.dust, pk.wall?.when]
       // eslint-disable-next-line react-hooks/rules-of-hooks
       const times = all.map((a) => useAt(a, 0))
       let k = 0
       const tShots = shotAts.map(() => times[k++])
       const tPills = pillAts.map(() => times[k++])
       const tBottles = bottleAts.map(() => times[k++])
+      const tLeave = leaveAts.map(() => times[k++])
       const tSfx = sfxAts.map(() => times[k++])
       const tDust = times[k++]
       const tWall = times[k]
@@ -239,10 +241,11 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         <>
           {(pk.bottles ?? []).map((b, i) => {
             const at = tBottles[i]
-            const p = ramp(frame, at - 2, at + 10, out3)
+            const q = ramp(frame, tLeave[i] - 2, tLeave[i] + 10, out3)
+            const p = ramp(frame, at - 2, at + 10, out3) * (1 - q)
             return p > 0 ? (
               <div key={i}>
-                <Bottle id={b.id} x={b.x} floor={1400} h={b.h} reflection={0.14} opacity={p} lift={(1 - p) * 200} />
+                <Bottle id={b.id} x={b.x} floor={1400} h={b.h} reflection={0.14} opacity={p} lift={(1 - p) * 200} blur={q * 6} />
                 {b.label && <div style={{ position: 'absolute', left: b.x - 170, width: 340, top: 1430, textAlign: 'center', fontFamily: font.sans, fontWeight: 700, fontSize: 30, color: sand[800], opacity: p }}>{b.label}</div>}
               </div>
             ) : null
@@ -339,7 +342,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     // eslint-disable-next-line react-hooks/rules-of-hooks
     const times = ats.map((a) => useAt(a, 20))
     const POS: Record<number, { x: number; top: number }> = { 1: { x: 540, top: 1080 }, 2: { x: 225, top: 1170 }, 3: { x: 855, top: 1220 } }
-    const votes = (id: number) => D.twin_list.find((t) => t.id === id)?.votes ?? 0
+    const votes = (id: number | string) => D.twin_list.find((t) => t.id === id)?.votes ?? 0
     return (
       <Stage from="neutral" to="warm" t={0.35}>
         {/* the plinths stand from the first frame; the twins land on their names */}
@@ -362,7 +365,8 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
                 <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: pk.name.length > 12 ? 34 : 40, letterSpacing: '-0.02em', color: sand[900], lineHeight: 1.05 }}>{pk.name}</div>
                 <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 26, color: sand[600], marginTop: 6 }}>{pk.house}</div>
                 <div style={{ display: 'inline-block', marginTop: 14, padding: '8px 18px', borderRadius: 999, background: pk.place === 1 ? ember[500] : '#fff', color: pk.place === 1 ? '#fff' : sand[900],
-                  boxShadow: '0 16px 28px -18px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 28, fontVariantNumeric: 'tabular-nums' }}>{fmt(Math.round(votes(pk.id) * run))} ratings</div>
+                  boxShadow: '0 16px 28px -18px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 28, fontVariantNumeric: 'tabular-nums',
+                  visibility: pk.tag || votes(pk.id) ? 'visible' : 'hidden' }}>{pk.tag ?? `${fmt(Math.round(votes(pk.id) * run))} ratings`}</div>
               </div>
               {pk.place === 1 && <DustBurst x={x} y={top - 160} start={at + 2} count={200} radius={260} />}
             </div>

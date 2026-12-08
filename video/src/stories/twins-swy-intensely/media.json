@@ -1,0 +1,15 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-08): @armanibeauty TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle; the 'Spice it up.' caption at ~70% height is cropped by a top focus). Bottle cutouts: Armani packshot (52802), fimgs, maker images for the two twins outside the catalogue (twins.json image_url). Files are not committed.",
+ "clips": [
+  {"id": "sw-hero", "url": "https://www.tiktok.com/@armanibeauty/video/7369217769780284705", "start": 0.2, "dur": 3.5, "credit": "@armanibeauty"},
+  {"id": "sw-cap", "url": "https://www.tiktok.com/@armanibeauty/video/7431883779075083553", "start": 2.6, "dur": 1.9, "credit": "@armanibeauty"},
+  {"id": "sw-bottle", "url": "https://www.tiktok.com/@armanibeauty/video/7431883779075083553", "start": 4.6, "dur": 3.0, "credit": "@armanibeauty"},
+  {"id": "sw-stokes", "url": "https://www.tiktok.com/@armanibeauty/video/7430855292545502496", "start": 0.0, "dur": 2.0, "credit": "@armanibeauty"},
+  {"id": "sw-spray", "url": "https://www.tiktok.com/@armanibeauty/video/7430855292545502496", "start": 4.0, "dur": 2.0, "credit": "@armanibeauty"}
+ ],
+ "images": [],
+ "photo_sources": [
+  {"file": "../../img/notes/chestnut.jpg", "source": "https://fimgs.net/mdimg/sastojci/o.578.jpg", "credit": "Fragrantica note photo"},
+  {"file": "../../img/cut/52802.png", "source": "https://assets-cf.armani.com/image/upload/f_auto,q_auto:best,ar_4:5,w_1536,c_fill/L8717400_NLP_50ML_F_FW2025.jpg", "credit": "Armani packshot"}
+ ]
+}
