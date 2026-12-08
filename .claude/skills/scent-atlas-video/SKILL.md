@@ -92,6 +92,16 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
    covered, no low necklines, nothing see-through, no swimwear or gym-shirtless shots. Look at clips at 2 fps before
    using them, not one frame; when a video has one such frame, skip the whole video.
 
+**Audience and voice** (owner, 2026-12-08)
+
+19. **The audience is mostly men, about 20 to 30.** Pick men's fragrances that are on top now (web research on what
+    young men wear, not catalogue rating counts), not women's perfumes and not old classics past their peak.
+20. **We are an opinionated creator, not a funnel for the app** ("as if we are a content creator, not just a page that
+    creates content for the sake of funneling people into the app"). The app is supplementary. Formats like a tier
+    list say our own taste and reasons; a low place says who it is for, never mockery (rule 1 still holds).
+21. **Borrow a viral format, never copy it to the T:** add our own twist so it becomes our format (a blunt "stop
+    wearing this to the gym" bouncer instead of the usual "bad idea at the office" list).
+
 ## 2. The workflow, step by step
 
 0. **Pick the idea, and read the Studio first.**
@@ -487,6 +497,21 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-08. Most-copied #11: YSL Y Eau de Parfum (the new episode shape).**
+  - Owner: the twins don't need more ratings than the original; drop that part, tell the original's history, then
+    people's favourite twins. So the episode runs hook (14 real twins) → reveal → 1964: Y was YSL's first perfume
+    (Musée YSL photo of him holding it) → 2017: "Y is Yves, Y is the question, Y is you" → 2018 EDP (Ropion, apple +
+    ginger) → Lenny Kravitz, #5 most-rated men's perfume in the catalogue → the favourites podium (Yeah!, Odyssey Mega,
+    Fakhar Black, under $40) → app → CTA. ~52 s.
+  - Template: `favs` (a podium: three twins land on marble plinths on their names, ratings counting up, #1 centre),
+    `framed` peaks (clips and photos in `FramedReel` on the stage, the safe-zone layout), `originAfter` (the origin
+    beat after N history peaks), `yearly` now optional.
+  - Voice: the letter "Y" alone was heard as "I" ("I ou de parfum"): the voice text says "Why", captions say Y.
+    "Maison Alhambra Yeah!" read as a question: number the podium ("Number three: Maison Alhambra's Yeah!").
+  - Research corrected the brief: Austin Butler fronts MYSLF, not Y (Y: the 2017 crew, Adam Levine 2018, Lenny
+    Kravitz since 2020). The @yslbeauty clips carry a burned-in caption ~73% down: crop with focus `50% 0%`.
+  - The catalogue's fimgs photo of Y EDP was an old shot; the cutout is now the official packshot (Ulta CDN).
 
 - **2026-12-08. ScentTakes v3 (owner: "the last maybe 10 seconds… both voiceovers are there… overlapping").**
   - Cause: `profileBeat` always named its beat `today`. v2's script key was `cherry`, so the beat played v1's leftover

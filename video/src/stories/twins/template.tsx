@@ -77,7 +77,7 @@ export interface TwinsCfg {
   /** how many peaks play before the origin beat (default 0: origin right after the reveal) */
   originAfter?: number
   /** the favourite twins on a podium (owner 2026-12-08: the original's story, then the twins people love most) */
-  favs?: { id?: string; picks: { id: number; name: string; house: string; when: At; place: 1 | 2 | 3 }[]; lines: Card[]; ghost?: At }
+  favs?: { id?: string; picks: { id: number; name: string; house: string; when: At; place: 1 | 2 | 3 }[]; lines: Card[] }
   /** the twin with more ratings than the original (when the data has it) */
   twist?: { twin: At; ratings: At; win: At; lines: Card[]; names: [string, string] }
   /** each year's twins stacked (optional since 2026-12-08: the favourites podium can replace it) */
@@ -338,16 +338,14 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     const ats = F.picks.map((pk) => pk.when)
     // eslint-disable-next-line react-hooks/rules-of-hooks
     const times = ats.map((a) => useAt(a, 20))
-    const POS: Record<number, { x: number; top: number }> = { 1: { x: 540, top: 1200 }, 2: { x: 225, top: 1290 }, 3: { x: 855, top: 1340 } }
+    const POS: Record<number, { x: number; top: number }> = { 1: { x: 540, top: 1080 }, 2: { x: 225, top: 1170 }, 3: { x: 855, top: 1220 } }
     const votes = (id: number) => D.twin_list.find((t) => t.id === id)?.votes ?? 0
     return (
       <Stage from="neutral" to="warm" t={0.35}>
-        {/* the original watches from the back, faded */}
-        <Bottle id={O} x={540} floor={1120} h={300} reflection={0} opacity={0.16 * ramp(frame, 0, 10)} blur={3} />
+        {/* the plinths stand from the first frame; the twins land on their names */}
         {F.picks.map((pk, i) => {
-          const at = times[i]
           const { x, top } = POS[pk.place]
-          return <Plinth key={'pl' + i} x={x} top={top} w={pk.place === 1 ? 300 : 270} h={1700 - top} name={`${pk.place}`} nameSize={46} at={Math.min(...times) - 16 + (3 - pk.place) * 3} />
+          return <Plinth key={'pl' + i} x={x} top={top} w={pk.place === 1 ? 300 : 270} h={1700 - top} name={`${pk.place}`} nameSize={46} at={(3 - pk.place) * 4} />
         })}
         {F.picks.map((pk, i) => {
           const at = times[i]

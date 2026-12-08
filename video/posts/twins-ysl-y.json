@@ -1,0 +1,25 @@
+{
+  "id": "twins-ysl-y",
+  "title": "YSL Y Eau de Parfum",
+  "series": "most-copied",
+  "episode": 11,
+  "made": "2026-12-08",
+  "story": "twins-ysl-y",
+  "version": "v1",
+  "video": "out/twins-ysl-y-v1.mp4",
+  "cover": "out/covers/twins-ysl-y.jpg",
+  "hook": "14 perfumes, all trying to smell like this one blue bottle.",
+  "caption": "14 perfumes, all trying to smell like this one blue bottle. It's Yves Saint Laurent Y Eau de Parfum: 14 twins, from 11 houses, in 4 countries.\n\nBut the name is older than you think. Y was Yves Saint Laurent's very first perfume, back in 1964. In 2017 the house brought the letter back, for men: Y is Yves, Y is the question, Y is you. A year later Dominique Ropion made it deeper, with apple and ginger on top and warm amberwood underneath. With Lenny Kravitz as its face, it became the 5th most-rated men's perfume in our whole catalogue.\n\nThe twins people reach for most: Maison Alhambra Yeah!, Armaf Odyssey Mega and, at number one, Lattafa Fakhar Black. All three cost under $40. Open Y in Scent Atlas to see all 14, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@yslbeauty",
+      "who": "YSL Beauty (their clips)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [],
+  "extra": {
+    "notes": "New Most Copied shape (owner, 2026-12-08): the original's story first, then the twins people reach for most on a podium; no ratings twist. Photo credits: Yves Saint Laurent holding Y, 1966 © Giancarlo Botti / Gamma-Rapho via Musée Yves Saint Laurent Paris; Y bottle sketch, Musée YSL Paris."
+  }
+}

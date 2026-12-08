@@ -48,6 +48,13 @@ version on its disk (since 2026-12-07).
 - **Bottle photos:** general web images are fine to use (owner).
 - **Idea bank:** the owner brainstorms the ideas (in a dedicated session); Claude adds on top of them, does not
   invent the list alone.
+- **Audience and voice (2026-12-08):** mostly men, ~20-30; men's fragrances that are on top now (web research, not
+  catalogue counts); the page is an opinionated creator, the app supplementary; borrowed viral formats always get our
+  own twist. Most-copied episodes: the original's history, then the favourite twins (no "more ratings" twist needed).
+  Format ideas the owner liked (not yet made): Open House (a fragrance as a house, floors = notes, generated images +
+  video model), an opinionated tier list, the Lineup (Police bottles as the cops, 5 twins per episode scored /10, best
+  last), drink → perfume, a blunt "stop wearing this to the gym" format with our own twist. Dropped: every decade, the
+  nature documentary.
 
 ## 3. Videos made
 
@@ -77,6 +84,7 @@ version on its disk (since 2026-12-07).
 | `twins-le-male-elixir` | The most-copied series, batch 2 (15 twins in two years; torso and tin can from 1995, turned gold; the most-rated release since 2023; 8 twins in 2024, 6 in 2025, the Absolu's 7) | v1 rendered 2026-12-05 (46 s), sent for review |
 | `twins-layton` | The most-copied series, batch 2 (18 twins / 16 houses; 18th-century gentlemen, the French dandy; a 2009 house, #8 most-rated unisex; Détour Noir 2021, 4 + 4 more) | v1 rendered 2026-12-05 (44 s), sent for review |
 | `twins-tygar` | The most-copied series, batch 2 (28 twins since 2020; Cavallier 2016; the tiger's-eye cap, ~AED 1,800; twist: Turathi Blue ~AED 65 has nearly twice the ratings; 11 twins in 2023) | v1 rendered 2026-12-05 (44 s), sent for review |
+| `twins-ysl-y` | The most-copied series #11, the new shape (owner, 2026-12-08: the original's history, then the favourite twins; no ratings twist): Y = YSL's first perfume (1964), 'Y is Yves, the question, you' (2017), Ropion 2018, Lenny Kravitz, #5 most-rated men's; the favourites podium (Yeah!, Odyssey Mega, Fakhar Black, under $40) | v1 rendered 2026-12-08 (52 s), in the Studio |
 | `flan` | Behind the Nose #2 × safe-zone card layout (his clips and stills in a FramedReel), emphasis-only captions (the table slide, NPR, his formats, profile counts, taste yes/no, Outlands, Hawas Boa sold out, the app on Outlands) | v1 rendered 2026-12-04, sent for review |
 | `noel-deyzel` | Behind the Nose #3 × the shared nose kit (`stories/nose/kit.tsx`): "If you're new to smelling good" montage in his voice, 8M fitness → a fragrance page inspired by Flan, 50K in seven hours, Fahrenheit topped up with water, the gym test, Outlands meet-and-greet, "Decision is my decision" in his voice, profile counts, Riiffs launch host, the app on Decision | v1 rendered 2026-12-06, sent for review |
 | `topfrag` | Behind the Nose #4 × nose kit: "Frag off. Go." cold open, Frag Off on day two (~10x views), battle-cry montage (Frag Wars, Locked In, Layer Up), 9 of their top 10 = Frag Offs, beat Rayhaan's owner 5-4 → 50 bottles → 100K giveaway, profile counts, #1s Imagination and Animalique (bottles), inspired scents (California Dream), the app on Imagination | v1 rendered 2026-12-06, sent for review |

@@ -12,6 +12,7 @@ import bleu from '../data/twins-bleu-de-chanel.json'
 import lme from '../data/twins-le-male-elixir.json'
 import layton from '../data/twins-layton.json'
 import tygar from '../data/twins-tygar.json'
+import yslY from '../data/twins-ysl-y.json'
 import mostCopied from '../data/most-copied.json'
 
 type TwinsData = { original: { id: number; name: string; votes: number }; twins: number; twin_list: { id: number }[]; top_twin: { id: number; name: string; votes: number }; top_twin_beats_original: boolean }
@@ -88,6 +89,7 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-le-male-elixir': twins(lme as TwinsData, 8),
   'twins-layton': twins(layton as TwinsData, 9),
   'twins-tygar': twins(tygar as TwinsData, 10),
+  'twins-ysl-y': twins(yslY as TwinsData, 11),
 
   // ---------------------------------------------------------------------------------------- standalones
   'most-copied': {

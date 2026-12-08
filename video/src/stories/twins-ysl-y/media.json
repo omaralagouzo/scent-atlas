@@ -1,0 +1,19 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-08): @yslbeauty TikTok clips re-fetched by scripts/fetch_media.py (credited on screen with the handle; burned-in captions cropped by zoom/focus); stills saved by hand to public/img/twins-ysl-y/ (sources below; non-commercial storytelling). Files are not committed.",
+ "clips": [
+  {"id": "yy-chrome", "url": "https://www.tiktok.com/@yslbeauty/video/7485807683807759638", "start": 10.4, "dur": 1.1, "credit": "@yslbeauty"},
+  {"id": "yy-pair", "url": "https://www.tiktok.com/@yslbeauty/video/7485807683807759638", "start": 11.5, "dur": 3.4, "credit": "@yslbeauty"},
+  {"id": "yy-lenny", "url": "https://www.tiktok.com/@yslbeauty/video/7485807683807759638", "start": 1.0, "dur": 2.0, "credit": "@yslbeauty"},
+  {"id": "yy-spray", "url": "https://www.tiktok.com/@yslbeauty/video/7484636039173164310", "start": 4.0, "dur": 0.9, "credit": "@yslbeauty"}
+ ],
+ "images": [],
+ "photo_sources": [
+  {"file": "y-1966-ysl.jpg", "source": "https://museeyslparis.com/en/biography/premier-parfum-y (file https://s3-eu-west-1.amazonaws.com/musee-ysl-paris/images/_max_res/gamma_ga203716171.jpg): Yves Saint Laurent holding a bottle of Y, Paris, 1966", "credit": "© Giancarlo Botti / Gamma-Rapho, via Musée Yves Saint Laurent Paris"},
+  {"file": "y-sketch.jpg", "source": "Musée YSL Paris inv. 2018.03.003 (https://s3-eu-west-1.amazonaws.com/musee-ysl-paris/images/_max_res/2018.03.003_1.jpg): pencil sketch of the Y bottle", "credit": "Musée Yves Saint Laurent Paris"},
+  {"file": "y-1964-box.jpg", "source": "https://media.parfumo.com/perfume_imagery/12/12a82e-y-1964-parfum-yves-saint-laurent_1200.jpg: vintage Y parfum mini in its box", "credit": "Parfumo user photo"},
+  {"file": "y-edp-pack.png", "source": "https://media.ulta.com/i/ulta/2534072?w=2000&h=2000&fmt=png (also the 50757 cutout)", "credit": "YSL Beauty packshot via Ulta"},
+  {"file": "y-lenny-film.jpg", "source": "https://i.ytimg.com/vi/9WZvznWkLvE/maxresdefault.jpg (2020 Y EDP film)", "credit": "YSL Beauty film"},
+  {"file": "y-water.jpg", "source": "https://i.ytimg.com/vi/1YXB019YFZQ/maxresdefault.jpg", "credit": "YSL Beauty film"},
+  {"file": "y-2018-pack.jpg", "source": "https://i.ytimg.com/vi/KU2RaPaJFK4/maxresdefault.jpg (2018 launch: 'Y, the new Eau de Parfum')", "credit": "YSL Beauty"}
+ ]
+}
