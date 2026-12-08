@@ -32,7 +32,9 @@ video/
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
   src/stories/twins/   the most-copied series template (twinsBeats + shared captions); each twins-<id>/ is a config.
                        Options: favs (the favourites podium), framed peaks (FramedReel), originAfter, optional yearly/twist
-                       (studio peaks take `wall` = one house's real twins dropping in, e.g. Invictus's 11 from Zara)
+                       (studio peaks take `wall` = one house's real twins dropping in, e.g. Invictus's 11 from Zara;
+                       `bottles` take `leave`; favs picks take a price `tag`; the CTA shows the podium's #1).
+                       Twins come from research: twins-<id>/twins.json (scripts/twins_curate.py), not the dupe table
   src/stories/nose/kit.tsx  the Behind the Nose kit (Flan layout): reelBeat (clips/stills in a safe-zone FramedReel, cue-cut,
                        pills, stamp, dust), seriesBeat, montageBeat (catchphrase hits in their own voice), profileBeat
                        (a cropped profile-stats capture with rings), tasteBeat (yes/no note chips), shelfBeat (their
@@ -53,7 +55,13 @@ video/
     sfx_library.mts    the ElevenLabs sound library -> public/sfx-library/ (committed; never generate a sound twice)
     studio.py          publishes posts/<id>.json + its video, cover and trial reels to the Studio (studio/); notes, results
     voiceover.mts      ElevenLabs narration, one clip per beat -> public/vo/<story>/ (committed, + durations)
-    render.mjs         renders MP4 (one frame at a time, audio mastered to -14 LUFS, then QA) or still frames
+    render.mjs         renders MP4 (one frame at a time, audio mastered to -14 LUFS, then QA) or still frames;
+                       deletes its ~1 GB /tmp bundle on exit
+    twins_curate.py    research file (twins + verdict + evidence) -> src/stories/<id>/twins.json, matched to the
+                       catalogue (--db), maker images for twins outside it; fetch_assets.py --story <id> then reads it
+    beat_frames.mts    prints each beat's start/length and still frames at given fractions (0.2,0.5,0.85) for --stills
+    cuecheck.py        checks every cue word lands on its word in the voice manifest
+    idea_thumbs.py     the Idea Bucket's tiny visuals (studio.py ideas-push)
     qa.py              blink / format / loudness checks on a render (runs after every render)
     motion_check.py    per-frame motion of a region: checks that recorded scrolls play smoothly
   CONTENT_RADAR.md     which formats to make next, and why

@@ -101,6 +101,10 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
     list say our own taste and reasons; a low place says who it is for, never mockery (rule 1 still holds).
 21. **Borrow a viral format, never copy it to the T:** add our own twist so it becomes our format (a blunt "stop
     wearing this to the gym" bouncer instead of the usual "bad idea at the office" list).
+22. **Big-house episodes may tell the brand's controversies, factually** (owner, 2026-12-08, the House series: the
+    line-up, the background, the affiliations and the controversies, Creed included). Say what is documented, neutrally
+    and attributed (rule 3), never as a judgement of the perfumes, and still land positive (rule 1). Pick houses that
+    are not likely partners for us.
 
 ## 2. The workflow, step by step
 
@@ -374,9 +378,14 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 **Rules for using the kit**
 - **Dupe walls show the real dupes** (owner, 2026-12-03): when a scene stacks a perfume's twins, every bottle is a
-  different real twin from the catalogue (`perfume_dupes`), cut out, never the same few bottles repeated; repeat
-  only when there are more slots than twins. A dupe is whatever the catalogue lists as one, good or bad, even when
-  its notes differ or miss a few: never filter twins by note similarity.
+  different real twin, cut out, never the same few bottles repeated; repeat only when there are more slots than twins.
+- **A twin is what the community calls a twin, not what shares notes** (owner, 2026-12-08: "make sure these are
+  actual twins rather than just ones that have similar notes"; "some twins don't have similar notes but they are
+  actually twins"; Khamrah Qahwa "isn't a twin" of SWY Intensely). Every most-copied episode researches its twins:
+  TikTok / YouTube reviewers, dupe guides, Fragrantica "reminds me of" votes, retailer and maker "inspired by"
+  listings, including houses outside the catalogue. The research file (`twins[]` with a verdict confirmed / likely /
+  reject and its evidence) goes through `scripts/twins_curate.py` into `src/stories/<id>/twins.json`; the catalogue's
+  dupe table is a starting list, never the answer. Never keep a twin for its notes alone; never drop one for them.
 - **Layout:**
   - **Visuals don't fill the frame top to bottom** (owner, 2026-12-04: it fights the Reels / TikTok layout, whose
     caption, buttons and progress bar cover the bottom and right). Photos and clips go in a rounded card in the safe
@@ -502,6 +511,32 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-08. Most-copied, batch 3: SWY Intensely, Imagination, ADG Profumo, MYSLF, Erba Pura, 1 Million, Tobacco
+  Vanille, Dior Homme Intense (eight at once, episodes 12-19).**
+  - Owner: twins are the community's twins, not note matches (now a kit rule): one research agent per perfume, each
+    twin with evidence and a verdict, curated with `scripts/twins_curate.py` (`--db`; a `-use.json` copy sets
+    `verdict: reject` on the ones we cut). Myth-busted on the way: Khamrah Qahwa is not a SWY Intensely twin; flankers'
+    twins (MYSLF L'Absolu ~ Nitro Elixir), other perfumes' clones (Exquisite Privé ~ Gentleman Réserve Privée) and
+    duplicate catalogue listings (two Zara Uomo rows on one id) are cut. A twin with no usable photo is cut too (Armaf
+    Futura La Homme, only a box shot; the research's alternative took #3).
+  - Bug found late, fixed in the template: the CTA scene showed `top_twin` (the most-rated) while the comment named the
+    podium's #1 (SWYI, Imagination, Profumo, MYSLF). The CTA bottle is now `favs` place 1. Re-rendered and republished.
+  - Disk: every `render.mjs` run left a ~1 GB webpack bundle in /tmp; 45 filled the 252 GB disk mid-batch and three
+    renders died. `render.mjs` now deletes its bundle on exit; if a disk fills, `/tmp/remotion-webpack-bundle-*` is safe
+    to remove when no render is running.
+  - Template: the origin beat shows two notes only (a third never appeared); `bottles` take `leave` (overlap leave and
+    arrive so the stage is never empty); `favs` picks take a price `tag`; COUNTRY gained Australia and Saudi Arabia.
+    `scripts/beat_frames.mts <id> 0.2,0.5,0.85` prints still frames for every beat.
+  - Media: TikTok photo posts can't be cut (ffmpeg exit 234); brand films that are mostly shirtless are skipped (rule
+    18; ADG Profumo has no clips); clips with burned-in subtitles or other products (Tom Ford's holiday clip is White
+    Suede) are skipped; pick a segment frame by frame (a 2 fps tile) and split a clip into two shots on a cue when its
+    clean moments are apart (Pattinson). Maker images of twins outside the catalogue often carry boxes or props: crop
+    by hand and update `cuts.json` (indent 0, sorted).
+  - Cues: 'So' matched "sounded", 'Al' matched "Alhambra's": cue the distinctive word ("dropped", "Haramain").
+  - Voice: "pipe tobacco" was heard as "pike" twice; CAPS stress fixed it ("PIPE"). Whisper drops a line's first word
+    when the clip starts hot: pad 0.5 s of silence before deciding it's missing.
+
 
 - **2026-12-08. Most-copied #11: YSL Y Eau de Parfum (the new episode shape).**
   - Owner: the twins don't need more ratings than the original; drop that part, tell the original's history, then
