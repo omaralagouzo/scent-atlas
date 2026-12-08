@@ -5,7 +5,7 @@ import { bundle } from '@remotion/bundler'
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
 import { execFileSync, spawnSync } from 'node:child_process'
 import { pace } from './pace.mjs'
-import { existsSync, mkdirSync, renameSync } from 'node:fs'
+import { existsSync, mkdirSync, renameSync, rmSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -27,6 +27,8 @@ const concurrency = Number(opt('--concurrency') ?? 1)
 const gl = opt('--gl') // e.g. swangle | angle | swiftshader | egl
 
 const serveUrl = await bundle({ entryPoint: path.join(root, 'src/index.ts'), publicDir: path.join(root, 'public') })
+// Every bundle is a ~1 GB copy of public/ in /tmp; 45 left-over bundles filled the disk (2026-12-08). Remove it on exit.
+process.on('exit', () => { try { rmSync(serveUrl, { recursive: true, force: true }) } catch {} })
 const composition = await selectComposition({ serveUrl, id, inputProps, browserExecutable })
 mkdirSync(path.join(root, 'out'), { recursive: true })
 

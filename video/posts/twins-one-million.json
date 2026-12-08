@@ -1,0 +1,25 @@
+{
+  "id": "twins-one-million",
+  "title": "Rabanne 1 Million",
+  "series": "most-copied",
+  "episode": 17,
+  "made": "2026-12-08",
+  "story": "twins-one-million",
+  "version": "v1",
+  "video": "out/twins-one-million-v1.mp4",
+  "cover": "out/covers/twins-one-million.jpg",
+  "hook": "33 perfumes, all trying to smell like this one gold bar.",
+  "caption": "33 perfumes, all trying to smell like this one gold bar. It's Rabanne's 1 Million: 33 twins, from 27 houses, in 9 countries.\n\nThe bottle really is an ingot. A sculptor designed it, and like real bullion, it's stamped underneath. Three perfumers built it in 2008: grapefruit and cinnamon, over leather and amber. It was the last perfume Paco Rabanne himself helped create, and in 2023 the house even dropped \"Paco\" from its name. It's still huge: one six-second clip of it has 11 million views on TikTok.\n\nSo which twins do people reach for most? Dossier Woody Green Apple, Armaf Club de Nuit Man and, at number one, Cuba Royal, about $10. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@rabanne",
+      "who": "Rabanne (the perfume, and the clips used)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [],
+  "extra": {
+    "notes": "33 researched twins (Fragrantica 'reminds me of' votes, dupe guides, maker 'inspired by' listings). Left out: Zara Black (few votes, nobody calls it a twin), duplicate Zara Uomo listings, three twins with no usable photo. Clips: @rabanne TikTok (gold vault; the 11.1M-view notes clip). Sources: Moodie Davitt, Osmoz, Numero."
+  }
+}

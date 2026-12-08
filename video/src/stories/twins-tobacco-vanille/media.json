@@ -1,0 +1,14 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-08): @tomfordbeauty TikTok clips, credited on screen with the handle, re-fetched by scripts/fetch_media.py. Bottle cutouts: fimgs, plus maker images for twins outside the catalogue (twins.json image_url). Files are not committed. Left out: the Nov 2026 holiday Private Blend clip (it shows White Suede, not Tobacco Vanille).",
+ "clips": [
+  {
+   "id": "tv-chocolat",
+   "url": "https://www.tiktok.com/@tomfordbeauty/video/7673150095092665613",
+   "start": 0.6,
+   "dur": 3.6,
+   "credit": "@tomfordbeauty"
+  }
+ ],
+ "images": [],
+ "photo_sources": []
+}

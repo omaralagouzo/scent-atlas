@@ -31,6 +31,9 @@ import { beats as twinsImagination } from './stories/twins-imagination'
 import { beats as twinsAdgProfumo } from './stories/twins-adg-profumo'
 import { beats as twinsMyslf } from './stories/twins-myslf'
 import { beats as twinsErbaPura } from './stories/twins-erba-pura'
+import { beats as twinsOneMillion } from './stories/twins-one-million'
+import { beats as twinsTobaccoVanille } from './stories/twins-tobacco-vanille'
+import { beats as twinsDiorHommeIntense } from './stories/twins-dior-homme-intense'
 import { beats as twinsLayton } from './stories/twins-layton'
 import { beats as twinsTygar } from './stories/twins-tygar'
 import { beats as jaysmellys } from './stories/jaysmellys'
@@ -119,6 +122,9 @@ export function Root() {
       {storyComposition('twins-adg-profumo', twinsAdgProfumo)}
       {storyComposition('twins-myslf', twinsMyslf)}
       {storyComposition('twins-erba-pura', twinsErbaPura)}
+      {storyComposition('twins-one-million', twinsOneMillion)}
+      {storyComposition('twins-tobacco-vanille', twinsTobaccoVanille)}
+      {storyComposition('twins-dior-homme-intense', twinsDiorHommeIntense)}
       {storyComposition('twins-layton', twinsLayton)}
       {storyComposition('twins-tygar', twinsTygar)}
       {storyComposition('jaysmellys', jaysmellys)}

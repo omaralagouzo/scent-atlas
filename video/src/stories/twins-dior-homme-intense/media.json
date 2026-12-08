@@ -1,0 +1,21 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-08): @diorbeauty TikTok clips, credited on screen with the handle, re-fetched by scripts/fetch_media.py. Bottle cutouts: fimgs. Files are not committed. Left out: the 'Intensity, unframed' film (dark red, a hand on the bottle) and the opening of the New York film (burned-in subtitles).",
+ "clips": [
+  {
+   "id": "dhi-mirror",
+   "url": "https://www.tiktok.com/@diorbeauty/video/7598877390525205782",
+   "start": 6.4,
+   "dur": 2.3,
+   "credit": "@diorbeauty"
+  },
+  {
+   "id": "dhi-jacket",
+   "url": "https://www.tiktok.com/@diorbeauty/video/7598877390525205782",
+   "start": 13.05,
+   "dur": 1.6,
+   "credit": "@diorbeauty"
+  }
+ ],
+ "images": [],
+ "photo_sources": []
+}

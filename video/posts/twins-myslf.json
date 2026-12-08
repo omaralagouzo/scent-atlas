@@ -5,8 +5,8 @@
   "episode": 15,
   "made": "2026-12-08",
   "story": "twins-myslf",
-  "version": "v1",
-  "video": "out/twins-myslf-v1.mp4",
+  "version": "v2",
+  "video": "out/twins-myslf-v2.mp4",
   "cover": "out/covers/twins-myslf.jpg",
   "hook": "13 perfumes, all trying to smell like this one bottle.",
   "caption": "13 perfumes, all trying to smell like this one bottle. It's Yves Saint Laurent's MYSLF: 13 twins, from 12 houses, in 3 countries.\n\nIt was almost called Myself, with an E. The team thought that sounded a bit too self-centred, so they dropped the E. Before making it, they studied more than 6,000 young men, from China to France. Three perfumers built it around a flower, orange blossom, over bergamot and patchouli: Yves Saint Laurent's first woody floral for men. Then, fresh from playing Elvis, Austin Butler became its face.\n\nSo which twins do people reach for most? Maison Alhambra Mindset, Zimaya Itqan Noir and, at number one, Armaf Dubai Nights Midnight. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
@@ -20,6 +20,6 @@
   "comment_prompt": "Which twin do you think smells closest?",
   "trials": [],
   "extra": {
-    "notes": "Owner: some twins don't share notes but are actual twins, so the 13 are researched (community, dupe guides, makers), not note matches. Left out: twins of the flankers (Nitro Elixir ~ L'Absolu, Lynked Freedom ~ Le Parfum) and note-only matches (Zodiac Capricorn, Frankel Storm, Thera Gigio). Clips: @yslbeauty TikTok (bottles; Austin Butler). Sources: Moodie Davitt (name, 6,000-men study), YSL product page."
+    "notes": "Owner: some twins don't share notes but are actual twins, so the 13 are researched (community, dupe guides, makers), not note matches. Left out: twins of the flankers (Nitro Elixir ~ L'Absolu, Lynked Freedom ~ Le Parfum) and note-only matches (Zodiac Capricorn, Frankel Storm, Thera Gigio). Clips: @yslbeauty TikTok (bottles; Austin Butler). Sources: Moodie Davitt (name, 6,000-men study), YSL product page. v2: the closing comment scene shows Dubai Nights Midnight (v1 showed the most-voted twin, not the one named)."
   }
 }

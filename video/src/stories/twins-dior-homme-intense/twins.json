@@ -1,0 +1,130 @@
+{
+ "from": "dhi-use.json",
+ "twins": [
+  {
+   "id": 82472,
+   "name": "Kayaan Classic",
+   "brand": "Al Wataniah",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://scentclones.com/?p=3193"
+  },
+  {
+   "id": 94172,
+   "name": "Dark Door Intense",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.anabis.com/us/Alhambra-Dark-Door-Intense.html"
+  },
+  {
+   "id": 105180,
+   "name": "Camaro Homme Intense",
+   "brand": "Pendora Scents (Paris Corner)",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/en/products/camaro-homme-intense-pendora-scents-100ml"
+  },
+  {
+   "id": 113108,
+   "name": "Parfum D'Hommes Intense",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/en/products/parfum-dhomme-intense-fragrance-world-100ml"
+  },
+  {
+   "id": 113935,
+   "name": "Emir Frenetic Homme Intense",
+   "brand": "Paris Corner (Emir)",
+   "country": "UAE",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://perfumeoriental.com/en/products/perfume-frenetic-homme-intense-paris-corner"
+  },
+  {
+   "id": 92028,
+   "name": "La Collection D'antiquités 1886",
+   "brand": "Lattafa (Pride)",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://emiratesoud.co.uk/products/la-collection-d-antiquites-1886-perfume-100ml-edp-lattafa-pride"
+  },
+  {
+   "id": 99318,
+   "name": "Elegant Homme",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/en/products/elegant-homme-riiffs-muestra-10-ml"
+  },
+  {
+   "id": 96866,
+   "name": "His Confession",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://scentclones.com/?p=3193"
+  },
+  {
+   "id": 96984,
+   "name": "INEKAS LUNA",
+   "brand": "Zimaya (Afnan)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.parfumo.com/Perfumes/zimaya/inekas-luna/reviews/563050"
+  },
+  {
+   "id": 44749,
+   "name": "Night Pour Homme III",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2017,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://scentverdict.com/compare/dior-homme-intense-eau-de-parfum/zara-night-pour-homme-iii-eau-de-parfum"
+  },
+  {
+   "id": 48000,
+   "name": "Velvet Iris",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2017,
+   "verdict": "confirmed",
+   "image_url": "https://alexandriafragrances.com/cdn/shop/files/VelvetIris.jpg?v=1687938214&width=1946",
+   "source": "https://alexandriafragrances.com/products/velvet-iris"
+  },
+  {
+   "id": 86301,
+   "name": "Intense Homme",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://theduabrand.com/cdn/shop/files/intense-homme-front-revamp-2026_b139a715-effc-44a5-b99f-3f7da3d5d313.webp?v=1772206271&width=1445",
+   "source": "https://theduabrand.com/products/intense-homme"
+  }
+ ],
+ "top3": [
+  82472,
+  94172,
+  105180
+ ]
+}

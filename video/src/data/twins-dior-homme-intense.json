@@ -1,0 +1,270 @@
+{
+ "generated": "2026-12-08",
+ "catalog_count": 140297,
+ "original": {
+  "id": 13016,
+  "name": "Dior Homme Intense 2011",
+  "brand": "Dior",
+  "year": 2011,
+  "gender": "men",
+  "votes": 24842
+ },
+ "gender_rank": 15,
+ "twins": 12,
+ "twin_houses": 11,
+ "twin_countries": 3,
+ "by_country": {
+  "UAE": 9,
+  "USA": 2,
+  "Spain": 1
+ },
+ "first_twin_year": 2017,
+ "per_year": {
+  "2017": 2,
+  "2020": 2,
+  "2021": 1,
+  "2022": 1,
+  "2023": 3,
+  "2024": 3
+ },
+ "copied_rank": 72,
+ "more_copied": 71,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 96866,
+  "name": "His Confession",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 2839,
+  "confidence": "likely"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 17256,
+   "name": "Dior Homme Cologne 2013",
+   "year": 2013,
+   "twins": 5
+  },
+  {
+   "id": 13015,
+   "name": "Dior Homme",
+   "year": 2011,
+   "twins": 4
+  },
+  {
+   "id": 72062,
+   "name": "Dior Homme Cologne 2022",
+   "year": 2022,
+   "twins": 4
+  },
+  {
+   "id": 27417,
+   "name": "Dior Homme Parfum",
+   "year": 2014,
+   "twins": 3
+  },
+  {
+   "id": 230,
+   "name": "Dior Homme 2005",
+   "year": 2005,
+   "twins": 2
+  },
+  {
+   "id": 1771,
+   "name": "Dior Homme Intense 2007",
+   "year": 2007,
+   "twins": 2
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 96866,
+   "name": "His Confession",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 2839,
+   "confidence": "likely"
+  },
+  {
+   "id": 82472,
+   "name": "Kayaan Classic",
+   "brand": "Al Wataniah",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 1746,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 44749,
+   "name": "Night Pour Homme III",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2017,
+   "votes": 889,
+   "confidence": "likely"
+  },
+  {
+   "id": 94172,
+   "name": "Dark Door Intense",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 548,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 96984,
+   "name": "INEKAS LUNA",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 366,
+   "confidence": "likely"
+  },
+  {
+   "id": 92028,
+   "name": "La Collection D'antiquités 1886",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 248,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 105180,
+   "name": "Camaro Homme Intense",
+   "brand": "Pendora Scents",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 198,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 48000,
+   "name": "Velvet Iris",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2017,
+   "votes": 54,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 113108,
+   "name": "Parfum D'Hommes Intense",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 42,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 113935,
+   "name": "Emir Frenetic Homme Intense",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 37,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 99318,
+   "name": "Elegant Homme",
+   "brand": "Riiffs Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 25,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 86301,
+   "name": "Intense Homme",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "votes": 17,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  82472,
+  94172,
+  105180
+ ]
+}

@@ -427,13 +427,15 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
   }
 
   // the last beat: the video ends on the comment ask (owner, 2026-12-03)
+  // the twin the comment names: the podium's #1 when there is one, else the most-rated twin
+  const ctaTwin = cfg.favs?.picks.find((p) => p.place === 1)?.id ?? D.top_twin.id
   function Cta() {
     const cComment = useAt(cfg.cta.comment, 10)
     const cPosted = useAt(cfg.cta.posted, 50)
     const cFollow = useAt(cfg.cta.follow, 80)
     return (
       <Stage from="warm">
-        <Bottle id={D.top_twin.id} x={300} floor={1500} h={280} reflection={0.15} />
+        <Bottle id={ctaTwin} x={300} floor={1500} h={280} reflection={0.15} />
         <Bottle id={O} x={780} floor={1500} h={300} reflection={0.15} />
         <CommentBox x={90} y={800} w={900} word={cfg.cta.text} at={cComment} post={cPosted} handle="@you" />
         {cfg.cta.follow && <FollowButton x={540} y={1600} at={cFollow - 8} tap={cFollow + 6} />}

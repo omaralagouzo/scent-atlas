@@ -1,0 +1,25 @@
+{
+  "id": "twins-tobacco-vanille",
+  "title": "Tom Ford Tobacco Vanille",
+  "series": "most-copied",
+  "episode": 18,
+  "made": "2026-12-08",
+  "story": "twins-tobacco-vanille",
+  "version": "v1",
+  "video": "out/twins-tobacco-vanille-v1.mp4",
+  "cover": "out/covers/twins-tobacco-vanille.jpg",
+  "hook": "21 perfumes, all trying to smell like this one bottle.",
+  "caption": "21 perfumes, all trying to smell like this one bottle. It's Tom Ford's Tobacco Vanille: 21 twins, from 18 houses, in 9 countries.\n\nTom Ford pitched it as an old-world men's club. His own description? \"It smells like pipe tobacco.\" Olivier Gillotin built it in 2007: tobacco leaf and spice, over vanilla and cacao. At launch, 50 ml cost $165. Today, it's $300. And this year, it finally got a sibling: Tobacco Chocolat.\n\nSo which twins do people reach for most? Al Haramain Amber Oud Tobacco Edition, Pendora Scents Charuto Tobacco Vanille (it even carries the name) and, at number one, Maison Alhambra Tobacco Touch. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@tomfordbeauty",
+      "who": "Tom Ford Beauty (the perfume, and the clip used)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [],
+  "extra": {
+    "notes": "21 researched twins (dupe guides, clone spreadsheets, maker 'inspired by' listings). Left out: note-only matches nobody calls a twin (Flavia Vanilla & Tobacco, Nuancielo Efrate), a Tonka Cola twin, three with no usable photo. Clip: @tomfordbeauty TikTok (Tobacco Chocolat launch). Sources: nstperfume 2007 (launch copy, the 'pipe tobacco' quote, $165), tomfordbeauty.com ($300)."
+  }
+}
