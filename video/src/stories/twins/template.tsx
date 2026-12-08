@@ -11,7 +11,7 @@ import { Watermark } from '../../engine/components/chrome'
 import { DustBurst } from '../../engine/components/dust'
 import { LightGlobe } from '../../engine/components/globe'
 import { Lines, type Card } from '../../engine/components/lines'
-import { ImageReel, type Shot } from '../../engine/components/photo'
+import { FramedReel, ImageReel, type Shot } from '../../engine/components/photo'
 import { Plinth } from '../../engine/components/props'
 import { CommentBox, FollowButton, MiniStacks, PhoneMock } from '../../engine/components/showcase'
 import { Bottle, Stage, aspect, useDrop } from '../../engine/components/studio'
@@ -62,6 +62,8 @@ export interface PeakCfg {
   dust?: At
   sfx?: { src: string; when: At; volume?: number; dur?: number }[]
   enter?: 'cut' | 'blur'
+  /** shots in a rounded card in the safe middle on the studio stage (FramedReel, the safe-zone layout), not full screen */
+  framed?: boolean
 }
 
 export interface TwinsCfg {
@@ -72,6 +74,8 @@ export interface TwinsCfg {
   reveal: { name: At; twins: At; houses: At; countries: At; lines: Card[] }
   origin: { year: string; when: At; perfumer?: string; perfumerAt?: At; notes: { img: string; label: string; when: At }[]; lines: Card[] }
   peaks: PeakCfg[]
+  /** how many peaks play before the origin beat (default 0: origin right after the reveal) */
+  originAfter?: number
   /** the favourite twins on a podium (owner 2026-12-08: the original's story, then the twins people love most) */
   favs?: { id?: string; picks: { id: number; name: string; house: string; when: At; place: 1 | 2 | 3 }[]; lines: Card[]; ghost?: At }
   /** the twin with more ratings than the original (when the data has it) */
@@ -230,7 +234,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
       const tSfx = sfxAts.map(() => times[k++])
       const tDust = times[k++]
       const tWall = times[k]
-      const photo = plateOn(pk.shots)
+      const photo = plateOn(pk.shots) && !pk.framed
       const body = (
         <>
           {(pk.bottles ?? []).map((b, i) => {
@@ -246,7 +250,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
           {(pk.pills ?? []).map((pl, i) => {
             const p = ramp(frame, tPills[i] - 4, tPills[i] + 8, out3)
             return (
-              <div key={'p' + i} style={{ position: 'absolute', left: 0, right: 0, top: pl.top ?? (photo ? 1400 : 1520), textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 30}px) scale(${0.9 + 0.1 * p})` }}>
+              <div key={'p' + i} style={{ position: 'absolute', left: 0, right: 0, top: pl.top ?? (photo ? 1400 : pk.framed ? 1580 : 1520), textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 30}px) scale(${0.9 + 0.1 * p})` }}>
                 <span style={{ display: 'inline-block', padding: '16px 32px', borderRadius: 999, background: 'rgba(253,250,245,.94)', boxShadow: '0 24px 40px -22px rgba(30,20,10,.55)', fontFamily: font.sans,
                   fontWeight: 700, fontSize: 40, color: sand[900], fontVariantNumeric: 'tabular-nums' }}>{pl.text}</span>
               </div>
@@ -265,6 +269,15 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
             <ImageReel end={dur} shots={shots} />
             {body}
           </AbsoluteFill>
+        )
+      }
+      if (pk.framed && pk.shots?.length) {
+        const shots: Shot[] = pk.shots.map((s, i) => ({ ...s, at: tShots[i] }))
+        return (
+          <Stage from="warm" to="neutral" t={0.3}>
+            <FramedReel end={dur} shots={shots} />
+            {body}
+          </Stage>
         )
       }
       return (
@@ -434,9 +447,10 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
   const beats: Beat[] = [
     { id: 'hook', dur: 30, Comp: Hook, vo: S.hook },
     { id: 'reveal', dur: 30, Comp: Reveal, enter: 'blur', enterDur: 8, vo: S.reveal },
-    { id: 'origin', dur: 30, Comp: Origin, enter: 'blur', enterDur: 8, vo: S.origin },
-    ...cfg.peaks.map((pk): Beat => ({ id: pk.id, dur: 30, Comp: makePeak(pk), enter: pk.enter ?? 'blur', enterDur: 8, vo: S[pk.id] })),
   ]
+  const peakBeats = cfg.peaks.map((pk): Beat => ({ id: pk.id, dur: 30, Comp: makePeak(pk), enter: pk.enter ?? 'blur', enterDur: 8, vo: S[pk.id] }))
+  const nBefore = cfg.originAfter ?? 0
+  beats.push(...peakBeats.slice(0, nBefore), { id: 'origin', dur: 30, Comp: Origin, enter: 'blur', enterDur: 8, vo: S.origin }, ...peakBeats.slice(nBefore))
   if (cfg.favs) beats.push({ id: cfg.favs.id ?? 'favs', dur: 30, Comp: Favs, enter: 'blur', enterDur: 8, vo: S[cfg.favs.id ?? 'favs'] })
   if (cfg.twist) beats.push({ id: 'twist', dur: 30, Comp: Twist, enter: 'blur', enterDur: 8, vo: S.twist })
   if (cfg.yearly) beats.push({ id: 'yearly', dur: 30, Comp: Yearly, enter: 'blur', enterDur: 8, vo: S.yearly })
