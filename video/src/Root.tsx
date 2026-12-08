@@ -70,6 +70,9 @@ function storyComposition(id: string, beats: Beat[]) {
         if (!props.vo) return { durationInFrames: beatStarts(beats).total, props: { ...props, durs: {}, cues: {} } }
         type Entry = number | { sec: number; words: VoWord[] }
         const man: Record<string, Entry> = await (await fetch(staticFile(`vo/${id}${props.voTag ? '@' + props.voTag : ''}/manifest.json`))).json()
+        // a beat whose id has no recording would play another line's leftover file over the next beat (ScentTakes v2)
+        const missing = beats.filter((b) => b.vo && !(b.id in man)).map((b) => b.id)
+        if (missing.length) throw new Error(`${id}: no voice recording for beat(s) ${missing.join(', ')}: the beat id must match its script key (re-run voiceover.mts)`)
         const sec = (e: Entry) => (typeof e === 'number' ? e : e.sec)
         const durs = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, Math.ceil(sec(e) * FRAME.fps) + 12]))
         const cues = Object.fromEntries(Object.entries(man).map(([k, e]) => [k, typeof e === 'number' ? [] : e.words]))

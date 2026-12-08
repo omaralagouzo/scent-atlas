@@ -82,6 +82,7 @@ export const beats: Beat[] = [
   }),
   // beat: cherry (the numbers, one line)
   profileBeat(script.cherry, {
+    id: 'cherry',
     cards: [{ src: I('stk-tiktok-stats.png'), when: { at: 0 }, top: 840, srcW: 800, rings: [{ x: 228, y: 66, w: 244, h: 54, when: { cue: 'half' } }] }],
     lines: [big('The cherry on top', 'cherry', HL.rose, 130), big('Half a million', 'half', HL.num, 150)],
     sfx: [{ src: 'pop', when: { cue: 'half' }, volume: 0.3 }],

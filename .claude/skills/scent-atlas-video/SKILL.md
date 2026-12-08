@@ -488,6 +488,15 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-08. ScentTakes v3 (owner: "the last maybe 10 seconds… both voiceovers are there… overlapping").**
+  - Cause: `profileBeat` always named its beat `today`. v2's script key was `cherry`, so the beat played v1's leftover
+    `today.mp3` ("526 thousand followers… 7 million likes") in a 1 s beat, over the app line. The stills, QA and the
+    1-fps sheet couldn't hear it; only the old file was in the folder at render time.
+  - Fix: `profileBeat` takes `id`; `Root.tsx` now refuses to render when a voiced beat has no recording in the
+    manifest; stale clips are deleted when a script drops a line.
+  - Check every render by ear: Whisper the final mix with timestamps (the whole video, or at least the last 20 s) and
+    read it against the script; overlapping lines show up as garbled or doubled text.
+
 - **2026-12-07. Behind the Nose #5 ScentTakes v2 (owner: "remove any pictures of her where she's wearing revealing
   clothes… it's so focused on her numbers and follower count… I want these videos to do extensive research into the
   person, their background, how they started, what they love… the numbers can be a small cherry on top at the end").**

@@ -130,7 +130,8 @@ export function seriesBeat(vo: string, cfg: { episode: number; name: At; clip: s
 // ------------------------------------------------------------------------------------------------ their page today
 /** profile captures sliding in, with ember rings on the counts (ring boxes in the capture's own pixels) */
 export interface ProfileCard { src: string; when: At; top: number; width?: number; /** the capture's pixel width (ring boxes are in its pixels) */ srcW?: number; rings: { x: number; y: number; w: number; h: number; when: At }[] }
-export function profileBeat(vo: string, cfg: { cards: ProfileCard[]; lines: Card[]; sfx?: { src: string; when: At; volume?: number; dur?: number }[] }): Beat {
+/** `id`: the beat id, which must match the script key (its voice file and word cues); 'today' by default */
+export function profileBeat(vo: string, cfg: { cards: ProfileCard[]; lines: Card[]; sfx?: { src: string; when: At; volume?: number; dur?: number }[]; id?: string }): Beat {
   function Profile() {
     const frame = useCurrentFrame()
     const cardT = useAts(cfg.cards.map((c) => c.when))
@@ -162,7 +163,7 @@ export function profileBeat(vo: string, cfg: { cards: ProfileCard[]; lines: Card
       </Stage>
     )
   }
-  return beat('today', vo, Profile)
+  return beat(cfg.id ?? 'today', vo, Profile)
 }
 
 // ------------------------------------------------------------------------------------------------ their taste: yes / no
