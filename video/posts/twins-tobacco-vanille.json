@@ -18,7 +18,48 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": [],
+  "trials": [
+    {
+      "id": "tobacco-hook-a",
+      "label": "A",
+      "story": "tobacco-hook-a",
+      "version": "v1",
+      "video": "out/tobacco-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Tom Ford's Tobacco Vanille. And those two? Just two of its 21 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "tobacco-hook-b",
+      "label": "B",
+      "story": "tobacco-hook-b",
+      "version": "v1",
+      "video": "out/tobacco-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Tom Ford's Tobacco Vanille has been copied 21 times, by 18 houses, in 9 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "tobacco-hook-c",
+      "label": "C",
+      "story": "tobacco-hook-c",
+      "version": "v1",
+      "video": "out/tobacco-hook-c-v1.mp4",
+      "hook": "Tobacco leaf, vanilla and cacao. 21 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Tom Ford's Tobacco Vanille. 21 twins, from 18 houses, in 9 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "tobacco-hook-d",
+      "label": "D",
+      "story": "tobacco-hook-d",
+      "version": "v1",
+      "video": "out/tobacco-hook-d-v1.mp4",
+      "hook": "22 bottles. 21 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Tom Ford's Tobacco Vanille. Every other bottle here is one of its twins, from 18 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
   "extra": {
     "notes": "21 researched twins (dupe guides, clone spreadsheets, maker 'inspired by' listings). Left out: note-only matches nobody calls a twin (Flavia Vanilla & Tobacco, Nuancielo Efrate), a Tonka Cola twin, three with no usable photo. Clip: @tomfordbeauty TikTok (Tobacco Chocolat launch). Sources: nstperfume 2007 (launch copy, the 'pipe tobacco' quote, $165), tomfordbeauty.com ($300)."
   }

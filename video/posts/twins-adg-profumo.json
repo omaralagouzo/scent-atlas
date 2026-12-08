@@ -18,7 +18,48 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": [],
+  "trials": [
+    {
+      "id": "profumo-hook-a",
+      "label": "A",
+      "story": "profumo-hook-a",
+      "version": "v1",
+      "video": "out/profumo-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Armani's Acqua di Giò Profumo. And those two? Just two of its 9 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "profumo-hook-b",
+      "label": "B",
+      "story": "profumo-hook-b",
+      "version": "v1",
+      "video": "out/profumo-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Armani's Acqua di Giò Profumo has been copied 9 times, by 9 houses, in 2 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "profumo-hook-c",
+      "label": "C",
+      "story": "profumo-hook-c",
+      "version": "v1",
+      "video": "out/profumo-hook-c-v1.mp4",
+      "hook": "Sea notes, bergamot and incense. 9 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Armani's Acqua di Giò Profumo. 9 twins, from 9 houses, in 2 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "profumo-hook-d",
+      "label": "D",
+      "story": "profumo-hook-d",
+      "version": "v1",
+      "video": "out/profumo-hook-d-v1.mp4",
+      "hook": "10 bottles. 9 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Armani's Acqua di Giò Profumo. Every other bottle here is one of its twins, from 9 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
   "extra": {
     "notes": "Owner asked for actual twins, not note matches: 9 twins that reviewers, retailers or the maker call Profumo twins. Left out: note-only matches nobody calls a twin (GT For Men, Thera Malta), the standard Raees (a Profondo twin), weak 'likely's. No clips: Armani's 2024 film is almost all shirtless (modesty rule). v2: the CTA shows the named number one twin (Jorge di Profumo)."
   }

@@ -18,7 +18,48 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": [],
+  "trials": [
+    {
+      "id": "swyi-hook-a",
+      "label": "A",
+      "story": "swyi-hook-a",
+      "version": "v1",
+      "video": "out/swyi-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Armani's Stronger With You Intensely. And those two? Just two of its 13 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "swyi-hook-b",
+      "label": "B",
+      "story": "swyi-hook-b",
+      "version": "v1",
+      "video": "out/swyi-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Armani's Stronger With You Intensely has been copied 13 times, by 13 houses, in 4 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "swyi-hook-c",
+      "label": "C",
+      "story": "swyi-hook-c",
+      "version": "v1",
+      "video": "out/swyi-hook-c-v1.mp4",
+      "hook": "Pink pepper, toffee and vanilla. 13 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Armani's Stronger With You Intensely. 13 twins, from 13 houses, in 4 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "swyi-hook-d",
+      "label": "D",
+      "story": "swyi-hook-d",
+      "version": "v1",
+      "video": "out/swyi-hook-d-v1.mp4",
+      "hook": "14 bottles. 13 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Armani's Stronger With You Intensely. Every other bottle here is one of its twins, from 13 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
   "extra": {
     "notes": "Twins are the researched list (TikTok reviewers, clone trackers, retailers), not only our catalogue's: 13 confirmed or likely. Owner asked to check Khamrah Qahwa: reviewers compare it with Angels' Share, so the video says it isn't a twin. Clips: @armanibeauty TikTok. v3: the closing comment scene shows Your Touch Intense (v2 showed the most-voted twin, not the one named)."
   }

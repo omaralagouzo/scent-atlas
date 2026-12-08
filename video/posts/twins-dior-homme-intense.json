@@ -18,7 +18,48 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": [],
+  "trials": [
+    {
+      "id": "dhi-hook-a",
+      "label": "A",
+      "story": "dhi-hook-a",
+      "version": "v1",
+      "video": "out/dhi-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Dior Homme Intense. And those two? Just two of its 12 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "dhi-hook-b",
+      "label": "B",
+      "story": "dhi-hook-b",
+      "version": "v1",
+      "video": "out/dhi-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Dior Homme Intense has been copied 12 times, by 11 houses, in 3 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "dhi-hook-c",
+      "label": "C",
+      "story": "dhi-hook-c",
+      "version": "v1",
+      "video": "out/dhi-hook-c-v1.mp4",
+      "hook": "Lavender, iris and pear. 12 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Dior Homme Intense. 12 twins, from 11 houses, in 3 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "dhi-hook-d",
+      "label": "D",
+      "story": "dhi-hook-d",
+      "version": "v1",
+      "video": "out/dhi-hook-d-v1.mp4",
+      "hook": "13 bottles. 12 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Dior Homme Intense. Every other bottle here is one of its twins, from 11 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
   "extra": {
     "notes": "12 researched twins (dupe guides, clone sites, maker 'inspired by' listings, community votes). Left out: other perfumes' clones (Exquisite Privé, Maison Asrar Wood Intense, Zara Imperial Purple), unsourced links, two with no usable photo (Armaf Futura La Homme, Câline Divine Hero). Clips: @diorbeauty TikTok (Robert Pattinson's New York film). Sources: Dior (iris at the heart of Dior Homme, 2005; Pattinson since 2013), Fragrantica (notes, perfumer François Demachy)."
   }

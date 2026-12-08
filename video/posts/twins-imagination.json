@@ -23,7 +23,48 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": [],
+  "trials": [
+    {
+      "id": "imagination-hook-a",
+      "label": "A",
+      "story": "imagination-hook-a",
+      "version": "v1",
+      "video": "out/imagination-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Louis Vuitton's Imagination. And those two? Just two of its 22 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "imagination-hook-b",
+      "label": "B",
+      "story": "imagination-hook-b",
+      "version": "v1",
+      "video": "out/imagination-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Louis Vuitton's Imagination has been copied 22 times, by 18 houses, in 4 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "imagination-hook-c",
+      "label": "C",
+      "story": "imagination-hook-c",
+      "version": "v1",
+      "video": "out/imagination-hook-c-v1.mp4",
+      "hook": "Citrus, black tea and ambroxan. 22 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Louis Vuitton's Imagination. 22 twins, from 18 houses, on four continents.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "imagination-hook-d",
+      "label": "D",
+      "story": "imagination-hook-d",
+      "version": "v1",
+      "video": "out/imagination-hook-d-v1.mp4",
+      "hook": "23 bottles. 22 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Louis Vuitton's Imagination. Every other bottle here is one of its twins, from 18 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
   "extra": {
     "notes": "Twins are the researched list (TikTok side-by-sides, clone trackers, dupe rankings, retailers), 22 confirmed or likely, including 4 brands outside our catalogue (Montagne Parfums Imaginary, ALT. Reality, Ard Al Zaafaran's Imagination, North Stag Trois). Podium from noseyourscent's tests (709K and 234K views), Scento, ScentClones, PickMyClone. Price: LV US, Oct 2026. Grasse beat uses jasmine and rose photos (Fragrantica note photos). v3: the CTA shows the named number one twin (Marwa)."
   }
