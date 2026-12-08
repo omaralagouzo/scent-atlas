@@ -186,9 +186,17 @@ same video with a **different hook and super hook**; everything from the third b
   `hookVariants = {a: [...intro, ...rest], ...}` where `rest = beats.slice(beats.findIndex(b => b.id === '<third beat>'))`;
   each `src/stories/<id>-hook-<x>/script.ts` = the new `hook` + `super` lines + the original's other lines. Register
   them in `Root.tsx` like `althair-hook-*`. The template is `stories/althair-hooks` (2026-12-05).
+- **Most-copied episodes: the shared kit** (`src/stories/twins/hooks.tsx`, 2026-12-08; owner: "for every one of those
+  videos I need four trial reels"). `trialVariants(cfg)` builds four intros from the episode's data: **a** shell game
+  and **b** the copier (both won on Althaïr, results A ✓ B ✓ C · D · E ✓; their hook clips are reused word for word),
+  **c** guess it from the notes (a grey silhouette, its notes pop in as photo bubbles, the twins crowd it; the super is
+  the episode's own reveal clip), **d** find the original (every twin + the original in one wall, an ember ring hunts
+  and locks on it). One config per episode (`src/stories/<p>-hooks/index.tsx`, `// beat: <k>.hook` markers so
+  `cuecheck.py <p>-hook-<k>` and `beat_frames.mts <p>-hook-<k>` work on variants). Same four formats on every episode,
+  so the results compare format against format.
 - **Voice:** copy the original's voice clips into each variant's folder and record only the new lines
   (`voiceover.mts <id>-hook-<x> --only hook,super`). The super hook must hand over to the original third line.
-- **Five different angles, not five wordings:** a contrarian take, a shocking catalogue number, a question the
+- **Different angles, not different wordings:** a contrarian take, a shocking catalogue number, a question the
   viewer answers in their head, the viewer's own shelf, a game ("one of these is the original"). Fragrance in the
   first words and on screen at frame 0 (rule 11).
 - **Package:** list them in the post's `trials` (label A-E, `hook`, `super_hook`, `idea`: the angle in a few
@@ -511,6 +519,18 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-08. Trial reels for the eight batch-3 episodes (32 reels, four formats).**
+  - Owner: "for every one of those videos I need four trial reels… where we experiment with different hooks and
+    different openings, like we did for the PDM Altair video".
+  - Built once as a kit (`twins/hooks.tsx`), not 8 bespoke files. Two formats that won on Althaïr (the shell game,
+    the copier) plus two new games (guess from the notes, find the original in the wall); the Althaïr losers (the
+    first-three-years race, the viewer's shelf) were dropped. The ranking (E, also a winner) needs a ranking measured
+    the same way for every perfume; the curated twin counts are not comparable across episodes, so it waits for one.
+  - Reuse cuts cost and keeps the test clean: a and b reuse the Althaïr hook clips, c reuses the reveal clip. That
+    leaves 40 new lines for 32 reels, all read back with Whisper ("sea notes" reads as "C-notes" but sounds right).
+  - The shell game keeps the podium's #1 off the table (it uses #2 and #3), so the episode's payoff stays a surprise.
+  - Engine: `cuecheck.py` and `beat_frames.mts` resolve `<p>-hook-<k>` to the episode's hooks config.
 
 - **2026-12-08. Most-copied, batch 3: SWY Intensely, Imagination, ADG Profumo, MYSLF, Erba Pura, 1 Million, Tobacco
   Vanille, Dior Homme Intense (eight at once, episodes 12-19).**

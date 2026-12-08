@@ -7,7 +7,12 @@ import { pathToFileURL } from 'node:url'
 
 const [story, fr = '0.75'] = process.argv.slice(2)
 const root = path.resolve(import.meta.dirname, '..')
-const { beats } = await import(pathToFileURL(path.join(root, 'src/stories', story, 'index.tsx')).href)
+// a trial-reel variant (<p>-hook-<k>) has no index.tsx of its own: its beats are <p>-hooks' hookVariants[k]
+const variant = story.match(/^(.+)-hook-([a-z])$/)
+const own = path.join(root, 'src/stories', story, 'index.tsx')
+const beats = variant && !fs.existsSync(own)
+  ? (await import(pathToFileURL(path.join(root, 'src/stories', `${variant[1]}-hooks`, 'index.tsx')).href)).hookVariants[variant[2]]
+  : (await import(pathToFileURL(own).href)).beats
 const man = JSON.parse(fs.readFileSync(path.join(root, 'public/vo', story, 'manifest.json'), 'utf8'))
 const tDur = (b: any) => (b.enter === 'cut' ? 0 : b.enterDur ?? (b.enter === 'dust' ? 26 : b.enter === 'blur' ? 14 : 12))
 const sec = (e: any) => (typeof e === 'number' ? e : e?.sec)

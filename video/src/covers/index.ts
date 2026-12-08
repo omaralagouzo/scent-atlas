@@ -20,6 +20,7 @@ import myslf from '../data/twins-myslf.json'
 import erbaPura from '../data/twins-erba-pura.json'
 import oneMillion from '../data/twins-one-million.json'
 import tobaccoVanille from '../data/twins-tobacco-vanille.json'
+import dhi from '../data/twins-dior-homme-intense.json'
 import mostCopied from '../data/most-copied.json'
 
 type TwinsData = { original: { id: number; name: string; votes: number }; twins: number; twin_list: { id: number | string }[]; top_twin: { id: number; name: string; votes: number }; top_twin_beats_original: boolean }
@@ -104,6 +105,7 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-erba-pura': twins(erbaPura as TwinsData, 16),
   'twins-one-million': twins(oneMillion as TwinsData, 17, `${oneMillion.twins} perfumes\nall copying *this gold bar*`),
   'twins-tobacco-vanille': twins(tobaccoVanille as TwinsData, 18),
+  'twins-dior-homme-intense': twins(dhi as TwinsData, 19),
 
   // ---------------------------------------------------------------------------------------- standalones
   'most-copied': {

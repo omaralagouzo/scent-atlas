@@ -41,6 +41,10 @@ video/
                        bottles), appBeat (smells-like), ctaBeat; each creator episode is a short list of these beats
   src/stories/althair-hooks/  trial-reel intros: five hook + super hook pairs spliced onto twins-althair from `origin`;
                        althair-hook-<a..e>/ hold only script.ts (voice: original clips copied, `--only hook,super`)
+  src/stories/twins/hooks.tsx  trial-reel kit for most-copied episodes: trialVariants(cfg) -> four intros (a shell game,
+                       b copier, c guess the notes, d find the original) + the episode from its third beat; one config
+                       per episode in <p>-hooks/index.tsx (swyi, imagination, profumo, myslf, erba, million, tobacco, dhi),
+                       variants <p>-hook-<a..d>/script.ts; cuecheck.py / beat_frames.mts accept <p>-hook-<k>
   src/covers/          post covers (thumbnails): Cover.tsx (the kit), index.ts (COVERS: one per post), faces.json
                        (creator cutouts); render with scripts/covers.mjs, faces with scripts/cover_faces.py
   src/data/            story data JSON (generated, committed so the composition builds)

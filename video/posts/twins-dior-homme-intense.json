@@ -1,0 +1,25 @@
+{
+  "id": "twins-dior-homme-intense",
+  "title": "Dior Homme Intense",
+  "series": "most-copied",
+  "episode": 19,
+  "made": "2026-12-08",
+  "story": "twins-dior-homme-intense",
+  "version": "v1",
+  "video": "out/twins-dior-homme-intense-v1.mp4",
+  "cover": "out/covers/twins-dior-homme-intense.jpg",
+  "hook": "12 perfumes, all trying to smell like this one bottle.",
+  "caption": "12 perfumes, all trying to smell like this one bottle. It's Dior Homme Intense: 12 twins, from 11 houses, in 3 countries.\n\nIts secret is iris, a note long kept for women's perfume. Dior put it at the heart of a men's scent, and people say it smells like lipstick. This version came in 2011: lavender and iris, over cedar and vetiver. Its perfumer, François Demachy, went on to make Sauvage four years later. And since 2013, its face has been Robert Pattinson.\n\nSo which twins do people reach for most? Pendora Scents Camaro Homme Intense, Maison Alhambra Dark Door Intense and, at number one, Al Wataniah Kayaan Classic. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@diorbeauty",
+      "who": "Dior Beauty (the perfume, and the clips used)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [],
+  "extra": {
+    "notes": "12 researched twins (dupe guides, clone sites, maker 'inspired by' listings, community votes). Left out: other perfumes' clones (Exquisite Privé, Maison Asrar Wood Intense, Zara Imperial Purple), unsourced links, two with no usable photo (Armaf Futura La Homme, Câline Divine Hero). Clips: @diorbeauty TikTok (Robert Pattinson's New York film). Sources: Dior (iris at the heart of Dior Homme, 2005; Pattinson since 2013), Fragrantica (notes, perfumer François Demachy)."
+  }
+}

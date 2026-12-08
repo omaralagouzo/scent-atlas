@@ -18,7 +18,48 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": [],
+  "trials": [
+    {
+      "id": "erba-hook-a",
+      "label": "A",
+      "story": "erba-hook-a",
+      "version": "v1",
+      "video": "out/erba-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Xerjoff's Erba Pura. And those two? Just two of its 33 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "erba-hook-b",
+      "label": "B",
+      "story": "erba-hook-b",
+      "version": "v1",
+      "video": "out/erba-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Xerjoff's Erba Pura has been copied 33 times, by 31 houses, in 6 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "erba-hook-c",
+      "label": "C",
+      "story": "erba-hook-c",
+      "version": "v1",
+      "video": "out/erba-hook-c-v1.mp4",
+      "hook": "A basket of fruit, Sicilian orange and vanilla. 33 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Xerjoff's Erba Pura. 33 twins, from 31 houses, in 6 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "erba-hook-d",
+      "label": "D",
+      "story": "erba-hook-d",
+      "version": "v1",
+      "video": "out/erba-hook-d-v1.mp4",
+      "hook": "34 bottles. 33 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Xerjoff's Erba Pura. Every other bottle here is one of its twins, from 31 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
   "extra": {
     "notes": "33 researched twins (community 'reminds me of' votes, dupe guides, retailer and maker 'inspired by' listings), not note matches. Left out: loose alternatives and hybrids, the #1 twin's own flanker, a body spray, contested votes. Clips: @xerjoffofficial TikTok (Sergio Momo; the bottle on velvet). Sources: nstperfume (Sospiro, 2013), Xerjoff product page, Luckyscent ($290)."
   }

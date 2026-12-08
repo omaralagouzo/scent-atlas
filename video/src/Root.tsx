@@ -42,6 +42,14 @@ import { beats as noelDeyzel } from './stories/noel-deyzel'
 import { beats as scenttakes } from './stories/scenttakes'
 import { beats as andresperfumeman } from './stories/andresperfumeman'
 import { hookVariants as althairHooks } from './stories/althair-hooks'
+import { hookVariants as swyiHooks } from './stories/swyi-hooks'
+import { hookVariants as imaginationHooks } from './stories/imagination-hooks'
+import { hookVariants as profumoHooks } from './stories/profumo-hooks'
+import { hookVariants as myslfHooks } from './stories/myslf-hooks'
+import { hookVariants as erbaHooks } from './stories/erba-hooks'
+import { hookVariants as millionHooks } from './stories/million-hooks'
+import { hookVariants as tobaccoHooks } from './stories/tobacco-hooks'
+import { hookVariants as dhiHooks } from './stories/dhi-hooks'
 import { beats as twinsGoodGirl } from './stories/twins-good-girl'
 import { beats as flan } from './stories/flan'
 import { beats as axLab } from './stories/ax-lab'
@@ -133,6 +141,14 @@ export function Root() {
       {storyComposition('scenttakes', scenttakes)}
       {storyComposition('andresperfumeman', andresperfumeman)}
       {Object.entries(althairHooks).map(([k, b]) => storyComposition(`althair-hook-${k}`, b))}
+      {Object.entries(swyiHooks).map(([k, b]) => storyComposition(`swyi-hook-${k}`, b))}
+      {Object.entries(imaginationHooks).map(([k, b]) => storyComposition(`imagination-hook-${k}`, b))}
+      {Object.entries(profumoHooks).map(([k, b]) => storyComposition(`profumo-hook-${k}`, b))}
+      {Object.entries(myslfHooks).map(([k, b]) => storyComposition(`myslf-hook-${k}`, b))}
+      {Object.entries(erbaHooks).map(([k, b]) => storyComposition(`erba-hook-${k}`, b))}
+      {Object.entries(millionHooks).map(([k, b]) => storyComposition(`million-hook-${k}`, b))}
+      {Object.entries(tobaccoHooks).map(([k, b]) => storyComposition(`tobacco-hook-${k}`, b))}
+      {Object.entries(dhiHooks).map(([k, b]) => storyComposition(`dhi-hook-${k}`, b))}
       {storyComposition('twins-good-girl', twinsGoodGirl)}
       {storyComposition('flan', flan)}
       {storyComposition('ax-lab', axLab)}

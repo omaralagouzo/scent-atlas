@@ -7,17 +7,22 @@ earlier short word ("it", "a"). Run it after every voice take, before the stills
 import json,re,sys,math
 sid=sys.argv[1]
 man=json.load(open(f'public/vo/{sid}/manifest.json'))
-src=open(f'src/stories/{sid}/index.tsx').read()
+import os
+path=f'src/stories/{sid}/index.tsx';pref=''
+mv=re.match(r'(.+)-hook-([a-z])$',sid)
+if mv and not os.path.exists(path):  # a trial-reel variant: its intro config sits in <p>-hooks/index.tsx under "// beat: <k>.<beat>"
+  path=f'src/stories/{mv.group(1)}-hooks/index.tsx';pref=mv.group(2)+'.'
+src=open(path).read()
 norm=lambda s: re.sub(r'[^a-z0-9]','',s.lower())
 # component -> beat id
 beats=re.findall(r"\{ id: '([\w-]+)', dur: (\d+), Comp: (\w+)(?:, enter: '(\w+)')?(?:, enterDur: (\d+))?",src)
 comp2id={c:i for i,d,c,e,ed in beats}
 # split source per function, or per "// beat: <id>" marker (config-driven stories, e.g. the twins template)
 if '// beat:' in src:
-  parts=re.split(r'// beat: ([\w-]+)',src)
+  parts=re.split(r'// beat: ([\w.-]+)',src)
   funcs=[parts[0]]
   for k in range(1,len(parts),2): funcs+=['__'+parts[k],parts[k+1]]
-  comp2id={'__'+b:b for b in man}
+  comp2id={'__'+pref+b:b for b in man} if pref else {'__'+b:b for b in man}
 else:
   funcs=re.split(r'\nfunction (\w+)',src)
 for k in range(1,len(funcs),2):
