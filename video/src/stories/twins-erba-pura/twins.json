@@ -1,0 +1,340 @@
+{
+ "from": "erba-use.json",
+ "twins": [
+  {
+   "id": 51816,
+   "name": "Amber Oud Gold Edition",
+   "brand": "Al Haramain",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Al-Haramain-Perfumes/Amber-Oud-Gold-Edition-51816.html"
+  },
+  {
+   "id": 59149,
+   "name": "Ana Abiyedh",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Ana-Abiyedh-59149.html"
+  },
+  {
+   "id": 95874,
+   "name": "Philos Pura",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Maison-Alhambra/Philos-Pura-95874.html"
+  },
+  {
+   "id": 74184,
+   "name": "King",
+   "brand": "Bharara",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Bharara/King-74184.html"
+  },
+  {
+   "id": 84076,
+   "name": "Tender Amber",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Zara/Tender-Amber-84076.html"
+  },
+  {
+   "id": 69362,
+   "name": "Royal Amber",
+   "brand": "Orientica Premium",
+   "country": "UAE",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Orientica-Premium/Royal-Amber-69362.html"
+  },
+  {
+   "id": 82728,
+   "name": "Amber Is Great",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Zimaya/Amber-Is-Great-82728.html"
+  },
+  {
+   "id": 103333,
+   "name": "Voux Turquoise",
+   "brand": "Paris Corner (Emir)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/PARIS-CORNER/Voux-Turquoise-103333.html"
+  },
+  {
+   "id": 88825,
+   "name": "Club de Nuit Oud",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Oud-88825.html"
+  },
+  {
+   "id": 109898,
+   "name": "Emerald Soul Diamond",
+   "brand": "Ibrahim Al Qurashi",
+   "country": "Saudi Arabia",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Ibrahim-Al-Qurashi/Emerald-Soul-Diamond-109898.html"
+  },
+  {
+   "id": 108763,
+   "name": "Kings & Queens Pure Aruba",
+   "brand": "Amaran",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Amaran/Kings-Queens-Pure-Aruba-108763.html"
+  },
+  {
+   "id": 110863,
+   "name": "Dangerous Arrogate",
+   "brand": "Assaf",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Assaf/Dangerous-Arrogate-110863.html"
+  },
+  {
+   "id": 115574,
+   "name": "Rabab Blue",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Zimaya/Rabab-Blue-115574.html"
+  },
+  {
+   "id": 100904,
+   "name": "Saffira",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2024,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/La-Rive/Saffira-100904.html"
+  },
+  {
+   "id": 78154,
+   "name": "Durrat Al Aroos",
+   "brand": "Al Wataniah",
+   "country": "Saudi Arabia",
+   "year": 2022,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Al-Wataniah/Durrat-Al-Aroos-78154.html"
+  },
+  {
+   "id": 87582,
+   "name": "Pureblixx",
+   "brand": "We Pink",
+   "country": "Brazil",
+   "year": 2023,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/We-Pink/Pureblixx-87582.html"
+  },
+  {
+   "id": 70704,
+   "name": "Supremacy Purple",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Afnan/Supremacy-Purple-70704.html"
+  },
+  {
+   "id": 64280,
+   "name": "I Am The Queen",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Ard-Al-Zaafaran/I-Am-The-Queen-64280.html"
+  },
+  {
+   "id": 107336,
+   "name": "Paradis Vanille",
+   "brand": "Lou De Pre",
+   "country": null,
+   "year": 2025,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Lou-De-Pre/Paradis-Vanille-107336.html"
+  },
+  {
+   "id": 95911,
+   "name": "Linen Musk",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2024,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Zara/Linen-Musk-95911.html"
+  },
+  {
+   "id": 79609,
+   "name": "Real Lignum",
+   "brand": "In The Box",
+   "country": "Spain",
+   "year": 2022,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/In-The-Box/Real-Lignum-79609.html"
+  },
+  {
+   "id": 115542,
+   "name": "Raees Twilight Aura",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Arabiyat-Prestige/Raees-Twilight-Aura-115542.html"
+  },
+  {
+   "id": 86492,
+   "name": "Pure Nectar",
+   "brand": "Dua Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/pure-nectar-revamp-front-2026_2f558626-8b93-42f8-a0d4-ff5ee82a8346.webp?v=1772206229",
+   "source": "https://theduabrand.com/products/pure-nectar"
+  },
+  {
+   "id": "x-fragrenza-amore-da-venezia",
+   "name": "Amore da Venezia",
+   "brand": "Fragrenza",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0027/8708/2353/files/xerjoff-erba-pura_ad248e79-8281-49e5-8194-e632da550641.png?v=1780082557",
+   "source": "https://www.fragrenza.com/products/xerjoff-erba-pura"
+  },
+  {
+   "id": "x-khalis-suspiro-abra-pure",
+   "name": "Suspiro Abra Pure",
+   "brand": "Khalis",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/suspiro-abra-pure-luxury-cu-ingrediente-naturale_d5d1e058-8ca7-45dd-a080-279691cfe227.png?v=1771058307",
+   "source": "https://arabicparfums.com/products/suspiro-abra-pure-khalis-100ml"
+  },
+  {
+   "id": "x-fragrance-world-velvet-era",
+   "name": "Velvet Era",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/16411.jpg?v=1771609584",
+   "source": "https://arabicparfums.com/products/velvet-era-fragrance-world"
+  },
+  {
+   "id": "x-riiffs-exclusive-prive-gold",
+   "name": "Exclusive Privé Gold",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/exclusive-priv-gold-est-ndar.png?v=1779302300",
+   "source": "https://arabicparfums.com/products/exclusive-prive-gold-riiffs"
+  },
+  {
+   "id": 99354,
+   "name": "Royal Pure",
+   "brand": "Assala Prime",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/o.123804.jpg?v=1771072982",
+   "source": "https://arabicparfums.com/products/royal-pure-assala-prime-100ml"
+  },
+  {
+   "id": 110854,
+   "name": "Memories",
+   "brand": "La Tansaa",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/memories-la-tansaa-est-ndar.png?v=1780334037",
+   "source": "https://arabicparfums.com/products/memories-latansaa"
+  },
+  {
+   "id": 133142,
+   "name": "Navy Sky",
+   "brand": "Cranford",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/navy-sky-cranford-fond-alb.png?v=1790325014",
+   "source": "https://arabicparfums.com/products/navy-sky-cranford"
+  },
+  {
+   "id": 121131,
+   "name": "Silent Whisper",
+   "brand": "Mykonos",
+   "country": null,
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/silent_whisper_100ml_sku_2.jpg?v=1790087496",
+   "source": "https://arabicparfums.com/products/silent-whisper-mykonos"
+  },
+  {
+   "id": "x-lorinna-paris-purple-rose-27",
+   "name": "Purple Rose 27",
+   "brand": "Lorinna Paris",
+   "country": null,
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/5494.jpg?v=1771060172",
+   "source": "https://arabicparfums.com/products/purple-rose-lorinna-extracto-de-perfume-50ml"
+  },
+  {
+   "id": 138075,
+   "name": "Izar",
+   "brand": "Nojoum",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/res_48ad399a381bc18647fcb2ab7fbfc7f2.avif?v=1785352952",
+   "source": "https://arabicparfums.com/products/izar-nojoum"
+  }
+ ],
+ "top3": [
+  51816,
+  59149,
+  95874
+ ]
+}

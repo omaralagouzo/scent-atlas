@@ -17,6 +17,7 @@ import swyi from '../data/twins-swy-intensely.json'
 import imagination from '../data/twins-imagination.json'
 import adgProfumo from '../data/twins-adg-profumo.json'
 import myslf from '../data/twins-myslf.json'
+import erbaPura from '../data/twins-erba-pura.json'
 import mostCopied from '../data/most-copied.json'
 
 type TwinsData = { original: { id: number; name: string; votes: number }; twins: number; twin_list: { id: number | string }[]; top_twin: { id: number; name: string; votes: number }; top_twin_beats_original: boolean }
@@ -98,6 +99,7 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-imagination': twins(imagination as TwinsData, 13),
   'twins-adg-profumo': twins(adgProfumo as TwinsData, 14, `${adgProfumo.twins} perfumes\nbring *this one* back`),
   'twins-myslf': twins(myslf as TwinsData, 15),
+  'twins-erba-pura': twins(erbaPura as TwinsData, 16),
 
   // ---------------------------------------------------------------------------------------- standalones
   'most-copied': {

@@ -1,0 +1,433 @@
+{
+ "generated": "2026-12-08",
+ "catalog_count": 140297,
+ "original": {
+  "id": 55157,
+  "name": "Erba Pura",
+  "brand": "Xerjoff",
+  "year": 2019,
+  "gender": "unisex",
+  "votes": 12992
+ },
+ "gender_rank": 21,
+ "twins": 33,
+ "twin_houses": 31,
+ "twin_countries": 6,
+ "by_country": {
+  "UAE": 21,
+  "USA": 3,
+  "Spain": 2,
+  "Brazil": 2,
+  "Saudi Arabia": 1,
+  "Poland": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 2,
+  "2021": 2,
+  "2022": 3,
+  "2023": 5,
+  "2024": 7,
+  "2025": 3,
+  "2026": 1
+ },
+ "copied_rank": 7,
+ "more_copied": 6,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 51816,
+  "name": "Amber Oud Gold Edition",
+  "brand": "Al Haramain Perfumes",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 5856,
+  "confidence": "confirmed"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 76683,
+   "name": "Erba Gold",
+   "year": 2016,
+   "twins": 5
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 51816,
+   "name": "Amber Oud Gold Edition",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 5856,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 59149,
+   "name": "Ana Abiyedh",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": null,
+   "votes": 2786,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 74184,
+   "name": "King",
+   "brand": "Bharara",
+   "country": "USA",
+   "year": 2021,
+   "votes": 1790,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 84076,
+   "name": "Tender Amber",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2023,
+   "votes": 744,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 69362,
+   "name": "Royal Amber",
+   "brand": "Orientica Premium",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 724,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 88825,
+   "name": "Club de Nuit Oud",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 559,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 78154,
+   "name": "Durrat Al Aroos",
+   "brand": "Al Wataniah",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 438,
+   "confidence": "likely"
+  },
+  {
+   "id": 95874,
+   "name": "Philos Pura",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 429,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 82728,
+   "name": "Amber Is Great",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 262,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 109898,
+   "name": "Emerald Soul Diamond",
+   "brand": "Ibrahim Al Qurashi",
+   "country": "Saudi Arabia",
+   "year": 2024,
+   "votes": 250,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 87582,
+   "name": "Pureblixx",
+   "brand": "We Pink",
+   "country": "Brazil",
+   "year": 2023,
+   "votes": 246,
+   "confidence": "likely"
+  },
+  {
+   "id": 100904,
+   "name": "Saffira",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2024,
+   "votes": 240,
+   "confidence": "likely"
+  },
+  {
+   "id": 70704,
+   "name": "Supremacy Purple",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": null,
+   "votes": 222,
+   "confidence": "likely"
+  },
+  {
+   "id": 64280,
+   "name": "I Am The Queen",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": null,
+   "votes": 210,
+   "confidence": "likely"
+  },
+  {
+   "id": 103333,
+   "name": "Voux Turquoise",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 165,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 108763,
+   "name": "Kings & Queens Pure Aruba",
+   "brand": "Amaran",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 86,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 107336,
+   "name": "Paradis Vanille",
+   "brand": "Lou De Pre",
+   "country": null,
+   "year": 2025,
+   "votes": 81,
+   "confidence": "likely"
+  },
+  {
+   "id": 95911,
+   "name": "Linen Musk",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2024,
+   "votes": 81,
+   "confidence": "likely"
+  },
+  {
+   "id": 110863,
+   "name": "Dangerous Arrogate",
+   "brand": "Assaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 73,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 115574,
+   "name": "Rabab Blue",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 70,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 79609,
+   "name": "Real Lignum",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2022,
+   "votes": 65,
+   "confidence": "likely"
+  },
+  {
+   "id": 115542,
+   "name": "Raees Twilight Aura",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 26,
+   "confidence": "likely"
+  },
+  {
+   "id": 121131,
+   "name": "Silent Whisper",
+   "brand": "Mykonos",
+   "country": null,
+   "year": null,
+   "votes": 20,
+   "confidence": "likely"
+  },
+  {
+   "id": 99354,
+   "name": "Royal Pure",
+   "brand": "Assala Prime",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 11,
+   "confidence": "likely"
+  },
+  {
+   "id": 86492,
+   "name": "Pure Nectar",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "votes": 6,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 110854,
+   "name": "Memories",
+   "brand": "Latansaa Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 3,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-fragrenza-amore-da-venezia",
+   "name": "Amore da Venezia",
+   "brand": "Fragrenza",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-khalis-suspiro-abra-pure",
+   "name": "Suspiro Abra Pure",
+   "brand": "Khalis",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-fragrance-world-velvet-era",
+   "name": "Velvet Era",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-riiffs-exclusive-prive-gold",
+   "name": "Exclusive Privé Gold",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": 133142,
+   "name": "Navy Sky",
+   "brand": "Cranford",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-lorinna-paris-purple-rose-27",
+   "name": "Purple Rose 27",
+   "brand": "Lorinna Paris",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": 138075,
+   "name": "Izar",
+   "brand": "Nojoum",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  51816,
+  59149,
+  95874
+ ]
+}

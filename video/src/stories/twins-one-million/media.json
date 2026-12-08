@@ -1,0 +1,9 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-08): @rabanne TikTok clips, credited on screen with the handle, re-fetched by scripts/fetch_media.py. Bottle cutouts: fimgs, plus maker images for twins outside the catalogue (twins.json image_url). Files are not committed.",
+ "clips": [
+  {"id": "om-vault", "url": "https://www.tiktok.com/@rabanne/video/7489116099305409814", "start": 0.0, "dur": 4.0, "credit": "@rabanne"},
+  {"id": "om-notes", "url": "https://www.tiktok.com/@rabanne/video/7489491745357499670", "start": 0.0, "dur": 4.5, "credit": "@rabanne"}
+ ],
+ "images": [],
+ "photo_sources": []
+}

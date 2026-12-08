@@ -1,0 +1,462 @@
+{
+ "generated": "2026-12-08",
+ "catalog_count": 140297,
+ "original": {
+  "id": 3747,
+  "name": "1 Million",
+  "brand": "Rabanne",
+  "year": 2008,
+  "gender": "men",
+  "votes": 24418
+ },
+ "gender_rank": 16,
+ "twins": 33,
+ "twin_houses": 27,
+ "twin_countries": 9,
+ "by_country": {
+  "UAE": 9,
+  "USA": 6,
+  "Spain": 4,
+  "UK": 4,
+  "France": 3,
+  "Poland": 3,
+  "Germany": 2,
+  "India": 1,
+  "Brazil": 1
+ },
+ "first_twin_year": 2008,
+ "per_year": {
+  "2008": 1,
+  "2011": 2,
+  "2012": 1,
+  "2016": 1,
+  "2017": 2,
+  "2021": 1,
+  "2022": 2,
+  "2023": 4,
+  "2024": 1
+ },
+ "copied_rank": 7,
+ "more_copied": 6,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 13549,
+  "name": "The Golden Secret",
+  "brand": "Antonio Banderas",
+  "country": "USA",
+  "year": 2011,
+  "votes": 2042,
+  "confidence": "confirmed"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 48903,
+   "name": "1 Million Lucky",
+   "year": 2018,
+   "twins": 9
+  },
+  {
+   "id": 60035,
+   "name": "1 Million Parfum",
+   "year": 2020,
+   "twins": 5
+  },
+  {
+   "id": 71708,
+   "name": "1 Million Elixir",
+   "year": 2022,
+   "twins": 4
+  },
+  {
+   "id": 37698,
+   "name": "1 Million Privé",
+   "year": 2016,
+   "twins": 3
+  },
+  {
+   "id": 84554,
+   "name": "1 Million Golden Oud",
+   "year": 2023,
+   "twins": 2
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 13549,
+   "name": "The Golden Secret",
+   "brand": "Antonio Banderas",
+   "country": "USA",
+   "year": 2011,
+   "votes": 2042,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 13802,
+   "name": "Cuba Royal",
+   "brand": "Cuba Paris",
+   "country": "France",
+   "year": null,
+   "votes": 1159,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 85031,
+   "name": "Haya",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 1107,
+   "confidence": "likely"
+  },
+  {
+   "id": 27687,
+   "name": "Club de Nuit Man",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "votes": 878,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 20434,
+   "name": "AB Spirit Millionaire",
+   "brand": "Lomani",
+   "country": "France",
+   "year": null,
+   "votes": 381,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 33273,
+   "name": "Cash for Man",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": null,
+   "votes": 318,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 17963,
+   "name": "UDV Night",
+   "brand": "Ulric de Varens",
+   "country": "France",
+   "year": null,
+   "votes": 311,
+   "confidence": "likely"
+  },
+  {
+   "id": 43466,
+   "name": "Man Uomo (2017)",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2017,
+   "votes": 289,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 90597,
+   "name": "One Fragrance",
+   "brand": "G. Bellini",
+   "country": "Germany",
+   "year": null,
+   "votes": 214,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 27700,
+   "name": "Tag-Him Prestige",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "votes": 160,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 35090,
+   "name": "Billion Dollar",
+   "brand": "Paris Elysees",
+   "country": "India",
+   "year": 2008,
+   "votes": 150,
+   "confidence": "likely"
+  },
+  {
+   "id": 43987,
+   "name": "Poseidon Gold",
+   "brand": "Instituto Español",
+   "country": "Spain",
+   "year": null,
+   "votes": 137,
+   "confidence": "likely"
+  },
+  {
+   "id": 23919,
+   "name": "Colour Me Gold",
+   "brand": "Milton Lloyd",
+   "country": "UK",
+   "year": null,
+   "votes": 120,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 128690,
+   "name": "Fakhar Gold",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 115,
+   "confidence": "likely"
+  },
+  {
+   "id": 45123,
+   "name": "Bois Nuit",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "votes": 95,
+   "confidence": "likely"
+  },
+  {
+   "id": 72922,
+   "name": "Intense Gold",
+   "brand": "Câline",
+   "country": "Germany",
+   "year": 2021,
+   "votes": 77,
+   "confidence": "likely"
+  },
+  {
+   "id": 101387,
+   "name": "Two Billion",
+   "brand": "Fine'ry.",
+   "country": "USA",
+   "year": 2024,
+   "votes": 73,
+   "confidence": "likely"
+  },
+  {
+   "id": 19711,
+   "name": "Attar Al Mohabba Male",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": null,
+   "votes": 67,
+   "confidence": "likely"
+  },
+  {
+   "id": 72328,
+   "name": "Uomo (2022)",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2022,
+   "votes": 66,
+   "confidence": "likely"
+  },
+  {
+   "id": 81962,
+   "name": "Spiced Amber",
+   "brand": "Marks & Spencer",
+   "country": "UK",
+   "year": 2023,
+   "votes": 56,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 62647,
+   "name": "Prestige Men Grey",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2017,
+   "votes": 49,
+   "confidence": "likely"
+  },
+  {
+   "id": 23999,
+   "name": "Pure Gold",
+   "brand": "Milton Lloyd",
+   "country": "UK",
+   "year": null,
+   "votes": 38,
+   "confidence": "likely"
+  },
+  {
+   "id": 60973,
+   "name": "Gold",
+   "brand": "New Brand Parfums",
+   "country": "USA",
+   "year": 2016,
+   "votes": 36,
+   "confidence": "likely"
+  },
+  {
+   "id": 109192,
+   "name": "Woody Green Apple",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": 2023,
+   "votes": 33,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 30447,
+   "name": "Casino Roulette",
+   "brand": "Bi-es",
+   "country": "Poland",
+   "year": null,
+   "votes": 28,
+   "confidence": "likely"
+  },
+  {
+   "id": 59243,
+   "name": "It's Done",
+   "brand": "Verset Parfums",
+   "country": "UK",
+   "year": null,
+   "votes": 24,
+   "confidence": "likely"
+  },
+  {
+   "id": 83164,
+   "name": "Dapper",
+   "brand": "Sapil",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 20,
+   "confidence": "likely"
+  },
+  {
+   "id": 56650,
+   "name": "Nyx",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2011,
+   "votes": 16,
+   "confidence": "likely"
+  },
+  {
+   "id": 93054,
+   "name": "Santorini Sails",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "votes": 13,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 30720,
+   "name": "Insurrection Gold",
+   "brand": "Reyane Tradition",
+   "country": "UAE",
+   "year": null,
+   "votes": 12,
+   "confidence": "likely"
+  },
+  {
+   "id": 27721,
+   "name": "100 Cents for Men",
+   "brand": "Estiara",
+   "country": "UAE",
+   "year": null,
+   "votes": 1,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-alt-fragrances-one-billion",
+   "name": "One Billion",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-j-del-pozo-halloween-halloween-man",
+   "name": "Halloween Man",
+   "brand": "J. Del Pozo / Halloween",
+   "country": "Spain",
+   "year": 2012,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  13802,
+  27687,
+  109192
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "from": "onemillion-use.json",
+ "twins": [
+  {
+   "id": 13802,
+   "name": "Cuba Royal",
+   "brand": "Cuba Paris",
+   "country": "France",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Cuba-Paris/Cuba-Royal-13802.html"
+  },
+  {
+   "id": 27687,
+   "name": "Club de Nuit Man",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Man-27687.html"
+  },
+  {
+   "id": 109192,
+   "name": "Woody Green Apple",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://dossier.co/products/woody-green-apple"
+  },
+  {
+   "id": 20434,
+   "name": "AB Spirit Millionaire",
+   "brand": "Lomani",
+   "country": "France",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Lomani/AB-Spirit-Millionaire-20434.html"
+  },
+  {
+   "id": 33273,
+   "name": "Cash for Man",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/La-Rive/Cash-for-Man-33273.html"
+  },
+  {
+   "id": 27700,
+   "name": "Tag-Him Prestige",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Armaf/Tag-Him-Prestige-27700.html"
+  },
+  {
+   "id": 90597,
+   "name": "One Fragrance",
+   "brand": "G. Bellini (Lidl)",
+   "country": "Germany",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/G-Bellini/One-Fragrance-90597.html"
+  },
+  {
+   "id": 43466,
+   "name": "Man Uomo (2017)",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2017,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Zara/Man-Uomo-43466.html"
+  },
+  {
+   "id": 72328,
+   "name": "Uomo (2022)",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2022,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Zara/Uomo-72328.html"
+  },
+  {
+   "id": 23919,
+   "name": "Colour Me Gold",
+   "brand": "Milton Lloyd",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Milton-Lloyd/Colour-Me-Gold-23919.html"
+  },
+  {
+   "id": 81962,
+   "name": "Spiced Amber",
+   "brand": "Marks & Spencer",
+   "country": "UK",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Marks-Spencer/Spiced-Amber-81962.html"
+  },
+  {
+   "id": 35090,
+   "name": "Billion Dollar",
+   "brand": "Paris Elysees",
+   "country": "India",
+   "year": 2008,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Paris-Elysees/Billion-Dollar-35090.html"
+  },
+  {
+   "id": 43987,
+   "name": "Poseidon Gold",
+   "brand": "Instituto Español",
+   "country": "Spain",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Instituto-Espanol/Poseidon-Gold-43987.html"
+  },
+  {
+   "id": 17963,
+   "name": "UDV Night",
+   "brand": "Ulric de Varens",
+   "country": "France",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Ulric-de-Varens/UDV-Night-17963.html"
+  },
+  {
+   "id": 45123,
+   "name": "Bois Nuit",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Armaf/Bois-Nuit-45123.html"
+  },
+  {
+   "id": 19711,
+   "name": "Attar Al Mohabba Male",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Rasasi/Attar-Al-Mohabba-Male-19711.html"
+  },
+  {
+   "id": 23999,
+   "name": "Pure Gold",
+   "brand": "Milton Lloyd",
+   "country": "UK",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Milton-Lloyd/Pure-Gold-23999.html"
+  },
+  {
+   "id": 62647,
+   "name": "Prestige Men Grey",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2017,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/La-Rive/Prestige-Men-Grey-62647.html"
+  },
+  {
+   "id": 72922,
+   "name": "Intense Gold",
+   "brand": "Câline (Rossmann)",
+   "country": "Germany",
+   "year": 2021,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Caline/Intense-Gold-72922.html"
+  },
+  {
+   "id": 101387,
+   "name": "Two Billion",
+   "brand": "Fine'ry (Target)",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Fine-ry/Two-Billion-101387.html"
+  },
+  {
+   "id": 60973,
+   "name": "Gold",
+   "brand": "New Brand Parfums",
+   "country": "USA",
+   "year": 2016,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/New-Brand-Parfums/Gold-60973.html"
+  },
+  {
+   "id": 30447,
+   "name": "Casino Roulette",
+   "brand": "Bi-es",
+   "country": "Poland",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Bi-es/Casino-Roulette-30447.html"
+  },
+  {
+   "id": 59243,
+   "name": "It's Done",
+   "brand": "Verset Parfums",
+   "country": "UK",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Verset-Parfums/It-s-Done-59243.html"
+  },
+  {
+   "id": 83164,
+   "name": "Dapper",
+   "brand": "Sapil",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Sapil/Dapper-83164.html"
+  },
+  {
+   "id": 56650,
+   "name": "Nyx",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2011,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Thera-Cosmeticos/Nyx-56650.html"
+  },
+  {
+   "id": 30720,
+   "name": "Insurrection Gold",
+   "brand": "Reyane Tradition",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Reyane-Tradition/Insurrection-Gold-30720.html"
+  },
+  {
+   "id": 27721,
+   "name": "100 Cents for Men",
+   "brand": "Estiara",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Estiara/100-Cents-for-Men-27721.html"
+  },
+  {
+   "id": 13549,
+   "name": "The Golden Secret",
+   "brand": "Antonio Banderas",
+   "country": "Spain",
+   "year": 2011,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.13549.jpg",
+   "source": "https://www.scento.com/blog/best-1-million-dupes-cheaper-picks"
+  },
+  {
+   "id": "x-alt-fragrances-one-billion",
+   "name": "One Billion",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/OneBillion_625.png?v=1762182095",
+   "source": "https://altfragrances.com/products/one-billion"
+  },
+  {
+   "id": 93054,
+   "name": "Santorini Sails",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_SANTORINI-SAILS_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793481716",
+   "source": "https://www.oakcha.com/products/santorini-sails"
+  },
+  {
+   "id": 128690,
+   "name": "Fakhar Gold",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://www.scento.com/blog/best-1-million-dupes-cheaper-picks"
+  },
+  {
+   "id": 85031,
+   "name": "Haya",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "likely",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.85031.jpg",
+   "source": "https://www.scento.com/blog/best-1-million-dupes-cheaper-picks"
+  },
+  {
+   "id": "x-j-del-pozo-halloween-halloween-man",
+   "name": "Halloween Man",
+   "brand": "J. Del Pozo / Halloween",
+   "country": "Spain",
+   "year": 2012,
+   "verdict": "likely",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.15148.jpg",
+   "source": "https://www.osmoz.com/inspiration/osmoz-magazine/802/1-million-clone"
+  }
+ ],
+ "top3": [
+  13802,
+  27687,
+  109192
+ ]
+}
