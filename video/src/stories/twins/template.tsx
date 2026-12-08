@@ -72,9 +72,12 @@ export interface TwinsCfg {
   reveal: { name: At; twins: At; houses: At; countries: At; lines: Card[] }
   origin: { year: string; when: At; perfumer?: string; perfumerAt?: At; notes: { img: string; label: string; when: At }[]; lines: Card[] }
   peaks: PeakCfg[]
+  /** the favourite twins on a podium (owner 2026-12-08: the original's story, then the twins people love most) */
+  favs?: { id?: string; picks: { id: number; name: string; house: string; when: At; place: 1 | 2 | 3 }[]; lines: Card[]; ghost?: At }
   /** the twin with more ratings than the original (when the data has it) */
   twist?: { twin: At; ratings: At; win: At; lines: Card[]; names: [string, string] }
-  yearly: { start: At; lines: Card[]; label: string }
+  /** each year's twins stacked (optional since 2026-12-08: the favourites podium can replace it) */
+  yearly?: { start: At; lines: Card[]; label: string }
   app: { screen: string; dupes: string; scrollTo: number; all: At; card: At; lines: Card[] }
   cta: { comment: At; posted: At; follow?: At; text: string; lines: Card[] }
 }
@@ -315,9 +318,57 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     )
   }
 
+  // the podium: three real twins land on marble plinths (#1 centre and tallest), each with its house and ratings count
+  function Favs() {
+    const F = cfg.favs!
+    const frame = useCurrentFrame()
+    const ats = F.picks.map((pk) => pk.when)
+    // eslint-disable-next-line react-hooks/rules-of-hooks
+    const times = ats.map((a) => useAt(a, 20))
+    const POS: Record<number, { x: number; top: number }> = { 1: { x: 540, top: 1200 }, 2: { x: 225, top: 1290 }, 3: { x: 855, top: 1340 } }
+    const votes = (id: number) => D.twin_list.find((t) => t.id === id)?.votes ?? 0
+    return (
+      <Stage from="neutral" to="warm" t={0.35}>
+        {/* the original watches from the back, faded */}
+        <Bottle id={O} x={540} floor={1120} h={300} reflection={0} opacity={0.16 * ramp(frame, 0, 10)} blur={3} />
+        {F.picks.map((pk, i) => {
+          const at = times[i]
+          const { x, top } = POS[pk.place]
+          return <Plinth key={'pl' + i} x={x} top={top} w={pk.place === 1 ? 300 : 270} h={1700 - top} name={`${pk.place}`} nameSize={46} at={Math.min(...times) - 16 + (3 - pk.place) * 3} />
+        })}
+        {F.picks.map((pk, i) => {
+          const at = times[i]
+          const { x, top } = POS[pk.place]
+          // eslint-disable-next-line react-hooks/rules-of-hooks
+          const d = useDrop(at + 2, 300, 12)
+          const p = ramp(frame, at, at + 10, out3)
+          const run = ramp(frame, at + 2, at + 24, out3)
+          const h = pk.place === 1 ? 330 : 270
+          return (
+            <div key={'b' + i}>
+              {d.visible && <Bottle id={pk.id} x={x} floor={top + 2} h={h} lift={d.lift} scaleY={d.scaleY} reflection={0} />}
+              <div style={{ position: 'absolute', left: x - 170, width: 340, top: top + 110, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>
+                <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: pk.name.length > 12 ? 34 : 40, letterSpacing: '-0.02em', color: sand[900], lineHeight: 1.05 }}>{pk.name}</div>
+                <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 26, color: sand[600], marginTop: 6 }}>{pk.house}</div>
+                <div style={{ display: 'inline-block', marginTop: 14, padding: '8px 18px', borderRadius: 999, background: pk.place === 1 ? ember[500] : '#fff', color: pk.place === 1 ? '#fff' : sand[900],
+                  boxShadow: '0 16px 28px -18px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 28, fontVariantNumeric: 'tabular-nums' }}>{fmt(Math.round(votes(pk.id) * run))} ratings</div>
+              </div>
+              {pk.place === 1 && <DustBurst x={x} y={top - 160} start={at + 2} count={200} radius={260} />}
+            </div>
+          )
+        })}
+        <Lines cards={F.lines} />
+        <Watermark />
+        {F.picks.map((pk, i) => <Sfx key={'g' + i} at={times[i] + 2} src="glass-set-down" volume={0.4} />)}
+        {F.picks.map((pk, i) => <Sfx key={'c' + i} at={times[i] + 2} src="counter-run" volume={0.18} dur={22} />)}
+      </Stage>
+    )
+  }
+
   function Yearly() {
     const frame = useCurrentFrame()
-    const cStart = useAt(cfg.yearly.start, 20)
+    const Y = cfg.yearly!
+    const cStart = useAt(Y.start, 20)
     const years = Object.keys(D.per_year).sort()
     const columns = years.map((y) => D.twin_list.filter((t) => String(t.year) === y).map((t) => t.id))
     const heights = columns.map((c) => c.length)
@@ -330,9 +381,9 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
       <Stage from="neutral" to="warm" t={0.3}>
         <MiniStacks ids={twinIds} columns={columns} heights={heights} at={cStart - 4} x={x0} floor={1460} gap={gap} bh={bh} labels={years.map((y) => `'${y.slice(2)}`)} />
         <div style={{ position: 'absolute', left: 0, right: 0, top: 1540, textAlign: 'center', opacity: ramp(frame, cStart, cStart + 10, out3) }}>
-          <span style={{ display: 'inline-block', padding: '12px 28px', borderRadius: 999, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 32, color: sand[900] }}>{cfg.yearly.label}</span>
+          <span style={{ display: 'inline-block', padding: '12px 28px', borderRadius: 999, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 32, color: sand[900] }}>{Y.label}</span>
         </div>
-        <Lines cards={cfg.yearly.lines} />
+        <Lines cards={Y.lines} />
         <Watermark />
         <Sfx at={cStart - 4} src="ticks" volume={0.25} dur={Math.round(build)} />
       </Stage>
@@ -386,9 +437,10 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     { id: 'origin', dur: 30, Comp: Origin, enter: 'blur', enterDur: 8, vo: S.origin },
     ...cfg.peaks.map((pk): Beat => ({ id: pk.id, dur: 30, Comp: makePeak(pk), enter: pk.enter ?? 'blur', enterDur: 8, vo: S[pk.id] })),
   ]
+  if (cfg.favs) beats.push({ id: cfg.favs.id ?? 'favs', dur: 30, Comp: Favs, enter: 'blur', enterDur: 8, vo: S[cfg.favs.id ?? 'favs'] })
   if (cfg.twist) beats.push({ id: 'twist', dur: 30, Comp: Twist, enter: 'blur', enterDur: 8, vo: S.twist })
+  if (cfg.yearly) beats.push({ id: 'yearly', dur: 30, Comp: Yearly, enter: 'blur', enterDur: 8, vo: S.yearly })
   beats.push(
-    { id: 'yearly', dur: 30, Comp: Yearly, enter: 'blur', enterDur: 8, vo: S.yearly },
     { id: 'app', dur: 30, Comp: App, enter: 'blur', enterDur: 8, vo: S.app },
     // the last beat holds ~1 s after the last word so the comment posts, then the video ends
     { id: 'cta', dur: 136, Comp: Cta, enter: 'blur', enterDur: 8, vo: S.cta },

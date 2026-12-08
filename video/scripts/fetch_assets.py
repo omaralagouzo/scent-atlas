@@ -614,7 +614,8 @@ def story_aromatix(db: sqlite3.Connection, api: str) -> dict:
 TWIN_EPISODES = {"twins-sauvage": (31861, "Sauvage"), "twins-angels-share": (62615, "Angels"), "twins-ultra-male": (30947, "Ultra Male"),
                  "twins-althair": (84109, "Alth"), "twins-good-girl": (39681, "Good Girl"),
                  "twins-invictus": (18471, "Invictus"), "twins-bleu-de-chanel": (9099, "Bleu de Chanel"), "twins-le-male-elixir": (81642, "Le Male Elixir"),
-                 "twins-layton": (39314, "Layton"), "twins-tygar": (41222, "Tygar")}
+                 "twins-layton": (39314, "Layton"), "twins-tygar": (41222, "Tygar"),
+                 "twins-ysl-y": (50757, "Y ")}
 
 STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk, "aromatix": story_aromatix,
            **{k: (lambda db, api, _p=v[0], _b=v[1]: story_twins(db, _p, _b)) for k, v in TWIN_EPISODES.items()}}
