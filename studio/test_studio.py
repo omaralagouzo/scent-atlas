@@ -122,3 +122,38 @@ def test_reset_password_and_pages(c):
     assert c.get("/robots.txt").text.startswith("User-agent")
     assert c.get("/static/app.js").status_code == 200
     assert c.get("/manifest.webmanifest").status_code == 200
+
+
+PNG = b"\x89PNG\r\n\x1a\n" + b"0" * 40
+
+
+def test_idea_bucket(c):
+    ideas = [{"id": "fmt-open-house", "title": "Open House", "category": "format", "summary": "A fragrance as a house",
+              "breakdown": "Floors are notes.", "status": "idea"},
+             {"id": "numbers-24", "title": "Most-copied: YSL Y", "category": "most-copied", "status": "made", "story": "twins-ysl-y"}]
+    assert c.put("/api/publish/ideas", json=ideas).status_code == 401
+    r = c.put("/api/publish/ideas", json=ideas, headers=H)
+    assert r.json() == {"ok": True, "added": 2, "updated": 0}
+    assert c.put("/api/publish/ideas/fmt-open-house/thumb", content=b"nope", headers=H).status_code == 400
+    assert c.put("/api/publish/ideas/fmt-open-house/thumb", content=PNG, headers=H).status_code == 200
+    signin(c)
+    got = {i["id"]: i for i in c.get("/api/ideas").json()}
+    assert got["fmt-open-house"]["thumb_url"].startswith("/idea-thumb/fmt-open-house")
+    assert c.get(got["fmt-open-house"]["thumb_url"]).content == PNG
+    # the owner picks one and leaves a note; a later push keeps both
+    assert c.post("/api/ideas/fmt-open-house", json={"status": "picked"}).status_code == 403  # CSRF header
+    assert c.post("/api/ideas/fmt-open-house", json={"status": "picked", "owner_note": "try SWY"}, headers=W).json()["status"] == "picked"
+    c.put("/api/publish/ideas", json=ideas, headers=H)
+    o = {i["id"]: i for i in c.get("/api/ideas").json()}["fmt-open-house"]
+    assert (o["status"], o["owner_note"]) == ("picked", "try SWY")
+    # ... but "made" from a session wins
+    c.put("/api/publish/ideas", json=[{**ideas[0], "status": "made"}], headers=H)
+    assert {i["id"]: i for i in c.get("/api/ideas").json()}["fmt-open-house"]["status"] == "made"
+    # the owner adds their own idea, edits it, and can delete it; Claude's can only be dropped
+    mine = c.post("/api/ideas", json={"title": "Perfume as a car", "breakdown": "engine = base notes"}, headers=W).json()
+    assert mine["source"] == "owner" and mine["category"] == "yours"
+    assert c.post(f"/api/ideas/{mine['id']}", json={"title": "Perfume as a supercar"}, headers=W).json()["title"] == "Perfume as a supercar"
+    assert c.delete("/api/ideas/numbers-24", headers=W).status_code == 400
+    assert c.delete(f"/api/ideas/{mine['id']}", headers=W).status_code == 200
+    # sessions read the bucket with the token
+    assert len(c.get("/api/publish/ideas", headers=H).json()) == 2

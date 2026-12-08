@@ -76,6 +76,10 @@ CREATE TABLE IF NOT EXISTS metrics (
   id INTEGER PRIMARY KEY AUTOINCREMENT, post_id TEXT NOT NULL, variant TEXT NOT NULL, data TEXT NOT NULL,
   source TEXT DEFAULT 'owner', at REAL NOT NULL);
 CREATE INDEX IF NOT EXISTS metrics_post ON metrics(post_id, variant, at);
+CREATE TABLE IF NOT EXISTS ideas (
+  id TEXT PRIMARY KEY, title TEXT NOT NULL, category TEXT DEFAULT 'idea', series TEXT DEFAULT '', status TEXT DEFAULT 'idea',
+  summary TEXT DEFAULT '', breakdown TEXT DEFAULT '', hook TEXT DEFAULT '', story TEXT DEFAULT '', source TEXT DEFAULT 'claude',
+  owner_note TEXT DEFAULT '', thumb TEXT DEFAULT '', sort INTEGER DEFAULT 1000, created_at REAL NOT NULL, updated_at REAL NOT NULL);
 CREATE TABLE IF NOT EXISTS events (
   id INTEGER PRIMARY KEY AUTOINCREMENT, post_id TEXT, variant TEXT, kind TEXT NOT NULL, data TEXT DEFAULT '{}',
   at REAL NOT NULL);
@@ -719,6 +723,7 @@ def export(request: Request):
         "posts": [post_json(p) for p in S().q("SELECT * FROM posts ORDER BY made")],
         "metrics": [{**dict(r), "data": json.loads(r["data"])} for r in S().q("SELECT * FROM metrics ORDER BY at")],
         "events": [{**dict(r), "data": json.loads(r["data"] or "{}")} for r in S().q("SELECT * FROM events ORDER BY at")],
+        "ideas": [idea_json(r) for r in S().q("SELECT * FROM ideas ORDER BY sort, created_at")],
     }
 
 
@@ -743,6 +748,171 @@ def delete_post(pid: str, request: Request):
         S().event(db, "deleted", pid)
     for f in files:
         (S().data / f).unlink(missing_ok=True)
+    return {"ok": True}
+
+
+# -- the idea bucket: every idea (Claude's and the owner's), with a tiny visual and a breakdown. Sessions push the idea
+# bank here (`studio.py ideas-push`) and read it back at the start of a session (`studio.py ideas`); the owner adds
+# ideas, picks or drops them, and leaves a note on any of them.
+
+IDEA_STATUS = {"idea", "picked", "making", "made", "dropped"}
+OWNER_STATUS = {"idea", "picked", "dropped"}  # what the owner sets; a session's push never overrides picked/dropped
+THUMB_TYPES = {b"\x89PNG": ".png", b"\xff\xd8\xff": ".jpg", b"RIFF": ".webp"}
+MAX_THUMB = 2 * 1024 * 1024
+
+
+def idea_json(r: sqlite3.Row) -> dict:
+    d = dict(r)
+    d["thumb_url"] = f"/idea-thumb/{r['id']}?v={Path(r['thumb']).stem[-10:]}" if r["thumb"] else None
+    d.pop("thumb", None)
+    return d
+
+
+@app.get("/api/ideas")
+@app.get("/api/publish/ideas")
+def list_ideas(request: Request):
+    need_owner(request)
+    return [idea_json(r) for r in S().q("SELECT * FROM ideas ORDER BY sort, created_at")]
+
+
+@app.get("/idea-thumb/{iid}")
+def idea_thumb(iid: str, request: Request):
+    need_owner(request)
+    r = S().one("SELECT thumb FROM ideas WHERE id=?", iid)
+    if not r or not r["thumb"] or not (DATA / r["thumb"]).exists():
+        raise HTTPException(404, "no thumbnail")
+    resp = FileResponse(DATA / r["thumb"])
+    resp.headers["Cache-Control"] = "private, max-age=31536000, immutable"
+    return resp
+
+
+IDEA_FIELDS = ("title", "category", "series", "summary", "breakdown", "hook", "story")
+
+
+@app.put("/api/publish/ideas")
+async def publish_ideas(request: Request):
+    """Upsert a list of ideas (a session's idea bank). Owner notes, owner-added ideas and the owner's picked/dropped
+    choices are kept."""
+    need_token(request)
+    try:
+        items = await request.json()
+    except Exception:
+        raise HTTPException(400, "JSON list expected")
+    if not isinstance(items, list):
+        raise HTTPException(400, "JSON list expected")
+    now, added, updated = time.time(), 0, 0
+    with S().tx() as db:
+        for i, it in enumerate(items):
+            iid = str(it.get("id") or "").lower()
+            if not ID_RE.match(iid):
+                raise HTTPException(400, f"bad idea id {iid!r}")
+            status = str(it.get("status") or "idea")
+            if status not in IDEA_STATUS:
+                raise HTTPException(400, f"bad status {status!r}")
+            vals = {k: str(it.get(k) or "") for k in IDEA_FIELDS}
+            vals["title"] = vals["title"] or iid
+            sort = int(it.get("sort", i))
+            old = db.execute("SELECT * FROM ideas WHERE id=?", (iid,)).fetchone()
+            if old:
+                # a session's "made"/"making" wins; otherwise the owner's pick/drop stays
+                if old["status"] in {"picked", "dropped"} and status not in {"making", "made"}:
+                    status = old["status"]
+                db.execute(f"UPDATE ideas SET {', '.join(f'{k}=?' for k in IDEA_FIELDS)}, status=?, sort=?, updated_at=? WHERE id=?",
+                           (*vals.values(), status, sort, now, iid))
+                updated += 1
+            else:
+                db.execute(f"INSERT INTO ideas(id, {', '.join(IDEA_FIELDS)}, status, sort, source, created_at, updated_at) "
+                           f"VALUES(?, {', '.join('?' * len(IDEA_FIELDS))}, ?, ?, 'claude', ?, ?)",
+                           (iid, *vals.values(), status, sort, now, now))
+                added += 1
+        if added:
+            S().event(db, "ideas_added", None, None, count=added)
+    return {"ok": True, "added": added, "updated": updated}
+
+
+@app.put("/api/publish/ideas/{iid}/thumb")
+async def publish_idea_thumb(iid: str, request: Request):
+    need_token(request)
+    if not S().one("SELECT 1 FROM ideas WHERE id=?", iid):
+        raise HTTPException(404, "no such idea")
+    data = await request.body()
+    if not data or len(data) > MAX_THUMB:
+        raise HTTPException(400, "thumbnail: 1 byte to 2 MB")
+    ext = next((e for sig, e in THUMB_TYPES.items() if data.startswith(sig)), None)
+    if not ext:
+        raise HTTPException(400, "thumbnail: png, jpg or webp")
+    sha = hashlib.sha256(data).hexdigest()
+    rel = Path("media") / "ideas" / f"{iid}-{sha[:10]}{ext}"
+    dest = S().data / rel
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    old = S().one("SELECT thumb FROM ideas WHERE id=?", iid)["thumb"]
+    if old != str(rel):
+        dest.write_bytes(data)
+        with S().tx() as db:
+            db.execute("UPDATE ideas SET thumb=? WHERE id=?", (str(rel), iid))
+        if old:
+            (S().data / old).unlink(missing_ok=True)
+    return {"ok": True, "thumb": str(rel)}
+
+
+@app.post("/api/ideas")
+async def add_idea(request: Request):
+    """The owner drops an idea in the bucket."""
+    need_owner(request, write=True)
+    b = await body(request)
+    title = str(b.get("title") or "").strip()[:200]
+    if not title:
+        raise HTTPException(400, "a title is needed")
+    now = time.time()
+    iid = f"own-{int(now * 1000):x}"
+    with S().tx() as db:
+        db.execute("INSERT INTO ideas(id,title,category,status,breakdown,source,sort,created_at,updated_at) "
+                   "VALUES(?,?,?,?,?,?,?,?,?)", (iid, title, "yours", "picked" if b.get("picked") else "idea",
+                                                str(b.get("breakdown") or "")[:8000], "owner", -1, now, now))
+        S().event(db, "idea_owner", None, None, title=title)
+    return idea_json(S().one("SELECT * FROM ideas WHERE id=?", iid))
+
+
+@app.post("/api/ideas/{iid}")
+async def update_idea(iid: str, request: Request):
+    """The owner picks / drops / resets an idea, leaves a note, or edits an idea they added."""
+    need_owner(request, write=True)
+    b = await body(request)
+    r = S().one("SELECT * FROM ideas WHERE id=?", iid)
+    if not r:
+        raise HTTPException(404, "no such idea")
+    sets: dict[str, Any] = {}
+    if "status" in b:
+        if b["status"] not in OWNER_STATUS:
+            raise HTTPException(400, "status: idea | picked | dropped")
+        sets["status"] = b["status"]
+    if "owner_note" in b:
+        sets["owner_note"] = str(b["owner_note"] or "")[:8000]
+    if r["source"] == "owner":
+        for k in ("title", "breakdown"):
+            if k in b:
+                sets[k] = str(b[k] or "")[:8000]
+    if not sets:
+        raise HTTPException(400, "nothing to change")
+    with S().tx() as db:
+        db.execute(f"UPDATE ideas SET {', '.join(f'{k}=?' for k in sets)}, updated_at=? WHERE id=?", (*sets.values(), time.time(), iid))
+        S().event(db, "idea_" + str(sets.get("status", "note")), None, None, idea=iid)
+    return idea_json(S().one("SELECT * FROM ideas WHERE id=?", iid))
+
+
+@app.delete("/api/ideas/{iid}")
+def delete_idea(iid: str, request: Request):
+    """Only the owner's own ideas can be deleted (Claude's are dropped instead)."""
+    need_owner(request, write=True)
+    r = S().one("SELECT * FROM ideas WHERE id=?", iid)
+    if not r:
+        raise HTTPException(404, "no such idea")
+    if r["source"] != "owner" and not bearer_ok(request):
+        raise HTTPException(400, "drop Claude's ideas instead of deleting them")
+    with S().tx() as db:
+        db.execute("DELETE FROM ideas WHERE id=?", (iid,))
+    if r["thumb"]:
+        (S().data / r["thumb"]).unlink(missing_ok=True)
     return {"ok": True}
 
 

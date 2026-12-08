@@ -9,6 +9,8 @@
   python3 scripts/studio.py status                              # what is posted / ready
   python3 scripts/studio.py export > studio.json                # everything, for analysis
   python3 scripts/studio.py reset-password                      # the owner forgot it: next visit sets a new one
+  python3 scripts/studio.py ideas [all]                         # the IDEA BUCKET: owner's picks, own ideas, notes first
+  python3 scripts/studio.py ideas-push [--no-thumbs]            # ideas/ideas.json -> the bucket (+ tiny visuals)
 
 Run from video/. The package (caption, tags, trials) is video/posts/<id>.json (see posts/README.md); files are read
 from the paths in it (out/...). Uploads skip files the Studio already has (same SHA-256), so re-running is cheap.
@@ -121,6 +123,98 @@ def publish(ids: list[str]) -> None:
     print(f"done: {URL}")
 
 
+# ------------------------------------------------------------------------------------------------ the idea bucket
+# ideas.json status -> bucket status (the owner picks / drops on the Studio; a session's making/made always wins)
+BUCKET_STATUS = {"backlog": "idea", "picked": "picked", "making": "making", "scripted": "making", "voiced": "making",
+                 "rendered": "made", "posted": "made", "dropped": "dropped"}
+
+
+# the bucket lists what the owner asked for most recently first (formats, Most-copied, big houses), then the bank
+BUCKET_ORDER = {"idea": 0, "format": 1, "numbers": 2, "house": 3}
+
+
+def bucket_items() -> list[dict]:
+    """ideas/ideas.json + the series definitions (build_ideas.py) as Idea Bucket rows, with a breakdown each."""
+    sys.path.insert(0, str(ROOT / "ideas"))
+    import build_ideas  # noqa: PLC0415
+    rows = []
+    for n, i in enumerate(json.loads((ROOT / "ideas" / "ideas.json").read_text())):
+        key = i.get("series") or "idea"
+        s = build_ideas.SERIES.get(key, {})
+        angle = i.get("angle") or i.get("format") or ""
+        hook = i.get("hook") or ""
+        parts = [f"The idea: {angle}" if angle else ""]
+        if s:
+            parts += [f"Series: {s['name']}, {s['tagline']}.",
+                      f"How an episode runs: {s['template']}",
+                      f"Set piece: {s['set_piece']}",
+                      f"App beat: {s['app']}",
+                      f"Series notes: {s['notes']}"]
+        else:
+            parts += [f"Data: {i['data']}" if i.get("data") else "", f"Notes: {i['notes']}" if i.get("notes") else ""]
+        if s and i.get("notes"):
+            parts.append(f"Session notes: {i['notes']}")
+        summary = angle.split(". ")[0].rstrip(".")
+        rows.append({
+            "id": i["id"].lower(), "title": i["title"], "category": key, "series": s.get("name", "Ideas"),
+            "status": BUCKET_STATUS.get(i.get("status", "backlog"), "idea"),
+            "summary": (summary[:157] + "...") if len(summary) > 160 else summary,
+            "hook": "" if hook.lower().startswith("draft after") else hook.removeprefix("Draft: ")[:1].upper() + hook.removeprefix("Draft: ")[1:],
+            "breakdown": "\n\n".join(p for p in parts if p), "story": i.get("story") or "",
+            "sort": BUCKET_ORDER.get(key, len(BUCKET_ORDER) + (build_ideas.PRIORITY.index(key) if key in build_ideas.PRIORITY else 0)) * 1000 + n,
+            "_thumb": i.get("thumb") or f"icon:{key}",
+        })
+    return rows
+
+
+def ideas_push(thumbs: bool = True) -> None:
+    rows = bucket_items()
+    r = call("PUT", "/api/publish/ideas", json.dumps([{k: v for k, v in x.items() if k != "_thumb"} for x in rows]).encode())
+    print(f"ideas: {r['added']} added, {r['updated']} updated")
+    if not thumbs:
+        return
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import idea_thumbs  # noqa: PLC0415
+    have = {i["id"]: (i.get("thumb_url") or "") for i in call("GET", "/api/publish/ideas")}
+    out = ROOT / "out" / "idea-thumbs"
+    sent = 0
+    for x in rows:
+        f = out / f"{x['_thumb'].replace(':', '_')}.png"
+        if not f.exists():
+            idea_thumbs.make(x["_thumb"], f)
+        blob = f.read_bytes()
+        if f"v={hashlib.sha256(blob).hexdigest()[:10]}" in have.get(x["id"], ""):
+            continue
+        call("PUT", f"/api/publish/ideas/{x['id']}/thumb", blob, "image/png")
+        sent += 1
+    print(f"thumbnails: {sent} uploaded, {len(rows) - sent} unchanged")
+
+
+def ideas_show(everything: bool) -> None:
+    ideas = call("GET", "/api/publish/ideas")
+    order = {"picked": 0, "making": 1, "idea": 2, "made": 3, "dropped": 4}
+    ideas.sort(key=lambda i: (order.get(i["status"], 9), i.get("source") != "owner", i.get("sort", 0)))
+    print(f"IDEA BUCKET ({len(ideas)} ideas). Owner's picks and own ideas first; 'note:' = the owner's note on it.")
+    shown = 0
+    for i in ideas:
+        mine = i.get("source") == "owner"
+        if not everything and i["status"] in {"made", "dropped"} and not i.get("owner_note"):
+            continue
+        if not everything and i["status"] == "idea" and not mine and not i.get("owner_note"):
+            continue
+        shown += 1
+        print(f"[{i['status']:>7}] {i['id']:<12} {'(OWNER) ' if mine else ''}{i['title']}  ({i.get('series') or i['category']})")
+        if i.get("hook"):
+            print(f"            hook: {i['hook'][:140]}")
+        if mine and i.get("breakdown"):
+            print(f"            idea: {i['breakdown'][:400]}")
+        if i.get("owner_note"):
+            print(f"            note: {i['owner_note']}")
+    rest = sum(1 for i in ideas if i["status"] == "idea" and i.get("source") != "owner" and not i.get("owner_note"))
+    if not everything:
+        print(f"... and {rest} open ideas from the bank (python3 scripts/studio.py ideas all). {shown} shown.")
+
+
 def main(argv: list[str]) -> None:
     if not argv or argv[0] in {"-h", "--help"}:
         print(__doc__)
@@ -159,6 +253,10 @@ def main(argv: list[str]) -> None:
                     nums = ", ".join(f"{k}={m[k]:g}" for k in ("views", "avg_watch_s", "skip_rate", "likes", "shares",
                                                                "saves", "follows") if m.get(k) is not None)
                     print(f"            {names.get(v, v):<8} {nums}  | {hooks.get(v, '')[:70]}")
+    elif cmd == "ideas":
+        ideas_show(rest[:1] == ["all"])
+    elif cmd == "ideas-push":
+        ideas_push(thumbs="--no-thumbs" not in rest)
     elif cmd == "reset-password":
         call("POST", "/api/publish/reset-password")
         print("Password cleared: the next visit asks the owner to set a new one.")

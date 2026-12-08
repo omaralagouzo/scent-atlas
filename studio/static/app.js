@@ -1,9 +1,9 @@
-/* Scent Atlas Studio: one file, no build step. Hash routes: #/ board, #/p/<id> post, #/grid, #/results, #/settings. */
+/* Scent Atlas Studio: one file, no build step. Hash routes: #/ board, #/p/<id> post, #/ideas (the idea bucket), #/grid, #/results, #/settings. */
 'use strict'
 
 const $app = document.getElementById('app')
 const mem = { get: (k, d) => { try { return localStorage.getItem(k) ?? d } catch { return d } }, set: (k, v) => { try { localStorage.setItem(k, v) } catch {} } }
-const S = { auth: null, board: null, filter: mem.get('studio.filter', 'todo'), series: mem.get('studio.series', 'all'), q: '', variant: {}, files: new Map(), nextPick: null, showAll: {} }
+const S = { auth: null, board: null, ideas: null, ideaCat: mem.get('studio.ideaCat', 'all'), ideaStatus: mem.get('studio.ideaStatus', 'open'), ideaQ: '', ideaOpen: null, filter: mem.get('studio.filter', 'todo'), series: mem.get('studio.series', 'all'), q: '', variant: {}, files: new Map(), nextPick: null, showAll: {} }
 
 /* ---------------------------------------------------------------- helpers */
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -38,6 +38,7 @@ const I = {
   link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>',
   reel: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm3 6.2v5.6a.6.6 0 0 0 .9.5l4.6-2.8a.6.6 0 0 0 0-1l-4.6-2.8a.6.6 0 0 0-.9.5Z"/></svg>',
   note: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v5M12 16.5v.5"/></svg>',
+  bulb: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3Z"/></svg>',
 }
 
 function toast(msg) {
@@ -178,7 +179,7 @@ function renderLock(err = '') {
 /* ---------------------------------------------------------------- shell */
 function shell(tab, inner) {
   const todo = posts().filter((p) => p.state === 'ready').length
-  const navs = [['board', '#/', 'Board', I.board], ['grid', '#/grid', 'Grid', I.grid], ['results', '#/results', 'Results', I.chart], ['settings', '#/settings', 'Settings', I.gear]]
+  const navs = [['board', '#/', 'Board', I.board], ['ideas', '#/ideas', 'Ideas', I.bulb], ['grid', '#/grid', 'Grid', I.grid], ['results', '#/results', 'Results', I.chart], ['settings', '#/settings', 'Settings', I.gear]]
   return `
   <header class="top"><div class="top-in">
     <a class="brand" href="#/"><img src="/static/icon.svg" alt=""><b>Scent Atlas</b><span>Studio</span></a>
@@ -665,6 +666,103 @@ async function bindSettings() {
   }
 }
 
+/* ---------------------------------------------------------------- idea bucket */
+const IDEA_STATUS = { idea: 'Idea', picked: 'Picked', making: 'Making', made: 'Made', dropped: 'Dropped' }
+const CAT_NAMES = { yours: 'Yours', format: 'Formats', house: 'Houses', 'most-copied': 'Most-copied' }
+const catName = (c) => CAT_NAMES[c] || (S.board?.series || []).find((s) => s.id === c)?.name || c.replace(/-/g, ' ').replace(/^./, (x) => x.toUpperCase())
+const ideaOpen = (i) => i.status === 'idea' || i.status === 'picked' || i.status === 'making'
+const ideaNext = (i) => i.status === 'picked' || i.status === 'making'
+const ideaIn = (i, st) => st === 'all' || (st === 'open' ? ideaOpen(i) : st === 'next' ? ideaNext(i) : i.status === st)
+const IDEA_RANK = { making: 0, picked: 1 }
+function ideaList() {
+  const q = S.ideaQ.trim().toLowerCase()
+  return (S.ideas || []).filter((i) => (S.ideaCat === 'all' || i.category === S.ideaCat)
+    && ideaIn(i, S.ideaStatus)
+    && (!q || `${i.title} ${i.summary} ${i.breakdown} ${i.hook}`.toLowerCase().includes(q)))
+    .sort((a, b) => (IDEA_RANK[a.status] ?? 2) - (IDEA_RANK[b.status] ?? 2) || (a.source === 'owner' ? 0 : 1) - (b.source === 'owner' ? 0 : 1) || a.sort - b.sort)
+}
+function ideaThumb(i) {
+  return `<div class="ith">${i.thumb_url ? `<img src="${i.thumb_url}" alt="" loading="lazy">` : `<span>${esc((i.title || '?').replace(/^[^A-Za-z0-9]*/, '').slice(0, 1).toUpperCase())}</span>`}</div>`
+}
+function ideaRow(i, k) {
+  const open = S.ideaOpen === i.id
+  const post = i.story && findPost(i.story)
+  return `<div class="idea ${open ? 'open' : ''} st-${i.status}" data-idea="${esc(i.id)}" style="animation-delay:${Math.min(k, 14) * 18}ms">
+    <button class="idea-h" data-toggle="${esc(i.id)}" aria-expanded="${open}">${ideaThumb(i)}
+      <div class="idea-t"><b>${esc(i.title)}</b><span>${esc(i.summary || i.hook || i.breakdown.split('\n')[0] || '')}</span></div>
+      <span class="ist ${i.status}">${i.source === 'owner' && i.status === 'idea' ? 'Yours' : IDEA_STATUS[i.status] || i.status}</span></button>
+    ${open ? `<div class="idea-b">
+      <div class="kick">${esc(catName(i.category))}${i.source === 'owner' ? ' · added by you' : ''}</div>
+      ${i.hook ? `<p class="hook">“${esc(i.hook)}”</p>` : ''}
+      ${i.breakdown ? `<div class="brk">${esc(i.breakdown)}</div>` : ''}
+      ${post ? `<p><a class="btn sm" href="#/p/${encodeURIComponent(post.id)}">${I.reel}Open the video</a></p>` : ''}
+      <label class="muted" style="font-size:12.5px;font-weight:600" for="n-${esc(i.id)}">Your note for Claude</label>
+      <textarea class="in" id="n-${esc(i.id)}" rows="2" placeholder="e.g. do this one next, with SWY Intensely">${esc(i.owner_note)}</textarea>
+      <div class="row" style="margin-top:8px">
+        ${i.status !== 'picked' && i.status !== 'made' ? `<button class="btn sm primary" data-st="picked">${I.check}Pick it</button>` : ''}
+        ${i.status === 'picked' || i.status === 'dropped' ? '<button class="btn sm" data-st="idea">Back to ideas</button>' : ''}
+        ${i.status !== 'dropped' && i.status !== 'made' ? '<button class="btn sm" data-st="dropped">Drop</button>' : ''}
+        <span class="sp"></span>
+        <button class="btn sm dark" data-save>Save note</button>
+        ${i.source === 'owner' ? '<button class="btn sm" data-del>Delete</button>' : ''}
+      </div></div>` : ''}
+  </div>`
+}
+function viewIdeas() {
+  if (!S.ideas) return shell('ideas', '<div class="hello"><div><h1>Idea <em>bucket</em></h1></div></div><div class="skel" style="height:320px"></div>')
+  const all = S.ideas
+  const cats = ['all', ...['yours', 'format', 'house', 'most-copied'].filter((c) => all.some((i) => i.category === c)),
+    ...[...new Set(all.map((i) => i.category))].filter((c) => !['yours', 'format', 'house', 'most-copied'].includes(c))]
+  const list = ideaList()
+  const n = (st) => all.filter((i) => (S.ideaCat === 'all' || i.category === S.ideaCat) && ideaIn(i, st)).length
+  return shell('ideas', `
+  <div class="hello"><div><h1>Idea <em>bucket</em></h1><p>Every idea, yours and Claude's. Pick one and Claude makes it next: every session reads this first.</p></div></div>
+  <form class="box addidea" id="addidea"><h3>Drop an idea in</h3>
+    <input class="in" name="title" placeholder="The idea in a few words" required maxlength="200" autocomplete="off">
+    <textarea class="in" name="breakdown" rows="3" placeholder="How it goes, the hook, references (optional)"></textarea>
+    <div class="row end"><label class="row" style="gap:6px;font-size:13.5px;font-weight:600"><input type="checkbox" name="picked"> Make it next</label><button class="btn dark">Add to the bucket</button></div></form>
+  <div class="controls">
+    <div class="seg" role="tablist">${[['open', 'Open'], ['next', 'Up next'], ['made', 'Made'], ['dropped', 'Dropped'], ['all', 'All']].map(([k, l]) => `<button data-ist="${k}" class="${S.ideaStatus === k ? 'on' : ''}">${l}<i>${n(k)}</i></button>`).join('')}</div>
+    <input class="search" type="search" placeholder="Search ideas" value="${esc(S.ideaQ)}" id="iq" aria-label="Search ideas">
+  </div>
+  <div class="chips">${cats.map((c) => `<button class="chip ${S.ideaCat === c ? 'on' : ''}" data-icat="${esc(c)}">${esc(c === 'all' ? 'Everything' : catName(c))}<i>${c === 'all' ? all.length : all.filter((i) => i.category === c).length}</i></button>`).join('')}</div>
+  <div class="ideas">${list.map(ideaRow).join('') || '<div class="empty"><h3>Nothing here</h3><p>Try another filter, or drop an idea in above.</p></div>'}</div>`)
+}
+async function loadIdeas() { S.ideas = await api('/api/ideas') }
+function bindIdeas() {
+  if (!S.ideas) { loadIdeas().then(() => { if (render.last === '/ideas') render() }).catch((e) => toast(e.message)); return }
+  document.querySelectorAll('[data-ist]').forEach((b) => (b.onclick = () => { S.ideaStatus = b.dataset.ist; mem.set('studio.ideaStatus', S.ideaStatus); render() }))
+  document.querySelectorAll('[data-icat]').forEach((b) => (b.onclick = () => { S.ideaCat = b.dataset.icat; mem.set('studio.ideaCat', S.ideaCat); render() }))
+  document.querySelectorAll('[data-toggle]').forEach((b) => (b.onclick = () => { S.ideaOpen = S.ideaOpen === b.dataset.toggle ? null : b.dataset.toggle; render() }))
+  const q = document.getElementById('iq')
+  if (q) q.oninput = () => { S.ideaQ = q.value; const pos = q.selectionStart; render(); const q2 = document.getElementById('iq'); q2.focus(); q2.setSelectionRange(pos, pos) }
+  const swap = (i) => { S.ideas = S.ideas.map((x) => (x.id === i.id ? i : x)) }
+  const el = document.querySelector('.idea.open')
+  if (el) {
+    const id = el.dataset.idea
+    el.querySelectorAll('[data-st]').forEach((b) => (b.onclick = async () => {
+      try { swap(await api(`/api/ideas/${encodeURIComponent(id)}`, { json: { status: b.dataset.st, owner_note: el.querySelector('textarea').value } })); toast(b.dataset.st === 'picked' ? 'Picked: Claude makes it next' : b.dataset.st === 'dropped' ? 'Dropped' : 'Back in the bucket'); render() } catch (e) { toast(e.message) }
+    }))
+    el.querySelector('[data-save]').onclick = async () => {
+      try { swap(await api(`/api/ideas/${encodeURIComponent(id)}`, { json: { owner_note: el.querySelector('textarea').value } })); toast('Note saved') } catch (e) { toast(e.message) }
+    }
+    const del = el.querySelector('[data-del]')
+    if (del) del.onclick = async () => {
+      if (!confirm('Delete this idea?')) return
+      try { await api(`/api/ideas/${encodeURIComponent(id)}`, { method: 'DELETE' }); S.ideas = S.ideas.filter((x) => x.id !== id); S.ideaOpen = null; render() } catch (e) { toast(e.message) }
+    }
+  }
+  const f = document.getElementById('addidea')
+  f.onsubmit = async (e) => {
+    e.preventDefault()
+    const d = new FormData(f)
+    try {
+      const i = await api('/api/ideas', { json: { title: d.get('title'), breakdown: d.get('breakdown'), picked: !!d.get('picked') } })
+      S.ideas = [i, ...S.ideas]; S.ideaOpen = i.id; S.ideaCat = 'all'; S.ideaStatus = 'open'; toast('In the bucket'); render()
+    } catch (ex) { toast(ex.message) }
+  }
+}
+
 /* ---------------------------------------------------------------- router */
 function route() {
   if (!S.auth?.signed_in) return renderLock()
@@ -680,7 +778,8 @@ function render() {
     const id = decodeURIComponent(h.slice(3))
     $app.innerHTML = viewPost(id)
     bindPost(id)
-  } else if (h === '/grid') { document.title = 'Grid · Studio'; $app.innerHTML = viewGrid(); bindGrid() }
+  } else if (h === '/ideas') { document.title = 'Ideas · Studio'; $app.innerHTML = viewIdeas(); bindIdeas() }
+  else if (h === '/grid') { document.title = 'Grid · Studio'; $app.innerHTML = viewGrid(); bindGrid() }
   else if (h === '/results') { document.title = 'Results · Studio'; $app.innerHTML = viewResults() }
   else if (h === '/settings') { document.title = 'Settings · Studio'; $app.innerHTML = viewSettings(); bindSettings() }
   else { document.title = 'Scent Atlas Studio'; $app.innerHTML = viewBoard(); bindBoard() }
@@ -728,7 +827,7 @@ document.addEventListener('visibilitychange', async () => {
   if (document.visibilityState !== 'visible' || !S.auth?.signed_in) return
   if (document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return
   if (document.querySelector('video') && !document.querySelector('video').paused) return
-  try { await load(); render() } catch {}
+  try { await load(); if (render.last === '/ideas') await loadIdeas(); render() } catch {}
 })
 
 ;(async function boot() {

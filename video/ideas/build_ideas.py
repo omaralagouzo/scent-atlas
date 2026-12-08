@@ -10,6 +10,7 @@ in the research step before it is scripted (playbook, section 2), and every epis
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -26,12 +27,12 @@ SERIES = {
         notes="Positive only. Research their own interviews and videos first; credit every clip. Check the exact handle spelling.",
     ),
     "house": dict(
-        name="House Story", tagline="the houses that shaped perfume",
-        promise="This is House Story: how the great perfume houses were built, one house at a time.",
-        set_piece="LightGlobe pin on the house's city + a Plinth line-up of its icons + a FlipDate for the founding year",
-        template="hook (the founding fact nobody knows) -> super hook (what the house is today) -> series line -> the founder -> the breakthrough perfume -> the signature style -> payoff -> app -> CTA",
-        app="the house's perfumes in the app, with smells-like on its icon", cta="the house name",
-        notes="Use well-documented history; brand myths are said as 'the house says'.",
+        name="House Story", tagline="the big houses, the whole shelf",
+        promise="This is House Story: the big perfume houses, every bottle, and the story behind them.",
+        set_piece="the standardized open: every bottle the house makes standing on one long light shelf (real cutouts), the camera tracking along it; then a LightGlobe pin on its city, a FlipDate for the founding year, an ownership tree (house -> group) and a Plinth for the icon",
+        template="hook (STANDARDIZED, fragrance-first: 'This is every <House> fragrance on one shelf. <N> bottles. And the one that built the house...' over the full line-up) -> peak: the bottle that built it -> series line -> the founder + the founding fact -> the icons men 20-30 wear now (3, real bottles) -> who owns it today (affiliations, deal size) -> the controversy, said factually and neutrally -> our pick: the bottle to start with -> app -> CTA ('Comment your <House> bottle')",
+        app="the house's page in the app: every bottle, smells-like on its icon, add to your shelf", cta="the house name",
+        notes="Owner 2026-12-08: only big houses we are unlikely to collaborate with (Dior, YSL, Chanel, Creed, PDM, Amouage, Byredo, Tom Ford...); small Middle Eastern houses are potential partners and stay out. Super interesting, a little research on each. Controversies are allowed: what credible press reported, neutral and attributed, landing positive. Brand myths are said as 'the house says'. The bottle count comes from the catalogue.",
     ),
     "rising": dict(
         name="Rising Houses", tagline="the new names everyone's talking about",
@@ -121,6 +122,14 @@ SERIES = {
         app="the notes library (oud, saffron, rose) and Middle Eastern houses in the app", cta="the material or the tradition",
         notes="Respectful and celebratory; cultural, not religious framing.",
     ),
+    "format": dict(
+        name="Formats", tagline="borrowed formats, our own twist",
+        promise="(no series line: each format is its own recurring show)",
+        set_piece="one recurring set per format (the house, the bouncer's door, the tier board, the police line-up)",
+        template="a format the owner liked (2026-12-08): the hook is the format's fixed line with a fragrance in it from frame 0, then the format plays out, opinionated, best for last -> app -> CTA",
+        app="the app feature that fits the format (smells-like, shelf, pyramid)", cta="the comment prompt of the format",
+        notes="Rule 21: borrowed formats always get our own twist. Rule 20: we are an opinionated creator; a low score says who it's for, never mockery.",
+    ),
 }
 
 # ------------------------------------------------------------------------------------------------------------ episodes
@@ -161,6 +170,10 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ("Dior", "Christian Dior launched his perfume the same year as his first collection.", "Miss Dior 1947, Sauvage, the house of fragrance."),
         ("Hermès", "Hermès made perfume from the saddle workshop up.", "Craft, Terre d'Hermès, the in-house perfumers."),
         ("Initio", "A house built on the idea that scent can be attraction.", "Founding story, the bestsellers, its niche rise."),
+        ("Yves Saint Laurent", "This is every YSL men's bottle on one shelf, and the one that started it was banned from magazines.", "The full line-up open; Kouros 1981, Y, MYSLF, La Nuit; L'Oreal licence since 2008; the 1971 Pour Homme ad."),
+        ("Creed", "This is every Creed bottle on one shelf, and one of them out-sold the rest put together.", "The full line-up open; Aventus 2010; the heritage story ('the house says'); Kering's 2023 purchase; the heritage-claims debate, factually."),
+        ("Tom Ford", "This is every Tom Ford Private Blend on one shelf, and the man behind it once ran Gucci.", "The full line-up open; Black Orchid 2006, Tobacco Vanille, Oud Wood, Lost Cherry; Estee Lauder's 2022 purchase of the brand."),
+        ("Giorgio Armani", "This is every Acqua di Gio on one shelf, and the original came out in nineteen ninety-six.", "The full line-up open; Acqua di Gio, Stronger With You, Code; L'Oreal licence; the Armani group's independence."),
     ],
     "rising": [
         ("Velixir (made)", "In sixteen sixty-seven, the Dutch gave up Manhattan to keep one tiny island in Indonesia.", "Episode 1, already made: the scent route reversed."),
@@ -260,6 +273,10 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ('Most-copied: YSL MYSLF', 'Draft: thirteen perfumes... all trying to smell like this one bottle.', 'Owner list 2026-12-08: 13 twins; French Avenue Magnetiq. Austin Butler fronts MYSLF.'),
         ('Most-copied: Azzaro The Most Wanted', 'Draft: six perfumes... all trying to smell like this one bottle.', 'Owner list 2026-12-08: 6 twins; Lattafa Asad Bourbon.'),
         ("Which Aromatix should you get? (made)", "Have you heard the name Aromatix before?", "Made 2026-12-05 (story aromatix): the whole Aromatix x French Avenue line, notes and occasions in Neeb's words, cartoon Neeb, the surprise: Platine Blanc, credited to Neeb, the highest-rated of the ten."),
+        ('Most-copied: Xerjoff Erba Pura', 'Draft: the most-twinned fruity musk of the decade, every twin in one shot.', "Owner list 2026-12-08: 42 catalogue matches; research (TikTok/YouTube reviewers) decides the real twins, including houses outside the catalogue. Origin: Xerjoff, Turin, 2019. Podium of the favourite three."),
+        ('Most-copied: Rabanne 1 Million', 'Draft: the gold bar that half the cheap shelf is trying to be.', "Owner list 2026-12-08: 30 catalogue matches; research decides the real twins. Origin: 2008, the gold-ingot bottle. Podium of the favourite three."),
+        ('Most-copied: Tom Ford Tobacco Vanille', 'Draft: a two-hundred-dollar pipe-tobacco perfume, and every bottle trying to be it.', "Owner list 2026-12-08: 23 catalogue matches; research decides the real twins. Origin: Private Blend 2007. Podium of the favourite three."),
+        ('Most-copied: Dior Homme Intense', 'Draft: the iris perfume men get complimented on, and its twins.', "Owner list 2026-12-08: 16 catalogue matches; research decides the real twins. Origin: Demachy 2011, the lipstick-iris. Podium of the favourite three."),
     ],
     "note": [
         ("Vanilla", "The world's favourite perfume note is pollinated by hand.", "Madagascar, curing, perfumes built on it."),
@@ -337,15 +354,67 @@ EP: dict[str, list[tuple[str, str, str]]] = {
         ("Saffron and amber in Arabian perfumery", "Draft after research.", "Signature materials."),
         ("The perfume souks", "Draft after research: the markets where perfume is made in front of you.", "Souks, custom blends."),
     ],
+    "format": [
+        ("Open House", "What if Stronger With You Intensely was a three-story house?", "The same generated outside shot every episode, then we walk in: ground floor = top notes, stairs = heart, top floors = base. Each floor an over-the-top room of its notes (generated images + a video model for the walk-throughs, three.js where it helps). Pilot: Stronger With You Intensely."),
+        ("The Bouncer", "Not in here. You'll gas out the squat rack.", "Our take on 'bad idea to the office': a drawn bouncer at the gym, office or date door turns bottles away with one blunt line each; the last one gets in. Roast the situation, never the perfume."),
+        ("My tier list", "S-tier is not what you think.", "Our taste out loud: a reason for every placement, S-tier saved for last. A low tier means 'not for a 25-year-old' or 'not for this', never trash."),
+        ("The Lineup", "Five twins of Sauvage Elixir step forward. Only one walks out clean.", "Police mini-series: the original is the witness, real Police-brand bottles are the cops, five twins per episode hold a number and get a score out of 10, best twin in the final episode. Sauvage Elixir (24 twins) = ~5 episodes; Erba Pura more. Open: whose scores (owner's nose or 'the community says')."),
+        ("Your drink, your perfume", "If your go-to is an espresso martini, these three are yours.", "Opens on 'most of what you call taste is smell'; the drink's ingredients lead to the matching perfumes. One drink per episode: espresso martini, mojito, Coke, matcha."),
+        ("The Draft", "You get one shelf, five picks, you're twenty-five. Pick one...", "Borrowed from the NFL draft: a draft board with player-style cards, our picks opinionated."),
+        ("The Skill Tree", "Wearing Sauvage? Here's your upgrade path.", "Borrowed from games: starter -> mid-game -> endgame bottles; the app's smells-like shows the branches."),
+        ("If it was a car", "If Sauvage Elixir was a car...", "Sister to Open House: each note becomes a part of the car, the car's character matches the vibe."),
+        ("Rate your signature", "@you wears Y EDP. Here's the verdict.", "Reply-to-comment creator format: a quick, cheeky verdict on the wearer's choice; feeds comments into the next video."),
+    ],
 }
 
-PRIORITY = ["rising", "icon", "science", "numbers", "note", "house", "nose", "inside", "history", "twin", "perfumer", "layer", "arabia"]
+# A tiny visual per idea in the Studio's Idea Bucket: the bottle (Fragrantica id) the idea is about. Note episodes use
+# their note photo; everything else gets its series icon (scripts/studio.py ideas-push draws them).
+THUMB: dict[str, int] = {
+    "Chanel No 5": 40069, "Shalimar": 53, "Angel (Mugler)": 704, "CK One": 276,
+    "Cool Water": 507, "Acqua di Giò": 410, "Le Male": 430, "Baccarat Rouge 540": 33519,
+    "Aventus": 9828, "Sauvage": 31861, "La Vie Est Belle": 14982, "Light Blue": 485,
+    "Terre d'Hermès": 17, "Khamrah": 75805, "Santal 33": 12201, "Oud Wood": 1826,
+    "Tobacco Vanille": 1825, "Delina": 43871, "Cloud (Ariana Grande)": 50384, "Black Opium": 25324,
+    "Chanel": 25967, "Guerlain": 53, "Diptyque": 3865, "Le Labo": 12201,
+    "Byredo": 3575, "Kilian Paris": 62615, "Maison Francis Kurkdjian": 33519, "Amouage": 15294,
+    "Parfums de Marly": 39314, "Xerjoff": 55157, "Nishane": 44174, "Jean Paul Gaultier": 61856,
+    "Dior": 31861, "Hermès": 17, "Initio": 42260, "Yves Saint Laurent": 50757,
+    "Creed": 9828, "Tom Ford": 1825, "Giorgio Armani": 410, "Lattafa": 75805,
+    "French Avenue": 94713, "Maison Alhambra": 83666, "Armaf": 34696, "Afnan": 65414,
+    "Rasasi": 46890, "Al Haramain": 51816, "Ajmal": 15090, "Kayali": 52616,
+    "Ex Nihilo": 27571, "Alexandria Fragrances": 50103, "Bujairami": 117823, "Velixir": 139663,
+    "The rise of oud": 1826, "The Elixir explosion": 68415, "The most-copied perfumes": 9828, "The pistachio moment": 88726,
+    "Cherry: the comeback": 51411, "The Sugar Era": 18471, "Most-copied: Dior Sauvage": 31861, "Most-copied: Kilian Angels' Share": 62615,
+    "Most-copied: JPG Ultra Male": 30947, "Most-copied: PDM Althaïr": 84109, "Most-copied: Carolina Herrera Good Girl": 39681, "Most-copied: Rabanne Invictus": 18471,
+    "Most-copied: Bleu de Chanel": 25967, "Most-copied: JPG Le Male Elixir": 81642, "Most-copied: PDM Layton": 39314, "Most-copied: Bvlgari Tygar": 41222,
+    "Most-copied: Emporio Armani Stronger With You": 45258, "Most-copied: YSL Y Eau de Parfum": 50757, "Most-copied: Dior Sauvage Elixir": 68415, "Most-copied: Armani Stronger With You Intensely": 52802,
+    "Most-copied: Acqua di Giò Profumo": 29727, "Most-copied: Louis Vuitton Imagination": 67370, "Most-copied: YSL MYSLF": 84094, "Most-copied: Azzaro The Most Wanted": 66826,
+    "Most-copied: Xerjoff Erba Pura": 55157, "Most-copied: Rabanne 1 Million": 3747, "Most-copied: Tom Ford Tobacco Vanille": 1825, "Most-copied: Dior Homme Intense": 13016,
+    "Baccarat Rouge 540: what smells closest?": 33519, "Aventus: what smells closest?": 9828, "Santal 33: what smells closest?": 12201, "Oud Wood: what smells closest?": 1826,
+    "Tobacco Vanille: what smells closest?": 1825, "Erba Pura: what smells closest?": 55157, "Delina: what smells closest?": 43871, "Layton: what smells closest?": 39314,
+    "Lost Cherry: what smells closest?": 51411, "Grand Soir: what smells closest?": 40816, "Bujairami: from one box store to the world": 117823, "The sugar era: perfume turned into dessert": 18471,
+    "Velixir: the scent route, reversed": 139663,
+}
+
+PRIORITY = ["rising", "icon", "science", "numbers", "note", "house", "nose", "inside", "history", "twin", "perfumer", "layer", "arabia", "format"]
+
+
+def thumb_for(series: str, title: str) -> str:
+    if title in THUMB:
+        return f"perfume:{THUMB[title]}"
+    if series == "note":
+        return "note:" + title.lower().split(" (")[0]
+    if series == "format":  # every format has its own drawn icon (scripts/idea_thumbs.py)
+        return "icon:" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+    return f"icon:{series}"
 
 
 def main() -> None:
     path = HERE / "ideas.json"
     old = {i["id"]: i for i in json.loads(path.read_text())} if path.exists() else {}
     out = [i for i in old.values() if not i.get("series")]  # the pre-series ideas (IDEA-001..006) stay as they are
+    for i in out:
+        i["thumb"] = thumb_for("idea", i["title"])
     for key, eps in EP.items():
         s = SERIES[key]
         for n, (title, hook, angle) in enumerate(eps, 1):
@@ -356,7 +425,7 @@ def main() -> None:
                 "id": iid, "series": key, "series_name": s["name"], "episode": n, "title": title.replace(" (made)", "").replace(" (made, pilot)", ""),
                 "hook": hook, "angle": angle, "app": s["app"], "cta_word": s["cta"],
                 "status": prev.get("status", "rendered" if made else "backlog"), "story": prev.get("story", {"Velixir": "velixir", "Bujairami": "bujairami", "The Sugar Era": "sugar-era", "NBDY": "nbdy", "Baccarat Rouge 540": "baccarat-rouge", "Why you stop smelling your own perfume": "nose-blind", "The most-copied perfumes": "most-copied", "Chanel No 5": "chanel-no5", "Jeremy Fragrance": "jeremy-fragrance", "Musk": "musk", "Which Aromatix should you get?": "aromatix", "Fragrance Flan": "flan", "Noel Deyzel": "noel-deyzel", "Top Frag": "topfrag", "ScentTakes": "scenttakes", "Jaysmellys": "jaysmellys", "Andrés Croxatto": "andresperfumeman", "Most-copied: Dior Sauvage": "twins-sauvage", "Most-copied: Kilian Angels' Share": "twins-angels-share", "Most-copied: JPG Ultra Male": "twins-ultra-male", "Most-copied: PDM Althaïr": "twins-althair", "Most-copied: Carolina Herrera Good Girl": "twins-good-girl", "Most-copied: Rabanne Invictus": "twins-invictus", "Most-copied: Bleu de Chanel": "twins-bleu-de-chanel", "Most-copied: JPG Le Male Elixir": "twins-le-male-elixir", "Most-copied: PDM Layton": "twins-layton", "Most-copied: Bvlgari Tygar": "twins-tygar", "Most-copied: YSL Y Eau de Parfum": "twins-ysl-y"}.get(title.split(" (")[0])),
-                "priority": PRIORITY.index(key) + 1, "notes": prev.get("notes", ""), "added_by": "claude", "added": prev.get("added", "2026-11-30"),
+                "priority": PRIORITY.index(key) + 1, "thumb": thumb_for(key, title.replace(" (made)", "").replace(" (made, pilot)", "")), "notes": prev.get("notes", ""), "added_by": "claude", "added": prev.get("added", "2026-11-30"),
             })
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 

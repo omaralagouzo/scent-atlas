@@ -109,8 +109,12 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
      video, a hook that's too slow). Act on them, re-publish, then `studio.py resolve <id> "what changed"`.
    - `python3 scripts/studio.py results`: the numbers the owner logged per video and per trial hook (views, average
      watch, skip rate). Write hooks like the ones that held people; the Studio crowns each test's winner.
-   - Take the next `backlog` idea in `video/ideas/ideas.json` that the schedule needs (`SCHEDULE.md`), or the
-     owner's brief.
+   - `python3 scripts/studio.py ideas`: **the Idea Bucket** (the owner's name for the idea catalogue, the Studio's
+     Ideas tab). The owner's picks ("Make it next"), their own ideas and their notes on ideas come first.
+   - Take the owner's brief, else their next pick in the bucket, else the next `backlog` idea in
+     `video/ideas/ideas.json` that the schedule needs (`SCHEDULE.md`).
+   - Set its status in `ideas.json` to `making` and run `python3 scripts/studio.py ideas-push`, so the bucket shows
+     it in progress (and `rendered`/`posted` + push again at step 10).
    - For a series episode, read its series in `SERIES.md`: the promise line, the opener, the episode template.
 1. **Research** (for brands, people, history and science).
    - Send two research agents in parallel: (a) facts and story with sources, (b) media and social (clips, creators,
@@ -163,7 +167,8 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
     - **Lessons:** add an entry to the log (section 12): what changed, what broke, owner feedback in their words.
     - **Rules:** an owner correction becomes a rule in section 1, and contradicting lines elsewhere get fixed.
     - **Idea bank:** in `video/ideas/ideas.json`, set the idea's `status` (scripted / voiced / rendered / posted) and
-      `story` (folder id); add any follow-up ideas the episode suggested.
+      `story` (folder id); add any follow-up ideas the episode suggested (in `build_ideas.py`, re-run it); then
+      `python3 scripts/studio.py ideas-push` so the Idea Bucket in the Studio matches.
     - **Series:** in `SERIES.md`, bump the episode counter and note the episode.
     - **Content engine:** update the videos table in `docs/CONTENT_ENGINE.md`.
     - **README:** list new engine pieces in `video/README.md` and section 5 here.

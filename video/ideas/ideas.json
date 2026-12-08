@@ -11,7 +11,8 @@
   "time_sensitive": null,
   "notes": "older look and voice; not re-rendered",
   "added_by": "claude",
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "thumb": "icon:idea"
  },
  {
   "id": "IDEA-002",
@@ -25,7 +26,8 @@
   "time_sensitive": null,
   "notes": "older look and voice",
   "added_by": "claude",
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "thumb": "icon:idea"
  },
  {
   "id": "IDEA-003",
@@ -39,7 +41,8 @@
   "time_sensitive": null,
   "notes": "older look and voice",
   "added_by": "claude",
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "thumb": "icon:idea"
  },
  {
   "id": "IDEA-004",
@@ -56,7 +59,8 @@
   "time_sensitive": null,
   "notes": "final = bujairami@asher-1.2 (68.8 s); owner posts",
   "added_by": "owner",
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "thumb": "perfume:117823"
  },
  {
   "id": "IDEA-005",
@@ -70,7 +74,8 @@
   "time_sensitive": null,
   "notes": "First video in the studio look (light stage, bottles as objects, 3D sugar cubes).",
   "added_by": "claude",
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "thumb": "perfume:18471"
  },
  {
   "id": "IDEA-006",
@@ -88,7 +93,8 @@
   "time_sensitive": null,
   "notes": "v2 rebuilt on the owner's rules (skill 0b). v1 (gods / 'is the hype real?') rejected.",
   "added_by": "owner",
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "thumb": "perfume:139663"
  },
  {
   "id": "NOSE-01",
@@ -103,6 +109,7 @@
   "status": "rendered",
   "story": "jeremy-fragrance",
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "Series opener (SeriesCard Episode 1). Fragrance career only (2014-2023): his coverage since late 2023 is political / since 2025 about his wellbeing - not touched. His bio line about religion not used.",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -120,6 +127,7 @@
   "status": "rendered",
   "story": "flan",
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -137,6 +145,7 @@
   "status": "rendered",
   "story": "noel-deyzel",
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -154,6 +163,7 @@
   "status": "rendered",
   "story": "topfrag",
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -171,6 +181,7 @@
   "status": "rendered",
   "story": "scenttakes",
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -188,6 +199,7 @@
   "status": "rendered",
   "story": "jaysmellys",
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -205,6 +217,7 @@
   "status": "rendered",
   "story": "andresperfumeman",
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -222,6 +235,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -239,6 +253,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -256,6 +271,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -273,6 +289,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -290,6 +307,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -307,6 +325,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -324,6 +343,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -341,6 +361,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -358,6 +379,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -375,6 +397,7 @@
   "status": "backlog",
   "story": null,
   "priority": 7,
+  "thumb": "icon:nose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -387,11 +410,12 @@
   "title": "Chanel",
   "hook": "The world's most famous perfume is named after a sample number.",
   "angle": "Ernest Beaux's samples, No 5, the house's perfume dynasty.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:25967",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -404,11 +428,12 @@
   "title": "Guerlain",
   "hook": "One family has been making perfume in Paris since eighteen twenty-eight.",
   "angle": "Five generations, Jicky, Shalimar, the Guerlinade.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:53",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -421,11 +446,12 @@
   "title": "Diptyque",
   "hook": "The cult perfume brand started as a fabric shop on a Paris boulevard.",
   "angle": "Three friends, 34 boulevard Saint-Germain, candles to perfume.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:3865",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -438,11 +464,12 @@
   "title": "Le Labo",
   "hook": "Every Le Labo name tells you how many ingredients are inside.",
   "angle": "The naming system, the lab-made-to-order idea, Santal 33's rise.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:12201",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -455,11 +482,12 @@
   "title": "Byredo",
   "hook": "One of perfume's coolest houses was started by a former basketball player.",
   "angle": "Ben Gorham's path, Stockholm, memories as perfumes.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:3575",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -472,11 +500,12 @@
   "title": "Kilian Paris",
   "hook": "A cognac family heir started one of luxury perfume's boldest houses.",
   "angle": "Kilian Hennessy, the lockable bottles, the cognac link.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:62615",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -489,11 +518,12 @@
   "title": "Maison Francis Kurkdjian",
   "hook": "He made a perfume icon at twenty-five, then built his own house.",
   "angle": "Le Male at 25, MFK, BR540.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:33519",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -506,11 +536,12 @@
   "title": "Amouage",
   "hook": "A perfume house founded in Oman in nineteen eighty-three set out to make the world's most luxurious perfume.",
   "angle": "Oman, frankincense, the house today (positive).",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:15294",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -523,11 +554,12 @@
   "title": "Parfums de Marly",
   "hook": "A modern perfume house named after the horse shows of Louis XV.",
   "angle": "The equestrian story, Layton, Delina.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:39314",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -540,11 +572,12 @@
   "title": "Xerjoff",
   "hook": "An Italian house that treats bottles like jewellery.",
   "angle": "Sergio Momo, Turin, craftsmanship.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:55157",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -557,11 +590,12 @@
   "title": "Nishane",
   "hook": "A perfume house from Istanbul went global in a decade.",
   "angle": "Turkey's perfume heritage, Hacivat, the rise.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:44174",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -574,11 +608,12 @@
   "title": "Jean Paul Gaultier",
   "hook": "A fashion rebel put perfume in a tin can.",
   "angle": "Le Male's tin, the torso bottle, the brand's playfulness.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:61856",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -591,11 +626,12 @@
   "title": "Dior",
   "hook": "Christian Dior launched his perfume the same year as his first collection.",
   "angle": "Miss Dior 1947, Sauvage, the house of fragrance.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:31861",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -608,11 +644,12 @@
   "title": "Hermès",
   "hook": "Hermès made perfume from the saddle workshop up.",
   "angle": "Craft, Terre d'Hermès, the in-house perfumers.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:17",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -625,11 +662,84 @@
   "title": "Initio",
   "hook": "A house built on the idea that scent can be attraction.",
   "angle": "Founding story, the bestsellers, its niche rise.",
-  "app": "the house's perfumes in the app, with smells-like on its icon",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
   "cta_word": "the house name",
   "status": "backlog",
   "story": null,
   "priority": 6,
+  "thumb": "perfume:42260",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "HOUSE-16",
+  "series": "house",
+  "series_name": "House Story",
+  "episode": 16,
+  "title": "Yves Saint Laurent",
+  "hook": "This is every YSL men's bottle on one shelf, and the one that started it was banned from magazines.",
+  "angle": "The full line-up open; Kouros 1981, Y, MYSLF, La Nuit; L'Oreal licence since 2008; the 1971 Pour Homme ad.",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
+  "cta_word": "the house name",
+  "status": "backlog",
+  "story": null,
+  "priority": 6,
+  "thumb": "perfume:50757",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "HOUSE-17",
+  "series": "house",
+  "series_name": "House Story",
+  "episode": 17,
+  "title": "Creed",
+  "hook": "This is every Creed bottle on one shelf, and one of them out-sold the rest put together.",
+  "angle": "The full line-up open; Aventus 2010; the heritage story ('the house says'); Kering's 2023 purchase; the heritage-claims debate, factually.",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
+  "cta_word": "the house name",
+  "status": "backlog",
+  "story": null,
+  "priority": 6,
+  "thumb": "perfume:9828",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "HOUSE-18",
+  "series": "house",
+  "series_name": "House Story",
+  "episode": 18,
+  "title": "Tom Ford",
+  "hook": "This is every Tom Ford Private Blend on one shelf, and the man behind it once ran Gucci.",
+  "angle": "The full line-up open; Black Orchid 2006, Tobacco Vanille, Oud Wood, Lost Cherry; Estee Lauder's 2022 purchase of the brand.",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
+  "cta_word": "the house name",
+  "status": "backlog",
+  "story": null,
+  "priority": 6,
+  "thumb": "perfume:1825",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "HOUSE-19",
+  "series": "house",
+  "series_name": "House Story",
+  "episode": 19,
+  "title": "Giorgio Armani",
+  "hook": "This is every Acqua di Gio on one shelf, and the original came out in nineteen ninety-six.",
+  "angle": "The full line-up open; Acqua di Gio, Stronger With You, Code; L'Oreal licence; the Armani group's independence.",
+  "app": "the house's page in the app: every bottle, smells-like on its icon, add to your shelf",
+  "cta_word": "the house name",
+  "status": "backlog",
+  "story": null,
+  "priority": 6,
+  "thumb": "perfume:410",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -647,6 +757,7 @@
   "status": "rendered",
   "story": "velixir",
   "priority": 1,
+  "thumb": "perfume:139663",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -664,6 +775,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:75805",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -681,6 +793,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:94713",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -698,6 +811,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:83666",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -715,6 +829,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:34696",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -732,6 +847,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:65414",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -749,6 +865,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:46890",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -766,6 +883,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:51816",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -783,6 +901,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:15090",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -800,6 +919,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:52616",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -817,6 +937,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:27571",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -834,6 +955,7 @@
   "status": "backlog",
   "story": null,
   "priority": 1,
+  "thumb": "perfume:50103",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -851,6 +973,7 @@
   "status": "rendered",
   "story": "bujairami",
   "priority": 1,
+  "thumb": "perfume:117823",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -868,6 +991,7 @@
   "status": "rendered",
   "story": "nbdy",
   "priority": 1,
+  "thumb": "icon:rising",
   "notes": "Made 2026-11-30 as a standalone (owner brief; no SeriesCard). Beautyworld Dubai results unverified: said as presence only.",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -885,6 +1009,7 @@
   "status": "rendered",
   "story": "chanel-no5",
   "priority": 2,
+  "thumb": "perfume:40069",
   "notes": "Made 2026-12-02 on the performing pattern (popular bottle + data-backed surprise + stacked peaks). No mid-video comment prompt.",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -902,6 +1027,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:53",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -919,6 +1045,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:704",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -936,6 +1063,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:276",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -953,6 +1081,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:507",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -970,6 +1099,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:410",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -987,6 +1117,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:430",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1004,6 +1135,7 @@
   "status": "rendered",
   "story": "baccarat-rouge",
   "priority": 2,
+  "thumb": "perfume:33519",
   "notes": "Made 2026-11-30 as a standalone (owner brief: modern story arc, fragrance-first hook; no SeriesCard). Ends on a cliffhanger: \"only one perfume has more\" twins (Aventus, 82) -> NUMBERS-07.",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1021,6 +1153,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:9828",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1038,6 +1171,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:31861",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1055,6 +1189,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:14982",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1072,6 +1207,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:485",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1089,6 +1225,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:17",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1106,6 +1243,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:75805",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1123,6 +1261,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:12201",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1140,6 +1279,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:1826",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1157,6 +1297,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:1825",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1174,6 +1315,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:43871",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1191,6 +1333,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:50384",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1208,6 +1351,7 @@
   "status": "backlog",
   "story": null,
   "priority": 2,
+  "thumb": "perfume:25324",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1225,6 +1369,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1242,6 +1387,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1259,6 +1405,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1276,6 +1423,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1293,6 +1441,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1310,6 +1459,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1327,6 +1477,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1344,6 +1495,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1361,6 +1513,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1378,6 +1531,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1395,6 +1549,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1412,6 +1567,7 @@
   "status": "backlog",
   "story": null,
   "priority": 8,
+  "thumb": "icon:inside",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1429,6 +1585,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1446,6 +1603,7 @@
   "status": "rendered",
   "story": "nose-blind",
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "Made 2026-12-01 with a diabolical hook on Sauvage wearers (owner brief). Also covers SCIENCE-07 (coffee beans) as one peak.",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1463,6 +1621,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1480,6 +1639,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1497,6 +1657,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1514,6 +1675,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1531,6 +1693,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "The coffee-bean myth is a peak in nose-blind (2026-12-01): one study (Grosofsky et al. 2011, Perceptual and Motor Skills) found beans no better than plain air. A full episode can go deeper.",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1548,6 +1711,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1565,6 +1729,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1582,6 +1747,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1599,6 +1765,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1616,6 +1783,7 @@
   "status": "backlog",
   "story": null,
   "priority": 3,
+  "thumb": "icon:science",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1633,6 +1801,7 @@
   "status": "rendered",
   "story": "sugar-era",
   "priority": 4,
+  "thumb": "perfume:18471",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1650,6 +1819,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "icon:numbers",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1667,6 +1837,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:1826",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1684,6 +1855,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "icon:numbers",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1701,6 +1873,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:68415",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1718,6 +1891,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "icon:numbers",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1735,6 +1909,7 @@
   "status": "rendered",
   "story": "most-copied",
   "priority": 4,
+  "thumb": "perfume:9828",
   "notes": "Follow-up to the Baccarat Rouge 540 video: its \"only one perfume has more\" is Creed Aventus, 82 known twins (catalogue perfume_dupes, 2026-11-30); BR540 is 2nd with 54.",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1752,6 +1927,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "icon:numbers",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1769,6 +1945,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "icon:numbers",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1786,6 +1963,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "icon:numbers",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1803,6 +1981,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:88726",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1820,6 +1999,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:51411",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1837,6 +2017,7 @@
   "status": "rendered",
   "story": "twins-sauvage",
   "priority": 4,
+  "thumb": "perfume:31861",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1854,6 +2035,7 @@
   "status": "rendered",
   "story": "twins-angels-share",
   "priority": 4,
+  "thumb": "perfume:62615",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1871,6 +2053,7 @@
   "status": "rendered",
   "story": "twins-ultra-male",
   "priority": 4,
+  "thumb": "perfume:30947",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1888,6 +2071,7 @@
   "status": "rendered",
   "story": "twins-althair",
   "priority": 4,
+  "thumb": "perfume:84109",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1905,6 +2089,7 @@
   "status": "rendered",
   "story": "twins-good-girl",
   "priority": 4,
+  "thumb": "perfume:39681",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1922,6 +2107,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:18471",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1939,6 +2125,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:25967",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1956,6 +2143,7 @@
   "status": "rendered",
   "story": "aromatix",
   "priority": 4,
+  "thumb": "perfume:81642",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1973,6 +2161,7 @@
   "status": "rendered",
   "story": "twins-layton",
   "priority": 4,
+  "thumb": "perfume:39314",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -1990,6 +2179,7 @@
   "status": "rendered",
   "story": "twins-tygar",
   "priority": 4,
+  "thumb": "perfume:41222",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2007,6 +2197,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:45258",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2024,6 +2215,7 @@
   "status": "rendered",
   "story": "twins-ysl-y",
   "priority": 4,
+  "thumb": "perfume:50757",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2041,6 +2233,7 @@
   "status": "rendered",
   "story": "aromatix",
   "priority": 4,
+  "thumb": "perfume:68415",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2055,9 +2248,10 @@
   "angle": "Owner list 2026-12-08: 10 twins; Lattafa Khamrah Qahwa (16k ratings) the best known.",
   "app": "the matching search / filter in the app (accords, notes, years)",
   "cta_word": "DATA (or the topic word)",
-  "status": "backlog",
+  "status": "making",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:52802",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2072,9 +2266,10 @@
   "angle": "Owner list 2026-12-08: 12 twins; Lattafa Suqraat, Maison Alhambra Jorge di Profumo.",
   "app": "the matching search / filter in the app (accords, notes, years)",
   "cta_word": "DATA (or the topic word)",
-  "status": "backlog",
+  "status": "making",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:29727",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2089,9 +2284,10 @@
   "angle": "Owner list 2026-12-08: 10 twins; Al Haramain Amber Oud Aqua Dubai, Zara Sunrise on the Red Sand Dunes.",
   "app": "the matching search / filter in the app (accords, notes, years)",
   "cta_word": "DATA (or the topic word)",
-  "status": "backlog",
+  "status": "making",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:67370",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2106,9 +2302,10 @@
   "angle": "Owner list 2026-12-08: 13 twins; French Avenue Magnetiq. Austin Butler fronts MYSLF.",
   "app": "the matching search / filter in the app (accords, notes, years)",
   "cta_word": "DATA (or the topic word)",
-  "status": "backlog",
+  "status": "making",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:84094",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2126,6 +2323,7 @@
   "status": "backlog",
   "story": null,
   "priority": 4,
+  "thumb": "perfume:66826",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2143,6 +2341,79 @@
   "status": "rendered",
   "story": "aromatix",
   "priority": 4,
+  "thumb": "icon:numbers",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "NUMBERS-32",
+  "series": "numbers",
+  "series_name": "The Numbers",
+  "episode": 32,
+  "title": "Most-copied: Xerjoff Erba Pura",
+  "hook": "Draft: the most-twinned fruity musk of the decade, every twin in one shot.",
+  "angle": "Owner list 2026-12-08: 42 catalogue matches; research (TikTok/YouTube reviewers) decides the real twins, including houses outside the catalogue. Origin: Xerjoff, Turin, 2019. Podium of the favourite three.",
+  "app": "the matching search / filter in the app (accords, notes, years)",
+  "cta_word": "DATA (or the topic word)",
+  "status": "making",
+  "story": null,
+  "priority": 4,
+  "thumb": "perfume:55157",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "NUMBERS-33",
+  "series": "numbers",
+  "series_name": "The Numbers",
+  "episode": 33,
+  "title": "Most-copied: Rabanne 1 Million",
+  "hook": "Draft: the gold bar that half the cheap shelf is trying to be.",
+  "angle": "Owner list 2026-12-08: 30 catalogue matches; research decides the real twins. Origin: 2008, the gold-ingot bottle. Podium of the favourite three.",
+  "app": "the matching search / filter in the app (accords, notes, years)",
+  "cta_word": "DATA (or the topic word)",
+  "status": "making",
+  "story": null,
+  "priority": 4,
+  "thumb": "perfume:3747",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "NUMBERS-34",
+  "series": "numbers",
+  "series_name": "The Numbers",
+  "episode": 34,
+  "title": "Most-copied: Tom Ford Tobacco Vanille",
+  "hook": "Draft: a two-hundred-dollar pipe-tobacco perfume, and every bottle trying to be it.",
+  "angle": "Owner list 2026-12-08: 23 catalogue matches; research decides the real twins. Origin: Private Blend 2007. Podium of the favourite three.",
+  "app": "the matching search / filter in the app (accords, notes, years)",
+  "cta_word": "DATA (or the topic word)",
+  "status": "making",
+  "story": null,
+  "priority": 4,
+  "thumb": "perfume:1825",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "NUMBERS-35",
+  "series": "numbers",
+  "series_name": "The Numbers",
+  "episode": 35,
+  "title": "Most-copied: Dior Homme Intense",
+  "hook": "Draft: the iris perfume men get complimented on, and its twins.",
+  "angle": "Owner list 2026-12-08: 16 catalogue matches; research decides the real twins. Origin: Demachy 2011, the lipstick-iris. Podium of the favourite three.",
+  "app": "the matching search / filter in the app (accords, notes, years)",
+  "cta_word": "DATA (or the topic word)",
+  "status": "making",
+  "story": null,
+  "priority": 4,
+  "thumb": "perfume:13016",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2160,6 +2431,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:vanilla",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2177,6 +2449,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:rose",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2194,6 +2467,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:oud",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2211,6 +2485,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:iris",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2228,6 +2503,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:vetiver",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2245,6 +2521,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:patchouli",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2262,6 +2539,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:sandalwood",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2279,6 +2557,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:bergamot",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2296,6 +2575,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:lavender",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2313,6 +2593,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:tonka",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2330,6 +2611,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:saffron",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2347,6 +2629,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:amber",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2364,6 +2647,7 @@
   "status": "rendered",
   "story": "musk",
   "priority": 5,
+  "thumb": "note:musk",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2381,6 +2665,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:leather",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2398,6 +2683,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:tobacco",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2415,6 +2701,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:coffee",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2432,6 +2719,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:pistachio",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2449,6 +2737,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:neroli",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2466,6 +2755,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:incense",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2483,6 +2773,7 @@
   "status": "backlog",
   "story": null,
   "priority": 5,
+  "thumb": "note:fig",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2500,6 +2791,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2517,6 +2809,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2534,6 +2827,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2551,6 +2845,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2568,6 +2863,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2585,6 +2881,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2602,6 +2899,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2619,6 +2917,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2636,6 +2935,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2653,6 +2953,7 @@
   "status": "backlog",
   "story": null,
   "priority": 11,
+  "thumb": "icon:perfumer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2670,6 +2971,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2687,6 +2989,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2704,6 +3007,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2721,6 +3025,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2738,6 +3043,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2755,6 +3061,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2772,6 +3079,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2789,6 +3097,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2806,6 +3115,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2823,6 +3133,7 @@
   "status": "backlog",
   "story": null,
   "priority": 9,
+  "thumb": "icon:history",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2840,6 +3151,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:33519",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2857,6 +3169,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:9828",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2874,6 +3187,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:12201",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2891,6 +3205,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:1826",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2908,6 +3223,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:1825",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2925,6 +3241,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:55157",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2942,6 +3259,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:43871",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2959,6 +3277,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:39314",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2976,6 +3295,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:51411",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -2993,6 +3313,7 @@
   "status": "backlog",
   "story": null,
   "priority": 10,
+  "thumb": "perfume:40816",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3010,6 +3331,7 @@
   "status": "backlog",
   "story": null,
   "priority": 12,
+  "thumb": "icon:layer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3027,6 +3349,7 @@
   "status": "backlog",
   "story": null,
   "priority": 12,
+  "thumb": "icon:layer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3044,6 +3367,7 @@
   "status": "backlog",
   "story": null,
   "priority": 12,
+  "thumb": "icon:layer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3061,6 +3385,7 @@
   "status": "backlog",
   "story": null,
   "priority": 12,
+  "thumb": "icon:layer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3078,6 +3403,7 @@
   "status": "backlog",
   "story": null,
   "priority": 12,
+  "thumb": "icon:layer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3095,6 +3421,7 @@
   "status": "backlog",
   "story": null,
   "priority": 12,
+  "thumb": "icon:layer",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3112,6 +3439,7 @@
   "status": "backlog",
   "story": null,
   "priority": 13,
+  "thumb": "icon:arabia",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3129,6 +3457,7 @@
   "status": "backlog",
   "story": null,
   "priority": 13,
+  "thumb": "icon:arabia",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3146,6 +3475,7 @@
   "status": "backlog",
   "story": null,
   "priority": 13,
+  "thumb": "icon:arabia",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3163,6 +3493,7 @@
   "status": "backlog",
   "story": null,
   "priority": 13,
+  "thumb": "icon:arabia",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3180,6 +3511,7 @@
   "status": "backlog",
   "story": null,
   "priority": 13,
+  "thumb": "icon:arabia",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3197,6 +3529,7 @@
   "status": "backlog",
   "story": null,
   "priority": 13,
+  "thumb": "icon:arabia",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3214,6 +3547,7 @@
   "status": "backlog",
   "story": null,
   "priority": 13,
+  "thumb": "icon:arabia",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
@@ -3231,6 +3565,169 @@
   "status": "backlog",
   "story": null,
   "priority": 13,
+  "thumb": "icon:arabia",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-01",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 1,
+  "title": "Open House",
+  "hook": "What if Stronger With You Intensely was a three-story house?",
+  "angle": "The same generated outside shot every episode, then we walk in: ground floor = top notes, stairs = heart, top floors = base. Each floor an over-the-top room of its notes (generated images + a video model for the walk-throughs, three.js where it helps). Pilot: Stronger With You Intensely.",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:open-house",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-02",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 2,
+  "title": "The Bouncer",
+  "hook": "Not in here. You'll gas out the squat rack.",
+  "angle": "Our take on 'bad idea to the office': a drawn bouncer at the gym, office or date door turns bottles away with one blunt line each; the last one gets in. Roast the situation, never the perfume.",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:the-bouncer",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-03",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 3,
+  "title": "My tier list",
+  "hook": "S-tier is not what you think.",
+  "angle": "Our taste out loud: a reason for every placement, S-tier saved for last. A low tier means 'not for a 25-year-old' or 'not for this', never trash.",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:my-tier-list",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-04",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 4,
+  "title": "The Lineup",
+  "hook": "Five twins of Sauvage Elixir step forward. Only one walks out clean.",
+  "angle": "Police mini-series: the original is the witness, real Police-brand bottles are the cops, five twins per episode hold a number and get a score out of 10, best twin in the final episode. Sauvage Elixir (24 twins) = ~5 episodes; Erba Pura more. Open: whose scores (owner's nose or 'the community says').",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:the-lineup",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-05",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 5,
+  "title": "Your drink, your perfume",
+  "hook": "If your go-to is an espresso martini, these three are yours.",
+  "angle": "Opens on 'most of what you call taste is smell'; the drink's ingredients lead to the matching perfumes. One drink per episode: espresso martini, mojito, Coke, matcha.",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:your-drink-your-perfume",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-06",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 6,
+  "title": "The Draft",
+  "hook": "You get one shelf, five picks, you're twenty-five. Pick one...",
+  "angle": "Borrowed from the NFL draft: a draft board with player-style cards, our picks opinionated.",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:the-draft",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-07",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 7,
+  "title": "The Skill Tree",
+  "hook": "Wearing Sauvage? Here's your upgrade path.",
+  "angle": "Borrowed from games: starter -> mid-game -> endgame bottles; the app's smells-like shows the branches.",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:the-skill-tree",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-08",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 8,
+  "title": "If it was a car",
+  "hook": "If Sauvage Elixir was a car...",
+  "angle": "Sister to Open House: each note becomes a part of the car, the car's character matches the vibe.",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:if-it-was-a-car",
+  "notes": "",
+  "added_by": "claude",
+  "added": "2026-11-30"
+ },
+ {
+  "id": "FORMAT-09",
+  "series": "format",
+  "series_name": "Formats",
+  "episode": 9,
+  "title": "Rate your signature",
+  "hook": "@you wears Y EDP. Here's the verdict.",
+  "angle": "Reply-to-comment creator format: a quick, cheeky verdict on the wearer's choice; feeds comments into the next video.",
+  "app": "the app feature that fits the format (smells-like, shelf, pyramid)",
+  "cta_word": "the comment prompt of the format",
+  "status": "backlog",
+  "story": null,
+  "priority": 14,
+  "thumb": "icon:rate-your-signature",
   "notes": "",
   "added_by": "claude",
   "added": "2026-11-30"
