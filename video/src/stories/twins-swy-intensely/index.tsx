@@ -24,8 +24,8 @@ export const beats = twinsBeats({
     // beat: love
     { id: 'love',
       bottles: [
-        { id: 52802, x: 540, h: 480, when: { at: 0 }, leave: { cue: 'twenty', offset: -6 } },
-        { id: 45258, x: 350, h: 440, when: { cue: 'twenty', offset: 4 }, label: 'Stronger With You · 2017' },
+        { id: 52802, x: 540, h: 480, when: { at: 0 }, leave: { cue: 'twenty', offset: 8 } },
+        { id: 45258, x: 350, h: 440, when: { cue: 'twenty', offset: 0 }, label: 'Stronger With You · 2017' },
         { id: 45257, x: 730, h: 420, when: { cue: 'partner' }, label: "Because It's You" },
       ],
       lines: [

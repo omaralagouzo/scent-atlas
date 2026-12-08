@@ -1,0 +1,17 @@
+{
+ "_doc": "Media for this episode (most-copied series, 2026-12-08): no clips. @armanibeauty's 2024 Acqua di Giò film is almost all shirtless (rule 18) and its landscape shots are dark black-and-white or show a shirtless figure; the Parfum and product posts are photo posts yt-dlp can't cut. The sea / rock beat uses the Fragrantica sea-notes photo and the Profumo packshot (fimgs). Bottle cutouts: fimgs; CA Perfume from the maker's own image (twins.json image_url). Files are not committed.",
+ "clips": [],
+ "images": [],
+ "photo_sources": [
+  {
+   "file": "../../img/notes/sea-notes.jpg",
+   "source": "fimgs.net sastojci",
+   "credit": "Fragrantica note photo"
+  },
+  {
+   "file": "../../img/p/29727.jpg",
+   "source": "https://fimgs.net/mdimg/perfume/o.29727.jpg",
+   "credit": "Giorgio Armani packshot via Fragrantica"
+  }
+ ]
+}

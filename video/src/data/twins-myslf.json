@@ -1,0 +1,252 @@
+{
+ "generated": "2026-12-08",
+ "catalog_count": 140297,
+ "original": {
+  "id": 84094,
+  "name": "MYSLF Eau de Parfum",
+  "brand": "Yves Saint Laurent",
+  "year": 2023,
+  "gender": "men",
+  "votes": 14319
+ },
+ "gender_rank": 42,
+ "twins": 13,
+ "twin_houses": 12,
+ "twin_countries": 3,
+ "by_country": {
+  "UAE": 10,
+  "USA": 2,
+  "UK": 1
+ },
+ "first_twin_year": 2024,
+ "per_year": {
+  "2024": 9,
+  "2025": 3,
+  "2026": 1
+ },
+ "copied_rank": 63,
+ "more_copied": 62,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 117529,
+  "name": "Magnetiq (Aromatix x French Avenue)",
+  "brand": "Aromatix X French Avenue",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 622,
+  "confidence": "likely"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 107428,
+   "name": "MYSLF L'Absolu",
+   "year": 2025,
+   "twins": 8
+  },
+  {
+   "id": 94983,
+   "name": "MYSLF Le Parfum",
+   "year": 2024,
+   "twins": 3
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 117529,
+   "name": "Magnetiq (Aromatix x French Avenue)",
+   "brand": "Aromatix X French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 622,
+   "confidence": "likely"
+  },
+  {
+   "id": 115530,
+   "name": "La Di Da For Him",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 444,
+   "confidence": "likely"
+  },
+  {
+   "id": 97680,
+   "name": "Itqan Noir",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 438,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 98719,
+   "name": "Dubai Nights Midnight",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 424,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 97915,
+   "name": "Rey",
+   "brand": "MAISON ASRAR",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 265,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 136650,
+   "name": "Fahad",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 162,
+   "confidence": "likely"
+  },
+  {
+   "id": 114783,
+   "name": "Mindset",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 149,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 135356,
+   "name": "One Self",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 31,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 101169,
+   "name": "Champion G.O.A.T",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 27,
+   "confidence": "likely"
+  },
+  {
+   "id": 104428,
+   "name": "Muhareb Night",
+   "brand": "Risala Elite",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 25,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-dua-fragrances-the-dua-brand-true-self",
+   "name": "True Self",
+   "brand": "Dua Fragrances (The Dua Brand)",
+   "country": "USA",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-alt-fragrances-identity",
+   "name": "Identity",
+   "brand": "Alt. Fragrances",
+   "country": "USA",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-the-essence-vault-inspired-by-myself-465",
+   "name": "Inspired By Myself - 465",
+   "brand": "The Essence Vault",
+   "country": "UK",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  98719,
+  97680,
+  114783
+ ]
+}

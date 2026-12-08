@@ -1,0 +1,30 @@
+{
+  "id": "twins-imagination",
+  "title": "Louis Vuitton Imagination",
+  "series": "most-copied",
+  "episode": 13,
+  "made": "2026-12-08",
+  "story": "twins-imagination",
+  "version": "v2",
+  "video": "out/twins-imagination-v2.mp4",
+  "cover": "out/covers/twins-imagination.jpg",
+  "hook": "22 perfumes, all trying to smell like this one bottle.",
+  "caption": "22 perfumes, all trying to smell like this one bottle. It's Louis Vuitton's Imagination: 22 twins, from 18 houses, on 4 continents.\n\nIts perfumer, Jacques Cavallier, grew up in Grasse, the perfume capital of the world, and was working in its perfume factories at 10. Louis Vuitton hired him to build its perfumes from zero, and in 2021 he made this one: citrus and black tea, over ambroxan. In the US, 100 ml is $360, and only Louis Vuitton sells it.\n\nNo wonder the twins came fast: the first landed the same year, and even Zara made one. The twins people reach for most: Al Haramain Amber Oud Aqua Dubai, Jo Milano Game of Spades Full House and, at number one, Arabiyat Prestige Marwa. About $45, an eighth of the price. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume)",
+      "required": false
+    },
+    {
+      "handle": "@noseyourscent",
+      "who": "Nose Your Scent (his store and clone-test clips)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [],
+  "extra": {
+    "notes": "Twins are the researched list (TikTok side-by-sides, clone trackers, dupe rankings, retailers), 22 confirmed or likely, including 4 brands outside our catalogue (Montagne Parfums Imaginary, ALT. Reality, Ard Al Zaafaran's Imagination, North Stag Trois). Podium from noseyourscent's tests (709K and 234K views), Scento, ScentClones, PickMyClone. Price: LV US, Oct 2026. Grasse beat uses jasmine and rose photos (Fragrantica note photos)."
+  }
+}

@@ -1,0 +1,204 @@
+{
+ "generated": "2026-12-08",
+ "catalog_count": 140297,
+ "original": {
+  "id": 29727,
+  "name": "Acqua di Giò Profumo",
+  "brand": "Giorgio Armani",
+  "year": 2015,
+  "gender": "men",
+  "votes": 16550
+ },
+ "gender_rank": 34,
+ "twins": 9,
+ "twin_houses": 9,
+ "twin_countries": 2,
+ "by_country": {
+  "UAE": 7,
+  "USA": 2
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 1,
+  "2021": 3,
+  "2022": 2,
+  "2025": 1,
+  "2026": 1
+ },
+ "copied_rank": 108,
+ "more_copied": 107,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 75471,
+  "name": "Suqraat",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2022,
+  "votes": 1169,
+  "confidence": "confirmed"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 75471,
+   "name": "Suqraat",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 1169,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 92629,
+   "name": "Jorge di Profumo",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 656,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 67145,
+   "name": "Jazzab Silver",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 388,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 111001,
+   "name": "Aqua Oud",
+   "brand": "Ahmed Al Maghribi",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 211,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 138751,
+   "name": "Odyssey Nexus",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 100,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 115541,
+   "name": "Raees Luxury Edition",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 65,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 107463,
+   "name": "Aqua de Classic Profumo",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 27,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 86311,
+   "name": "Intuition Vision",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "votes": 7,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-ca-perfume-aqua-di-giorgi-profumo",
+   "name": "Aqua Di Giorgi Profumo",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  92629,
+  75471,
+  111001
+ ]
+}

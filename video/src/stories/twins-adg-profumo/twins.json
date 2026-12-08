@@ -1,0 +1,100 @@
+{
+ "from": "adgp-use.json",
+ "twins": [
+  {
+   "id": 92629,
+   "name": "Jorge di Profumo",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://dupeluxe.pages.dev/perfume-dupes/acqua-di-gio-profumo/"
+  },
+  {
+   "id": 75471,
+   "name": "Suqraat",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=P0a6791QmLs"
+  },
+  {
+   "id": 111001,
+   "name": "Aqua Oud",
+   "brand": "Ahmed Al Maghribi",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://emiratesoud.co.uk/cdn/shop/files/Aqua-Oud-Perfume-90ml-EDP-Ahmed-Al-Maghribi-182838149.png",
+   "source": "https://emiratesoud.co.uk/products/aqua-oud-ahmed-al-maghribi"
+  },
+  {
+   "id": 107463,
+   "name": "Aqua de Classic Profumo",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://husainfragrance.co.za/products/aqua-de-classic-profumo-by-fragrance-world-inspired-by-acqua-di-gio-profumo-giorgio-armani"
+  },
+  {
+   "id": 115541,
+   "name": "Raees Luxury Edition",
+   "brand": "Arabiyat Prestige (My Perfumes)",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/en/products/raees-luxury-edition-arabiyat-prestige-mpf-180ml-muestra-10-ml"
+  },
+  {
+   "id": 67145,
+   "name": "Jazzab Silver",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/jazzab-silver/reviews/387523"
+  },
+  {
+   "id": 138751,
+   "name": "Odyssey Nexus",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.parfumo.com/Perfumes/Armaf/odyssey-nexus/reviews/710300"
+  },
+  {
+   "id": 86311,
+   "name": "Intuition Vision",
+   "brand": "Dua Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://theduabrand.com/cdn/shop/files/intuition-vision-front-revamp-2026_be54e065-8c52-48a2-b672-408e6735bba4.webp?v=1772205661&width=1445",
+   "source": "https://theduabrand.com/products/intuition-vision"
+  },
+  {
+   "id": "x-ca-perfume-aqua-di-giorgi-profumo",
+   "name": "Aqua Di Giorgi Profumo",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://caperfume.com/cdn/shop/files/best_aqua_di_giorgi_profumo_perfume_for_men_1_fd058f5d-8511-470c-b3ee-95dba739637f.jpg?v=1773821831&width=600",
+   "source": "https://caperfume.com/pages/inspired-by/giorgio-armani-acqua-di-gio-profumo"
+  }
+ ],
+ "top3": [
+  92629,
+  75471,
+  111001
+ ]
+}

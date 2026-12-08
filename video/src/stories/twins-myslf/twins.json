@@ -1,0 +1,140 @@
+{
+ "from": "myslf-use.json",
+ "twins": [
+  {
+   "id": 98719,
+   "name": "Dubai Nights Midnight",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@gusfragrances/video/7518521527868869901"
+  },
+  {
+   "id": 97680,
+   "name": "Itqan Noir",
+   "brand": "Zimaya (Afnan)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.scentmetric.com/cologne/ysl-myslf/"
+  },
+  {
+   "id": 114783,
+   "name": "Mindset",
+   "brand": "Maison Alhambra (Lattafa)",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.scento.com/blog/best-ysl-myslf-dupes"
+  },
+  {
+   "id": 135356,
+   "name": "One Self",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/en/products/one-self-fragrance-world-100ml"
+  },
+  {
+   "id": 97915,
+   "name": "Rey",
+   "brand": "Maison Asrar",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://emiratesoud.co.uk/products/rey-maison-asrar"
+  },
+  {
+   "id": 115530,
+   "name": "La Di Da For Him",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://arabicparfums.com/en/products/la-di-da-for-him-arabiyat"
+  },
+  {
+   "id": 117529,
+   "name": "Magnetiq (Aromatix x French Avenue)",
+   "brand": "French Avenue (Fragrance World)",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://boozyshop.com/products/french-avenue-aromatix-magnetiq-eau-de-parfum"
+  },
+  {
+   "id": 104428,
+   "name": "Muhareb Night",
+   "brand": "Risala Elite",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://emiratesoud.co.uk/products/muhareb-night-risala-elite"
+  },
+  {
+   "id": 101169,
+   "name": "Champion G.O.A.T",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://scentverdict.com/perfume/fragrance-world-champion-goat-eau-de-parfum"
+  },
+  {
+   "id": "x-dua-fragrances-the-dua-brand-true-self",
+   "name": "True Self",
+   "brand": "Dua Fragrances (The Dua Brand)",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://theduabrand.com/cdn/shop/files/true-self-revamp-front-2026_950a79c0-ba13-419b-b882-4104cc4aec45.webp?v=1772203331&width=2048",
+   "source": "https://theduabrand.com/products/true-self"
+  },
+  {
+   "id": "x-alt-fragrances-identity",
+   "name": "Identity",
+   "brand": "Alt. Fragrances",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://altfragrances.com/cdn/shop/files/Identity_324.png?v=1765208386",
+   "source": "https://altfragrances.com/products/identity"
+  },
+  {
+   "id": 136650,
+   "name": "Fahad",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "likely",
+   "image_url": "https://imagedelivery.net/dTnWiVKich4PS2lEWud18g/fahad-lattafa-bottle-20261024/public",
+   "source": "https://www.scento.com/blog/best-ysl-myslf-dupes"
+  },
+  {
+   "id": "x-the-essence-vault-inspired-by-myself-465",
+   "name": "Inspired By Myself - 465",
+   "brand": "The Essence Vault",
+   "country": "UK",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://www.theessencevault.co.uk/cdn/shop/files/30ml_Normal_465.png?v=1746521615&width=2048",
+   "source": "https://www.theessencevault.co.uk/products/inspired-by-myself-465"
+  }
+ ],
+ "top3": [
+  98719,
+  97680,
+  114783
+ ]
+}

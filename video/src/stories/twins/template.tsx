@@ -27,7 +27,7 @@ const fmt = (n: number) => n.toLocaleString('en-US')
 
 export const COUNTRY: Record<string, [number, number]> = {
   UAE: [25.2, 55.27], UK: [51.5, -0.13], Spain: [40.42, -3.7], Brazil: [-23.55, -46.63], USA: [40.71, -74], Pakistan: [24.86, 67.0], France: [48.86, 2.35],
-  Italy: [45.46, 9.19], Poland: [52.23, 21.01], 'Arabia saudi': [24.71, 46.68], India: [19.08, 72.88], Sweden: [59.33, 18.07],
+  Italy: [45.46, 9.19], Poland: [52.23, 21.01], 'Arabia saudi': [24.71, 46.68], India: [19.08, 72.88], Sweden: [59.33, 18.07], Australia: [-33.87, 151.21],
 }
 const COUNTRY_NAME: Record<string, string> = { 'Arabia saudi': 'Saudi Arabia' }
 

@@ -1,0 +1,25 @@
+{
+  "id": "twins-adg-profumo",
+  "title": "Acqua di Giò Profumo",
+  "series": "most-copied",
+  "episode": 14,
+  "made": "2026-12-08",
+  "story": "twins-adg-profumo",
+  "version": "v1",
+  "video": "out/twins-adg-profumo-v1.mp4",
+  "cover": "out/covers/twins-adg-profumo.jpg",
+  "hook": "9 perfumes, all trying to bring back this one bottle.",
+  "caption": "9 perfumes, all trying to bring back this one bottle. It's Armani's Acqua di Giò Profumo: 9 twins, from 9 houses, in 2 countries.\n\nIn 2015 Armani wanted a darker Acqua di Giò: sea waves crashing into black volcanic rock. Even the bottle looks like the rock. Alberto Morillas, who made the 1996 original, made this one too: sea notes and bergamot on top, incense and patchouli underneath.\n\nThen Armani discontinued it. In 2023, Acqua di Giò Parfum took its place, by the same perfumer. So which twins keep Profumo alive? Ahmed Al Maghribi Aqua Oud, Lattafa Suqraat and, at number one, Maison Alhambra Jorge di Profumo, about $20. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@armanibeauty",
+      "who": "Armani Beauty (the perfume)",
+      "required": false
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [],
+  "extra": {
+    "notes": "Owner asked for actual twins, not note matches: 9 twins that reviewers, retailers or the maker call Profumo twins. Left out: note-only matches nobody calls a twin (GT For Men, Thera Malta), the standard Raees (a Profondo twin), weak 'likely's. No clips: Armani's 2024 film is almost all shirtless (modesty rule)."
+  }
+}

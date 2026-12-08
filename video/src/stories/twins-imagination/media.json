@@ -1,0 +1,15 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-08): @noseyourscent TikTok clips (an LV store visit; his Imagination clone test), credited on screen with the handle, re-fetched by scripts/fetch_media.py. Grasse beat: Fragrantica note photos (jasmine, rose: Grasse's flowers) because Wikimedia rate-limits this host and LV's own feed has no Cavallier clip. Bottle cutouts: fimgs, plus maker images for twins outside the catalogue (twins.json image_url); Lattafa Art of Arabia I from Lattafa's shop image (the fimgs photo cut badly); North Stag Trois cropped out of the brand's lifestyle shot. Files are not committed.",
+ "clips": [
+  {"id": "im-counter", "url": "https://www.tiktok.com/@noseyourscent/video/7593890157862980877", "start": 8.1, "dur": 2.0, "credit": "@noseyourscent"},
+  {"id": "im-hand", "url": "https://www.tiktok.com/@noseyourscent/video/7593890157862980877", "start": 15.8, "dur": 2.0, "credit": "@noseyourscent"},
+  {"id": "im-pair", "url": "https://www.tiktok.com/@noseyourscent/video/7593890157862980877", "start": 26.2, "dur": 2.5, "credit": "@noseyourscent"},
+  {"id": "im-four", "url": "https://www.tiktok.com/@noseyourscent/video/7516661891104623903", "start": 0.3, "dur": 2.5, "credit": "@noseyourscent"}
+ ],
+ "images": [],
+ "photo_sources": [
+  {"file": "../../img/notes/jasmine.jpg", "source": "fimgs.net sastojci", "credit": "Fragrantica note photo"},
+  {"file": "../../img/notes/rose.jpg", "source": "https://fimgs.net/mdimg/sastojci/o.105.jpg", "credit": "Fragrantica note photo"},
+  {"file": "../../img/p/92423.jpg", "source": "https://cdn.shopify.com/s/files/1/0754/4936/8799/files/1_5bb4bd58-0439-4a3c-a465-7f3e196ad727.png", "credit": "Lattafa"}
+ ]
+}

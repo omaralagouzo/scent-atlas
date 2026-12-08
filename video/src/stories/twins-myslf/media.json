@@ -1,0 +1,28 @@
+{
+ "_doc": "Third-party media for this episode (most-copied series, 2026-12-08): @yslbeauty TikTok clips, credited on screen with the handle, re-fetched by scripts/fetch_media.py. Bottle cutouts: fimgs, plus maker images for twins outside the catalogue (twins.json image_url). Files are not committed. Left out: the holiday stack clip (text overlay) and the L'Absolu interview (overlays, a flanker).",
+ "clips": [
+  {
+   "id": "ms-spotted",
+   "url": "https://www.tiktok.com/@yslbeauty/video/7528053199719157014",
+   "start": 3.2,
+   "dur": 2.6,
+   "credit": "@yslbeauty"
+  },
+  {
+   "id": "ms-butler-a",
+   "url": "https://www.tiktok.com/@yslbeauty/video/7541446184846544150",
+   "start": 8.2,
+   "dur": 2.2,
+   "credit": "@yslbeauty"
+  },
+  {
+   "id": "ms-butler-b",
+   "url": "https://www.tiktok.com/@yslbeauty/video/7541446184846544150",
+   "start": 16.0,
+   "dur": 2.5,
+   "credit": "@yslbeauty"
+  }
+ ],
+ "images": [],
+ "photo_sources": []
+}

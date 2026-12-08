@@ -13,9 +13,13 @@ import lme from '../data/twins-le-male-elixir.json'
 import layton from '../data/twins-layton.json'
 import tygar from '../data/twins-tygar.json'
 import yslY from '../data/twins-ysl-y.json'
+import swyi from '../data/twins-swy-intensely.json'
+import imagination from '../data/twins-imagination.json'
+import adgProfumo from '../data/twins-adg-profumo.json'
+import myslf from '../data/twins-myslf.json'
 import mostCopied from '../data/most-copied.json'
 
-type TwinsData = { original: { id: number; name: string; votes: number }; twins: number; twin_list: { id: number }[]; top_twin: { id: number; name: string; votes: number }; top_twin_beats_original: boolean }
+type TwinsData = { original: { id: number; name: string; votes: number }; twins: number; twin_list: { id: number | string }[]; top_twin: { id: number; name: string; votes: number }; top_twin_beats_original: boolean }
 
 const NOSE = 'Behind the Nose'
 const TWINS = 'The most-copied'
@@ -90,6 +94,10 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-layton': twins(layton as TwinsData, 9),
   'twins-tygar': twins(tygar as TwinsData, 10),
   'twins-ysl-y': twins(yslY as TwinsData, 11),
+  'twins-swy-intensely': twins(swyi as TwinsData, 12),
+  'twins-imagination': twins(imagination as TwinsData, 13),
+  'twins-adg-profumo': twins(adgProfumo as TwinsData, 14, `${adgProfumo.twins} perfumes\nbring *this one* back`),
+  'twins-myslf': twins(myslf as TwinsData, 15),
 
   // ---------------------------------------------------------------------------------------- standalones
   'most-copied': {
