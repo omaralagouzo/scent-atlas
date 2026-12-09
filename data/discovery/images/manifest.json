@@ -298,5 +298,30 @@
   "key": "osmaperfumes|amalfi|edp",
   "file": "osma-perfumes-amalfi-cutout.webp",
   "source": "https://cdn.files.salla.network/products/465941588/29dcd15a-7675-40f0-a2bd-64ea62bfb68c_900x900.webp"
+ },
+ {
+  "key": "futurestyle|jannat khamrah|edp",
+  "file": "future-style-jannat-khamrah.webp",
+  "source": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_Khamrah_50_ML_Bottle.jpg"
+ },
+ {
+  "key": "futurestyle|al jannat mawa|edp",
+  "file": "future-style-jannat-al-mawa.webp",
+  "source": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_al_mawa_50ML_bottle.jpg"
+ },
+ {
+  "key": "futurestyle|al firdous jannat|edp",
+  "file": "future-style-jannat-al-firdous.webp",
+  "source": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_Al_firdous_bottle.jpg"
+ },
+ {
+  "key": "futurestyle|gold jannat|edp",
+  "file": "future-style-jannat-gold.webp",
+  "source": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_Gold_bottle_50ml.jpg"
+ },
+ {
+  "key": "futurestyle|jannat legend musk|edp",
+  "file": "future-style-jannat-legend-musk.webp",
+  "source": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_Legend_Musk_50_ML_bottle.jpg"
  }
 ]
