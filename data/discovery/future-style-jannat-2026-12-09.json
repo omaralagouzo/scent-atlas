@@ -1,0 +1,314 @@
+[
+ {
+  "brand": "Future Style",
+  "name": "Jannat Khamrah",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2025-12",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Fruity Notes",
+    "Spices"
+   ],
+   "middle": [
+    "Vanilla",
+    "Amber",
+    "Cinnamon"
+   ],
+   "base": [
+    "Woody Notes"
+   ],
+   "general": []
+  },
+  "family": "Amber Spicy",
+  "description": "A sweet, spiced vanilla scent with cinnamon and amber over a warm woody base, cosy and long-lasting.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_Khamrah_50_ML_Bottle.jpg",
+  "official_url": "https://www.futurestyleperfumes.com/products/jannat-khamrah-perfume-50ml",
+  "sources": [
+   {
+    "url": "https://www.futurestyleperfumes.com/products/jannat-khamrah-perfume-50ml",
+    "title": "Future Style Perfumes official store: Jannat Khamrah Eau de Parfum 50ml",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.futurestyleperfumes.com/collections/jannat-collection",
+    "title": "Future Style Perfumes: Jannat Collection (5 perfumes)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.6,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "Jannat Collection by Future Style (UAE; maker of Hamdaan, already in the catalogue), 50 ml EDP. Release: on the brand's store since 2025-12-27; not on Fragrantica yet. No perfumer named. Image: the brand's bottle photo, centred on white. Official notes are partly generic ('sweet fruity accords, spices', base 'woody notes, oriental touch'); 'oriental touch' left out as it names no material."
+ },
+ {
+  "brand": "Future Style",
+  "name": "Jannat Al Mawa",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2025-12",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Lavender",
+    "Mandarin Orange",
+    "Blackcurrant"
+   ],
+   "middle": [
+    "Jasmine",
+    "Orange Blossom"
+   ],
+   "base": [
+    "Vanilla",
+    "Cedarwood",
+    "Ambergris"
+   ],
+   "general": []
+  },
+  "family": "Floral, Amber",
+  "description": "A floral vanilla with lavender, orange blossom and jasmine settling on warm vanilla and cedar.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_al_mawa_50ML_bottle.jpg",
+  "official_url": "https://www.futurestyleperfumes.com/products/jannat-al-mawa-perfume-50ml",
+  "sources": [
+   {
+    "url": "https://www.futurestyleperfumes.com/products/jannat-al-mawa-perfume-50ml",
+    "title": "Future Style Perfumes official store: Jannat Al Mawa Eau de Parfum 50ml",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.futurestyleperfumes.com/collections/jannat-collection",
+    "title": "Future Style Perfumes: Jannat Collection (5 perfumes)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.6,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "Jannat Collection by Future Style (UAE; maker of Hamdaan, already in the catalogue), 50 ml EDP. Release: on the brand's store since 2025-12-27; not on Fragrantica yet. No perfumer named. Image: the brand's bottle photo, centred on white."
+ },
+ {
+  "brand": "Future Style",
+  "name": "Jannat Al Firdous",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2025-12",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pear",
+    "Lychee",
+    "Grapefruit"
+   ],
+   "middle": [
+    "Turkish Rose",
+    "Vanilla",
+    "Incense"
+   ],
+   "base": [
+    "Amber",
+    "Oud",
+    "Woody Notes"
+   ],
+   "general": []
+  },
+  "family": "Floral Rose",
+  "description": "A juicy lychee and Turkish rose scent with vanilla and incense over amber and oud, rich and feminine.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_Al_firdous_bottle.jpg",
+  "official_url": "https://www.futurestyleperfumes.com/products/jannat-al-firdous-perfume-50ml",
+  "sources": [
+   {
+    "url": "https://www.futurestyleperfumes.com/products/jannat-al-firdous-perfume-50ml",
+    "title": "Future Style Perfumes official store: Jannat Al Firdous Eau de Parfum 50ml",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.futurestyleperfumes.com/collections/jannat-collection",
+    "title": "Future Style Perfumes: Jannat Collection (5 perfumes)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.6,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "Jannat Collection by Future Style (UAE; maker of Hamdaan, already in the catalogue), 50 ml EDP. Release: on the brand's store since 2025-12-27; not on Fragrantica yet. No perfumer named. Image: the brand's bottle photo, centred on white."
+ },
+ {
+  "brand": "Future Style",
+  "name": "Jannat Gold",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2025-12",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Sweet Pea",
+    "Bergamot",
+    "Mandarin Orange"
+   ],
+   "middle": [
+    "Geranium",
+    "Freesia",
+    "Rose",
+    "Quince"
+   ],
+   "base": [
+    "Patchouli",
+    "Damask Rose",
+    "Woody Notes"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A bright floral citrus with sweet pea, freesia and rose over patchouli, modern and fresh.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_Gold_bottle_50ml.jpg",
+  "official_url": "https://www.futurestyleperfumes.com/products/jannat-gold-perfume-50ml",
+  "sources": [
+   {
+    "url": "https://www.futurestyleperfumes.com/products/jannat-gold-perfume-50ml",
+    "title": "Future Style Perfumes official store: Jannat Gold Eau de Parfum 50ml",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.futurestyleperfumes.com/collections/jannat-collection",
+    "title": "Future Style Perfumes: Jannat Collection (5 perfumes)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.6,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "Jannat Collection by Future Style (UAE; maker of Hamdaan, already in the catalogue), 50 ml EDP. Release: on the brand's store since 2025-12-27; not on Fragrantica yet. No perfumer named. Image: the brand's bottle photo, centred on white."
+ },
+ {
+  "brand": "Future Style",
+  "name": "Jannat Legend Musk",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2025-12",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Musk"
+   ],
+   "middle": [
+    "Amber",
+    "Woody Notes"
+   ],
+   "base": [
+    "Oud"
+   ],
+   "general": []
+  },
+  "family": "Amber Woody",
+  "description": "Clean musk, warm amber and soft woods over a rich oud base, an easy everyday musk-oud.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0573/1273/9413/files/Jannat_Legend_Musk_50_ML_bottle.jpg",
+  "official_url": "https://www.futurestyleperfumes.com/products/jannat-legend-musk-perfume-50ml",
+  "sources": [
+   {
+    "url": "https://www.futurestyleperfumes.com/products/jannat-legend-musk-perfume-50ml",
+    "title": "Future Style Perfumes official store: Jannat Legend Musk Eau de Parfum 50ml",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.futurestyleperfumes.com/collections/jannat-collection",
+    "title": "Future Style Perfumes: Jannat Collection (5 perfumes)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.6,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.95
+  },
+  "comment": "Jannat Collection by Future Style (UAE; maker of Hamdaan, already in the catalogue), 50 ml EDP. Release: on the brand's store since 2025-12-27; not on Fragrantica yet. No perfumer named. Image: the brand's bottle photo, centred on white. Official notes are general ('fresh musky accords', 'warm amber, soft woods', 'rich oud, oriental touch'); entered as Musk / Amber, Woody Notes / Oud."
+ }
+]

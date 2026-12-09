@@ -1,0 +1,3352 @@
+[
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Cruise",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Blackcurrant",
+    "Pink Pepper"
+   ],
+   "middle": [
+    "Peach",
+    "White Flowers",
+    "Saffron",
+    "Leather"
+   ],
+   "base": [
+    "Vetiver",
+    "Sandalwood",
+    "Vanilla",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Woody Fruity",
+  "description": "A fruity leather scent for men: cassis and pink pepper over peach, saffron and soft leather, drying down to Haitian vetiver, sandalwood and vanilla.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/Cruise-1-min.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/cruise/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/cruise/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Cruise",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/cruise",
+    "title": "Parfumo: Riiffs Cruise",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-cruise-by-riiffs-eau-de-parfum-spray-3-4-oz-for-men",
+    "title": "Nearstore: Riiffs Cruise EDP 100 ml for men",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.8
+  },
+  "comment": "Older Riiffs men's EDP, listed on riiffsperfumes.com (currently out of stock there, so possibly discontinued) and on Parfumo (year unknown). Notes from the official page (cassis = Blackcurrant). Concentration from US retailer listings (100 ml EDP). No release year found anywhere."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Arizona Rouge",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mandarin Orange",
+    "Bergamot",
+    "Ginger"
+   ],
+   "middle": [
+    "Orange Blossom",
+    "Gardenia"
+   ],
+   "base": [
+    "Vanilla",
+    "Tonka Bean",
+    "Musk",
+    "Sandalwood",
+    "Oakmoss"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A warm white-floral for women: mandarin, bergamot and ginger open onto orange blossom and gardenia, resting on vanilla, tonka and sandalwood.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/1-min-13.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/arizona-rouge/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/arizona-rouge/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Arizona Rouge",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/arizona-rouge",
+    "title": "Parfumo: Riiffs Arizona Rouge",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/fxp5587989",
+    "title": "Nearstore: Arizona Rouge by Riiffs EDP 100 ml for women",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.8
+  },
+  "comment": "On riiffsperfumes.com (out of stock there, likely discontinued) and Parfumo (year unknown). Notes and image from the official page; EDP 100 ml per US retailers. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Ventura Blanc",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Frangipani",
+    "Ylang-Ylang",
+    "White Flowers"
+   ],
+   "middle": [
+    "Musk",
+    "Amber"
+   ],
+   "base": [
+    "Cashmeran",
+    "Vanilla",
+    "Cedar"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A soft white-floral for women built on frangipani and ylang-ylang, warmed by musk, amber, cashmeran and vanilla.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/1-min-16.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/ventura-blanc/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/ventura-blanc/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Ventura Blanc",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/ventura-blanc",
+    "title": "Parfumo: Riiffs Ventura Blanc",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-ventura-blanc-by-riiffs-eau-de-parfum-spray-3-4-oz-for-women",
+    "title": "Nearstore: Riiffs Ventura Blanc EDP 100 ml for women",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.8
+  },
+  "comment": "On riiffsperfumes.com (in stock) and Parfumo (year unknown); official and Parfumo note pyramids agree. EDP 100 ml per retailers (note: Nearstore's own note list is generic/AI-written and was ignored). No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Infamous",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Pineapple",
+    "Mandarin Orange"
+   ],
+   "middle": [
+    "Marine Notes",
+    "Patchouli",
+    "Amber"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Cedarwood",
+    "Moss"
+   ],
+   "general": []
+  },
+  "family": "Aromatic Aquatic",
+  "description": "A fresh fruity-marine scent for men: pineapple and citrus over a sea-breeze patchouli heart, finished with vanilla, musk, cedar and moss.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/1-min-20.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/infamous/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/infamous/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Infamous",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Infamous",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/infamous",
+    "title": "Parfumo: Riiffs Infamous",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.7,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.85
+  },
+  "comment": "Official store (out of stock) and 2024 trade catalogue (masculine range). Notes conflict: official page lists pineapple/marine/patchouli/vanilla (used here); the 2024 catalogue lists sea notes, grapefruit, mandarin / jasmine, laurel / patchouli, guaiac, moss. Bottle label reads 'Eau de Parfum'. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Seduction",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pomegranate"
+   ],
+   "middle": [
+    "White Flowers"
+   ],
+   "base": [
+    "Woody Notes"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A simple fruity floral for women: juicy pomegranate over a white-flower heart on a light woody base.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/1-11-scaled.webp",
+  "official_url": "https://www.riiffsperfumes.com/product/seduction/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/seduction/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Seduction",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/seduction",
+    "title": "Parfumo: Riiffs Seduction",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.95,
+   "concentration": 0.6
+  },
+  "comment": "On riiffsperfumes.com (out of stock, probably discontinued) and Parfumo (year unknown); notes agree. Bottle reads 'Seduction for Women'. Concentration assumed EDP like the rest of this older 7,000-AED-tier range, not stated explicitly. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Cecile Rouge",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Rose",
+    "Oakmoss",
+    "Patchouli"
+   ],
+   "middle": [
+    "Bergamot",
+    "Amber"
+   ],
+   "base": [
+    "Cedar",
+    "Sandalwood"
+   ],
+   "general": []
+  },
+  "family": "Chypre Floral",
+  "description": "A rosy chypre for women with oakmoss and patchouli, softened by amber and finished with cedar and sandalwood.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/1-4-scaled.webp",
+  "official_url": "https://www.riiffsperfumes.com/product/cecile-rouge/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/cecile-rouge/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Cecile Rouge",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Cecile",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/cecile-rouge",
+    "title": "Parfumo: Riiffs Cecile Rouge",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-cecile-rouge-by-riiffs-eau-de-parfum-spray-2-7-oz-for-women",
+    "title": "Nearstore: Riiffs Cecile Rouge EDP 80 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.8
+  },
+  "comment": "Official store (in stock) + 2024 trade catalogue (called just 'Cecile' there, same notes) + Parfumo. Sold as 80 ml EDP per US retailers. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Krystle",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Citron",
+    "Bergamot"
+   ],
+   "middle": [
+    "Ginger",
+    "Neroli"
+   ],
+   "base": [
+    "Black Tea",
+    "Ambroxan"
+   ],
+   "general": []
+  },
+  "family": "Citrus Aromatic",
+  "description": "A bright citrus-tea scent: citron and Calabrian bergamot, a ginger and Tunisian neroli heart, and a dry base of Chinese black tea and ambroxan.",
+  "image_url": "https://media.parfumo.com/perfumes/8f/8f948f-krystle-riiffs_1200.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/krystle/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/krystle/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Krystle",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Krystle",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/krystle",
+    "title": "Parfumo: Riiffs Krystle",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.5,
+   "concentration": 0.5
+  },
+  "comment": "Official store (out of stock) + 2024 trade catalogue (unisex section) + Parfumo. Gender conflict: store files it under men, catalogue unisex, Parfumo women. Official copy calls it 'an intensified version of Ardor' (cf. catalogue's Ardor Intensive). Image: Parfumo bottle shot (official one is only 378 px). Concentration not stated; EDP assumed. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Amora de Femme",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pear",
+    "Bergamot"
+   ],
+   "middle": [
+    "Tonka Bean",
+    "Leather"
+   ],
+   "base": [
+    "Musk",
+    "Vanilla",
+    "Cedarwood"
+   ],
+   "general": []
+  },
+  "family": "Amber Floral",
+  "description": "A soft, sweet scent for women: pear and bergamot over tonka and a touch of leather, on musk, vanilla and cedar.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/1-1-scaled.webp",
+  "official_url": "https://www.riiffsperfumes.com/product/amora-de-femme/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/amora-de-femme/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Amora De Femme",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/amora-de-femme",
+    "title": "Parfumo: Riiffs Amora de Femme",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.95,
+   "concentration": 0.6
+  },
+  "comment": "On riiffsperfumes.com (in stock) and Parfumo (year unknown). Note: the official store also has a second, mis-titled page 'Amora de feme' (slug milena-extreme) that is really Milena Extreme. Concentration assumed EDP. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Milena Extreme",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Passion Fruit",
+    "Peach",
+    "Raspberry",
+    "Pear",
+    "Blackcurrant"
+   ],
+   "middle": [
+    "Lily of the Valley"
+   ],
+   "base": [
+    "Musk",
+    "Vanilla",
+    "Sandalwood",
+    "Patchouli",
+    "Heliotrope"
+   ],
+   "general": []
+  },
+  "family": "Chypre Fruity",
+  "description": "A juicy fruity chypre: passion fruit, peach, pear and raspberry over lily of the valley, on vanilla, sandalwood, patchouli and heliotrope.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/1-1.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/milena-extreme/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/milena-extreme/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Milena Extreme (page mis-titled 'Amora de feme')",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Milena",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/milena-extreme",
+    "title": "Parfumo: Riiffs Milena Extreme",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/milena-extreme-riffs",
+    "title": "Arabic Parfums: Milena Extreme RIIFFS 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.75,
+   "concentration": 0.75
+  },
+  "comment": "Official store page slug is milena-extreme (title wrongly 'Amora de feme'), bottle reads 'Milena Extreme'. Notes merged from official page, 2024 catalogue and Parfumo (all consistent). Gender: official/Parfumo/catalogue say women; Arabic Parfums says unisex, Nearstore men. EDP per US retailers. Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Mon Lumière",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Coffee",
+    "Lemon"
+   ],
+   "middle": [
+    "Almond",
+    "Jasmine"
+   ],
+   "base": [
+    "Sandalwood",
+    "Vanilla",
+    "Patchouli",
+    "Amber",
+    "Musk",
+    "Tonka Bean"
+   ],
+   "general": []
+  },
+  "family": "Amber Floral",
+  "description": "A gourmand floral for women: coffee and lemon open onto almond and jasmine, settling into vanilla, sandalwood, amber and tonka.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/MON-LUMIERE-1-min.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/mon-lumiere-2/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/mon-lumiere-2/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Mon Lumiere",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/mon-lumiere",
+    "title": "Parfumo: Riiffs Mon Lumiere",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.fragrancex.com/products/riiffs/riiffs-mon-lumiere-perfume",
+    "title": "FragranceX: Riiffs Mon Lumiere (seen in search results; sold out)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.8
+  },
+  "comment": "Official store (out of stock, likely discontinued) and Parfumo (spelled 'Mon Lumière', year unknown). EDP per FragranceX/perfume.com search listings. Notes from the official page. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Incense Gold",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Saffron",
+    "Rose"
+   ],
+   "middle": [
+    "Gourmand Notes",
+    "Incense"
+   ],
+   "base": [
+    "Amber",
+    "Vanilla",
+    "Woody Notes"
+   ],
+   "general": []
+  },
+  "family": "Amber Spicy",
+  "description": "A warm saffron-rose incense with a gourmand touch, drying down to amber, vanilla and woods.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/INCENCE-GOLD-1-min.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/incense-gold/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/incense-gold/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Incense Gold",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/incense-gold",
+    "title": "Parfumo: Riiffs Incense Gold",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://scentadvice.com/incense-gold-riiffs/",
+    "title": "ScentAdvice: Incense Gold Riiffs",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/fxp57645",
+    "title": "Nearstore: Incense Gold by Riiffs EDP 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.85,
+   "concentration": 0.8
+  },
+  "comment": "Official store (unisex, out of stock) + Parfumo (one of the brand's more-rated older scents) + ScentAdvice. EDP 100 ml per US retailers. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Forever Absolu",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Grapefruit",
+    "Bergamot"
+   ],
+   "middle": [
+    "Lavender",
+    "Saffron",
+    "Praline"
+   ],
+   "base": [
+    "Ambergris",
+    "Oakmoss",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Aromatic Fougère",
+  "description": "A sweet aromatic fougère: grapefruit and bergamot, a lavender-saffron-praline heart, and a base of ambergris, oakmoss and musk.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/1-min-32.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/forever-absolu/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/forever-absolu/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Forever Absolu",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Forever Absolu",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/forever-absolu",
+    "title": "Parfumo: Riiffs Forever Absolu",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.75,
+   "concentration": 0.6
+  },
+  "comment": "Official store (men's section, in stock) + 2024 trade catalogue (placed in the unisex section; notes match minus ambergris) + Parfumo. Concentration not stated; EDP assumed. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Dominant",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Marine Notes",
+    "Grapefruit"
+   ],
+   "middle": [
+    "Bay Leaf",
+    "Jasmine"
+   ],
+   "base": [
+    "Ambergris",
+    "Patchouli",
+    "Oakmoss"
+   ],
+   "general": []
+  },
+  "family": "Aromatic Aquatic",
+  "description": "A fresh marine scent for men: sea notes and grapefruit over bay leaf and jasmine, with an ambergris, patchouli and oakmoss base.",
+  "image_url": "https://www.riiffsperfumes.com/wp-content/uploads/2024/02/Dominant-Pour-Homme-1-min.jpg",
+  "official_url": "https://www.riiffsperfumes.com/product/dominant-2/",
+  "sources": [
+   {
+    "url": "https://www.riiffsperfumes.com/product/dominant-2/",
+    "title": "RiiFFS official store (riiffsperfumes.com): Dominant",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/dominant",
+    "title": "Parfumo: Riiffs Dominant",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.6
+  },
+  "comment": "Official store (in stock) and Parfumo (year unknown); notes agree. Bottle label reads 'Dominant pour Homme'. Concentration assumed EDP. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Aurum Femme",
+  "concentration": "Extrait de Parfum",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Rose",
+    "Bulgarian Rose"
+   ],
+   "middle": [
+    "Oud"
+   ],
+   "base": [
+    "Saffron",
+    "Black Pepper"
+   ],
+   "general": []
+  },
+  "family": "Floral Woody",
+  "description": "A rose-oud extrait for women: Bulgarian rose over an oud heart, sharpened by saffron and black pepper.",
+  "image_url": null,
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Aurum Femme",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.75,
+   "release_date": 0,
+   "notes": 0.7,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.85,
+   "concentration": 0.8
+  },
+  "comment": "Only source found: the brand's own 2024 trade catalogue (Feminine, 100 ml; box reads 'Extrait de Parfum'). Not on riiffsperfumes.com, Parfumo or any retailer I could reach, so possibly a trade/export-only or short-lived line. No standalone image URL available (only the catalogue page). Year unknown (in range by Nov 2024)."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Dahlia Femme",
+  "concentration": "Extrait de Parfum",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mango",
+    "Bergamot"
+   ],
+   "middle": [
+    "Jasmine",
+    "Olibanum"
+   ],
+   "base": [
+    "Vanilla",
+    "Sandalwood"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A fruity floral for women pairing mango and bergamot with jasmine and a hint of olibanum over vanilla and sandalwood.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/riiffs-dahlia-femme-apa-de-parfum-femei-100-ml_96062.webp?v=1785390251",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Dahlia Femme",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/dahlia-femme-riiffs",
+    "title": "Arabic Parfums: Dahlia Femme RIIFFS 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "image",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.fragrancex.com/products/riiffs/riiffs-dahlia-femme-perfume",
+    "title": "FragranceX: Riiffs Dahlia Femme (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.95,
+   "concentration": 0.6
+  },
+  "comment": "In the 2024 trade catalogue (Feminine) and sold by Arabic Parfums (listed Jul 2026) and FragranceX. Notes conflict: catalogue (used) says mango, bergamot / jasmine, olibanum / vanilla, sandalwood, but the catalogue repeats that pyramid for Goodness Oud Red; Arabic Parfums says pear, bergamot / tuberose, musk, aloe / patchouli, jasmine, vanilla. Concentration per Arabic Parfums only."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Eclipse For Her",
+  "concentration": "Extrait de Parfum",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Aldehydes",
+    "White Peach",
+    "Bergamot",
+    "Mandarin Orange"
+   ],
+   "middle": [
+    "Orange Blossom",
+    "Petalia",
+    "Lily of the Valley",
+    "Vetiver",
+    "Nympheal",
+    "Mahonia"
+   ],
+   "base": [
+    "Musk",
+    "Ambroxan",
+    "Akigalawood",
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A luminous floral for women: aldehydes, white peach and citrus over orange blossom and lily of the valley, on musk, ambroxan and vanilla.",
+  "image_url": null,
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Eclipse For Her",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/en/products/eclipse-for-her-riiffs-60ml",
+    "title": "Arabic Parfums: Eclipse for Her RIIFFS 60 ml (seen in search results; page now removed)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.fragrancex.com/products/riiffs/riiffs-eclipse-perfume",
+    "title": "FragranceX: Riiffs Eclipse, 2 oz Extrait de Parfum (seen in search results; sold out)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0.75,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.9,
+   "concentration": 0.8
+  },
+  "comment": "In the 2024 trade catalogue (Feminine; box reads 'Extrait de Parfum', purple box with crescent moon). Sold as 60 ml/2 oz (Arabic Parfums, FragranceX 'Riiffs Eclipse'); both listings now gone/sold out, so likely discontinued. Notes from the catalogue; a FragranceX snippet gave a different generic list. No usable image URL found. Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Rosa Femme",
+  "concentration": "Extrait de Parfum",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Citrus",
+    "Floral Notes"
+   ],
+   "middle": [
+    "Rose",
+    "Floral Notes"
+   ],
+   "base": [
+    "Vanilla",
+    "Amber",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A classic rose for women: a fresh citrus-floral opening, a rose heart and a soft base of vanilla, amber and musk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/rosa-femme-fond-alb.png?v=1785389672",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Rosa Femme",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/rosa-femme-riiffs",
+    "title": "Arabic Parfums: Rosa Femme RIIFFS 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "image",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.4,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.95,
+   "concentration": 0.75
+  },
+  "comment": "In the 2024 trade catalogue (Feminine; box reads 'Extrait de Parfum') and at Arabic Parfums (listed Jul 2026). Notes uncertain: the catalogue gives Rosa Femme the exact same pyramid as Exclusive Prive Pink (litchi, rhubarb... cashmeran, incense), likely a copy error, so the retailer's simpler rose/vanilla/amber/musk list is used. Image has fruit props around the bottle."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Ultimatum",
+  "concentration": "Extrait de Parfum",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Blackcurrant",
+    "Red Berries",
+    "Cassis"
+   ],
+   "middle": [
+    "Rose",
+    "Lily of the Valley",
+    "Ylang-Ylang"
+   ],
+   "base": [
+    "Musk",
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A berry-floral extrait for women: blackcurrant and red berries over rose, lily of the valley and ylang-ylang, on musk and vanilla.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/17034.jpg?v=1771070050",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Ultimatum",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/ultimatum-extrait-de-parfum-riiffs-100ml",
+    "title": "Arabic Parfums: Ultimatum Extrait de Parfum RIIFFS 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.45,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.9,
+   "concentration": 0.85
+  },
+  "comment": "In the 2024 trade catalogue (Feminine) and Arabic Parfums; box reads 'RiiFFS Women / Extrait de Parfum'. Notes conflict: catalogue (used) gives berries/rose/musk-vanilla but repeats it word for word for La Matiere; Arabic Parfums gives chestnut / lavender, sage / vanilla (which FridayCharm uses for La Matiere). Retail listing marked 'no sales 90 days'. Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Exclusive Privé Pink",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2024",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Lychee",
+    "Rhubarb",
+    "Bergamot",
+    "Nutmeg"
+   ],
+   "middle": [
+    "Turkish Rose",
+    "Peony",
+    "Musk",
+    "Petalia",
+    "Vanilla"
+   ],
+   "base": [
+    "Cashmeran",
+    "Incense",
+    "Cedar",
+    "Vetiver"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A rosy floral for women from the Exclusive Privé line: lychee and rhubarb, a Turkish rose and peony heart, and a cashmeran, incense and vetiver base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0014/6590/9313/files/3_20257a3e-7865-4e19-a5c0-2c094deed0b9.png?v=1772132077",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Exclusive Prive Pink (New Launches)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://tripletraders.com/products/exclusive-prive-pink-eau-de-parfum-spray-by-riiffs-80ml-2-7oz",
+    "title": "Triple Traders: Exclusive Prive Pink EDP 80 ml by Riiffs",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/exclusive-prive-pink-riiffs-80ml",
+    "title": "Arabic Parfums: Exclusive Prive Pink RIIFFS 80 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://www.fragrancex.com/products/riiffs/riiffs-exclusive-prive-pink-perfume",
+    "title": "FragranceX: Riiffs Exclusive Prive Pink (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.95,
+   "concentration": 0.9
+  },
+  "comment": "80 ml EDP, sister of Exclusive Privé Gold/Rouge (already in catalogue). Listed under 'New Launches' in the brand's Nov-2024 trade catalogue, hence 2024 (could be 2025 on Fragrantica). Notes: catalogue + Triple Traders/Bjutip/Ferwer agree; Arabic Parfums has a looser red-fruit/rose list. Triple Traders' text once calls it 'Prive Mystique Pink'."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "La Nuit de Rose",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Green Leaves"
+   ],
+   "middle": [
+    "Rose",
+    "Jasmine",
+    "Ylang-Ylang"
+   ],
+   "base": [
+    "Amber",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A romantic rose for women: bright bergamot and green leaves, a velvety rose, jasmine and ylang-ylang heart, and a warm amber-musk drydown.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/s-l1200_360de1d6-f7ea-4538-be52-67f080db9a21.jpg?v=1771079098",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): La Nuit De Rose",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/la-nuit-de-rose",
+    "title": "Parfumo: Riiffs La Nuit de Rose",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/la-nuit-de-rose-riiffs-100ml",
+    "title": "Arabic Parfums: La Nuit de Rose RIIFFS 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/riiffs-la-nuit-de-rose/women-perfume",
+    "title": "Perfume.com: Riiffs La Nuit De Rose (seen in search results; unavailable)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.95,
+   "concentration": 0.6
+  },
+  "comment": "In the 2024 trade catalogue (Feminine), Parfumo, Arabic Parfums and Perfume.com (unavailable). The catalogue (and Parfumo, apparently from it) gives Milena's fruity pyramid, likely a copy error, so notes are from Arabic Parfums. Concentration assumed EDP (not stated). Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Luminious",
+  "concentration": null,
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pear",
+    "Bergamot"
+   ],
+   "middle": [
+    "Tuberose",
+    "Orange Blossom",
+    "Jasmine Sambac"
+   ],
+   "base": [
+    "Patchouli",
+    "Vanilla",
+    "Ambroxan",
+    "Vetiver"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A white-floral unisex scent: pear and bergamot over tuberose, orange blossom and jasmine sambac, on patchouli, vanilla and ambroxan.",
+  "image_url": null,
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Luminious",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.75,
+   "release_date": 0,
+   "notes": 0.75,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.8,
+   "concentration": 0
+  },
+  "comment": "Only source: the brand's 2024 trade catalogue (Unisex, 100 ml; spelled 'Luminious', light-blue box and bottle). Not on the official store, Parfumo or retailers found, so possibly trade-only or short-lived. Concentration not stated (left null). No image URL available. Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "La Matiere",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2024",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Chestnut"
+   ],
+   "middle": [
+    "Lavender",
+    "Sage"
+   ],
+   "base": [
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": "Amber Fougère",
+  "description": "A minimalist gourmand-aromatic: roasted chestnut, lavender and sage, settling on creamy vanilla.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0069/4471/8937/files/lamatiere1.jpg?v=1788789206",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): La Matiere (New Launches)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "gender",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.fridaycharm.com/products/riiffs-la-matiere-extrait-de-parfum-for-unisex",
+    "title": "FridayCharm: Riiffs La Matiere Extrait de Parfum, unisex 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0.5,
+   "notes": 0.55,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.9,
+   "concentration": 0.8
+  },
+  "comment": "Listed under 'New Launches' (Unisex) in the brand's Nov-2024 trade catalogue, hence 2024. Notes from FridayCharm (chestnut / lavender, sage / vanilla); the catalogue instead repeats Ultimatum's berry-rose pyramid, likely a copy error. Extrait per FridayCharm (Sep 2026 listing)."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Eclipse Oud",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Orange Blossom",
+    "Bergamot",
+    "Orange",
+    "Lemon"
+   ],
+   "middle": [
+    "Tuberose",
+    "Jasmine",
+    "Fruity Notes"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Cedar",
+    "Amber"
+   ],
+   "general": []
+  },
+  "family": "Floral Woody",
+  "description": "A bright floral oud-styled extrait: citrus and orange blossom, a tuberose-jasmine heart, and a vanilla, musk, cedar and amber base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP567834.jpg?v=1756816660",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Eclipse Oud",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-eclipse-oud-by-riiffs-extrait-de-parfum-spray-unisex-2-0-oz-for-men",
+    "title": "Nearstore: Riiffs Eclipse Oud Extrait de Parfum 2.0 oz unisex",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "image",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/riiffs-eclipse-oud/men-cologne",
+    "title": "Perfume.com: Riiffs Eclipse Oud (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.55,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.8,
+   "concentration": 0.85
+  },
+  "comment": "2024 trade catalogue (Unisex) + Nearstore (60 ml extrait, 750 px image) + Perfume.com/FragranceX + Arabic Parfums (60 ml, page removed). Notes from the catalogue; an Arabic Parfums snippet gave saffron, raspberry / rose, oud / amber, sandalwood, musk instead. Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Eyad",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Bergamot Leaf"
+   ],
+   "middle": [
+    "Iris",
+    "Aldehydes",
+    "Orris",
+    "Clary Sage"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Cedar"
+   ],
+   "general": []
+  },
+  "family": "Woody Powdery",
+  "description": "A powdery iris scent: bergamot and bergamot leaf over iris, orris, aldehydes and clary sage, on tonka and cedar.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP567823.jpg?v=1754566958",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Eyad",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-eyad-by-riiffs-extrait-de-parfum-spray-unisex-3-4-oz-for-men",
+    "title": "Nearstore: Riiffs Eyad Extrait de Parfum 100 ml unisex",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "image",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/riiffs-eyad/men-cologne",
+    "title": "Perfume.com: Riiffs Eyad (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.8,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.8,
+   "concentration": 0.8
+  },
+  "comment": "2024 trade catalogue (Unisex; box reads 'Extrait de Parfum') + Nearstore (100 ml extrait) + Perfume.com/FragranceX (filed as men's). Notes from the catalogue. Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Imagine Homme",
+  "concentration": "Extrait de Parfum",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Mint",
+    "Pink Pepper",
+    "Bergamot",
+    "Aldehydes",
+    "Coriander"
+   ],
+   "middle": [
+    "Ginger",
+    "Nutmeg",
+    "Jasmine",
+    "Melon"
+   ],
+   "base": [
+    "Incense",
+    "Amber",
+    "Cedar",
+    "Sandalwood",
+    "Patchouli",
+    "Amberwood",
+    "Labdanum"
+   ],
+   "general": []
+  },
+  "family": "Woody Aromatic",
+  "description": "A fresh citrus-woody scent for men: grapefruit, mint and pink pepper, a ginger-nutmeg heart, and an incense, cedar and amber base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP567265.jpg?v=1762271030",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Imagine Homme",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-imagine-homme-by-riiffs-extrait-de-parfum-spray-3-4-oz-for-men",
+    "title": "Nearstore: Riiffs Imagine Homme Extrait de Parfum 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/riiffs-imagine-homme/men-cologne",
+    "title": "Perfume.com: Riiffs Imagine Homme (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.75,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.9,
+   "concentration": 0.8
+  },
+  "comment": "2024 trade catalogue (Masculine; box reads 'Extrait de Parfum') + Nearstore + Perfume.com. Notes from the catalogue; retailers publish the same pyramid for Exclusive Privé Bleu Intense, so one of the two may be borrowed. Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "D'Emerald Intense",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Aldehydes",
+    "Bergamot",
+    "Ginger",
+    "Mint",
+    "Lemon"
+   ],
+   "middle": [
+    "Apple",
+    "Violet Leaf",
+    "Pineapple",
+    "Sage",
+    "Geranium"
+   ],
+   "base": [
+    "Musk",
+    "Cedar",
+    "Balsam Fir",
+    "Incense",
+    "Vetiver"
+   ],
+   "general": []
+  },
+  "family": "Aromatic Green",
+  "description": "A green fruity-aromatic for men: bergamot, ginger and mint, an apple, pineapple and violet-leaf heart, and a cedar, fir balsam and incense base.",
+  "image_url": "https://media.parfumo.com/perfumes/7a/7a7082_d-emerald-intense-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): D' Emerald Intense",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/d-emerald-intense",
+    "title": "Parfumo: Riiffs D'Emerald Intense",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "image"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/demerald-intense-riiffs-100ml",
+    "title": "Arabic Parfums: D'emerald Intense RIIFFS 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.8,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.8,
+   "concentration": 0.5
+  },
+  "comment": "2024 trade catalogue (Masculine) + Parfumo (women and men, year unknown; shorter pyramid apple, bergamot, ginger / geranium, sage / amberwood, cedar, tonka) + Arabic Parfums (men). Catalogue notes used. Concentration not clearly stated; EDP assumed. Image: Parfumo bottle shot."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Exclusive Privé Mystique Noir",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2024",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Cinnamon",
+    "Nutmeg",
+    "Bergamot"
+   ],
+   "middle": [
+    "Dates",
+    "Praline",
+    "Tuberose",
+    "Mahonia"
+   ],
+   "base": [
+    "Vanilla",
+    "Tonka Bean",
+    "Amberwood",
+    "Myrrh",
+    "Benzoin",
+    "Akigalawood"
+   ],
+   "general": []
+  },
+  "family": "Amber Gourmand",
+  "description": "A spiced gourmand for men from the Exclusive Privé line: cinnamon and nutmeg, a date-praline heart, and a vanilla, tonka, myrrh and benzoin base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/prive_mystique_noir_clear.png?v=1779346724",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Exclusive Black Mystique Noir (New Launches)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/exclusive-prive-mystique-noir-riiffs",
+    "title": "Arabic Parfums: Exclusive Prive Mystique Noir RIIFFS 80 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "image",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://tripletraders.com/products/exclusive-prive-mystique-noir-eau-de-parfum-spray-by-riiffs-80ml-2-7oz",
+    "title": "Triple Traders: Exclusive Prive Mystique Noir EDP 80 ml by Riiffs",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.95,
+   "concentration": 0.9
+  },
+  "comment": "80 ml EDP. The Nov-2024 trade catalogue lists it under 'New Launches' as 'Exclusive Black Mystique Noir' (box reads 'Exclusive Privé Mystique Noir'). Notes: catalogue used; both retailers give cinnamon, cardamom, cognac, coffee / praline, date, tonka / vanilla, musk, oud, which is the catalogue's Golden Elixir Reserve pyramid."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Exclusive Privé Bleu Intense",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2024",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Mint",
+    "Pink Pepper",
+    "Bergamot",
+    "Aldehydes",
+    "Coriander"
+   ],
+   "middle": [
+    "Ginger",
+    "Nutmeg",
+    "Jasmine",
+    "Melon"
+   ],
+   "base": [
+    "Incense",
+    "Amber",
+    "Cedar",
+    "Sandalwood",
+    "Patchouli",
+    "Amberwood",
+    "Labdanum"
+   ],
+   "general": []
+  },
+  "family": "Woody Aromatic",
+  "description": "A fresh blue woody scent for men from the Exclusive Privé line: citrus, mint and pink pepper over ginger and nutmeg, on incense, cedar and sandalwood.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/17063.jpg?v=1771070171",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/400120-RiiFFS-2024-converted.pdf",
+    "title": "RiiFFS 2024 trade catalogue (Spring Fair exhibitor brochure, PDF dated Nov 2024): Exclusive Prive Bleu Intense (New Launches)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "gender",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/exclusive-prive-bleu-intense-riiffs",
+    "title": "Arabic Parfums: Prive Bleu Intense RIIFFS 80 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "image"
+    ]
+   },
+   {
+    "url": "https://tripletraders.com/products/exclusive-prive-bleu-intense-eau-de-parfum-spray-by-riiffs-80ml-2-7oz",
+    "title": "Triple Traders: Exclusive Prive Bleu Intense EDP 80 ml by Riiffs",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.5,
+   "notes": 0.65,
+   "perfumers": 0,
+   "image": 0.9,
+   "gender": 0.95,
+   "concentration": 0.9
+  },
+  "comment": "80 ml EDP, listed under 'New Launches' in the brand's Nov-2024 trade catalogue (no notes printed there). Notes from two retailers (agree), but identical to the catalogue's Imagine Homme pyramid. Different product from Privé Essence Blue / 'Prive Blue' (already in catalogue)."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Noble Oud",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Spicy Notes",
+    "Tobacco"
+   ],
+   "middle": [
+    "Cocoa",
+    "Tobacco",
+    "Tonka Bean",
+    "Vanilla"
+   ],
+   "base": [
+    "Dried Fruits",
+    "Woody Notes"
+   ],
+   "general": []
+  },
+  "family": "Amber Gourmand",
+  "description": "A sweet tobacco-vanilla scent with cocoa, tonka and dried fruits over a woody base.",
+  "image_url": "https://media.parfumo.com/perfumes/0f/0f130a-noble-oud-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/noble-oud",
+    "title": "Parfumo: Riiffs Noble Oud",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrancex.com/products/riiffs/riiffs-noble-oud-cologne",
+    "title": "FragranceX: Riiffs Noble Oud (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0.8,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.75,
+   "concentration": 0.4
+  },
+  "comment": "Older Riiffs scent known from Parfumo (unisex, year unknown, compared to TF Tobacco Vanille by users) and FragranceX. Not on the current official store, likely discontinued. A FragranceX snippet describes cedar/oud/sandalwood instead. Concentration assumed EDP. Image: Parfumo bottle shot."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Accord Homme",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Green Notes",
+    "Saffron",
+    "Lemon",
+    "Raspberry"
+   ],
+   "middle": [
+    "Blackcurrant",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Cedarwood",
+    "Leather",
+    "Vetiver",
+    "Musk",
+    "Amber"
+   ],
+   "general": []
+  },
+  "family": "Leather",
+  "description": "A saffron-raspberry leather for men with blackcurrant, jasmine and rose over cedar, vetiver and amber.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/3978.jpg?v=1771059032",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/accord-homme",
+    "title": "Parfumo: Riiffs Accord Homme",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/accord-homme-riiffs",
+    "title": "Arabic Parfums: Accord Homme RIIFFS (EDP)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-accord-homme-by-riiffs-eau-de-parfum-spray-3-4-oz-for-men",
+    "title": "Nearstore: Riiffs Accord Homme EDP 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.95,
+   "concentration": 0.85
+  },
+  "comment": "Parfumo (men, year unknown) and Arabic Parfums give the same pyramid; EDP 100 ml per retailers. Not on the current official store; Arabic Parfums marks it 'no sales 90 days'. Parfumo compares it to Byredo Black Saffron. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Accord Femme",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Raspberry"
+   ],
+   "middle": [
+    "Orange Blossom",
+    "Rose"
+   ],
+   "base": [
+    "Iris",
+    "Musk",
+    "Sandalwood"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A sweet powdery floral for women: raspberry and citrus over orange blossom and rose, on iris, musk and sandalwood.",
+  "image_url": "https://media.parfumo.com/perfumes/ba/ba4075-accord-femme-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/accord-femme",
+    "title": "Parfumo: Riiffs Accord Femme",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrancex.com/products/riiffs/riiffs-accord-femme-perfume",
+    "title": "FragranceX: Riiffs Accord Femme (seen in search results; sold out)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/riiffs-accord-femme/women-perfume",
+    "title": "Perfume.com: Riiffs Accord Femme (seen in search results; unavailable)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.8,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.95,
+   "concentration": 0.5
+  },
+  "comment": "Partner of Accord Homme. Parfumo (women, year unknown, sweet-powdery) plus FragranceX/Perfume.com listings (sold out). Not on the current official store, likely discontinued. Concentration assumed EDP. Image: Parfumo bottle shot."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Satin Oud",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Violet Leaf",
+    "Yuzu"
+   ],
+   "middle": [
+    "Lavender",
+    "Violet"
+   ],
+   "base": [
+    "Ambergris",
+    "Musk",
+    "Oud",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "family": "Woody Floral",
+  "description": "A soft violet-oud: yuzu, bergamot and violet leaf, a lavender-violet heart and a base of oud, patchouli, ambergris and musk.",
+  "image_url": "https://media.parfumo.com/perfumes/8e/8e5c63-satin-oud-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/satin-oud",
+    "title": "Parfumo: Riiffs Satin Oud",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://filledwithbarakah.com/el/products/satin-oud-eau-de-parfum-100ml-by-riiffs",
+    "title": "FilledWithBarakah: Satin Oud EDP 100 ml by Riiffs (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://tirabeauty.com/product/riiffs-satin-oud-eau-de-parfum-100ml-dmxjjq835ld7",
+    "title": "Tira Beauty: Riiffs Satin Oud EDP 100 ml (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.75,
+   "concentration": 0.85
+  },
+  "comment": "Parfumo (women, year unknown) and two retailers (UK, India) as a 100 ml EDP; Parfumo and the UK retailer give the same notes. Not on the current official store. Image: Parfumo bottle shot. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Decadent Noir",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Grapefruit",
+    "Mandarin Orange"
+   ],
+   "middle": [
+    "Aquatic Notes",
+    "Ginger"
+   ],
+   "base": [
+    "Frankincense",
+    "Musk",
+    "Sandalwood"
+   ],
+   "general": []
+  },
+  "family": "Woody Aquatic",
+  "description": "A fresh citrus-aquatic for men with ginger, drying down to frankincense, sandalwood and musk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP561133.jpg?v=1762200699",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/decadent-noir",
+    "title": "Parfumo: Riiffs Decadent Noir",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-decadent-noir-by-riiffs-eau-de-parfum-spray-3-4-oz-for-men",
+    "title": "Nearstore: Riiffs Decadent Noir EDP 100 ml for men",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.75,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.9,
+   "concentration": 0.8
+  },
+  "comment": "Parfumo (men, year unknown; notes used) and Nearstore (100 ml EDP; its own note list is generic AI text and was ignored). Not on the current official store, likely discontinued. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Freshly",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Petitgrain",
+    "Verbena"
+   ],
+   "middle": [
+    "Lavender",
+    "Neroli",
+    "Sage"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Vetiver"
+   ],
+   "general": []
+  },
+  "family": "Aromatic Citrus",
+  "description": "A crisp citrus-aromatic: bergamot, lemon, petitgrain and verbena over lavender, neroli and sage, on vetiver and tonka.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP555700.jpg?v=1762200364",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/freshly",
+    "title": "Parfumo: Riiffs Freshly",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-freshly-by-riiffs-eau-de-parfum-spray-3-71-oz-for-women",
+    "title": "Nearstore: Riiffs Freshly EDP 110 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/riiffs-freshly/women-perfume",
+    "title": "Perfume.com: Riiffs Freshly (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.8,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.5,
+   "concentration": 0.8
+  },
+  "comment": "Parfumo lists it for men (earthy-chypre, year unknown; notes used, Parfumo compares to Guerlain Frenchy Lavande) while Nearstore/Perfume.com file the 110 ml EDP under women. Not on the current official store, likely discontinued. No release year found."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Visible Secret",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Mandarin Orange",
+    "Pink Pepper"
+   ],
+   "middle": [
+    "Rose",
+    "Ylang-Ylang"
+   ],
+   "base": [
+    "Vanilla",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A red-bottled floral for women: bergamot, mandarin and pink pepper over rose petals and ylang-ylang, on vanilla and patchouli.",
+  "image_url": "https://media.parfumo.com/perfumes/17/17b36a-visible-secret-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/visible-secret",
+    "title": "Parfumo: Riiffs Visible Secret",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/visible-secret/women-perfume",
+    "title": "Perfume.com: Riiffs Visible Secret (seen in search results; unavailable)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.debenhams.ie/product/riiffs-visible-secret-100ml-eau-de-parfum_p-a945bad6-2608-4c4a-8c42-38c4babfc97f",
+    "title": "Debenhams: Riiffs Visible Secret 100 ml EDP (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0.4,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Parfumo says 'last marketed' (discontinued), no notes, women and men; retailers (Perfume.com, FragranceX, Debenhams) sell it as a women's 100 ml EDP. Notes only from search-result snippets of retailer pages, low confidence. The bottle in the Parfumo photo reads 'Visible Secret Intense'."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Azure Nuit",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [
+    "Jasmine",
+    "Ginger",
+    "Nutmeg"
+   ],
+   "base": [
+    "Sandalwood",
+    "Patchouli",
+    "Vetiver"
+   ],
+   "general": [
+    "Citrus"
+   ]
+  },
+  "family": "Woody Spicy",
+  "description": "A citrus-woody scent with a spicy jasmine, ginger and nutmeg heart over sandalwood, patchouli and vetiver.",
+  "image_url": "https://media.parfumo.com/perfumes/71/711c04-azure-nuit-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/azure-nuit",
+    "title": "Parfumo: Riiffs Azure Nuit",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/azure-nuit/men-cologne",
+    "title": "Perfume.com: Azure Nuit by Riiffs (seen in search results; unavailable)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://www.debenhams.au/product/riiffs-azure-nuit-100ml-eau-de-parfum_p-e8f54202-eac5-421f-b8d0-158755970af3",
+    "title": "Debenhams: Riiffs Azure Nuit 100 ml EDP (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0.35,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Parfumo: unisex, citrusy-resinous, no pyramid, year unknown. Sold as a 100 ml EDP (Debenhams, Walmart, Perfume.com men's section, now unavailable), probably discontinued. Notes only from a retailer search snippet, low confidence."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Cuir Imperial",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "Leather",
+  "description": "A leather scent from the brand's older range, sold in a black-and-gold bottle as a 100 ml eau de parfum.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP549279.jpg?v=1762202047",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/cuir-imperial",
+    "title": "Parfumo: Riiffs Cuir Imperial",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/cuir-imperial-by-riiffs-eau-de-parfum-spray-3-4-oz-for-women",
+    "title": "Nearstore: Cuir Imperial by Riiffs EDP 100 ml for women",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.8,
+   "concentration": 0.8
+  },
+  "comment": "Parfumo (women, 'last marketed', i.e. discontinued, no notes, year unknown) + Nearstore (100 ml EDP; its note list is generic AI text, not used). No reliable notes found; family inferred from the name only. Box reads 'Cuir Imperial pour Femme'."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Musk Malaki",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "Musk",
+  "description": "A musk-focused scent from the brand's older range, sold as a 100 ml eau de parfum in a tasselled bottle.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP545921.jpg?v=1762200007",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/musk-malaki",
+    "title": "Parfumo: Riiffs Musk Malaki",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-musk-malaki-by-riiffs-eau-de-parfum-spray-unisex-3-4-oz-for-women",
+    "title": "Nearstore: Riiffs Musk Malaki EDP 100 ml (unisex)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.85,
+   "concentration": 0.8
+  },
+  "comment": "Parfumo (women and men, fresh, 'last marketed' = discontinued, no notes) + Nearstore (unisex 100 ml EDP; its note list and '2017' launch claim come from generic AI text and were not used). No reliable notes or year found; family inferred from the name."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Lily Rouge",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Orange Blossom"
+   ],
+   "middle": [
+    "Jasmine",
+    "Orange Blossom"
+   ],
+   "base": [
+    "Musk",
+    "Woody Notes"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A simple white-floral for women built on orange blossom and jasmine over musk and soft woods.",
+  "image_url": "https://media.parfumo.com/perfumes/d2/d2852d-lily-rouge-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/lily-rouge",
+    "title": "Parfumo: Riiffs Lily Rouge",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.7,
+   "release_date": 0,
+   "notes": 0.7,
+   "perfumers": 0,
+   "image": 0.7,
+   "gender": 0.8,
+   "concentration": 0.8
+  },
+  "comment": "Only source found: Parfumo (women, year unknown, entry added/updated Mar 2026, marked source-backed). No retailer or official listing found, so treat as low-certainty; probably an older or regional item. Parfumo bottle photo label reads 'Lily Rouge Eau de Parfum' (red-and-white bottle); image only 480 px."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Valiance",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": null,
+  "description": "A men's eau de parfum from the brand's US-distributed range, sold in a navy box with a crest-shaped bottle.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP563088.jpg?v=1762200807",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://nearstore.com/products/riiffs-valiance-by-riiffs-eau-de-parfum-spray-3-3-oz-for-men",
+    "title": "Nearstore: Riiffs Valiance EDP 100 ml for men",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs",
+    "title": "Perfume.com Riiffs brand page (lists Valiance as a men's cologne, waiting list; seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.75,
+   "release_date": 0,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.85,
+   "concentration": 0.75
+  },
+  "comment": "Known only from US retailers (Nearstore 100 ml EDP with box photo; Perfume.com men's listing, out of stock; also named in Basenotes' brand list per a search snippet). Not on Parfumo, the official store or the 2024 catalogue. Nearstore's note text is generic AI copy, so no notes given. Year unknown."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Secret Scent",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": null,
+  "description": "A discontinued women's fragrance from the brand's early range; the brand never published its notes.",
+  "image_url": "https://media.parfumo.com/perfumes/93/9381ee-secret-scent-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/secret-scent",
+    "title": "Parfumo: Riiffs Secret Scent",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrancex.com/products/riiffs/secret-scent-perfume",
+    "title": "FragranceX: Secret Scent by Riiffs (seen in search results; sold out)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/secret-scent/women-perfume",
+    "title": "Perfume.com: Secret Scent by Riiffs (seen in search results; unavailable, 'difficult to find')",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.9,
+   "concentration": 0.9
+  },
+  "comment": "Parfumo (women, 'last marketed' = discontinued, no notes, year unknown) + FragranceX/Perfume.com (sold out; a retailer says Riiffs never released note information). Bottle in the Parfumo photo reads 'Secret Scent Eau de Parfum for Women, 100 ml'."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Mariya",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Basil",
+    "Coriander",
+    "Grapefruit"
+   ],
+   "middle": [
+    "Cardamom",
+    "Rose"
+   ],
+   "base": [
+    "Amber",
+    "Tobacco"
+   ],
+   "general": []
+  },
+  "family": "Amber Spicy",
+  "description": "A spicy rose for women: basil, coriander and grapefruit over cardamom and rose, settling into amber and tobacco.",
+  "image_url": "https://media.parfumo.com/perfumes/99/992f80-maryia-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/maryia",
+    "title": "Parfumo: Riiffs Maryia (sic)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrancex.com/products/riiffs/mariya-perfume",
+    "title": "FragranceX: Mariya by Riiffs, 3.4 oz EDP for women (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0.75,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.9,
+   "concentration": 0.75
+  },
+  "comment": "Parfumo lists it as 'Maryia' (women, year unknown) but the bottle in its own photo and FragranceX both spell it 'Mariya' (label: 'Mariya pour Femme'), so I used Mariya. Notes from Parfumo only. 100 ml EDP per FragranceX snippet. Not on the current official store, likely discontinued."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "L'Femme Paradiso",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pineapple",
+    "Violet"
+   ],
+   "middle": [
+    "Iris",
+    "Jasmine"
+   ],
+   "base": [
+    "Amber",
+    "Musk",
+    "Patchouli",
+    "Vetiver"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A fruity powdery floral for women: pineapple and violet over iris and jasmine, on amber, musk, patchouli and vetiver.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP549276.jpg?v=1762202046",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/l-femme-paradiso",
+    "title": "Parfumo: Riiffs L'Femme Paradiso",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/lfemme-paradiso-by-riiffs-eau-de-parfum-spray-2-7-oz-for-women",
+    "title": "Nearstore: L'femme Paradiso by Riiffs EDP 80 ml for women",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/l-femme-paradiso/women-perfume",
+    "title": "Perfume.com: L'Femme Paradiso by Riiffs (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.7,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.95,
+   "concentration": 0.85
+  },
+  "comment": "Parfumo (women, year unknown; notes used) + Nearstore (80 ml EDP, purple-gradient bottle) + Perfume.com/FragranceX. Retailer note lists differ (bergamot, mandarin, pear / jasmine, rose, violet / sandalwood, vanilla, musk) and look generic. Not on the current official store, likely discontinued."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Doux Amour",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Apple",
+    "Bergamot",
+    "Orange",
+    "Peach",
+    "Pear"
+   ],
+   "middle": [
+    "Elemi",
+    "Jasmine",
+    "Lily of the Valley",
+    "Orange Blossom",
+    "Rose"
+   ],
+   "base": [
+    "Cedarwood",
+    "Kashmir Wood",
+    "Moss",
+    "Musk",
+    "Vanilla",
+    "Vetiver"
+   ],
+   "general": []
+  },
+  "family": "Woody Fruity",
+  "description": "A fruity woody scent: apple, pear, peach and citrus over a floral heart with elemi, on cedar, cashmere wood, vanilla and vetiver.",
+  "image_url": "https://media.parfumo.com/perfumes/23/233f4b-doux-amour-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/doux-amour",
+    "title": "Parfumo: Riiffs Doux Amour",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs",
+    "title": "Perfume.com Riiffs brand page (lists Doux Amour as a men's cologne, waiting list; seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0.75,
+   "perfumers": 0,
+   "image": 0.7,
+   "gender": 0.85,
+   "concentration": 0.4
+  },
+  "comment": "Parfumo (men, year unknown; notes used, 'Kashmir Fusion' given as Kashmir Wood) + Perfume.com men's listing (waiting list). Black-and-gold bottle (Parfumo image only 480 px). Not on the current official store, likely discontinued. Concentration assumed EDP."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Elixir Leather",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pink Pepper",
+    "Sage"
+   ],
+   "middle": [
+    "Orris Root",
+    "Tonka Bean"
+   ],
+   "base": [
+    "Leather"
+   ],
+   "general": []
+  },
+  "family": "Leather",
+  "description": "A spicy, powdery leather: pink pepper and sage over orris and tonka, resting on a smooth leather base.",
+  "image_url": "https://media.parfumo.com/perfumes/49/49c488-elixir-leather-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/elixir-leather",
+    "title": "Parfumo: Riiffs Elixir Leather",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs",
+    "title": "Perfume.com Riiffs brand page (lists Elixir Leather under colognes; seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0.8,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.75,
+   "concentration": 0.5
+  },
+  "comment": "Parfumo (women and men, leathery-spicy, year unknown; notes used) + Perfume.com (men's colognes). A search summary mentioned a Tira Beauty 100 ml EDP listing, but I could not open it, so EDP is assumed. Dark bottle with gold 'ED' plaque. Not on the current official store, likely discontinued."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Fares Man",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "Woody Oriental",
+  "description": "An oriental-woody men's scent with an earthy, resinous and slightly animalic character, from the brand's earlier range.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0766/8183/8904/files/FXP557680.jpg?v=1762200489",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/fares-man",
+    "title": "Parfumo: Riiffs Fares Man",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://nearstore.com/products/riiffs-fares-by-riiffs-eau-de-parfum-spray-3-4-oz-for-men",
+    "title": "Nearstore: Riiffs Fares EDP 100 ml for men (box reads 'Fares Man')",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/riiffs-fares/women-perfume",
+    "title": "Perfume.com: Riiffs Fares (seen in search results; unavailable, 'no published scent description')",
+    "kind": "retailer",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.8,
+   "gender": 0.95,
+   "concentration": 0.8
+  },
+  "comment": "Parfumo (men, oriental-woody, earthy, resinous, animalic accords but no pyramid; 'last marketed' = discontinued, year unknown) + Nearstore (100 ml EDP; box reads 'Fares Man' with a horseman and Arabic script). No reliable notes found; Nearstore's notes are generic AI text. Companion: Fares Women."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Fares Women",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": null,
+  "description": "The women's counterpart to Fares Man, in a tall gold-capped bottle with Arabic calligraphy; discontinued, with no published notes.",
+  "image_url": "https://media.parfumo.com/perfumes/7f/7feed1-fares-women-riiffs_1200.jpg",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.parfumo.com/Perfumes/riiffs/fares-women",
+    "title": "Parfumo: Riiffs Fares Women",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/riiffs/riiffs-fares/women-perfume",
+    "title": "Perfume.com: Riiffs Fares, women's version (seen in search results; unavailable)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.9,
+   "concentration": 0.4
+  },
+  "comment": "Parfumo (women, 'last marketed' = discontinued, no notes, year unknown; bottle label 'Fares Women', 100 ml) + Perfume.com, which lists women's and men's Fares versions and says the maker published no scent description. Concentration assumed EDP."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Nasma",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026-10",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Orange",
+    "Lemon"
+   ],
+   "middle": [
+    "Fruity Notes",
+    "Jasmine",
+    "White Flowers"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Amber",
+    "Spices"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A sunny fruity floral extrait: citrus and Mediterranean fruits over jasmine and white flowers, settling into Madagascar vanilla, amber and soft musk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0844/3861/4342/files/RIIF0038.png?v=1792500436",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.justmylook.com/products/riiffs-nasma-extrait-de-parfum-100ml",
+    "title": "Justmylook (UK): Riiffs Nasma Extrait de Parfum 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://arabicparfums.com/products/nasma-riiffs",
+    "title": "Arabic Parfums: Nasma RIIFFS 100 ml (unisex extrait)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0.7,
+   "notes": 0.8,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.65,
+   "concentration": 0.9
+  },
+  "comment": "New 2026 release, not yet on riiffsperfumes.com, Parfumo or Fragrantica as far as I could see. First retail listings: Justmylook 2026-10-20, Arabic Parfums 2026-10-29. Notes: both agree (Arabic Parfums adds orange, lemon, spice). Gender: Arabic Parfums unisex, Justmylook 'for women'. Bottle: gold lantern-style flacon with an Arabic label (Nasma)."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Lunar Pulse",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026-11",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Guava",
+    "Pomelo",
+    "Bergamot",
+    "Pineapple",
+    "Pear"
+   ],
+   "middle": [
+    "Cardamom",
+    "Timur Pepper",
+    "Cedarwood"
+   ],
+   "base": [
+    "Woody Notes",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Woody Fruity",
+  "description": "A tropical, spiced fruity-woody extrait: guava berry, pomelo, pineapple and pear over cardamom and timut pepper, on a modern woody-musky base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Lunar-Pulse-100ml-Extrait-De-Parfum-Riiffs-285572427.png?v=1795989272",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://emiratesoud.co.uk/products/lunar-pulse-extrait-de-parfum-riiffs",
+    "title": "Emirates Oud (UK): Lunar Pulse 100 ml Extrait de Parfum Riiffs",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.7,
+   "release_date": 0.6,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.6,
+   "concentration": 0.7
+  },
+  "comment": "Brand-new (listed 2026-11-29 at Emirates Oud, the only source so far; not yet on riiffsperfumes.com, Parfumo or other retailers). Box reads 'Lunar Pulse Extrait de Parfum, RiiFFS Parfums' (blue/pink twin of Lunar Blush). Possibly the 'brand-new RiiFFS fragrance' given away at the NYC pop-up on 5-6 Dec 2026, unconfirmed. Recheck official sources."
+ },
+ {
+  "brand": "Riiffs Perfumes",
+  "name": "Lunar Blush",
+  "concentration": "Extrait de Parfum",
+  "gender": "women",
+  "release_date": "2026-11",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Dragon Fruit",
+    "Raspberry",
+    "Grapefruit",
+    "Blackberry",
+    "Pink Pepper"
+   ],
+   "middle": [
+    "Peony",
+    "Rose",
+    "Magnolia",
+    "Rhubarb"
+   ],
+   "base": [
+    "Vanilla",
+    "Milk",
+    "White Musk"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity Gourmand",
+  "description": "A juicy, creamy fruity floral for women: dragon fruit, raspberry cream and blackberry over pink peony and rose, finished with vanilla and milk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Lunar-Blush-100ml-Extrait-De-Parfum-Riiffs-285572696.png?v=1795989651",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://emiratesoud.co.uk/products/lunar-blush-extrait-de-parfum-riiffs",
+    "title": "Emirates Oud (UK): Lunar Blush 100 ml Extrait de Parfum Riiffs",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.7,
+   "release_date": 0.6,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.6,
+   "concentration": 0.7
+  },
+  "comment": "Brand-new (listed 2026-11-29 at Emirates Oud, the only source so far; not yet on riiffsperfumes.com, Parfumo or other retailers). Pink twin of Lunar Pulse; box reads 'Lunar Blush Extrait de Parfum, RiiFFS Parfums'. Retailer says 'for women'. Raspberry Cream simplified to Raspberry; white grapefruit to Grapefruit. Recheck official sources."
+ }
+]
