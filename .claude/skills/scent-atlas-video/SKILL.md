@@ -277,6 +277,15 @@ Every episode of a series:
 - **Cover who they are as a nose**, not just what they released: background, how they blew up, and their taste:
   favourite fragrances (other people's), dupes yes or no, designer vs niche, their catchphrases and rating style.
 - Their own perfume and its numbers come late, as a peak, ending on "go check what it smells like" (the app).
+- **The person first, the numbers last** (owner, 2026-12-09, on Top Frag v1: "we don't mention their names … talk more
+  about the guys themselves and less about the views"):
+  - **Say their names.** Before writing "names not public", search their own Q&A, "meet us", collab and event videos
+    (Whisper the Q&A, read their on-screen captions, cards and name tags). Use their own spelling on screen.
+  - **Their taste comes in the first third**, right after the series card: first loves, the one for life, their #1s.
+  - **Their running jokes and the perfumes they can't stand** are what their community knows them for (Top Frag:
+    Secretions Magnifique, the Red Door saga). Use them in their own words and as the joke it is, never as our verdict
+    on the perfume (rule 1 still holds for us).
+  - At most one or two numbers (the format's peak, a bet won); cut follower, like and monthly-view counts.
 
 ## 5. The studio visual kit
 
@@ -519,6 +528,23 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-09. Behind the Nose #4 Top Frag, v2 (owner's notes).**
+  - Owner: their favourites came "very late", the names were missing ("one of them is called Saoud, I think"), too much
+    about views; add the perfume they hate (Secretions Magnifique) and "a running joke about something related to Red
+    Door". -> section 4 rule "the person first, the numbers last".
+  - v1 said the names weren't public; they were in their own Q&A ("My name is Saoud, his name's Imad", with captions
+    "Saood" / "Emaad") and on a card a brand made them at the Khadlaj launch. Q&A videos carry the personal material:
+    names, how they started, first loves, one-for-life, the questions fans repeat (the jokes).
+  - The Red Door joke, sourced: fans ask "why do you hate Red Door", "day 2 of asking for the red door review" -> "I
+    want to see day 1000"; a sketch with @fragrancekyle threatening to leak "their biggest gatekept secret, Red Door".
+    The Secretions one: "absolutely disgusting" in their review, and a fan asking daily if they'd buy 100 ml.
+  - New order: cold open -> hook -> series card with their names -> who they are -> first loves -> one for life ->
+    the perfume they can't stand -> Red Door (2 beats) -> Frag Off -> battle cries -> Rayhaan -> app -> CTA. 73 s, over
+    the 45-55 s guide because the owner asked for more about them; the profile/stat beat and the inspired-scent beat went.
+  - Q&A clips show the fan's question as a comment card low in the frame: crop the card with `focus ['50% 42%', ...]`
+    so the question stays in view. Red Door's clear cap and Babycat needed the white flood-fill cutout (rembg clipped
+    the cap, left dark edges).
 
 - **2026-12-08. Trial reels for the eight batch-3 episodes (32 reels, four formats).**
   - Owner: "for every one of those videos I need four trial reels… where we experiment with different hooks and

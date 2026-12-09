@@ -1,5 +1,5 @@
 {
- "_doc": "Third-party media for Behind the Nose: Top Frag (researched 2026-12-06): clips from their own TikTok @topfrag.official (credited on screen), re-fetched by scripts/fetch_media.py; the four tf-say-* clips keep their sound (each series opens with its name shouted). Stills (YouTube thumbnails, bottle-in-hand frames from their Top 10 video, profile captures with the contact email masked) saved by hand to public/img/topfrag/ with credits.jsonl. Avoided: 'Speaking Out' and 'Can fragrance influencers be trusted' videos, roast/hot-take videos, the Mosque/Dump Frag Wars, captions with Creed misspelt 'Crood', other creators' faces. Files are not committed.",
+ "_doc": "Third-party media for Behind the Nose: Top Frag (researched 2026-12-06): clips from their own TikTok @topfrag.official (credited on screen), re-fetched by scripts/fetch_media.py; the four tf-say-* clips keep their sound (each series opens with its name shouted). Stills (YouTube thumbnails, bottle-in-hand frames from their Top 10 video, profile captures with the contact email masked) saved by hand to public/img/topfrag/ with credits.jsonl. Avoided: 'Speaking Out' and 'Can fragrance influencers be trusted' videos, roast/hot-take videos, the Mosque/Dump Frag Wars, captions with Creed misspelt 'Crood', other creators' faces. Files are not committed. v2 (2026-12-09, owner's notes): their Q&A (names, first loves, the Red Door and Secretions questions), the Secretions Magnifique dupe video, and the Red Door sketch with @fragrancekyle (avoid its ~57 s frame: a street address overlay).",
  "clips": [
   {
    "id": "tf-say-fragoff",
@@ -143,6 +143,76 @@
    "url": "https://www.tiktok.com/@topfrag.official/video/7702744102030380294",
    "start": 0.3,
    "dur": 2.2,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-qa-names",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7659320459812556048",
+   "start": 20.6,
+   "dur": 3.2,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-qa-collection",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7659320459812556048",
+   "start": 8.0,
+   "dur": 3.5,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-qa-hate",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7659320459812556048",
+   "start": 1.0,
+   "dur": 2.6,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-qa-secretions",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7659320459812556048",
+   "start": 62.6,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-qa-reddoor",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7659320459812556048",
+   "start": 115.4,
+   "dur": 3.6,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-secretions-face",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7655270787057716497",
+   "start": 1.5,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-kyle-secret",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7674931168508349717",
+   "start": 9.0,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-kyle-call",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7674931168508349717",
+   "start": 27.6,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-kyle-open",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7674931168508349717",
+   "start": 63.0,
+   "dur": 3.0,
+   "credit": "@topfrag.official"
+  },
+  {
+   "id": "tf-kyle-reveal",
+   "url": "https://www.tiktok.com/@topfrag.official/video/7674931168508349717",
+   "start": 70.0,
+   "dur": 3.4,
    "credit": "@topfrag.official"
   }
  ]
