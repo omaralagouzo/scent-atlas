@@ -344,3 +344,64 @@ def test_publish_file_goes_live_with_its_prepared_image(app, tmp_path):
     assert img == buf.getvalue()
     dz.startup_import(st, app.state.cat, folder, on_published=lambda: calls.append(1))
     assert calls == [1]                                                 # once only
+
+
+def test_an_image_the_check_turns_down_is_not_kept_in_review_either(app):
+    st = app.state.store
+    a = ingest(app, [cand(name="Boxed", image_url="https://img.example/ok.png")], fetch=False)["ids"][0]
+    assert dz.fetch_image(st, a, verify=lambda data, r: (False, "the box is next to the bottle")) is False
+    r = row(app, a)
+    assert r["image_check"] == "no: the box is next to the bottle" and r["image_url"] is None
+    assert json.loads(r["pending"])["image_url"]["value"] == "https://img.example/ok.png"   # the owner can still accept it
+    assert "image" in json.loads(r["missing"]) and "image" in dz.gaps_of(r, False)          # the backlog looks again
+    b = ingest(app, [cand(name="Clean", image_url="https://img.example/ok.png")], fetch=False)["ids"][0]
+    assert dz.fetch_image(st, b, verify=lambda data, r: (True, "fine")) is True and row(app, b)["image_check"] == "ok"
+
+
+def test_owner_replacements_reach_published_perfumes_by_id(app, tmp_path):
+    st = app.state.store
+    a = ingest(app, [cand(name="Live With Box")])["ids"][0]
+    other = ingest(app, [cand(name="Someone Else")])["ids"][0]
+    publish(app, a)
+    publish(app, other)
+    folder = tmp_path / "discovery" / "images"
+    folder.mkdir(parents=True)
+    (folder / "clean.webp").write_bytes(dz.bottle_webp(png(300, 400)))
+    key = row(app, a)["key"]
+    (folder / "manifest.json").write_text(json.dumps([
+        {"key": key, "file": "clean.webp", "source": "https://shop.example/clean.jpg"},                       # no flag: left alone
+        {"key": key, "id": other, "replace_live": True, "file": "clean.webp", "source": "https://x.example/1.jpg"},  # wrong perfume
+        {"key": key, "id": a, "replace_live": True, "file": "clean.webp", "source": "https://shop.example/clean.jpg"}]))
+    before = row(app, a)["updated_at"]
+    assert dz.apply_image_files(st, folder) == 1
+    r = row(app, a)
+    assert r["state"] == "published" and r["image_url"] == "https://shop.example/clean.jpg" and r["image_check"] == "ok"
+    assert r["updated_at"] == before                       # the published list's version doesn't move
+    assert row(app, other)["image_url"] != "https://x.example/1.jpg"
+    served = TestClient(app).get(f"/img/discovery/{a}.webp")
+    assert served.headers["content-type"] == "image/webp" and served.content == (folder / "clean.webp").read_bytes()
+
+
+def test_bottle_photos_are_framed_the_same_way():
+    import io
+    from PIL import Image, ImageDraw
+
+    def photo(bg, size=(1200, 900), bottle=(500, 200, 620, 700)):
+        im = Image.new("RGB", size, bg)
+        ImageDraw.Draw(im).rectangle(bottle, fill=(150, 60, 40))
+        im.putpixel((5, 5), (0, 0, 0))                      # a speck in the corner is not part of the bottle
+        b = io.BytesIO()
+        im.save(b, "PNG")
+        return b.getvalue()
+
+    out = Image.open(io.BytesIO(dz.bottle_webp(photo((252, 252, 250))))).convert("RGB")
+    assert out.width == out.height                          # a square frame...
+    w, h = out.size
+    lum = out.convert("L").point(lambda v: 255 if v < 200 else 0)
+    x0, y0, x1, y1 = lum.getbbox()
+    assert abs((y1 - y0) / h - (1 - 2 * dz.FRAME_MARGIN)) < 0.03          # ...the bottle fills it to the margin
+    assert abs((x0 + x1) / 2 - w / 2) < 3 and abs((y0 + y1) / 2 - h / 2) < 3   # centred
+    assert out.getpixel((2, 2)) == (255, 255, 255)          # off-white background made white
+
+    dark = Image.open(io.BytesIO(dz.bottle_webp(photo((30, 30, 30))))).convert("RGB")
+    assert dark.size == (800, 600)                          # a dark / scene background is left as it is (shrunk only)

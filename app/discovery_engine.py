@@ -93,7 +93,10 @@ each item from the best source you can (the brand's own page or press release fi
 list with no pyramid.
 - description: one or two sentences in your own words (never copied marketing copy).
 - image_url: a direct link to a bottle image file (jpg / png / webp) from the brand site or a retailer CDN, taken from \
-the product page; null if you can't find one.
+the product page: a studio photo of the bottle ALONE on a plain white or light background. Never a photo with the box \
+or packaging in it, a gift set, other products, people, props (flowers, fruit, ingredients) or a scene / coloured \
+backdrop. Product pages often show the box first: look through all their photos (on Shopify, /products/<handle>.json \
+lists them) and pick the bottle-only one. null if no such photo exists.
 - confidence, per field from 0 to 1: 0.9-1.0 official brand source, or two independent reliable sources agree; \
 0.6-0.8 one reliable retailer or news source; 0.3-0.5 aggregator or user-generated only, or partial / conflicting. \
 Below 0.3, leave the value empty and give 0. identity = it exists and the brand / name are right.
@@ -118,9 +121,10 @@ Candidates:
 {items}"""
 
 IMAGE_TASK = """These perfumes are published or in review, and all they lack is a bottle image. For each one, find a \
-direct link to a clean product photo of exactly this bottle (this brand, this name and concentration; not a sibling \
-flanker, gift set, collage, mood shot or a photo with people): the brand's own product page first, then a major \
-retailer. Put it in image_url, with image confidence and the page it came from in sources. Then submit each perfume \
+direct link to a clean studio photo of exactly this bottle (this brand, this name and concentration; not a sibling \
+flanker), the bottle ALONE on a plain white or light background: no box or packaging in the frame, no gift set, \
+collage, props, scene or coloured backdrop, no people. The brand's own product page first (look through all its \
+photos: the box often comes first), then a major retailer. Put it in image_url, with image confidence and the page it came from in sources. Then submit each perfume \
 with submit_fragrances, setting item_id to its id and keeping every other field as given. Leave image_url null when \
 you can't find a photo you are sure of.
 
@@ -130,11 +134,14 @@ Perfumes:
 BACKLOG_NOTE = """Some of these are already published on the site ("published": true). For those, only report what \
 you could verify: a value you are unsure of is worse than an empty field."""
 
-IMAGE_CHECK_PROMPT = """This image was found for the perfume "{name}" by {brand}{conc}. Is it a clean product photo of \
-that perfume's bottle that a fragrance encyclopedia could show? Say no for: a different perfume or a sibling flanker \
-with another name on the label, several products or a gift set, a box only, a mood or lifestyle shot, people, heavy \
-text overlays or watermarks, a placeholder or logo, or an image too small or blurred to recognise. When the label is \
-not readable, judge by the bottle design you can see and whether it fits the brand."""
+IMAGE_CHECK_PROMPT = """This image was found for the perfume "{name}" by {brand}{conc}. Is it a clean studio photo of \
+that perfume's bottle, standing alone, that a fragrance encyclopedia could show? Say no for: the box or any packaging \
+in the picture (next to, behind or in front of the bottle, even partly), a box only, a different perfume or a sibling \
+flanker with another name on the label, several products or a gift set, props around the bottle (flowers, fruit, \
+ingredients, ribbons laid out), a scene or a coloured / textured backdrop (a plain white, light grey or soft gradient \
+studio background is fine), a mood or lifestyle shot, people or hands, heavy text overlays or watermarks, a \
+placeholder or logo, or an image too small or blurred to recognise. When the label is not readable, judge by the \
+bottle design you can see and whether it fits the brand."""
 IMAGE_CHECK_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["ok", "reason"],
                       "properties": {"ok": {"type": "boolean"},
                                      "reason": {"type": "string", "description": "One short sentence."}}}
