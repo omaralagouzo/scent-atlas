@@ -254,8 +254,9 @@ discovery_images = sa.Table(
     sa.Column("fetched_at", sa.BigInteger, nullable=False),
 )
 
-# No longer used: the retired admin "Note photos" review (note images are now generated, see data/note_images). The table
-# stays defined because migration v9 creates it, so existing databases and fresh ones keep the same schema history.
+# Admin -> New notes: the owner's decision for a note that has no generated image of its own yet. verdict "keep" shows
+# the stand-in named in `file` (another note's slug); "own" flags it for its own image (made with
+# pipeline/generate_note_images.py). The table was created by migration v9 for the retired Note photos review.
 note_photo_reviews = sa.Table(
     "note_photo_reviews", metadata,
     sa.Column("slug", sa.String(160), primary_key=True),
@@ -399,6 +400,19 @@ class UserStore:
 
     def dispose(self):
         self.eng.dispose()
+
+    # ------------------------------------------------------------------ new notes (stand-in images)
+    def note_image_decisions(self) -> dict[str, dict]:
+        with self.eng.connect() as c:
+            rows = c.execute(sa.select(note_photo_reviews)).mappings()
+            return {r["slug"]: {"verdict": r["verdict"], "stand_in": r["file"], "decided_at": r["decided_at"]} for r in rows}
+
+    def set_note_image_decision(self, slug: str, verdict: str | None, stand_in: str | None = None):
+        """verdict keep (show stand_in) | own (needs its own image) records the decision; None clears it."""
+        with self.eng.begin() as c:
+            c.execute(note_photo_reviews.delete().where(note_photo_reviews.c.slug == slug))
+            if verdict is not None:
+                c.execute(note_photo_reviews.insert().values(slug=slug, verdict=verdict, file=stand_in, decided_at=_now()))
 
     # ------------------------------------------------------------------ meta
     def get_meta(self, key: str):

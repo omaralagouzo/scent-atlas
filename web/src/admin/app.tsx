@@ -1,6 +1,6 @@
 // Admin shell: boots from /api/admin/me, then shows sign-in or the dashboard (hash routes, so it works at / and /admin).
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react'
-import { Activity, BarChart3, LogOut, Moon, ShieldCheck, Sparkles, Sun, Users } from 'lucide-react'
+import { Activity, BarChart3, Leaf, LogOut, Moon, ShieldCheck, Sparkles, Sun, Users } from 'lucide-react'
 import { ApiError } from '@/lib/api'
 import { useTheme } from '@/lib/theme'
 import { cn } from '@/lib/utils'
@@ -15,12 +15,14 @@ import { People } from './people'
 import { ActivityFeed } from './activity'
 import { Security } from './security'
 import { Discovery, useCompleteCount } from './discovery'
+import { NewNotes, useNewNotesCount } from './new-notes'
 
 const TABS = [
   { key: 'overview', label: 'Overview', icon: BarChart3 },
   { key: 'people', label: 'People', icon: Users },
   { key: 'activity', label: 'Activity', icon: Activity },
   { key: 'discovery', label: 'New releases', icon: Sparkles },
+  { key: 'notes', label: 'New notes', icon: Leaf },
   { key: 'security', label: 'Security', icon: ShieldCheck },
 ] as const
 type Tab = (typeof TABS)[number]['key']
@@ -128,9 +130,10 @@ function BareHeader() {
 function Dashboard({ me, onSignOut }: { me: Me; onSignOut: () => void }) {
   const tab = useSyncExternalStore(subscribeHash, readTab)
   const releases = useCompleteCount()
+  const newNotes = useNewNotesCount()
   const compactNav = useRef<HTMLElement>(null)
-  const badge = (key: Tab) => (key === 'discovery' ? releases : 0) || 0
-  const badgeLabel = (_key: Tab, n: number) => `${n} new releases ready to review`
+  const badge = (key: Tab) => (key === 'discovery' ? releases : key === 'notes' ? newNotes : 0) || 0
+  const badgeLabel = (key: Tab, n: number) => (key === 'notes' ? `${n} new notes to review` : `${n} new releases ready to review`)
   const link = (t: (typeof TABS)[number], compact: boolean) => {
     const on = t.key === tab
     return (
@@ -169,7 +172,7 @@ function Dashboard({ me, onSignOut }: { me: Me; onSignOut: () => void }) {
   // phones: keep the current tab (with its badge) visible in the scrolling pill row
   useEffect(() => {
     compactNav.current?.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
-  }, [tab, releases])
+  }, [tab, releases, newNotes])
   return (
     <>
       <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur-md supports-[backdrop-filter]:bg-background/70">
@@ -195,6 +198,7 @@ function Dashboard({ me, onSignOut }: { me: Me; onSignOut: () => void }) {
         {tab === 'people' && <People />}
         {tab === 'activity' && <ActivityFeed />}
         {tab === 'discovery' && <Discovery />}
+        {tab === 'notes' && <NewNotes />}
         {tab === 'security' && <Security twoFactor={me.two_factor} />}
       </main>
     </>

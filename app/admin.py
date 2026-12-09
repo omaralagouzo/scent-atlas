@@ -205,6 +205,12 @@ def _digest(s: str) -> bytes:
     return hashlib.sha256(s.encode("utf-8")).digest()
 
 
+class NoteImageDecision(BaseModel):
+    """Admin -> New notes: keep a stand-in image (stand_in: a note slug), flag the note for its own image, or undo."""
+    verdict: str | None = Field(default=None, pattern="^(keep|own)$")
+    stand_in: str | None = Field(default=None, max_length=160)
+
+
 def make_admin_router(ctx) -> APIRouter:
     store, settings, cat = ctx.store, ctx.settings, ctx.cat
     # only 32 bits: enough to notice a changed password / key, far too few to help anyone guess the password
@@ -321,6 +327,41 @@ def make_admin_router(ctx) -> APIRouter:
         if not u:
             raise HTTPException(404, "User not found.")
         return u
+
+    # ---- new notes: notes without a generated image of their own, shown with a stand-in until theirs is made ------
+    def new_note_row(j: int, decisions: dict) -> dict:
+        slug = cat.note_slug[j]
+        return {"slug": slug, "name": cat.note_name[j], "family": cat.note_family[j], "count": int(cat.note_df[j]),
+                "image": cat.note_image(j) if cat.note_generated[j] else None, "stand_in": cat.note_image_slug[j],
+                "auto_stand_in": cat.note_auto_stand_in[j], "decision": decisions.get(slug),
+                "perfumes": cat.note_perfume_names(j)}
+
+    @router.get("/new-notes", dependencies=[Depends(require_admin)])
+    def new_notes(response: Response):
+        response.headers["Cache-Control"] = "no-store"
+        decisions = store.note_image_decisions()
+        rows = [new_note_row(j, decisions) for j in cat.new_notes()]
+        return {"notes": rows, "pending": sum(1 for r in rows if not r["decision"])}
+
+    @router.get("/new-notes/stand-ins", dependencies=[Depends(require_admin)])
+    def stand_in_options(q: str = Query("", max_length=80)):
+        """Notes with their own generated image whose name matches q: the images a new note can borrow."""
+        got = cat.list_notes(q, None, 60, 0, "count")["notes"]
+        return {"notes": [{"slug": n["slug"], "name": n["name"], "image": n["image"]} for n in got
+                          if cat.note_own_image[cat.note_index[n["slug"]]]][:24]}
+
+    @router.post("/new-notes/{slug}", dependencies=[Depends(require_admin)])
+    def new_note_decide(slug: str, body: NoteImageDecision):
+        j = cat.note_index.get(slug)
+        if j is None or cat.note_own_image[j]:
+            raise HTTPException(404, "That note already has its own image, or doesn't exist.")
+        stand_in = (body.stand_in or cat.note_auto_stand_in[j]) if body.verdict == "keep" else None
+        if body.verdict == "keep" and not (stand_in and cat.set_note_stand_in(slug, stand_in)):
+            raise HTTPException(422, "Pick a note that has its own image.")
+        if body.verdict != "keep":
+            cat.set_note_stand_in(slug, None)
+        store.set_note_image_decision(slug, body.verdict, cat.note_image_slug[j] if body.verdict == "keep" else None)
+        return new_note_row(j, store.note_image_decisions())
 
     @router.post("/users/{uid}/password", dependencies=[Depends(require_admin)])
     def reset_password(uid: int, body: NewPasswordBody, request: Request):
