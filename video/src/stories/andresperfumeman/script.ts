@@ -3,7 +3,8 @@
 // - TikTok @andresperfumeman: 2,531,153 followers, 21.8M likes, 60 videos; 59 of the 60 have passed 1M views (the
 //   listing read with yt-dlp, TikTok's rounded counts).
 // - YouTube @AndresPerfumeMan: 2.57M subscribers, 383.4M views, joined 9 Apr 2018; country Spain.
-// - Born in Chile, moved to Spain in 2001, lives in Valencia; first videos in 2018 showed only his hands (T13 /
+// - Born in Chile, moved to Spain in 2001, lives in Sevilla (corrected by Andrés himself, Instagram DM to the owner,
+//   2026-12-09: "the city I live, which is Sevilla, not Valencia"; v1 said Valencia); first videos in 2018 showed only his hands (T13 /
 //   Ex-Ante, 12 Jul 2025; his first upload, Prada L'Homme, 10 Apr 2018, hand-only thumbnail).
 // - Catchphrase "una cosa espectacular" (Vozpópuli, 16 Mar 2025, fans joke about his "pectacular"); clips ap-espectacular-*.
 // - Formats: live first impressions; "Me compro todos los perfumes de X y elijo los mejores" (Zara, Avon, Axe).
@@ -18,7 +19,7 @@ export const voice = { model: 'eleven_v4', tempo: 1.25 } // content pace (playbo
 export const script: Record<string, string> = {
   hook: "[excited, fast-paced] That word? Espectacular. And if a perfume earns it, you're watching Andrés Croxatto. Sixty videos on TikTok, and fifty-nine of them passed a million views.",
   series: '[warm, fast-paced] This is Behind the Nose. Episode seven: Andrés Croxatto.',
-  start: '[curious, fast-paced] Born in Chile, he lives in Valencia, Spain. And in twenty eighteen, his first videos showed only his hands.',
+  start: '[curious, fast-paced] Born in Chile, he lives in Sevilla, Spain. And in twenty eighteen, his first videos showed only his hands.',
   bits: "[playful, fast-paced] His thing: first impressions, live. Or he buys a brand's entire line, all of Zara, all of Axe, and picks the best.",
   collection: '[intrigued, fast-paced] By twenty twenty-three, he counted eight hundred perfumes. And his heart? Acqua di Giò: the bottle he has bought more times than any other.',
   today: '[curious, fast-paced] Today: two and a half million subscribers on YouTube, and two and a half million followers on TikTok.',

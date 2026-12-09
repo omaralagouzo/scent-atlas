@@ -277,6 +277,8 @@ Every episode of a series:
 - **Cover who they are as a nose**, not just what they released: background, how they blew up, and their taste:
   favourite fragrances (other people's), dupes yes or no, designer vs niche, their catchphrases and rating style.
 - Their own perfume and its numbers come late, as a peak, ending on "go check what it smells like" (the app).
+- **Personal facts come from the creator** (Andrés, 2026-12-09: "Sevilla, not Valencia"): where they live, their
+  age, their background come from their own bio, videos or interviews. If only a third-party page says it, leave it out.
 - **The person first, the numbers last** (owner, 2026-12-09, on Top Frag v1: "we don't mention their names … talk more
   about the guys themselves and less about the views"):
   - **Say their names.** Before writing "names not public", search their own Q&A, "meet us", collab and event videos
@@ -534,6 +536,14 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-09. Andrés Croxatto v2: the creator corrected his city.**
+  - Andrés DM'd the owner: he lives in Sevilla, not Valencia. He offered to share the video once it was fixed.
+  - v1 had "Valencia" from one secondary source. A creator's home city, age or family facts come from their own
+    bio, videos or interviews. If only one third-party page says it, leave it out or say only the country.
+  - A creator correction is a fast fix: change the voice line (`--only <beat>`), the caption card, the post caption
+    and the docs; re-render, publish to the Studio as the next version, and note the correction in the post notes.
+  - A good result: a creator who asks for a fix wants to share the video. Turn it around the same day.
 
 - **2026-12-09. Owner fixes: Top Frag v3 (pronunciation) and Dior Homme Intense v2 (the cap).**
   - "Imagination" after "Louis Vuitton" came out French; Byredo read "by Raider". Fixed with IPA entries and a take

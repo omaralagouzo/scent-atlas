@@ -27,7 +27,7 @@ export const beats: Beat[] = [
   reelBeat('start', script.start, {
     shots: [{ src: C('ap-terre-hermes'), when: { at: 0 }, credit: H }, { src: I('ap-yt-first-video-prada-lhomme.jpg'), when: { cue: 'twenty', offset: -4 }, contain: true, zoom: [1.0, 1.04], credit: H, platform: 'YouTube' }],
     pills: [{ text: '2018 · his first videos', when: { cue: 'twenty' } }],
-    lines: [lead('Chile →', 'Born', 'Valencia', 'Valencia', HL.blue, 160), big('Only his hands.', 'only', HL.twist, 140)],
+    lines: [lead('Chile →', 'Born', 'Sevilla', 'Sevilla', HL.blue, 160), big('Only his hands.', 'only', HL.twist, 140)],
     sfx: [{ src: 'card-swipe', when: { cue: 'twenty', offset: -4 }, volume: 0.25 }],
   }),
   // beat: bits
