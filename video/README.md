@@ -65,6 +65,7 @@ video/
                        catalogue (--db), maker images for twins outside it; fetch_assets.py --story <id> then reads it
     beat_frames.mts    prints each beat's start/length and still frames at given fractions (0.2,0.5,0.85) for --stills
     cuecheck.py        checks every cue word lands on its word in the voice manifest
+    phonemes.py        prints the IPA the voice actually said per line (accent check; needs torch + transformers)
     idea_thumbs.py     the Idea Bucket's tiny visuals (studio.py ideas-push)
     qa.py              blink / format / loudness checks on a render (runs after every render)
     motion_check.py    per-frame motion of a region: checks that recorded scrolls play smoothly

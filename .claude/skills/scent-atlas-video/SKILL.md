@@ -449,6 +449,12 @@ in the video"). Every post gets a designed cover, never a frame of the video:
   - After every take: Whisper read-back, then `python3 scripts/cuecheck.py <story>` (every cue lands on its word).
   - Years before "…" get clipped; a year needs ~0.6s.
 - **Names to watch:** Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit, Bujairami (IPA in the file).
+- **Brand names pull the next word into French** (owner, 2026-12-09: "when we say Louis Vuitton, the Imagination is said
+  in a French accent … it should just be Louis Vuitton Imagination, and Byredo Animalique"). After "Louis Vuitton" a
+  plain take can say i-ma-zhi-na-SYON. Imagination, Byredo (bye-RAY-doh) and Animalique now have IPA entries.
+  **Check accents with `python3 scripts/phonemes.py <story> [beats]`** (the IPA the voice actually said; Whisper spells
+  the word the same either way): English Imagination = `ɪ m æ dʒ ɪ n eɪ ʃ ə n`. Record 3-4 takes and keep the one
+  whose names come out right (Emaad = `ɪ m ɑː d`).
   - **Brand names in plain English, no French accent** (owner, 2026-12-07): "Jean Paul Gaultier Le Male Elixir", Elixir
     in English. The `/mal/` IPA entry was removed: mid-sentence, v4 read the markup aloud ("Le slash mal slash
     Elixir"). Whisper every name-bearing line *without* `initial_prompt` first: a prompt hides spoken markup.
@@ -529,6 +535,13 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-09. Owner fixes: Top Frag v3 (pronunciation) and Dior Homme Intense v2 (the cap).**
+  - "Imagination" after "Louis Vuitton" came out French; Byredo read "by Raider". Fixed with IPA entries and a take
+    picked by phonemes (`scripts/phonemes.py`, new) -> section 7.
+  - The DHI cutout had lost its cap: rembg dropped the dark, see-through rectangular block. The app's own photo
+    (fimgs `375x500.<id>.jpg`) was fine. Re-cut from that photo with the white flood-fill, and re-rendered the episode,
+    its cover and its four trial reels. **On every contact sheet, check that each hero bottle has its cap**; dark or
+    clear caps on a white photo get the flood-fill cut, not rembg.
 - **2026-12-09. Behind the Nose #4 Top Frag, v2 (owner's notes).**
   - Owner: their favourites came "very late", the names were missing ("one of them is called Saoud, I think"), too much
     about views; add the perfume they hate (Secretions Magnifique) and "a running joke about something related to Red
