@@ -710,9 +710,51 @@ def bottle_webp(raw: bytes) -> bytes:
             im = bg
         elif im.mode != "RGB":
             im = im.convert("RGB")
+        im = standard_frame(im)
         out = io.BytesIO()
         im.save(out, "WEBP", quality=82, method=4)
         return out.getvalue()
+
+
+FRAME_MARGIN = 0.06       # white space on each side of the bottle, as a share of the frame
+LIGHT = 236               # a pixel is background when all its channels are at least this
+
+
+def standard_frame(im):
+    """Every bottle the same way: on a plain light background, trim it to the bottle, centre it on a white square
+    with the same margin (FRAME_MARGIN) and make the near-white background pure white, so bottles look alike in
+    the app and the admin. Photos on a dark, coloured or busy background are left as they are (the image check
+    turns those down)."""
+    from PIL import Image, ImageChops
+    w, h = im.size
+    if w < 40 or h < 40:
+        return im
+    lum = ImageChops.darker(ImageChops.darker(*im.split()[:2]), im.split()[2])    # min channel: low = not white
+    border = [lum.getpixel((x, y)) for x in range(0, w, max(1, w // 60)) for y in (0, 1, h - 2, h - 1)] + \
+             [lum.getpixel((x, y)) for y in range(0, h, max(1, h // 60)) for x in (0, 1, w - 2, w - 1)]
+    if sum(v >= LIGHT for v in border) < 0.9 * len(border):
+        return im                                   # not a plain light background: leave it
+    mask = lum.point(lambda v: 255 if v < LIGHT else 0)
+    # ignore specks: a column / row counts as bottle only when about 0.5% of it is not background
+    cols = mask.resize((w, 1), Image.Resampling.BOX).tobytes()     # mean of each column, 0-255
+    rows = mask.resize((1, h), Image.Resampling.BOX).tobytes()
+    xs = [x for x, v in enumerate(cols) if v >= 255 * max(2, h // 200) / h]
+    ys = [y for y, v in enumerate(rows) if v >= 255 * max(2, w // 200) / w]
+    if not xs or not ys:
+        return im
+    box = (xs[0], ys[0], xs[-1] + 1, ys[-1] + 1)
+    bw, bh = box[2] - box[0], box[3] - box[1]
+    if bw < w * 0.08 or bh < h * 0.08:
+        return im                                   # only a speck found: not a bottle photo
+    im = im.crop(box)
+    im.paste((255, 255, 255), mask=lum.crop(box).point(lambda v: 255 if v >= 248 else 0))   # off-white -> white
+    side = min(IMAGE_SIDE, round(max(bw, bh) / (1 - 2 * FRAME_MARGIN)))
+    scale = side * (1 - 2 * FRAME_MARGIN) / max(bw, bh)
+    if scale < 1:
+        im = im.resize((max(1, round(bw * scale)), max(1, round(bh * scale))), Image.Resampling.LANCZOS)
+    out = Image.new("RGB", (side, side), (255, 255, 255))
+    out.paste(im, ((side - im.width) // 2, (side - im.height) // 2))
+    return out
 
 
 def _give_back_memory():
@@ -756,7 +798,10 @@ def fetch_image(store, iid: int, verify=None, force: bool = False) -> bool:
         except Exception as e:   # noqa: BLE001  (the check could not run: treat as unchecked)
             check = None
             print(f"[scent-atlas] image check failed for discovery item {iid}: {e!r}")
-    if live and check != "ok":
+    if (live and check != "ok") or (check or "").startswith("no"):
+        # live: only a checked image goes on the site. In review: an image the check turns down (a box, a scene,
+        # another product...) is not stored either, so the backlog keeps looking for a clean bottle photo. Both
+        # wait under Changes to review, where the owner can still accept them.
         with store.eng.begin() as c:
             pending = _jl(_row(c, iid)["pending"], {})
             pending["image_url"] = {"value": r["image_url"], "confidence": _jl(r["confidence"], {}).get("image", 0),
@@ -1006,7 +1051,11 @@ def apply_image_files(store, folder: Path) -> int:
     """Bottle images prepared offline (background removed, centred on white) for candidates still in review.
 
     data/discovery/images/manifest.json lists {"key", "file", "source"}; each entry is applied once (tracked in meta)
-    to the candidate with that key, unless it is already published (live images are left alone)."""
+    to the candidate with that key, unless it is already published (live images are left alone).
+
+    An entry with "replace_live": true (and the perfume's "id") is a replacement the owner asked for, e.g. a bottle
+    photo that showed the box: it replaces the image of that perfume even when it is published. The id must belong
+    to the same brand and name as the key, so an entry can never land on another perfume."""
     manifest = folder / "manifest.json"
     if not manifest.is_file():
         return 0
@@ -1017,25 +1066,36 @@ def apply_image_files(store, folder: Path) -> int:
     done = set(json.loads(store.get_meta("discovery_image_files") or "[]"))
     applied = 0
     for e in entries:
-        sig = f"{e.get('key')}|{e.get('file')}"
+        sig = f"{e.get('key')}|{e.get('file')}" + (f"|live:{e.get('id')}" if e.get("replace_live") is True else "")
         path = folder / str(e.get("file") or "")
         if sig in done or not e.get("key") or path.parent != folder or not path.is_file():
             continue
+        replace_live = e.get("replace_live") is True
         with store.eng.begin() as c:
-            sel = sa.select(discovery_items.c.id, discovery_items.c.state, discovery_items.c.confidence)
-            r = c.execute(sel.where(discovery_items.c.key == e["key"])).first()
-            if r is None:   # its concentration was filled in since: same brand and name, one candidate only
-                alike = c.execute(sel.where(discovery_items.c.key.like(e["key"].rsplit("|", 1)[0] + "|%"))).all()
-                r = alike[0] if len(alike) == 1 else None
-            if r and r.state != "published":
+            sel = sa.select(discovery_items.c.id, discovery_items.c.state, discovery_items.c.confidence,
+                            discovery_items.c.key)
+            base = e["key"].rsplit("|", 1)[0] + "|"
+            if replace_live:
+                r = c.execute(sel.where(discovery_items.c.id == int(e.get("id") or 0))).first()
+                if r is not None and not r.key.startswith(base):
+                    r = None              # that id is another perfume here (another database): leave it
+            else:
+                r = c.execute(sel.where(discovery_items.c.key == e["key"])).first()
+                if r is None:   # its concentration was filled in since: same brand and name, one candidate only
+                    alike = c.execute(sel.where(discovery_items.c.key.like(base + "%"))).all()
+                    r = alike[0] if len(alike) == 1 else None
+            if r and (r.state != "published" or replace_live):
                 conf = json.loads(r.confidence or "{}")
                 conf["image"] = max(conf.get("image", 0), 0.95)
                 c.execute(discovery_images.delete().where(discovery_images.c.item_id == r.id))
                 c.execute(discovery_images.insert().values(item_id=r.id, data=path.read_bytes(), mime="image/webp",
                                                            source_url=e.get("source"), fetched_at=int(time.time())))
-                c.execute(discovery_items.update().where(discovery_items.c.id == r.id).values(
-                    confidence=json.dumps(conf), updated_at=int(time.time()),
-                    **({"image_url": e["source"]} if clean_url(e.get("source")) else {})))
+                vals = {"confidence": json.dumps(conf), "image_check": "ok"}
+                if r.state != "published":   # a published row's updated_at is the published list's version
+                    vals["updated_at"] = int(time.time())
+                if clean_url(e.get("source")):
+                    vals["image_url"] = e["source"]
+                c.execute(discovery_items.update().where(discovery_items.c.id == r.id).values(**vals))
                 applied += 1
         if r:
             if r.state != "published":
