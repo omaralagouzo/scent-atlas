@@ -1,0 +1,3190 @@
+[
+ {
+  "brand": "FAAN",
+  "name": "Amjad Honour",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [
+   "Yves Cassar"
+  ],
+  "notes": {
+   "top": [
+    "Frankincense",
+    "Elemi",
+    "Cardamom",
+    "Lemon",
+    "Sichuan Pepper"
+   ],
+   "middle": [
+    "Patchouli",
+    "Rose",
+    "Saffron",
+    "Orange Blossom",
+    "Geranium"
+   ],
+   "base": [
+    "Vanilla",
+    "Amber",
+    "Oud",
+    "Ambergris",
+    "Benzoin"
+   ],
+   "general": []
+  },
+  "family": "Oriental Spicy",
+  "description": "A resinous, spiced incense scent: frankincense and cardamom over rose and saffron, finishing on oud, amber and benzoin.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle.webp?v=1787638067&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/amjad-honour",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/amjad-honour",
+    "title": "FAAN official store: Amjad Honour",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Amjad-Honour-145581.html",
+    "title": "Fragrantica: FAAN Amjad Honour (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date",
+     "notes",
+     "gender",
+     "perfumers"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan/honour",
+    "title": "Parfumo: Honour by Faan (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GPQG9VRT",
+    "title": "Amazon listing: Faan Amjad Honour unisex Eau de Parfum, 200ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.97,
+   "release_date": 0.9,
+   "notes": 0.95,
+   "perfumers": 0.6,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.8
+  },
+  "comment": "Amjad collection, 200 ml. The box reads 'Extrait de Parfum' (official box photo); some retailers (Amazon) call it Eau de Parfum. Fragrantica id 145581 (2026, Oriental Spicy), credits Yves Cassar (seen only in a search snippet). Parfumo 2026. Often compared to Amouage Outlands."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Amjad Mystery",
+  "concentration": "Extrait de Parfum",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pear",
+    "Hazelnut",
+    "Olibanum"
+   ],
+   "middle": [
+    "Rose",
+    "Saffron",
+    "Jasmine Sambac",
+    "Osmanthus"
+   ],
+   "base": [
+    "Sandalwood",
+    "Vanilla",
+    "Ambergris",
+    "Akigalawood"
+   ],
+   "general": []
+  },
+  "family": "Oriental Floral",
+  "description": "A creamy floral with an incense twist: pear and hazelnut open onto rose, saffron and osmanthus over sandalwood and vanilla.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle_bd9898e4-863b-4829-8ff9-ed9da6a8021e.webp?v=1788168699&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/amjad-mystery",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/amjad-mystery",
+    "title": "FAAN official store: Amjad Mystery",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Amjad-Mystery-146069.html",
+    "title": "Fragrantica: FAAN Amjad Mystery (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan/mystery",
+    "title": "Parfumo: Mystery by Faan (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.fridaycharm.com/products/faan-amjad-mystery-extrait-de-parfum-for-unisex",
+    "title": "Friday Charm: FAAN Amjad Mystery Extrait De Parfum",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.97,
+   "release_date": 0.9,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.8,
+   "concentration": 0.8
+  },
+  "comment": "Amjad collection, 200 ml. The box reads 'Extrait de Parfum' (official box photo); some retailers (Amazon) call it Eau de Parfum. Fragrantica id 146069 (2026, women, Oriental Floral); official store lists it under Femme. Friday Charm calls it unisex. Often compared to Amouage Guidance. No perfumer found for this one."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Amjad Kingdom",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Ambrette",
+    "Elemi",
+    "Vetiver",
+    "Hibiscus"
+   ],
+   "middle": [
+    "Styrax",
+    "Violet",
+    "Amber",
+    "Benzoin"
+   ],
+   "base": [
+    "Labdanum",
+    "Ambergris",
+    "Musk",
+    "Amber Xtreme"
+   ],
+   "general": []
+  },
+  "family": "Amber",
+  "description": "A warm resinous amber: ambrette and elemi lead into styrax, violet and benzoin, settling on labdanum, ambergris and musk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle_89f51c43-663e-4400-908b-e052526fdde1.webp?v=1789104123&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/amjad-kingdom",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/amjad-kingdom",
+    "title": "FAAN official store: Amjad Kingdom",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Amjad-Kingdom-146070.html",
+    "title": "Fragrantica: FAAN Amjad Kingdom (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan/kingdom",
+    "title": "Parfumo: Kingdom by Faan (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GPQ1GBY9",
+    "title": "Amazon listing: Amjad Kingdom unisex Eau de Parfum, 200ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.97,
+   "release_date": 0.9,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.85,
+   "concentration": 0.8
+  },
+  "comment": "Amjad collection, 200 ml. The box reads 'Extrait de Parfum' (official box photo); some retailers (Amazon) call it Eau de Parfum. Fragrantica id 146070 (2026, women and men). Parfumo 2026. Notes identical on the brand site and Fragrantica."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Amjad Coral",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pear",
+    "Bergamot",
+    "Mandarin Orange",
+    "Ginger"
+   ],
+   "middle": [
+    "Orange Blossom",
+    "Georgywood"
+   ],
+   "base": [
+    "Ambrofix",
+    "Musk",
+    "Akigalawood",
+    "Cedar"
+   ],
+   "general": []
+  },
+  "family": "Woody Aromatic",
+  "description": "A bright, modern woody scent: pear, mandarin and ginger over orange blossom, drying down to clean musk and cedar.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle_d7df17ec-d995-420f-9157-f755c824250c.webp?v=1787832294&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/amjad-coral",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/amjad-coral",
+    "title": "FAAN official store: Amjad Coral",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Amjad-Coral-146071.html",
+    "title": "Fragrantica: FAAN Amjad Coral (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan/coral",
+    "title": "Parfumo: Coral by Faan (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.fridaycharm.com/products/faan-amjad-coral-extrait-de-parfum-for-unisex",
+    "title": "Friday Charm: FAAN Amjad Coral Extrait De Parfum For Unisex",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.97,
+   "release_date": 0.9,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.85
+  },
+  "comment": "Amjad collection, 200 ml. The box reads 'Extrait de Parfum' (official box photo); some retailers (Amazon) call it Eau de Parfum. Fragrantica id 146071 (2026, women and men, Woody Aromatic). Notes match across brand, Fragrantica and Friday Charm."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Qasida Senses",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Jasmine",
+    "Pear",
+    "Bergamot",
+    "Orange",
+    "Pink Pepper",
+    "Raspberry",
+    "Red Berries"
+   ],
+   "middle": [
+    "Bourbon Vanilla",
+    "Iris",
+    "Coconut",
+    "Damask Rose",
+    "Peony",
+    "Lily of the Valley",
+    "Mahonial",
+    "Petalia"
+   ],
+   "base": [
+    "White Musk",
+    "Sandalwood",
+    "Patchouli",
+    "Iris",
+    "Woody Notes"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A sparkling fruity floral: berries, pear and bergamot over rose, peony and creamy coconut-vanilla, with a soft musky sandalwood base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-15.jpg?v=1779529482&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/qasida-senses",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/qasida-senses",
+    "title": "FAAN official store: Qasida Senses",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Qasida-Senses-146062.html",
+    "title": "Fragrantica: FAAN Qasida Senses (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.fridaycharm.com/products/faan-qasida-senses-eau-de-parfum-for-women",
+    "title": "Friday Charm: FAAN Qasida Senses Eau De Parfum For Women",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.97,
+   "release_date": 0.9,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.85
+  },
+  "comment": "Qasida line, 200 ml. Fragrantica id 146062 (2026, women; Fragrantica's family is 'Citrus'). On the brand store since 2026-05. One reviewer compares it to Xerjoff Naxos."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Qasida Sahm",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mango",
+    "Lemon",
+    "Pink Pepper",
+    "Ginger",
+    "Raspberry",
+    "Green Mandarin",
+    "Bergamot"
+   ],
+   "middle": [
+    "Coumarin",
+    "Jasmine",
+    "Cedar",
+    "Woody Notes",
+    "Cardamom",
+    "Lavender",
+    "Clary Sage"
+   ],
+   "base": [
+    "Oud",
+    "Nagarmotha",
+    "Musk",
+    "Amber",
+    "Leather",
+    "Vetiver",
+    "Wolfwood"
+   ],
+   "general": []
+  },
+  "family": "Oriental Woody",
+  "description": "Juicy mango and citrus over an aromatic lavender-cardamom heart, landing on a dark oud, leather and amber base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/New_Bottle.webp?v=1781612282&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/qasida-sahm",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/qasida-sahm",
+    "title": "FAAN official store: Qasida Sahm",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Qasida-Sahm-146063.html",
+    "title": "Fragrantica: FAAN Qasida Sahm (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan/sahm",
+    "title": "Parfumo: Sahm by Faan (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GPQKMXT2",
+    "title": "Amazon listing: Qasida Sahm Eau de Parfum for Men, 200ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.97,
+   "release_date": 0.9,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.8,
+   "concentration": 0.85
+  },
+  "comment": "Qasida line, 200 ml. Fragrantica id 146063 (2026, men, Oriental Woody). Amazon says for men; Friday Charm calls it unisex. On the brand store since 2026-06."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Qasida Purity",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pear",
+    "Fig Nectar",
+    "Lily of the Valley"
+   ],
+   "middle": [
+    "Ylang-Ylang",
+    "Jasmine Sambac",
+    "Tuberose"
+   ],
+   "base": [
+    "Cashmere Musk",
+    "Sandalwood",
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A clean, creamy white floral: pear and fig nectar, then ylang-ylang, jasmine and tuberose over milky sandalwood and vanilla musk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-19.jpg?v=1779529551&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/qasida-purity",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/qasida-purity",
+    "title": "FAAN official store: Qasida Purity",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Qasida-Purity-146064.html",
+    "title": "Fragrantica: FAAN Qasida Purity (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.fridaycharm.com/products/faan-qasida-purity-eau-de-parfum-for-unisex",
+    "title": "Friday Charm: FAAN Qasida Purity Eau De Parfum For Unisex",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.97,
+   "release_date": 0.9,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.85
+  },
+  "comment": "Qasida line, 200 ml. Fragrantica id 146064 (2026, women and men, Floral). On the brand store since 2026-05."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Qasida Dunes",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Olibanum",
+    "Black Pepper",
+    "White Pepper"
+   ],
+   "middle": [
+    "Patchouli",
+    "Cypriol",
+    "Leather"
+   ],
+   "base": [
+    "Sandalwood",
+    "Sugar",
+    "Labdanum"
+   ],
+   "general": []
+  },
+  "family": "Woody Spicy",
+  "description": "A dry, earthy desert scent: peppered frankincense over leather, patchouli and cypriol, softened by sandalwood and labdanum.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-18.jpg?v=1781609898&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/qasida-dunes",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/qasida-dunes",
+    "title": "FAAN official store: Qasida Dunes Unisex Eau De Parfum, 200ML",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Qasida-Dunes-146065.html",
+    "title": "Fragrantica: FAAN Qasida Dunes (seen in search results; the page blocks automated reading)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GPQDG9J1",
+    "title": "Amazon listing: Qasida Dunes unisex Eau de Parfum, 200ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.97,
+   "release_date": 0.9,
+   "notes": 0.95,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Qasida line, 200 ml EDP (brand page title). Fragrantica id 146065 (2026, women and men, Woody Spicy). On the brand store since 2026-06."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Qasida Bidaya",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2026-12",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Saffron",
+    "Bergamot",
+    "Cardamom"
+   ],
+   "middle": [
+    "Opoponax",
+    "Cedarwood"
+   ],
+   "base": [
+    "Vanilla",
+    "Benzoin",
+    "Leather",
+    "White Musk"
+   ],
+   "general": []
+  },
+  "family": "Amber Leather",
+  "description": "A warm spiced leather: saffron and cardamom over resinous opoponax and cedar, closing on vanilla, benzoin and soft musk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/38_copy.webp?v=1796729276&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/qasida-bidaya",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/qasida-bidaya",
+    "title": "FAAN official store: Qasida Bidaya",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan",
+    "title": "Parfumo: Faan brand page, lists Bidaya (2026) (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.85,
+   "concentration": 0.6
+  },
+  "comment": "Newest FAAN release: added to the brand store 2026-12-07/08 (Qasida and Unisex collections, AED 250 vs 200 for other Qasida). Parfumo lists it as 2026. Not yet on Fragrantica as far as I could find. Concentration not stated on the page or box; assumed EDP like the rest of the Qasida line."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Highness Noble",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mirabelle Plum",
+    "Lavender",
+    "Mint"
+   ],
+   "middle": [
+    "Sweet Chestnut",
+    "Vanilla",
+    "Benzoin"
+   ],
+   "base": [
+    "Sandalwood",
+    "Honey",
+    "Tonka Bean",
+    "Tobacco"
+   ],
+   "general": []
+  },
+  "family": "Amber Fougere",
+  "description": "A sweet, smoky fougere: plum, lavender and mint over chestnut and vanilla, finishing on honeyed tobacco and tonka.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-30.jpg?v=1780135667&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/highness-noble-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/highness-noble-100ml",
+    "title": "FAAN official store: FAAN Highness Noble Eau De Parfum For Men",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Highness-Noble-146066.html",
+    "title": "Fragrantica: FAAN Highness Noble (URL built from the Fragrantica bottle-image id; page not opened)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.sa/-/en/s?rh=n%3A16630489031%2Cp_4%3AFaan",
+    "title": "Amazon.sa FAAN listings: Faan L'Homme Highness Noble Eau de Parfum Spray for Men 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.8,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "L'Homme Highness line, 100 ml EDP for men (the bottle reads 'L'Homme Highness'). On the brand store since 2026-04. Fragrantica id 146066 (the bottle image at fimgs.net matches; the search snippet of the designer page lists it as 2026). Notes from the brand page only."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Highness Marino",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Frozen Apple",
+    "Bergamot",
+    "Lemon",
+    "Star Anise"
+   ],
+   "middle": [
+    "Orange Blossom",
+    "Plum",
+    "Cardamom"
+   ],
+   "base": [
+    "Moss",
+    "Driftwood",
+    "Amber",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Aromatic Aquatic",
+  "description": "A crisp marine-style freshie: icy apple and citrus, a touch of cardamom and orange blossom, then driftwood, moss and musk.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-29.jpg?v=1780135337&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/highness-marino-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/highness-marino-100ml",
+    "title": "FAAN official store: FAAN Highness Marino Eau De Parfum For Men",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Highness-Marino-146067.html",
+    "title": "Fragrantica: FAAN Highness Marino (URL built from the Fragrantica bottle-image id; page not opened)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.sa/-/en/s?rh=n%3A16630489031%2Cp_4%3AFaan",
+    "title": "Amazon.sa FAAN listings: Faan L'Homme Highness Marino Eau de Parfum Spray for Men 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.8,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "L'Homme Highness line, 100 ml EDP for men (the bottle reads 'L'Homme Highness'). On the brand store since 2026-04. Fragrantica id 146067 (the bottle image at fimgs.net matches; the search snippet of the designer page lists it as 2026). Notes from the brand page only."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Highness Flame",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Orange Blossom"
+   ],
+   "middle": [
+    "Tuberose",
+    "Jasmine",
+    "Amberwood"
+   ],
+   "base": [
+    "Bourbon Vanilla",
+    "Virginia Cedar",
+    "White Musk",
+    "Ambroxan"
+   ],
+   "general": []
+  },
+  "family": "Floral Amber",
+  "description": "A bright floral-amber for men: bergamot and orange blossom, a tuberose-jasmine heart and a vanilla, cedar and ambroxan trail.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-31.jpg?v=1780135481&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/highness-flame-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/highness-flame-100ml",
+    "title": "FAAN official store: FAAN Highness Flame Eau De Parfum For Men",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Highness-Flame-146068.html",
+    "title": "Fragrantica: FAAN Highness Flame (URL built from the Fragrantica bottle-image id; page not opened)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.sa/-/en/s?rh=n%3A16630489031%2Cp_4%3AFaan",
+    "title": "Amazon.sa FAAN listings: Faan L'Homme Highness Flame Eau de Parfum Spray for Men 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.8,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "L'Homme Highness line, 100 ml EDP for men (the bottle reads 'L'Homme Highness'). On the brand store since 2026-04. Fragrantica id 146068 (the bottle image at fimgs.net matches; the search snippet of the designer page lists it as 2026). Notes from the brand page only."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Python Venom",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Red Berries",
+    "Dried Fruits",
+    "Raspberry"
+   ],
+   "middle": [
+    "Red Wine",
+    "Cedar",
+    "Patchouli"
+   ],
+   "base": [
+    "Liquor",
+    "Brown Sugar",
+    "Leather",
+    "Caramel"
+   ],
+   "general": []
+  },
+  "family": "Gourmand Fruity",
+  "description": "A boozy, dark-fruit gourmand: berries and raspberry steeped in red wine, then caramel, brown sugar and leather.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-24.jpg?v=1780135216&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/python-venom-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/python-venom-100ml",
+    "title": "FAAN official store: FAAN Python Venom Unisex Eau De Parfum",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GPQNKQNF",
+    "title": "Amazon listing: Python Venom unisex Eau de Parfum, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.7,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Python line, 100 ml EDP, on the brand store since 2026-04 (on Amazon from early 2026). Not found on Fragrantica or Parfumo. Release year from the store/Amazon listing dates."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Python Rosa",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Cinnamon",
+    "Almond",
+    "Cardamom"
+   ],
+   "middle": [
+    "Orange Blossom",
+    "Coconut",
+    "Guaiac Wood"
+   ],
+   "base": [
+    "Praline",
+    "Vanilla",
+    "Amber",
+    "Cashmeran"
+   ],
+   "general": []
+  },
+  "family": "Oriental Gourmand",
+  "description": "A spiced almond-and-coconut gourmand: cinnamon and cardamom, orange blossom and coconut, then praline and vanilla.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-23.jpg?v=1780135074&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/python-rose-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/python-rose-100ml",
+    "title": "FAAN official store: FAAN Python Rose Eau De Parfum For Women (product name PYTHON ROSA)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GPQD5YZJ",
+    "title": "Amazon listing: Python Rose Eau de Parfum for Women, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.7,
+   "notes": 0.75,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Python line, 100 ml EDP. The store's product name is 'PYTHON ROSA' but its page title and Amazon say 'Python Rose'. The listed notes are word-for-word those of Qasida Signature (and Vivid Chill), so they may be a copy-paste. Not on Fragrantica/Parfumo."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Python Azul",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mango",
+    "Ginger",
+    "Lemon",
+    "Red Berries"
+   ],
+   "middle": [
+    "Coumarin",
+    "Jasmine",
+    "Cedar"
+   ],
+   "base": [
+    "Musk",
+    "Oud",
+    "Amber",
+    "Cypriol"
+   ],
+   "general": []
+  },
+  "family": "Fruity Woody",
+  "description": "A fresh fruity woody: mango, lemon and ginger over coumarin and cedar, with a musky oud and amber base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-22.jpg?v=1780131020&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/python-azul-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/python-azul-100ml",
+    "title": "FAAN official store: FAAN Python Azul Eau De Parfum For Men",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GPQ1MZR8",
+    "title": "Amazon listing: Python Azul Eau de Parfum for Men, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.7,
+   "notes": 0.8,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Python line, 100 ml EDP for men, on the brand store since 2026-04. Notes resemble a shortened Qasida Sahm pyramid. Not on Fragrantica/Parfumo."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Praize Her",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pink Pepper",
+    "Pink Apple",
+    "Sugar Crystals"
+   ],
+   "middle": [
+    "Lily",
+    "Jasmine Petals",
+    "Cashmere Wood"
+   ],
+   "base": [
+    "Benzoin",
+    "Vanilla",
+    "Sandalwood",
+    "Oud"
+   ],
+   "general": []
+  },
+  "family": "Floral Gourmand",
+  "description": "A sugared floral: pink apple and pink pepper over lily and jasmine, warmed by vanilla, benzoin and a touch of oud.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-36.jpg?v=1780136115&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/faan-praize-her-eau-de-parfum-for-women-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/faan-praize-her-eau-de-parfum-for-women-100ml",
+    "title": "FAAN official store: FAAN Praize Her Eau De Parfum For Women 100ML",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Praize-Her-146060.html",
+    "title": "Fragrantica: FAAN Praize Her (URL built from the Fragrantica bottle-image id; page not opened)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GN8JHVJN",
+    "title": "Amazon listing: Praize Her Eau de Parfum for Women, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Praize line, 100 ml EDP for women; on the brand store since 2026-02 and Amazon from early 2026. Fragrantica id 146060 (the bottle image at fimgs.net matches; the designer page lists it as 2026). Notes from the brand page only. The brand gives Her and Tendree the identical pyramid, which looks like a copy-paste; treat the notes of one of them as doubtful."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Praize Tendree",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pink Pepper",
+    "Pink Apple",
+    "Sugar Crystals"
+   ],
+   "middle": [
+    "Lily",
+    "Jasmine Petals",
+    "Cashmere Wood"
+   ],
+   "base": [
+    "Benzoin",
+    "Vanilla",
+    "Sandalwood",
+    "Oud"
+   ],
+   "general": []
+  },
+  "family": "Floral Gourmand",
+  "description": "A soft, sweet floral: sugared apple and pink pepper, lily and jasmine, on a warm vanilla-sandalwood base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-33.jpg?v=1780136206&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/faan-praize-tendree-eau-de-parfum-for-women-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/faan-praize-tendree-eau-de-parfum-for-women-100ml",
+    "title": "FAAN official store: FAAN Praize Tendree Eau De Parfum For Women 100ML",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Praize-Tendree-146061.html",
+    "title": "Fragrantica: FAAN Praize Tendree (URL built from the Fragrantica bottle-image id; page not opened)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GN8D4HTB",
+    "title": "Amazon listing: Praize Tendree Eau de Parfum for Women, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Praize line, 100 ml EDP for women; on the brand store since 2026-02 and Amazon from early 2026. Fragrantica id 146061 (the bottle image at fimgs.net matches; the designer page lists it as 2026). Notes from the brand page only. The brand gives Her and Tendree the identical pyramid, which looks like a copy-paste; treat the notes of one of them as doubtful."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Praize Glaze",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Cassis",
+    "Bergamot",
+    "Mandarin"
+   ],
+   "middle": [
+    "Lavender",
+    "Salty Notes"
+   ],
+   "base": [
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": "Amber Vanilla",
+  "description": "Blackcurrant and citrus over a salted lavender heart, sinking into a rich double vanilla.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-35.jpg?v=1780135935&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/faan-praize-glaze-eau-de-parfum-for-women-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/faan-praize-glaze-eau-de-parfum-for-women-100ml",
+    "title": "FAAN official store: FAAN Praize Glaze Eau De Parfum For Women 100ML",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Praize-Glaze-146057.html",
+    "title": "Fragrantica: FAAN Praize Glaze (URL built from the Fragrantica bottle-image id; page not opened)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GN8XSS4Y",
+    "title": "Amazon listing: Praize Glaze Eau de Parfum for Women, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Praize line, 100 ml EDP for women; on the brand store since 2026-02 and Amazon from early 2026. Fragrantica id 146057 (the bottle image at fimgs.net matches; the designer page lists it as 2026). Notes from the brand page only."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Praize Noir",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Orange Blossom",
+    "Osmanthus",
+    "Bergamot"
+   ],
+   "middle": [
+    "Musk",
+    "Amber"
+   ],
+   "base": [
+    "Vetiver",
+    "Vanilla",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "family": "Floral Amber",
+  "description": "Orange blossom and osmanthus on a musky amber heart, deepened by vetiver, patchouli and vanilla.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-34.jpg?v=1780136016&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/faan-praize-noir-eau-de-parfum-for-women-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/faan-praize-noir-eau-de-parfum-for-women-100ml",
+    "title": "FAAN official store: FAAN Praize Noir Eau De Parfum For Women 100ML",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Praize-Noir-146058.html",
+    "title": "Fragrantica: FAAN Praize Noir (URL built from the Fragrantica bottle-image id; page not opened)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GN8SGD26",
+    "title": "Amazon listing: Praize Noir Eau de Parfum for Women, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Praize line, 100 ml EDP for women; on the brand store since 2026-02 and Amazon from early 2026. Fragrantica id 146058 (the bottle image at fimgs.net matches; the designer page lists it as 2026). Notes from the brand page only."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Praize Matchae",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pear"
+   ],
+   "middle": [
+    "White Chocolate"
+   ],
+   "base": [
+    "Matcha Tea"
+   ],
+   "general": []
+  },
+  "family": "Gourmand",
+  "description": "A sweet matcha latte idea: juicy pear and creamy white chocolate over green matcha tea.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/Bottle-32.jpg?v=1780135832&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/faan-praize-matchae-eau-de-parfum-for-women-100ml",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/faan-praize-matchae-eau-de-parfum-for-women-100ml",
+    "title": "FAAN official store: FAAN Praize Matchae Eau De Parfum For Women 100ML",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.fragrantica.com/perfume/FAAN/Praize-Matchae-146059.html",
+    "title": "Fragrantica: FAAN Praize Matchae (URL built from the Fragrantica bottle-image id; page not opened)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.amazon.ae/dp/B0GN8XMV64",
+    "title": "Amazon listing: Praize Matchae Eau de Parfum for Women, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.95,
+   "concentration": 0.95
+  },
+  "comment": "Praize line, 100 ml EDP for women; on the brand store since 2026-02 and Amazon from early 2026. Fragrantica id 146059 (the bottle image at fimgs.net matches; the designer page lists it as 2026). Notes from the brand page only. Fragrantica's Matcha Tea note page lists it."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Antica Wild Flower",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026-11",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Cactus Flower",
+    "Pear"
+   ],
+   "middle": [
+    "Jasmine Sambac",
+    "Immortelle"
+   ],
+   "base": [
+    "Amber",
+    "Musk",
+    "Desert Rose",
+    "Mineral Notes",
+    "Moss"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A fresh, sunny floral: cactus flower and pear, jasmine and honeyed immortelle over a mineral amber-musk base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/5_1.webp?v=1794383550&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/antica-wild-flower",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/antica-wild-flower",
+    "title": "FAAN official store: Antica Wild Flower",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan",
+    "title": "Parfumo: Faan brand page, lists Wild Flower (2026) (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.85,
+   "concentration": 0.9
+  },
+  "comment": "Antica collection (5 scents), bottle label 'Antica eau de parfum', tagged Femme; added to the brand store 2026-11-11, published 2026-11-24 (AED 150). Parfumo lists it as 'Wild Flower' (2026)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Antica Swanlake",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026-11",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Raspberry",
+    "Red Fruits",
+    "Peach",
+    "Violet",
+    "Quince",
+    "Grapefruit"
+   ],
+   "middle": [
+    "Rose Geranium",
+    "Iris",
+    "Magnolia",
+    "Lotus",
+    "Peony"
+   ],
+   "base": [
+    "White Musk",
+    "Cedar",
+    "Mahogany",
+    "Amber",
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A delicate fruity floral: raspberry and peach over lotus, peony and iris, with soft musk and pale woods.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/9.webp?v=1794384897&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/antica-swanlake",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/antica-swanlake",
+    "title": "FAAN official store: Antica Swanlake",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.85,
+   "concentration": 0.9
+  },
+  "comment": "Antica collection (5 scents), bottle label 'Antica eau de parfum', tagged Femme; added to the brand store 2026-11-11, published 2026-11-24 (AED 150). Not yet on Fragrantica or Parfumo. Its notes are close to FAAN Adore Wonder (Amazon, 2026), which may be a related or earlier version."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Antica Bella Vanilla",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026-11",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Vanilla",
+    "Lavender",
+    "Cardamom",
+    "Mandarin",
+    "Pink Pepper",
+    "Bergamot"
+   ],
+   "middle": [
+    "Vanilla",
+    "Honey",
+    "Coumarin",
+    "Ylang-Ylang",
+    "Iris",
+    "Orange Blossom",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla Absolute",
+    "White Musk",
+    "Cashmere Wood",
+    "Cocoa",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "family": "Amber Vanilla",
+  "description": "A plush vanilla gourmand lifted by lavender and cardamom, with honey and florals in the heart and a cocoa-musk base.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/2_1.webp?v=1794385818&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/antica-bella-vanilla",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/antica-bella-vanilla",
+    "title": "FAAN official store: Antica Bella Vanilla",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.85,
+   "concentration": 0.9
+  },
+  "comment": "Antica collection (5 scents), bottle label 'Antica eau de parfum', tagged Femme; added to the brand store 2026-11-11, published 2026-11-24 (AED 150). Not yet on Fragrantica or Parfumo."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Antica Forbidden",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026-11",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Cherry",
+    "Pepper"
+   ],
+   "middle": [
+    "Oud",
+    "Frankincense",
+    "Lactonic Notes"
+   ],
+   "base": [
+    "Moss",
+    "Benzoin",
+    "Labdanum",
+    "Cypriol"
+   ],
+   "general": []
+  },
+  "family": "Oriental Woody",
+  "description": "Dark cherry and pepper meet smoky incense and oud, softened by a creamy accord over resinous labdanum and moss.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/7_2.webp?v=1794385569&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/antica-forbidden",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/antica-forbidden",
+    "title": "FAAN official store: Antica Forbidden",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.85,
+   "concentration": 0.9
+  },
+  "comment": "Antica collection (5 scents), bottle label 'Antica eau de parfum', tagged Femme; added to the brand store 2026-11-11, published 2026-11-24 (AED 150). Not yet on Fragrantica or Parfumo."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Antica Show Me Love",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026-11",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mandarin",
+    "Bergamot",
+    "Pink Pepper"
+   ],
+   "middle": [
+    "Rose",
+    "Peony",
+    "Lily of the Valley",
+    "Powdery Notes"
+   ],
+   "base": [
+    "Musk",
+    "Vanilla",
+    "Ambroxan",
+    "Cashmere Wood"
+   ],
+   "general": []
+  },
+  "family": "Floral",
+  "description": "A bright, romantic floral: citrus and pink pepper, a rose-peony-muguet bouquet, then vanilla musk and cashmere wood.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0621/2573/6076/files/3.webp?v=1794385064&width=1200",
+  "official_url": "https://www.faanperfumes.com/products/antica-show-me-love",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/products/antica-show-me-love",
+    "title": "FAAN official store: Antica Show Me Love",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan",
+    "title": "Parfumo: Faan brand page, lists Show Me Love (2026) (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.85,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.85,
+   "concentration": 0.9
+  },
+  "comment": "Antica collection (5 scents), bottle label 'Antica eau de parfum', tagged Femme; added to the brand store 2026-11-11, published 2026-11-24 (AED 150). Parfumo lists it as 'Show Me Love' (2026)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Vivid Chill",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Cinnamon",
+    "Almond",
+    "Cardamom"
+   ],
+   "middle": [
+    "Orange Blossom",
+    "Coconut",
+    "Guaiac Wood"
+   ],
+   "base": [
+    "Praline",
+    "Vanilla",
+    "Amber",
+    "Cashmeran"
+   ],
+   "general": []
+  },
+  "family": "Oriental Gourmand",
+  "description": "A spicy-sweet coconut gourmand: bergamot, cinnamon and cardamom over coconut and orange blossom, then praline and vanilla.",
+  "image_url": "https://m.media-amazon.com/images/I/61jcBvSEg+L._AC_SL1500_.jpg",
+  "official_url": "https://www.faanperfumes.com/collections/vivid",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B0GN8FN14K",
+    "title": "Amazon listing: Faan Vivid Chill Eau de Parfum Spray for Unisex 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.noon.com/bahrain-en/faan-vivid-chill-unisex-eau-de-parfum-100ml/Z0EF807395A6FF1BE71D5Z/p/",
+    "title": "noon: Faan FAAN Vivid Chill Unisex Eau De Parfum, 100ML (seen in search results)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://www.faanperfumes.com/collections/vivid",
+    "title": "FAAN official store: VIVID collection (4 products, currently unpublished; banner shows Chill, Creme, Lime, Suede)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/faan",
+    "title": "Parfumo: Faan brand page, lists Chill (2026) (seen in search results)",
+    "kind": "aggregator",
+    "supports": [
+     "identity",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0.75,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.7,
+   "concentration": 0.9
+  },
+  "comment": "Vivid line, 100 ml EDP. The brand's Vivid collection (2026-02) has 4 products no longer published on the store, so possibly out of stock or discontinued. No Fragrantica page found. Notes from noon.com (search snippet), matching Amazon in outline; identical to Python Rosa/Qasida Signature, so maybe copied. Parfumo lists 'Chill' (2026). Amazon since 2026-04-07."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Vivid Lime",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Lemon",
+    "Smoky Tea"
+   ],
+   "middle": [
+    "Jasmine",
+    "Orange Blossom"
+   ],
+   "base": [
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": "Citrus Gourmand",
+  "description": "Zesty lemon with a smoky tea accord, a jasmine and orange-blossom heart and a creamy vanilla finish.",
+  "image_url": "https://m.media-amazon.com/images/I/61oGRh69EKL._AC_SL1500_.jpg",
+  "official_url": "https://www.faanperfumes.com/collections/vivid",
+  "sources": [
+   {
+    "url": "https://www.amazon.ae/dp/B0GN8XMV65",
+    "title": "Amazon listing: Faan Vivid Lime unisex Eau de Parfum, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.faanperfumes.com/collections/vivid",
+    "title": "FAAN official store: VIVID collection (4 products, currently unpublished; banner shows Chill, Creme, Lime, Suede)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0.75,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.7,
+   "concentration": 0.9
+  },
+  "comment": "Vivid line, 100 ml EDP. The brand's Vivid collection (2026-02) has 4 products no longer published on the store, so possibly out of stock or discontinued. No Fragrantica page found. Notes only from Amazon's marketing bullets. Amazon first listed 2026-02-13."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Vivid Suede",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": [
+    "Spicy Notes",
+    "Floral Notes",
+    "Coconut",
+    "Amber",
+    "Vanilla"
+   ]
+  },
+  "family": "Amber",
+  "description": "A soft, warm scent: a spicy opening, a floral coconut heart and an amber-vanilla base.",
+  "image_url": "https://m.media-amazon.com/images/I/51OBrTdAGzL._AC_SL1500_.jpg",
+  "official_url": "https://www.faanperfumes.com/collections/vivid",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B0GN8XYKVB",
+    "title": "Amazon listing: Faan Vivid Suede unisex Eau de Parfum, 100ML",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.faanperfumes.com/collections/vivid",
+    "title": "FAAN official store: VIVID collection (4 products, currently unpublished; banner shows Chill, Creme, Lime, Suede)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0.75,
+   "notes": 0.35,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.7,
+   "concentration": 0.9
+  },
+  "comment": "Vivid line, 100 ml EDP. The brand's Vivid collection (2026-02) has 4 products no longer published on the store, so possibly out of stock or discontinued. No Fragrantica page found. Only vague notes from Amazon's marketing bullets (spicy top, floral and coconut heart, amber vanilla base). Amazon first listed 2026-04-08."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Vivid Creme",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Caramel"
+   ],
+   "middle": [
+    "Honey",
+    "Coumarin"
+   ],
+   "base": [
+    "Vanilla",
+    "White Musk"
+   ],
+   "general": []
+  },
+  "family": "Gourmand",
+  "description": "A smooth caramel gourmand: caramel and golden honey with coumarin, resting on creamy vanilla and white musk.",
+  "image_url": "https://m.media-amazon.com/images/I/61ZVzlrbtzL._AC_SL1500_.jpg",
+  "official_url": "https://www.faanperfumes.com/collections/vivid",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B0GN8P2JBR",
+    "title": "Amazon listing: Faan Vivid Creme Eau de Parfum Spray for Women 100 ml",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   },
+   {
+    "url": "https://www.faanperfumes.com/collections/vivid",
+    "title": "FAAN official store: VIVID collection (4 products, currently unpublished; banner shows Chill, Creme, Lime, Suede)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.9,
+   "release_date": 0.75,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.7,
+   "concentration": 0.9
+  },
+  "comment": "Vivid line, 100 ml EDP. The brand's Vivid collection (2026-02) has 4 products no longer published on the store, so possibly out of stock or discontinued. No Fragrantica page found. Notes from Amazon's bullets. Amazon calls it 'for Women' in the title but 'unisex' in its bullets. Amazon first listed 2026-04-12."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Zahi Everest",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2026",
+  "status": "announced",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "Part of FAAN's upcoming Zahi trio for men, presented by the brand as three expressions of modern masculinity.",
+  "image_url": null,
+  "official_url": "https://www.faanperfumes.com/collections/zahi",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/collections/zahi",
+    "title": "FAAN official store: Zahi collection (created 2026-11-21; 3 products not yet published; banner shows Everest, Rimal and Forte bottles labelled 'Zahi eau de parfum')",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0.5,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.8,
+   "concentration": 0.85
+  },
+  "comment": "Upcoming: the Zahi collection went up on faanperfumes.com on 2026-11-21 with 3 hidden (unpublished) products; text: 'three expressions of modern masculinity'. The blue bottle in the banner reads 'ZAHI eau de parfum EVEREST'. No notes, price or retailer listing yet. No single-bottle image yet (only the collection banner with all three). Not to be confused with Paris Corner Zahi."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Zahi Rimal",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2026",
+  "status": "announced",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "Part of FAAN's upcoming Zahi trio for men, presented by the brand as three expressions of modern masculinity.",
+  "image_url": null,
+  "official_url": "https://www.faanperfumes.com/collections/zahi",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/collections/zahi",
+    "title": "FAAN official store: Zahi collection (created 2026-11-21; 3 products not yet published; banner shows Everest, Rimal and Forte bottles labelled 'Zahi eau de parfum')",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0.5,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.8,
+   "concentration": 0.85
+  },
+  "comment": "Upcoming: the Zahi collection went up on faanperfumes.com on 2026-11-21 with 3 hidden (unpublished) products; text: 'three expressions of modern masculinity'. The red bottle in the banner reads 'ZAHI eau de parfum RIMAL'. No notes, price or retailer listing yet. No single-bottle image yet (only the collection banner with all three). Not to be confused with Paris Corner Zahi."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Zahi Forte",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2026",
+  "status": "announced",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "Part of FAAN's upcoming Zahi trio for men, presented by the brand as three expressions of modern masculinity.",
+  "image_url": null,
+  "official_url": "https://www.faanperfumes.com/collections/zahi",
+  "sources": [
+   {
+    "url": "https://www.faanperfumes.com/collections/zahi",
+    "title": "FAAN official store: Zahi collection (created 2026-11-21; 3 products not yet published; banner shows Everest, Rimal and Forte bottles labelled 'Zahi eau de parfum')",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "gender",
+     "concentration",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.85,
+   "release_date": 0.5,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.8,
+   "concentration": 0.85
+  },
+  "comment": "Upcoming: the Zahi collection went up on faanperfumes.com on 2026-11-21 with 3 hidden (unpublished) products; text: 'three expressions of modern masculinity'. The brown bottle in the banner reads 'ZAHI eau de parfum FORTE'. No notes, price or retailer listing yet. No single-bottle image yet (only the collection banner with all three). Not to be confused with Paris Corner Zahi."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Adore Wonder",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2026",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Red Fruits",
+    "Raspberry",
+    "Peach"
+   ],
+   "middle": [
+    "Rose",
+    "Violet",
+    "Iris"
+   ],
+   "base": [
+    "Cedar",
+    "White Musk"
+   ],
+   "general": []
+  },
+  "family": "Floral Fruity",
+  "description": "A light fruity floral: raspberry and peach over rose, violet and iris, on soft cedar and white musk.",
+  "image_url": "https://m.media-amazon.com/images/I/61xJDqImb-L._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.ae/dp/B0GPQR3YX2",
+    "title": "Amazon listing: Faan Adore Wonder Eau de Parfum for Women, 100ML (brand FAAN, maker FAAN Al Ibdaa Perfumes & Cosmetic Ind LLC)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.75,
+   "release_date": 0.6,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.85,
+   "gender": 0.85,
+   "concentration": 0.9
+  },
+  "comment": "Only source: Amazon.ae (brand FAAN; first available 2026-02-23; bottle labelled 'Adore wonder eau de parfum' with the FAAN logo). Not on the brand store, Fragrantica or Parfumo. Notes are close to Antica Swanlake; could be a related or renamed product."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Malik Al Abiyadh",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2019",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": [
+    "Sandalwood"
+   ]
+  },
+  "family": "Aromatic",
+  "description": "An aromatic men's scent that the retailer tags with sandalwood.",
+  "image_url": "https://m.media-amazon.com/images/I/81ETkdPBk2L._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B07VL3LFK9",
+    "title": "Amazon listing: Malik Al Abiyadh by FAAN for Men - Eau de Parfum, 100ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.2,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). Amazon gives only 'Fragrance Family: Aromatic' and scent 'Sandalwood'. First available 2019-07-23. Image: Amazon photo with the box (bottle and box overlap)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Hidden Mystery",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2019",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "Aromatic",
+  "description": "A women's eau de parfum from FAAN's early range.",
+  "image_url": "https://m.media-amazon.com/images/I/41yHHq5fdiL._AC_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B081TL2W1Z",
+    "title": "Amazon listing: HIDDEN MYSTERY by FAAN for Women - Eau de Parfum, 100ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). No notes published; Amazon says only 'Fragrance Family: Aromatic'. First available 2019-11-21. Small image (490x382). Image: Amazon photo cropped to the bottle."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Superior",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2019",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "Aromatic",
+  "description": "A women's eau de parfum from FAAN's early range, in a purple bottle.",
+  "image_url": "https://m.media-amazon.com/images/I/41QhOD4xbvL._AC_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B081V2SVD9",
+    "title": "Amazon listing: SUPERIOR by FAAN for Women - Eau de Parfum, 100ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). No notes published; Amazon says only 'Fragrance Family: Aromatic'. First available 2019-11-22. Image: Amazon photo cropped to the bottle."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Fugitive Red Intense",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Apple",
+    "Mandarin",
+    "Ginger",
+    "Orange",
+    "Mint"
+   ],
+   "middle": [
+    "Geranium",
+    "Sandalwood",
+    "Vetiver"
+   ],
+   "base": [
+    "Musk",
+    "Amber",
+    "Moss"
+   ],
+   "general": []
+  },
+  "family": "Aromatic Fresh",
+  "description": "A fresh, minty citrus for men over geranium and vetiver with a musky amber base.",
+  "image_url": "https://m.media-amazon.com/images/I/619qkcaSxYL._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GQC7BSF",
+    "title": "Amazon listing: Faan fugitive_red_intense, 100 ml (Perfume for men, Eau de Parfum) (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). First available 2020-08-26. Box reads 'Fugitive Red Intense'. Image: Amazon photo with the box (bottle and box overlap)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Eon Intense",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "A men's eau de parfum in a black and rose-gold bottle from FAAN's earlier range.",
+  "image_url": "https://m.media-amazon.com/images/I/61N1wKc7AyL._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GQCRJB8",
+    "title": "Amazon listing: eon_intense_hr, 100 ml (brand FAAN) (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). No notes published. Box and bottle read 'Eon Intense for Man'. First available 2020-08-26. Image: Amazon photo with the box (bottle and box overlap)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Hayati",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "A FAAN eau de parfum in a purple bottle, from the brand's earlier range.",
+  "image_url": "https://m.media-amazon.com/images/I/51QHqvjcoTL._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GQD3W8X",
+    "title": "Amazon listing: Faan hayati, 100 ml (Eau de Parfum) (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.2,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). No notes or target gender given (gender 'unisex' is a placeholder). Bottle reads 'Hayati eau de parfum'. First available 2020-08-26."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Ameer Al Arab",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Green Leaves",
+    "Bergamot",
+    "Artemisia"
+   ],
+   "middle": [
+    "Cedar",
+    "Aldehydes"
+   ],
+   "base": [
+    "Musk",
+    "Tobacco",
+    "Amber"
+   ],
+   "general": []
+  },
+  "family": "Aromatic",
+  "description": "A green aromatic for men: leafy bergamot and artemisia, aldehydic cedar and a tobacco-amber base.",
+  "image_url": "https://m.media-amazon.com/images/I/816-eXcrq+L._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GQFYP27",
+    "title": "Amazon listing: Faan Ameer Al Arab Eau de Parfum for Men 100 ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). First available 2020-08-26. Not the Asdaaf/Lattafa 'Ameer Al Arab', a different product. Image: Amazon photo cropped to the bottle."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Soiree Noir",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "An eau de parfum in a round dome bottle from FAAN's earlier range.",
+  "image_url": "https://m.media-amazon.com/images/I/41D4BUDJhTL._AC_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GR5YLRM",
+    "title": "Amazon listing: soiree_noir, 100 ml (brand FAAN) (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.2,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). No notes or target gender (gender is a placeholder). Box reads 'Soiree Noir eau de parfum 100ml'. First available 2020-08-26. Small image (457x287) shows bottle and box. Image: Amazon photo with the box (bottle and box overlap)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Joury",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "A women's eau de parfum in a decorated floral-print bottle from FAAN's earlier range.",
+  "image_url": "https://m.media-amazon.com/images/I/81gevah1HrL._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GR96TRW",
+    "title": "Amazon listing: Faan Joury Eau de Parfum for Women 100 ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). No real notes, only generic marketing text. First available 2020-08-27 (also on Amazon.ae as B08GR96TRW)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Sultan Allayil",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Rose",
+    "Orange",
+    "Fruity Notes"
+   ],
+   "middle": [
+    "Violet",
+    "Cedar",
+    "Sugar"
+   ],
+   "base": [
+    "Musk",
+    "Moss",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "family": "Floral Woody",
+  "description": "A sweet rose-and-violet scent for men, with cedar and sugar over musk and patchouli.",
+  "image_url": "https://m.media-amazon.com/images/I/71PzX22VAgL._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GSSN38P",
+    "title": "Amazon listing: Faan Sultan Allayil Eau de Parfum for Men 100 ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). First available 2020-08-27. Box reads 'Sultan Al Lail'. Image: Amazon photo cropped to the bottle."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Tasneem",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Cardamom",
+    "Pepper",
+    "Rose"
+   ],
+   "middle": [
+    "Patchouli",
+    "Pine",
+    "Papyrus"
+   ],
+   "base": [
+    "Musk"
+   ],
+   "general": []
+  },
+  "family": "Woody Spicy",
+  "description": "A spiced rose over patchouli, pine and papyrus with a musk base.",
+  "image_url": "",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GSTN52V",
+    "title": "Amazon listing: Faan Tasneem Eau de Parfum 100 ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.45,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.2,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). First available 2020-08-27. No usable image: the Amazon photo shows a different FAAN product ('Sumou Al Amir Oud Edition'). Gender not given (placeholder)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Touch Oud",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Orange"
+   ],
+   "middle": [
+    "Cedar",
+    "Cardamom",
+    "Cistus",
+    "Patchouli",
+    "Rose",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Labdanum"
+   ],
+   "general": []
+  },
+  "family": "Oriental Woody",
+  "description": "Orange over a resinous heart of cedar, cardamom, cistus and rose, settling on vanilla, musk and labdanum.",
+  "image_url": "",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08GSV7644",
+    "title": "Amazon listing: Faan Touch Oud Eau de Parfum 100 ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.4,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.2,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). First available 2020-08-27. No usable image: the Amazon photo shows 'Touch Musk', so the name or photo may be wrong. Gender not given (placeholder)."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Ingham Al Hup",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2020",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Mandarin"
+   ],
+   "middle": [
+    "Violet"
+   ],
+   "base": [
+    "White Woods"
+   ],
+   "general": []
+  },
+  "family": "Citrus Floral",
+  "description": "A light citrus-violet scent for women on a white-wood base.",
+  "image_url": null,
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08PKY6Y37",
+    "title": "Amazon listing: Faan Ingham Al Hup Eau de Parfum for Women 100 ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). Spelling as on Amazon (probably 'Angham Al Hub'). First available 2020-12-03. Image left out: the Amazon photo shows a FAAN 'La Rose' body splash, not this perfume."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Eleganza Passion",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2021",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "A women's eau de parfum in a pink faceted bottle with a FAAN heart charm.",
+  "image_url": "https://m.media-amazon.com/images/I/61WBZY3aNNL._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.ae/dp/B093FRLVZF",
+    "title": "Amazon listing: FAAN Perfumes - Eleganza Passion by FAAN - Perfume for women - Eau de Parfum, 100ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). No notes published. Amazon.ae, first available 2021-09-28."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Oud Malaki",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2021",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Grapefruit",
+    "Lavender",
+    "Artemisia"
+   ],
+   "middle": [
+    "Tobacco",
+    "Spices",
+    "Leather"
+   ],
+   "base": [
+    "Oud",
+    "Woody Notes",
+    "Ambergris"
+   ],
+   "general": []
+  },
+  "family": "Oriental",
+  "description": "An oriental oud: grapefruit and lavender, a tobacco-leather heart and an oud and ambergris base.",
+  "image_url": "https://m.media-amazon.com/images/I/81A4srJX4XL._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B09GVKQLW1",
+    "title": "Amazon listing: OUD MALAKI EDP 100 ML (brand FAAN) (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.2,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). First available 2021-09-22; box shows the FAAN logo. Gender not given (placeholder). Image: Amazon photo cropped to the bottle."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Accelerate Crystal",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2022",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": []
+  },
+  "family": "",
+  "description": "A women's eau de parfum from FAAN's earlier range.",
+  "image_url": "https://m.media-amazon.com/images/I/51btmXplxoL._AC_SL1024_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08TTP1T7K",
+    "title": "Amazon listing: Accelerate Crystal by FAAN - Perfume for women - Eau de Parfum - Natural Spray, 100ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). No notes published. Maker FAAN Al Ibdaa Perfumes & Cosmetic Ind LLC. First available 2022-05-10. Image: Amazon photo cropped to the bottle."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Senorita Cute",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2022",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Green Notes"
+   ],
+   "middle": [
+    "Freesia",
+    "Lily of the Valley",
+    "Magnolia"
+   ],
+   "base": [
+    "Oakmoss",
+    "Cedar",
+    "White Musk",
+    "Ambergris"
+   ],
+   "general": []
+  },
+  "family": "Floral Green",
+  "description": "A fresh green floral: citrus and green notes, freesia, muguet and magnolia over musky cedar.",
+  "image_url": "https://m.media-amazon.com/images/I/61NX4TVg9ZL._AC_SL1500_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B08VJ95DMF",
+    "title": "Amazon listing: Faan Senorita Cute Eau de Parfum for Women 100 ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.5,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). First available 2022-05-11."
+ },
+ {
+  "brand": "FAAN",
+  "name": "Ethara",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": "2022",
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": [
+    "Bulgarian Rose",
+    "Jasmine",
+    "Spices"
+   ]
+  },
+  "family": "Floral Spicy",
+  "description": "A spiced floral built on Bulgarian rose and jasmine.",
+  "image_url": "https://m.media-amazon.com/images/I/61SqhI98ywL._AC_SL1147_.jpg",
+  "official_url": "",
+  "sources": [
+   {
+    "url": "https://www.amazon.sa/-/en/dp/B09V7MRWJ6",
+    "title": "Amazon listing: Faan Ethara Pour Eau de Parfum for Women 100 ml (brand FAAN)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image",
+     "release_date"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.65,
+   "release_date": 0.4,
+   "notes": 0.3,
+   "perfumers": 0,
+   "image": 0.6,
+   "gender": 0.6,
+   "concentration": 0.8
+  },
+  "comment": "Older FAAN line, probably discontinued: not on faanperfumes.com, Fragrantica or Parfumo; only an Amazon listing with brand FAAN. Release year = Amazon 'date first available' (an upper bound at best). Amazon title 'Ethara Pour' (truncated, probably 'Ethara Pour Femme'). Only vague notes. First available 2022-05-24. Image: Amazon photo with the box (bottle and box overlap)."
+ }
+]
