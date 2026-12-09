@@ -163,8 +163,18 @@ The catalogue is a snapshot, so new launches are found by research and reviewed 
   perfume with confidence 0.6 or more goes live (in one deploy after the run). Anything that would change a value
   already shown, or a less confident find, waits under **Changes to review** (Accept / Dismiss). A new image for a
   live perfume is only stored after the **image check** (Claude Haiku looks at the downloaded image and confirms it is
-  a clean bottle photo of that perfume); without the check, or when it says no, the image waits for review. An image
-  already shown is never replaced by research.
+  a clean bottle photo of that perfume); without the check the image waits for review. An image already shown is
+  never replaced by research.
+- **Bottle images are the bottle alone**: research looks for a studio photo of the bottle by itself on a plain white or
+  light background (never with its box or other packaging, props, people, a scene or a coloured backdrop), and the
+  image check turns down anything else. A turned-down image is not kept as the candidate's photo, whatever its state:
+  it waits under **Changes to review**, and the image stays missing until a clean one is found or accepted.
+- **Every bottle is framed the same way**: a photo on a white background is trimmed to the bottle, centred on a white
+  square and given the same margin (6% each side), so all bottles look the same size in the lists.
+- **Replacing a live perfume's image by hand**: a `data/discovery/images/manifest.json` entry with
+  `"id": <item id>, "replace_live": true` (plus its `key`, `file` and `source`) replaces that published perfume's image
+  at the next deploy; the key's brand and name must match the item, and each entry is applied once. Browsers may keep
+  the old image for up to a day.
 - **Auto-approve** (the switch on New releases, on by default): at the end of each run, candidates that are complete,
   not possible duplicates, confirmed (identity 0.9+ from the brand's own page or two independent sites, notes 0.6+),
   and whose image passed the check are published without you. They carry an "Auto" badge under Published.
