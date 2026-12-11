@@ -10,6 +10,7 @@ import base64
 import http.server
 import json
 import os
+import re
 import sqlite3
 import sys
 import threading
@@ -421,6 +422,20 @@ def test_frontend_is_served(tiny):
     assert old.status_code == 200 and "/js/main.js" in old.text and tiny.get("/js/main.js").status_code == 200
     nx = tiny.get("/next/", follow_redirects=False)
     assert nx.status_code == 301 and nx.headers["location"] == "/"
+
+
+def test_static_cache_headers(tiny):
+    """Hashed build files are cached for a year; pages and unhashed files are checked on every visit."""
+    asset = re.search(r'/next/assets/[^"]+\.js', tiny.get("/").text).group(0)
+    r = tiny.get(asset)
+    assert r.status_code == 200 and r.headers["cache-control"] == "public, max-age=31536000, immutable"
+    assert tiny.get(asset, headers={"if-none-match": r.headers["etag"]}).headers["cache-control"] == \
+        "public, max-age=31536000, immutable"
+    for path in ("/next/theme.js", "/next/favicon.svg", "/classic.html", "/next/admin.html"):
+        assert tiny.get(path).headers["cache-control"] == "no-cache", path
+    assert tiny.get("/next/assets/missing-abcdef12.js").status_code == 404
+    assert tiny.get("/next/assets/missing-abcdef12.js").headers.get("cache-control") != \
+        "public, max-age=31536000, immutable"
 
 
 def test_new_frontend_is_served(tiny):

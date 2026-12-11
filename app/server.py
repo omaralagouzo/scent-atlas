@@ -144,10 +144,18 @@ class ResolveBody(BaseModel):
     names: list[str]
 
 
-class NoCacheStatic(StaticFiles):
+IMMUTABLE = "public, max-age=31536000, immutable"
+
+
+class SiteStatic(StaticFiles):
+    """The built front end. Files under next/assets/ carry a content hash in their name (Vite), so a changed file
+    always gets a new name: browsers and the edge may keep them for a year without asking again. Everything else
+    (HTML pages, theme.js, favicon, the classic UI) keeps no-cache, so a deploy shows up on the next visit."""
+
     async def get_response(self, path, scope):
         resp = await super().get_response(path, scope)
-        resp.headers["Cache-Control"] = "no-cache"
+        hashed = path.replace("\\", "/").startswith("next/assets/") and resp.status_code in (200, 304)
+        resp.headers["Cache-Control"] = IMMUTABLE if hashed else "no-cache"
         return resp
 
 
@@ -657,7 +665,7 @@ def create_app(db_path: str | Path | None = None, data_dir: str | Path | None = 
         # the preview address from before the switch; the #fragment survives the redirect in browsers
         return RedirectResponse("/", status_code=301)
 
-    app.mount("/", NoCacheStatic(directory=static_dir, html=True), name="static")
+    app.mount("/", SiteStatic(directory=static_dir, html=True), name="static")
     return app
 
 
