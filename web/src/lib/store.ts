@@ -61,6 +61,8 @@ export const session = {
   loaded: false,
   /** "Continue with Google": on (configured), preview (dev site without keys: button shown, explains), off (hidden) */
   google: 'off' as 'on' | 'preview' | 'off',
+  /** "Forgot password?" by email is available (the server can send email) */
+  passwordReset: false,
   async load() {
     try {
       this.apply(await api.get('/api/me'))
@@ -72,6 +74,7 @@ export const session = {
     this.user = r.user || null
     this.loaded = true
     if (r.google) this.google = r.google
+    if (typeof r.password_reset === 'boolean') this.passwordReset = r.password_reset
     favs.perfumes = new Set((r.favorites?.perfumes || []).map(String))
     favs.notes = new Set(r.favorites?.notes || [])
     mine.map = new Map(Object.entries(r.statuses || {}))
@@ -165,7 +168,7 @@ const useStore = () => useSyncExternalStore(store.subscribe, store.version)
 
 export function useSession() {
   useStore()
-  return { user: session.user, loaded: session.loaded, google: session.google }
+  return { user: session.user, loaded: session.loaded, google: session.google, passwordReset: session.passwordReset }
 }
 export function useFav(type: 'perfume' | 'note', id: string | number) {
   useStore()

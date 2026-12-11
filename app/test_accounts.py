@@ -716,3 +716,113 @@ def test_canonical_host_is_always_allowed():
     assert {"scent-atlas.onrender.com", "scentatlas.app", "www.scentatlas.app"} <= set(s.allowed_hosts)
     quoted = config.Settings.from_env({"ALLOWED_HOSTS": '"scentatlas.app, www.scentatlas.app"'})
     assert quoted.allowed_hosts == ("scentatlas.app", "www.scentatlas.app")
+
+
+# ============================================================================ "Forgot password?" by email
+import re  # noqa: E402
+
+import mail  # noqa: E402
+import sqlalchemy as sa  # noqa: E402
+
+
+@pytest.fixture()
+def outbox():
+    mail.outbox = []
+    yield mail.outbox
+    mail.outbox = None
+
+
+def reset_token(msg) -> str:
+    m = re.search(r"[?&]reset=([A-Za-z0-9_-]+)", msg["text"])
+    assert m, msg["text"]
+    return m.group(1)
+
+
+def test_forgot_password_off_without_email_setup(c):
+    assert c.get("/api/me").json()["password_reset"] is False
+    r = c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"})
+    assert r.status_code == 503
+
+
+def test_forgot_password_same_answer_for_unknown_accounts(app, outbox):
+    c = TestClient(app)
+    signup(c)
+    c.post("/api/auth/logout", headers=H)
+    assert c.get("/api/me").json()["password_reset"] is True
+    known = c.post("/api/auth/forgot", headers=H, json={"identifier": "alice@example.com"})
+    unknown = c.post("/api/auth/forgot", headers=H, json={"identifier": "nobody@example.com"})
+    assert known.status_code == unknown.status_code == 200
+    assert known.json() == unknown.json()
+    assert [m["to"] for m in outbox] == ["alice@example.com"]
+    assert "#/notes?reset=" in outbox[0]["text"] and outbox[0]["html"]
+
+
+def test_reset_link_sets_password_once_and_signs_out_everywhere(app, outbox):
+    other = TestClient(app)
+    signup(other)                      # a signed-in device that must be signed out by the reset
+    assert other.get("/api/me").json()["user"]
+    c = TestClient(app)
+    c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"})
+    token = reset_token(outbox[-1])
+    weak = c.post("/api/auth/reset", headers=H, json={"token": token, "new_password": "password"})
+    assert weak.status_code == 422      # a rejected password does not use up the link
+    r = c.post("/api/auth/reset", headers=H, json={"token": token, "new_password": "new-horse-staple-7"})
+    assert r.status_code == 200 and r.json()["user"]["username"] == "alice"
+    assert c.get("/api/me").json()["user"]["username"] == "alice"   # signed in on this device
+    assert other.get("/api/me").json()["user"] is None              # other devices signed out
+    again = c.post("/api/auth/reset", headers=H, json={"token": token, "new_password": "another-horse-8"})
+    assert again.status_code == 400                                 # the link works once
+    fresh = TestClient(app)
+    assert login(fresh, "alice").status_code == 401
+    assert login(fresh, "alice", "new-horse-staple-7").status_code == 200
+
+
+def test_reset_link_expires_and_newer_link_replaces_older(app, outbox):
+    c = TestClient(app)
+    signup(c)
+    store = app.state.store
+    c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"})
+    first = reset_token(outbox[-1])
+    c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"})
+    second = reset_token(outbox[-1])
+    assert c.post("/api/auth/reset", headers=H, json={"token": first, "new_password": "new-horse-staple-7"}).status_code == 400
+    with store.eng.begin() as con:
+        con.execute(userdb.password_resets.update().values(expires_at=0))
+    assert c.post("/api/auth/reset", headers=H, json={"token": second, "new_password": "new-horse-staple-7"}).status_code == 400
+    assert c.post("/api/auth/reset", headers=H, json={"token": "made-up", "new_password": "new-horse-staple-7"}).status_code == 400
+
+
+def test_password_change_cancels_open_reset_links(app, outbox):
+    c = TestClient(app)
+    signup(c)
+    c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"})
+    token = reset_token(outbox[-1])
+    assert c.post("/api/auth/password", headers=H, json={"current_password": PW, "new_password": "new-horse-staple-7"}).status_code == 200
+    assert c.post("/api/auth/reset", headers=H, json={"token": token, "new_password": "another-horse-8"}).status_code == 400
+
+
+def test_forgot_password_google_only_account_gets_no_link(app, outbox):
+    store = app.state.store
+    store.create_user("gina", "gina@example.com", userdb.NO_PASSWORD, google_sub="g-123")
+    c = TestClient(app)
+    assert c.post("/api/auth/forgot", headers=H, json={"identifier": "gina@example.com"}).status_code == 200
+    assert len(outbox) == 1 and "reset=" not in outbox[0]["text"] and "Continue with Google" in outbox[0]["text"]
+    with store.eng.connect() as con:
+        assert con.execute(sa.select(sa.func.count()).select_from(userdb.password_resets)).scalar() == 0
+
+
+def test_forgot_password_is_rate_limited(app, outbox):
+    c = TestClient(app)
+    signup(c)
+    codes = [c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"}).status_code for _ in range(4)]
+    assert codes == [200, 200, 200, 429]
+    assert len(outbox) == 3
+
+
+def test_deleting_an_account_removes_its_reset_links(app, outbox):
+    c = TestClient(app)
+    signup(c)
+    c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"})
+    assert c.post("/api/auth/delete", headers=H, json={"password": PW}).status_code == 200
+    with app.state.store.eng.connect() as con:
+        assert con.execute(sa.select(sa.func.count()).select_from(userdb.password_resets)).scalar() == 0
