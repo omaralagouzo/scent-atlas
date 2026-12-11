@@ -85,6 +85,17 @@ sessions = sa.Table(
     sa.Column("expires_at", sa.BigInteger, nullable=False, index=True),
 )
 
+# "Forgot password?" links: only a SHA-256 of the emailed token is stored. A link works once, until expires_at.
+password_resets = sa.Table(
+    "password_resets", metadata,
+    sa.Column("id", BigInt, primary_key=True, autoincrement=True),
+    sa.Column("user_id", BigInt, sa.ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True),
+    sa.Column("token_hash", sa.String(64), nullable=False, unique=True),
+    sa.Column("created_at", sa.BigInteger, nullable=False),
+    sa.Column("expires_at", sa.BigInteger, nullable=False, index=True),
+    sa.Column("used_at", sa.BigInteger),
+)
+
 favorites = sa.Table(
     "favorites", metadata,
     sa.Column("user_id", BigInt, sa.ForeignKey("users.id", ondelete="CASCADE"), primary_key=True),
@@ -373,8 +384,13 @@ def _migrate_v10(conn):
             conn.execute(sa.text(f"ALTER TABLE discovery_items ADD COLUMN {col} {typ}"))
 
 
+def _migrate_v11(conn):
+    """Self-service password reset links (new table only)."""
+    metadata.create_all(conn, tables=[password_resets])
+
+
 _MIGRATIONS = {1: _migrate_v1, 2: _migrate_v2, 3: _migrate_v3, 4: _migrate_v4, 5: _migrate_v5,
-               7: _migrate_v7, 8: _migrate_v8, 9: _migrate_v9, 10: _migrate_v10}   # 6 is the marketplace (on dev); versions are recorded one by one
+               7: _migrate_v7, 8: _migrate_v8, 9: _migrate_v9, 10: _migrate_v10, 11: _migrate_v11}   # 6 is the marketplace (on dev); versions are recorded one by one
 
 
 def init_schema(eng: sa.Engine) -> None:
@@ -663,13 +679,53 @@ class UserStore:
             c.execute(users.update().where(users.c.id == uid).values(last_login_at=_now()))
 
     def set_password(self, uid: int, password_hash: str, keep_token_hash: str | None = None):
-        """Change the hash and sign out every other session."""
+        """Change the hash, sign out every other session and cancel unused "Forgot password?" links."""
         with self.eng.begin() as c:
             c.execute(users.update().where(users.c.id == uid).values(password_hash=password_hash))
+            c.execute(password_resets.delete().where(password_resets.c.user_id == uid))
             q = sessions.delete().where(sessions.c.user_id == uid)
             if keep_token_hash:
                 q = q.where(sessions.c.token_hash != keep_token_hash)
             c.execute(q)
+
+    # ---- "Forgot password?" links
+    def create_password_reset(self, uid: int, token_hash: str, ttl: int):
+        """A new link replaces the account's older unused ones; expired rows are cleaned up on the way."""
+        now = _now()
+        with self.eng.begin() as c:
+            c.execute(password_resets.delete().where(sa.or_(
+                password_resets.c.expires_at < now,
+                sa.and_(password_resets.c.user_id == uid, password_resets.c.used_at.is_(None)))))
+            c.execute(password_resets.insert().values(user_id=uid, token_hash=token_hash, created_at=now,
+                                                      expires_at=now + ttl))
+
+    def password_reset_user(self, token_hash: str):
+        """The user a still-valid (unused, unexpired) link belongs to, or None."""
+        with self.eng.connect() as c:
+            r = c.execute(sa.select(users).select_from(password_resets.join(users, users.c.id == password_resets.c.user_id))
+                          .where(password_resets.c.token_hash == token_hash, password_resets.c.used_at.is_(None),
+                                 password_resets.c.expires_at >= _now())).mappings().first()
+        return dict(r) if r else None
+
+    def reset_password_with_token(self, token_hash: str, password_hash: str):
+        """Use a link once: set the password, sign out every session, retire the account's links. Returns the user
+        id, or None when the link is unknown, used or expired (also when two requests race for it)."""
+        now = _now()
+        with self.eng.begin() as c:
+            r = c.execute(sa.select(password_resets.c.id, password_resets.c.user_id).where(
+                password_resets.c.token_hash == token_hash, password_resets.c.used_at.is_(None),
+                password_resets.c.expires_at >= now)).first()
+            if r is None:
+                return None
+            claimed = c.execute(password_resets.update().where(
+                password_resets.c.id == r.id, password_resets.c.used_at.is_(None)).values(used_at=now)).rowcount
+            if claimed != 1:
+                return None
+            uid = r.user_id
+            c.execute(users.update().where(users.c.id == uid).values(password_hash=password_hash))
+            c.execute(sessions.delete().where(sessions.c.user_id == uid))
+            c.execute(password_resets.delete().where(password_resets.c.user_id == uid, password_resets.c.id != r.id))
+        return uid
 
     def update_hash(self, uid: int, password_hash: str):
         with self.eng.begin() as c:
@@ -727,7 +783,8 @@ class UserStore:
             c.execute(layer_votes.delete().where(layer_votes.c.user_id == uid))
             self._recount(c, voted)
             c.execute(layer_combos.update().where(layer_combos.c.created_by == uid).values(created_by=None))
-            for t in (sessions, favorites, perfume_status, saved_searches, history, avatars, reviews, notifications):
+            for t in (sessions, password_resets, favorites, perfume_status, saved_searches, history, avatars, reviews,
+                      notifications):
                 c.execute(t.delete().where(t.c.user_id == uid))
             c.execute(notifications.delete().where(notifications.c.actor_id == uid))
             c.execute(page_views.update().where(page_views.c.user_id == uid).values(user_id=None))

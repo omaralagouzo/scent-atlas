@@ -2,17 +2,20 @@
 from __future__ import annotations
 
 import json
+from html import escape
+import logging
 import threading
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from urllib.parse import urlencode
 
-from fastapi import APIRouter, Depends, HTTPException, Request, Response
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Request, Response
 from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 
 import analytics
 import auth
 import google_auth
+import mail
 import collection
 import layer_api
 import social_api
@@ -25,6 +28,9 @@ SESSION_COOKIE = "sa_session"
 CSRF_HEADER = "x-requested-with"
 CSRF_VALUE = "scent-atlas"
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
+RESET_TTL = 30 * 60   # a "Forgot password?" link works for 30 minutes, once
+
+log = logging.getLogger("scent-atlas.accounts")
 
 
 @dataclass
@@ -39,6 +45,9 @@ class Ctx:
     limit_signup_acct: auth.RateLimiter
     limit_pw_acct: auth.RateLimiter
     import_lock: threading.Lock
+    # "Forgot password?": requests per IP and per username/email, per hour
+    limit_forgot_ip: auth.RateLimiter = field(default_factory=lambda: auth.RateLimiter(5, 3600))
+    limit_forgot_acct: auth.RateLimiter = field(default_factory=lambda: auth.RateLimiter(3, 3600))
 
 
 # ---------------------------------------------------------------------------- request-level helpers
@@ -152,6 +161,15 @@ class NewsletterBody(BaseModel):
 class LoginBody(BaseModel):
     identifier: str = Field(max_length=320)
     password: str = Field(max_length=1024)
+
+
+class ForgotBody(BaseModel):
+    identifier: str = Field(max_length=320)
+
+
+class ResetBody(BaseModel):
+    token: str = Field(max_length=200)
+    new_password: str = Field(max_length=1024)
 
 
 class PasswordBody(BaseModel):
@@ -405,6 +423,76 @@ def make_router(ctx: Ctx) -> APIRouter:
         store.set_password(user["id"], auth.hash_password(body.new_password), keep_token_hash=request.state.session_hash)
         return {"ok": True}
 
+    # ---- "Forgot password?" ------------------------------------------------------------------
+    FORGOT_SENT = ("If an account matches, we've emailed it a link to reset the password. "
+                   "It works for 30 minutes. Check your spam folder too.")
+    BAD_LINK = "This reset link has expired or was already used. Ask for a new one from the sign-in box."
+
+    def site_origin(request: Request) -> str:
+        scheme = "https" if is_https(request, settings) else "http"
+        host = settings.canonical_host or request.headers.get("host") or "localhost"
+        return f"{scheme}://{host}"
+
+    def send_reset_email(ident: str, origin: str):
+        """Runs after the reply is sent, so the answer takes the same time whether or not the account exists."""
+        user = store.find_user(ident)
+        if not user:
+            return
+        if user["password_hash"] == userdb.NO_PASSWORD:
+            text = (f"Hi {user['username']},\n\nSomeone asked to reset the password for your Scent Atlas account. "
+                    f"Your account signs in with Google and has no password, so there is nothing to reset: "
+                    f"use Continue with Google at {origin}.\n\nIf you didn't ask for this, you can ignore this email.")
+            mail.send(settings, user["email"], "Signing in to Scent Atlas", text)
+            return
+        token = auth.new_token()
+        store.create_password_reset(user["id"], auth.token_hash(token), RESET_TTL)
+        link = f"{origin}/#/notes?reset={token}"
+        text = (f"Hi {user['username']},\n\nSomeone asked to reset the password for your Scent Atlas account. "
+                f"To choose a new password, open this link within 30 minutes:\n\n{link}\n\n"
+                f"The link works once. If you didn't ask for this, you can ignore this email and your password stays "
+                f"the same.")
+        html = (f"<p>Hi {escape(user['username'])},</p>"
+                f"<p>Someone asked to reset the password for your Scent Atlas account. To choose a new password, "
+                f"open this link within 30 minutes:</p>"
+                f'<p><a href="{escape(link)}">Reset my password</a></p>'
+                f"<p>The link works once. If you didn't ask for this, you can ignore this email and your password "
+                f"stays the same.</p>")
+        if mail.send(settings, user["email"], "Reset your Scent Atlas password", text, html):
+            log.info("password reset link sent for user id=%s", user["id"])
+
+    @router.post("/auth/forgot")
+    def forgot_password(body: ForgotBody, request: Request, background: BackgroundTasks):
+        if not mail.enabled(settings):
+            raise HTTPException(503, "Password reset by email isn't set up yet. Contact Scent Atlas to get back in.")
+        ident = body.identifier.strip()
+        if not ident:
+            raise HTTPException(422, "Enter your username or email.")
+        for limiter, key in ((ctx.limit_forgot_ip, f"ip:{ip_of(request)}"), (ctx.limit_forgot_acct, f"a:{ident.lower()}")):
+            ok, retry = limiter.hit(key)
+            if not ok:
+                raise HTTPException(429, "Too many reset requests. Please try again later.", headers={"Retry-After": str(retry)})
+        background.add_task(send_reset_email, ident, site_origin(request))
+        return {"ok": True, "message": FORGOT_SENT}
+
+    @router.post("/auth/reset")
+    def reset_password(body: ResetBody, request: Request, response: Response):
+        limited(ctx.limit_login_ip, f"ip:{ip_of(request)}")
+        th = auth.token_hash(body.token.strip())
+        user = store.password_reset_user(th)
+        if user is None:
+            raise HTTPException(400, BAD_LINK)
+        problem = auth.password_problem(body.new_password, user["username"], user["email"])
+        if problem:
+            raise HTTPException(422, problem)
+        uid = store.reset_password_with_token(th, auth.hash_password(body.new_password))  # also signs out everywhere
+        if uid is None:
+            raise HTTPException(400, BAD_LINK)
+        log.info("password reset by email link for user id=%s", uid)
+        user = store.get_user(uid)
+        signed_in(user)
+        start_session(response, request, uid)
+        return {"user": public_user(user)}
+
     @router.post("/auth/delete")
     def delete_account(body: DeleteBody, request: Request, response: Response, user=Depends(require_user)):
         limited(ctx.limit_pw_acct, f"pw:{user['id']}")
@@ -424,8 +512,9 @@ def make_router(ctx: Ctx) -> APIRouter:
     def me(response: Response, user=Depends(current_user)):
         response.headers["Cache-Control"] = "no-store"
         if user is None:
-            return {"user": None, "favorites": {"perfumes": [], "notes": []}, "statuses": {}, "google": google_mode(settings)}
-        return {"google": google_mode(settings), "user": {**public_user(user), "top": social_api.top_summaries(store, cat, [user["id"]]).get(user["id"])},
+            return {"user": None, "favorites": {"perfumes": [], "notes": []}, "statuses": {}, "google": google_mode(settings),
+                    "password_reset": mail.enabled(settings)}
+        return {"google": google_mode(settings), "password_reset": mail.enabled(settings), "user": {**public_user(user), "top": social_api.top_summaries(store, cat, [user["id"]]).get(user["id"])},
                 "favorites": store.list_favorites(user["id"]), "statuses": statuses_compact(user["id"])}
 
     # ---- favorites (kept at the old path) -------------------------------------------------
