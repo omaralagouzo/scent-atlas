@@ -3,7 +3,7 @@ import { Loader2 } from 'lucide-react'
 import { Toaster } from '@/components/ui/sonner'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { go, match, perfumeHref, useLocation } from '@/lib/router'
-import { AuthDialog } from '@/components/shell/auth-dialog'
+import { AuthDialog, ResetPasswordDialog } from '@/components/shell/auth-dialog'
 import { CommandPalette, openSearch } from '@/components/shell/command-palette'
 import { Footer, Ribbon, useStatus } from '@/components/shell/footer'
 import { Header } from '@/components/shell/header'
@@ -214,6 +214,7 @@ export default function App() {
       <AddressPrompt />
       <CommandPalette />
       <AuthDialog />
+      <ResetPasswordDialog />
       <Toaster position="bottom-center" />
     </TooltipProvider>
   )

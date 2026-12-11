@@ -51,6 +51,8 @@ Health check path: `/api/status` (exempt from the `ALLOWED_HOSTS` check, returns
 | `ADMIN_PASSWORD` | optional | a long random string, **>= 16 characters** | enables the owner-only admin dashboard (analytics, accounts: reset a password, sign a user out everywhere, rename / change email, delete). Unset or shorter than 16 characters = admin fully off (the page says "Admin disabled", `/api/admin/*` return 404). It lives only in the environment: never in the repo, the front end or the database. There is no link to the admin anywhere in the site. |
 | `ADMIN_TOTP_SECRET` | recommended with the admin | a base32 key (the admin's Security tab generates one in your browser) | two-factor: every admin sign-in then also needs the 6-digit code from an authenticator app (Google Authenticator, 1Password, Authy...). A code works once. If the value cannot be read, the admin switches itself off rather than signing in without the code. |
 | `ADMIN_HOST` | optional | `admin.scentatlas.app` | the admin then lives only on that host, at `/` (it answers 404 for the admin anywhere else, and serves nothing but the admin itself). It is added to the allowed hosts automatically and is never redirected to `CANONICAL_HOST`. Without it the admin is at `/admin` on the main site. |
+| `RESEND_API_KEY` | optional | a Resend API key with sending access only | turns on "Forgot password?" emails (with `MAIL_FROM`). A secret: only ever in Render. Unset = the link is hidden. |
+| `MAIL_FROM` | with `RESEND_API_KEY` | `Scent Atlas <no-reply@scentatlas.app>` | sender of the reset emails; its domain must be verified in Resend. |
 | `SESSION_SECRET` | not used | - | sessions are random 256-bit tokens stored as SHA-256 hashes in the `sessions` table; there is no signing secret to manage. |
 | `COOKIE_SECURE` | optional | `auto` | `auto` = Secure unless the host is localhost; `1`/`0` to force. |
 | `SESSION_DAYS` | optional | `30` | sliding session lifetime. |
@@ -142,6 +144,21 @@ production and, on the development site, shown with a "being set up" message.
 
 A Google account is never attached to an existing account by email alone: if the email already has a password
 account, the visitor is asked to sign in with the password instead.
+
+## Forgot password (email through Resend)
+
+"Forgot password?" in the sign-in box appears once `RESEND_API_KEY` and `MAIL_FROM` are set (`app/mail.py` posts to
+Resend's API; nothing is installed). The emailed link opens `https://scentatlas.app/#/notes?reset=<token>`: the token sits
+after the `#`, so it never reaches the server's request logs, and the page removes it from the address bar once used.
+
+1. https://resend.com -> sign up -> **Domains -> Add domain** -> `scentatlas.app`.
+2. Add the DNS records Resend lists (SPF and DKIM) where the domain's DNS is managed; wait until Resend shows
+   *Verified*.
+3. **API Keys -> Create API key** with *Sending access* only.
+4. Render -> the service -> **Environment** -> `RESEND_API_KEY` = the key (a secret: only ever in Render),
+   `MAIL_FROM` = `Scent Atlas <no-reply@scentatlas.app>`. Save; the next deploy turns the link on.
+
+Resend's free plan covers 3,000 emails a month, 100 a day.
 
 ## Newsletter
 
@@ -263,8 +280,13 @@ brand-tag / dupe-link tables into `master.db`, the deploy build carries them; me
 * Rate limits are in memory (single worker): per IP and per account on login/sign-up/password changes.
 * CSP: `default-src 'self'`, `img-src 'self' data: https://fimgs.net https://upload.wikimedia.org`, `frame-ancestors 'none'`,
   plus `nosniff`, `Referrer-Policy`, HSTS on HTTPS.
-* No email is ever sent: there is no verification and no self-service password reset. Account recovery is done by the owner on
-  `/admin` (set `ADMIN_PASSWORD`): reset the password there and tell the user.
+* Email is used for one thing: "Forgot password?" links, sent through Resend when `RESEND_API_KEY` and `MAIL_FROM` are set
+  (until then the link is hidden and `/api/auth/forgot` answers 503). The request answers the same whether or not the
+  account exists, and the email is sent after the reply. A link holds a 256-bit token (only its SHA-256 is stored), works
+  once, for 30 minutes; a newer link, a password change or an admin reset cancels it. Using it signs out every session.
+  Limits: 5 requests per IP and 3 per username/email per hour. Google-only accounts get a "use Continue with Google"
+  email instead of a link. Email addresses are still not verified at sign-up, so the owner can also reset a password on
+  `/admin` (set `ADMIN_PASSWORD`) and tell the user.
 * Admin: separate in-memory sessions (12 h, HttpOnly, SameSite=Strict, Secure off localhost; a restart signs the admin out),
   constant-time password check, 5 login attempts/min per IP and a global lockout after 20 failures/hour, failed attempts
   logged without the attempted password, same CSRF header/Origin checks as the user API, `noindex`. Stored password hashes
