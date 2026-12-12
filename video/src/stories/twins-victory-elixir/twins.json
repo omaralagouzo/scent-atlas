@@ -1,0 +1,90 @@
+{
+ "from": "victory-elixir.json",
+ "twins": [
+  {
+   "id": 90407,
+   "name": "Tag Him Uomo Rosso",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@_alvaricoke_/video/7617982877413707028"
+  },
+  {
+   "id": 88215,
+   "name": "The Pride Of Armaf Admiral",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@jcparfums/video/7509253148163198214"
+  },
+  {
+   "id": 95178,
+   "name": "Just Azraq",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://emiratesoud.co.uk/products/just-azraq-perfume-50ml-edp-fragrance-world"
+  },
+  {
+   "id": 101992,
+   "name": "Invicto Victorious Elixir",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=6PlYG3Jl3lU"
+  },
+  {
+   "id": 96981,
+   "name": "Al Embratur Elixir",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://scentverdict.com/perfume/zimaya-al-embratur-elixir-eau-de-parfum"
+  },
+  {
+   "id": 113816,
+   "name": "Al Batal",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrancenet.com/fragrances/ard-al-zaafaran/ard-al-zaafaran-al-batal/eau-de-parfum"
+  },
+  {
+   "id": "x-khadlaj-epoque-artistique",
+   "name": "Epoque Artistique",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/khadlaj-maison-epoque-perfumed-water-unisex-100ml-2.webp?v=1771079200",
+   "source": "https://www.tiktok.com/@mj0ciek/video/7364879997288353056"
+  },
+  {
+   "id": "x-my-perfumes-mpf-wicked-elixir",
+   "name": "Wicked Elixir",
+   "brand": "My Perfumes",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/16818.jpg?v=1771069307",
+   "source": "https://arabicparfums.com/en/products/wicked-elixir-myperfumes-100ml"
+  }
+ ],
+ "top3": [
+  90407,
+  88215,
+  95178
+ ]
+}

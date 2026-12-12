@@ -1,0 +1,247 @@
+{
+ "generated": "2026-12-12",
+ "catalog_count": 140297,
+ "original": {
+  "id": 84112,
+  "name": "Absolu Aventus 2023",
+  "brand": "Creed",
+  "year": 2023,
+  "gender": "men",
+  "votes": 3353
+ },
+ "gender_rank": 297,
+ "twins": 13,
+ "twin_houses": 10,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 10,
+  "Spain": 1,
+  "USA": 1,
+  "UK": 1
+ },
+ "first_twin_year": 2024,
+ "per_year": {
+  "2024": 4,
+  "2025": 5,
+  "2026": 2
+ },
+ "copied_rank": 63,
+ "more_copied": 62,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 98689,
+  "name": "Supremacy Collector's Edition Pour Homme",
+  "brand": "Afnan",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 10137,
+  "confidence": "confirmed"
+ },
+ "top_twin_beats_original": true,
+ "flankers": [
+  {
+   "id": 106624,
+   "name": "Absolu Aventus",
+   "year": 2025,
+   "twins": 4
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 98689,
+   "name": "Supremacy Collector's Edition Pour Homme",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 10137,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 93272,
+   "name": "Club de Nuit Precieux 1",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 3039,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 121661,
+   "name": "Vanguard",
+   "brand": "MAISON ASRAR",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 625,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 136770,
+   "name": "Club de Nuit Intense Overdose",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 299,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 100239,
+   "name": "Absolute Noir",
+   "brand": "Atralia",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 264,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 114429,
+   "name": "Imperium Absolu",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 69,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 107599,
+   "name": "Night Club Absolute",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 57,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 123192,
+   "name": "Black Knight",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 48,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 105753,
+   "name": "Abadi Saga",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 46,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 139841,
+   "name": "Inferno",
+   "brand": "Mykonos",
+   "country": "Spain",
+   "year": 2025,
+   "votes": 23,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-bujairami-emperor",
+   "name": "Emperor",
+   "brand": "Bujairami",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-dua-fragrances-poseidon-s-absolu-elixir",
+   "name": "Poseidon's Absolu Elixir",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-the-essence-vault-inspired-by-aventus-absolu-997",
+   "name": "No. 997",
+   "brand": "The Essence Vault",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  98689,
+  93272,
+  121661
+ ]
+}

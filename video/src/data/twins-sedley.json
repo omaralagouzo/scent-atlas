@@ -1,0 +1,203 @@
+{
+ "generated": "2026-12-12",
+ "catalog_count": 140297,
+ "original": {
+  "id": 56273,
+  "name": "Sedley",
+  "brand": "Parfums de Marly",
+  "year": 2019,
+  "gender": "unisex",
+  "votes": 6332
+ },
+ "gender_rank": 99,
+ "twins": 9,
+ "twin_houses": 8,
+ "twin_countries": 3,
+ "by_country": {
+  "UAE": 5,
+  "USA": 1,
+  "Germany": 1
+ },
+ "first_twin_year": 2019,
+ "per_year": {
+  "2019": 1,
+  "2023": 1,
+  "2025": 4
+ },
+ "copied_rank": 108,
+ "more_copied": 107,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 82727,
+  "name": "Maahir Legacy",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2023,
+  "votes": 4245,
+  "confidence": "confirmed"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 82727,
+   "name": "Maahir Legacy",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 4245,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 132262,
+   "name": "The Lion's Club Valer",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 62,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 114244,
+   "name": "Posh Sirius",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 20,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 86345,
+   "name": "Leedys",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2019,
+   "votes": 12,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-fragrance-world-sedley-1983-line",
+   "name": "Sedley (1983 line)",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-mijou-fragrances-scent-8",
+   "name": "Scent 8",
+   "brand": "Mijou Fragrances",
+   "country": "Germany",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-bujairami-ignite",
+   "name": "Ignite",
+   "brand": "Bujairami",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-fragrenza-sedrano",
+   "name": "Sedrano",
+   "brand": "Fragrenza",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-lunar-co-sedlair-formerly-medley",
+   "name": "Sedlair (formerly Medley)",
+   "brand": "Lunar & Co.",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  82727,
+  132262,
+  114244
+ ]
+}

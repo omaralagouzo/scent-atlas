@@ -1,0 +1,100 @@
+{
+ "from": "allure-sport.json",
+ "twins": [
+  {
+   "id": 83311,
+   "name": "Alpine Homme Sport",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.83311.jpg",
+   "source": "https://dupeluxe.pages.dev/perfume-dupes/allure-homme-sport/"
+  },
+  {
+   "id": "x-missoni-wave",
+   "name": "Wave",
+   "brand": "Missoni",
+   "country": "Italy",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/MissoniWavePourHommeEaudeToilette100ml_5c87f155-a037-40c7-b23b-707639337965.png?v=1789555863",
+   "source": "https://www.parfumo.com/Perfumes/Missoni/missoni-wave/reviews/269624"
+  },
+  {
+   "id": 78549,
+   "name": "Confidential Platinum",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.78549.jpg",
+   "source": "https://www.parfumo.com/Perfumes/Lattafa/confidential-platinum"
+  },
+  {
+   "id": 87214,
+   "name": "Al Dirgham",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.87214.jpg",
+   "source": "https://arabicparfums.com/en/collections/perfumes-de-hombre/products/al-dirgham-ard-al-zaafaran"
+  },
+  {
+   "id": 85138,
+   "name": "Absolute Sport",
+   "brand": "La Rive",
+   "country": "Poland",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.85138.jpg",
+   "source": "https://www.parfumo.com/Perfumes/La_Rive/absolute-sport"
+  },
+  {
+   "id": 68548,
+   "name": "Medalist",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2019,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/Medalist.jpg?v=1687937146",
+   "source": "https://alexandriafragrances.com/products/medalist"
+  },
+  {
+   "id": 59222,
+   "name": "Homme Sport",
+   "brand": "Verset Parfums",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.59222.jpg",
+   "source": "https://kiwla.com/products/Inspired-by-Allure-Homme-Sport-by-Chanel-Homme-Sport-Eau-De-Parfum"
+  },
+  {
+   "id": "x-ca-perfume-aloura-homme-sport",
+   "name": "Aloura Homme Sport",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/CA-PS-100ML-9-ALOOR-HOMME-SPORT.jpg?v=1778005670",
+   "source": "https://caperfume.com/products/aloura-homme-sport-cologne-for-men"
+  },
+  {
+   "id": 53296,
+   "name": "Uomo Sportivo",
+   "brand": "Fragrenza",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.fragrenza.com/cdn/shop/files/allure-homme-sport_e8b527f8-5d89-4f84-aa19-9911ac6b6214.png?v=1780048255&width=1200",
+   "source": "https://www.fragrenza.com/products/uomo-sportivo"
+  }
+ ],
+ "top3": [
+  83311,
+  "x-missoni-wave",
+  78549
+ ]
+}

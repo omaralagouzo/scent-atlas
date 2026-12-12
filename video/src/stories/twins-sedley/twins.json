@@ -1,0 +1,100 @@
+{
+ "from": "sedley.json",
+ "twins": [
+  {
+   "id": 82727,
+   "name": "Maahir Legacy",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@tony_fragrance/video/7270017736443448619"
+  },
+  {
+   "id": 132262,
+   "name": "The Lion's Club Valer",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/3f/3f3467_valer-armaf_1200.jpg?width=720&aspect_ratio=1:1",
+   "source": "https://www.tiktok.com/@noseyourscent/video/7582736558332153118"
+  },
+  {
+   "id": 114244,
+   "name": "Posh Sirius",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://tripletraders.com/cdn/shop/files/images_88f27825-2e36-4db2-8e6f-ffb0bcbada04_1024x1024@2x.jpg?v=1759779165",
+   "source": "https://www.youtube.com/watch?v=Z4gcwzaDBJQ"
+  },
+  {
+   "id": 86345,
+   "name": "Leedys",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2019,
+   "verdict": "confirmed",
+   "image_url": "https://theduabrand.com/cdn/shop/files/leedys-revamp-front-2026_e716c93b-5a11-4e8a-8e1c-97e1c2b50007.webp",
+   "source": "https://theduabrand.com/products/leedys"
+  },
+  {
+   "id": "x-fragrance-world-sedley-1983-line",
+   "name": "Sedley (1983 line)",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://arabicparfums.com/cdn/shop/files/16732.jpg?v=1771068941&width=800",
+   "source": "https://www.hotukdeals.com/deals/fragrance-world-1983-sedley-100ml-eau-de-parfum-spray-with-code-4951346"
+  },
+  {
+   "id": "x-mijou-fragrances-scent-8",
+   "name": "Scent 8",
+   "brand": "Mijou Fragrances",
+   "country": "Germany",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/9e/9e43a3_scent-8-mijou-fragrances_1200.jpg?width=720&aspect_ratio=1:1",
+   "source": "https://www.parfumo.com/Perfumes/mijou-fragrances/scent-8"
+  },
+  {
+   "id": "x-bujairami-ignite",
+   "name": "Ignite",
+   "brand": "Bujairami",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/4d/4d6be0_ignite-bujairami_1200.jpg?width=720&aspect_ratio=1:1",
+   "source": "https://www.tiktok.com/@tby82frags/video/7561721599305518344"
+  },
+  {
+   "id": "x-fragrenza-sedrano",
+   "name": "Sedrano",
+   "brand": "Fragrenza",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.fragrenza.com/cdn/shop/files/sedrano-product-clean.jpg?v=1795740910&width=3840",
+   "source": "https://www.fragrenza.com/products/sedrano"
+  },
+  {
+   "id": "x-lunar-co-sedlair-formerly-medley",
+   "name": "Sedlair (formerly Medley)",
+   "brand": "Lunar & Co.",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0565/7572/1642/files/sedlair-55ml-main.png?v=1791587452",
+   "source": "https://lunarnco.com/products/medley-inspired-by-sedley-for-women-and-men"
+  }
+ ],
+ "top3": [
+  82727,
+  132262,
+  114244
+ ]
+}

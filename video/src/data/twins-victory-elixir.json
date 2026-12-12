@@ -1,0 +1,192 @@
+{
+ "generated": "2026-12-12",
+ "catalog_count": 140297,
+ "original": {
+  "id": 78575,
+  "name": "Invictus Victory Elixir",
+  "brand": "Rabanne",
+  "year": 2023,
+  "gender": "men",
+  "votes": 6645
+ },
+ "gender_rank": 125,
+ "twins": 8,
+ "twin_houses": 6,
+ "twin_countries": 1,
+ "by_country": {
+  "UAE": 8
+ },
+ "first_twin_year": 2023,
+ "per_year": {
+  "2023": 1,
+  "2024": 3,
+  "2025": 1
+ },
+ "copied_rank": 128,
+ "more_copied": 127,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 90407,
+  "name": "Tag Him Uomo Rosso",
+  "brand": "Armaf",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 425,
+  "confidence": "confirmed"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 90407,
+   "name": "Tag Him Uomo Rosso",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 425,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 95178,
+   "name": "Just Azraq",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 269,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 88215,
+   "name": "The Pride Of Armaf Admiral",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 158,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 101992,
+   "name": "Invicto Victorious Elixir",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 118,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 96981,
+   "name": "Al Embratur Elixir",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 57,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 113816,
+   "name": "Al Batal",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": null,
+   "votes": 50,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-khadlaj-epoque-artistique",
+   "name": "Epoque Artistique",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-my-perfumes-mpf-wicked-elixir",
+   "name": "Wicked Elixir",
+   "brand": "My Perfumes",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  90407,
+  88215,
+  95178
+ ]
+}

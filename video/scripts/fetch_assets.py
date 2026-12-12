@@ -40,7 +40,7 @@ def download(url: str | None, dest: Path) -> str | None:
         dest.parent.mkdir(parents=True, exist_ok=True)
         for attempt in range(3):
             try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={**UA, **({'Referer': 'https://www.parfumo.com/'} if 'parfumo.com' in url else {})}), timeout=30) as r:
                     dest.write_bytes(r.read())
                 break
             except Exception as e:  # noqa: BLE001 - a missing image is not fatal
@@ -635,7 +635,10 @@ TWIN_EPISODES = {"twins-sauvage": (31861, "Sauvage"), "twins-angels-share": (626
                  "twins-ysl-y": (50757, "Y "),
                  "twins-swy-intensely": (52802, "Emporio Armani Stronger With You"), "twins-imagination": (67370, "Imagination"),
                  "twins-adg-profumo": (29727, "Acqua di Gio Profumo"), "twins-myslf": (84094, "MYSLF"), "twins-erba-pura": (55157, "Erba"),
-                 "twins-one-million": (3747, "1 Million"), "twins-tobacco-vanille": (1825, "Tobacco"), "twins-dior-homme-intense": (13016, "Dior Homme")}
+                 "twins-one-million": (3747, "1 Million"), "twins-tobacco-vanille": (1825, "Tobacco"), "twins-dior-homme-intense": (13016, "Dior Homme"),
+                 "twins-sedley": (56273, "Sedley"), "twins-victory-elixir": (78575, "Invictus Victory Elixir"),
+                 "twins-allure-sport": (607, "Allure Homme Sport"), "twins-ombre-nomade": (49755, "Ombre Nomade"),
+                 "twins-absolu-aventus": (84112, "Absolu Aventus")}
 
 STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk, "aromatix": story_aromatix,
            **{k: (lambda db, api, _p=v[0], _b=v[1], _k=k: story_twins(db, _p, _b, curated_twins(_k))) for k, v in TWIN_EPISODES.items()}}

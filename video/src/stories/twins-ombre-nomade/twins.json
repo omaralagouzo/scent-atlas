@@ -1,0 +1,80 @@
+{
+ "from": "ombre-nomade.json",
+ "twins": [
+  {
+   "id": 95137,
+   "name": "Jean Lowe Noir",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/s-l1600_1a47432e-5dd6-4e32-8a2d-edf5b514038c.webp?v=1795693877",
+   "source": "https://www.tiktok.com/@noseyourscent/video/7403121409947438378"
+  },
+  {
+   "id": 82816,
+   "name": "Al Qiam Gold",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/5598.jpg?v=1772897819",
+   "source": "https://www.tiktok.com/@umarnaq/video/7602294636887035157"
+  },
+  {
+   "id": 115059,
+   "name": "The Shadow",
+   "brand": "FA Paris",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/The-Shadow-Extrait-De-Parfum-60ml-French-Avenue-283071031.jpg?v=1792693206",
+   "source": "https://www.tiktok.com/@noseyourscent/video/7405601476099198251"
+  },
+  {
+   "id": 122808,
+   "name": "Night Shadow",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/9313.jpg?v=1771062272",
+   "source": "https://dupeluxe.pages.dev/perfume-dupes/ombre-nomade/"
+  },
+  {
+   "id": 87054,
+   "name": "Nomadic Shadow",
+   "brand": "Alt. Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/800x800_Bottles_60ml_NomadicShadow.png?v=1762181997",
+   "source": "https://altfragrances.com/products/nomadic-shadow"
+  },
+  {
+   "id": 86340,
+   "name": "Leather for the Ages",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/leather-for-the-ages-revamp-front-2026_372ee6c8-1b3f-4c34-b203-a0c9dacf352d.webp?v=1772206101",
+   "source": "https://theduabrand.com/products/leather-for-the-ages"
+  },
+  {
+   "id": 92987,
+   "name": "Dune Dance",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_DUNE-DANCE_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793481772",
+   "source": "https://www.oakcha.com/products/dune-dance"
+  }
+ ],
+ "top3": [
+  95137,
+  82816,
+  115059
+ ]
+}

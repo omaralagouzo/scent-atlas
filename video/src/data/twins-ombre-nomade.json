@@ -1,0 +1,185 @@
+{
+ "generated": "2026-12-12",
+ "catalog_count": 140297,
+ "original": {
+  "id": 49755,
+  "name": "Ombre Nomade",
+  "brand": "Louis Vuitton",
+  "year": 2018,
+  "gender": "unisex",
+  "votes": 7451
+ },
+ "gender_rank": 74,
+ "twins": 7,
+ "twin_houses": 7,
+ "twin_countries": 2,
+ "by_country": {
+  "UAE": 4,
+  "USA": 3
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 2,
+  "2022": 1,
+  "2023": 1,
+  "2024": 1
+ },
+ "copied_rank": 150,
+ "more_copied": 149,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 95137,
+  "name": "Jean Lowe Noir",
+  "brand": "Maison Alhambra",
+  "country": "UAE",
+  "year": 2023,
+  "votes": 698,
+  "confidence": "confirmed"
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 95137,
+   "name": "Jean Lowe Noir",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 698,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 82816,
+   "name": "Al Qiam Gold",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 557,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 122808,
+   "name": "Night Shadow",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 32,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 115059,
+   "name": "The Shadow",
+   "brand": "FA Paris Niche",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 24,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 92987,
+   "name": "Dune Dance",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "votes": 10,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 87054,
+   "name": "Nomadic Shadow",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 9,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 86340,
+   "name": "Leather for the Ages",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "votes": 9,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  95137,
+  82816,
+  115059
+ ]
+}
