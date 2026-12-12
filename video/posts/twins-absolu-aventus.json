@@ -1,0 +1,67 @@
+{
+  "id": "twins-absolu-aventus",
+  "title": "Absolu Aventus",
+  "series": "most-copied",
+  "episode": 20,
+  "made": "2026-12-12",
+  "story": "twins-absolu-aventus",
+  "version": "v1",
+  "video": "out/twins-absolu-aventus-v1.mp4",
+  "cover": "out/covers/twins-absolu-aventus.jpg",
+  "hook": "12 perfumes, all trying to smell like this one black bottle.",
+  "caption": "12 perfumes, all trying to smell like this one black bottle. It's Creed's Absolu Aventus: 12 twins, from 9 houses, in 3 countries.\n\nIn 2023 Creed made it as a limited edition, expected to sell out by the holidays: Aventus, cut different. It keeps the pineapple and bergamot of Aventus, then adds cardamom and cinnamon over earthy vetiver. But it came back, and in 2025 it became permanent, in a matte black bottle.\n\nSo which twins do people reach for? Maison Asrar Vanguard, Armaf Club de Nuit Precieux 1 and, at number one, Afnan Supremacy Collector's Edition. And here's the twist: Supremacy, about $40, now has more ratings in our catalogue than Absolu Aventus itself (10,137 vs 3,353). Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@creedfragrance",
+      "who": "Creed (the perfume; its clips are in the video)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [
+    {
+      "id": "absav-hook-a",
+      "label": "A",
+      "story": "absav-hook-a",
+      "version": "v1",
+      "video": "out/absav-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Creed's Absolu Aventus. And those two? Just two of its 12 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "absav-hook-b",
+      "label": "B",
+      "story": "absav-hook-b",
+      "version": "v1",
+      "video": "out/absav-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Creed's Absolu Aventus has been copied 12 times, by 9 houses, in 3 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "absav-hook-c",
+      "label": "C",
+      "story": "absav-hook-c",
+      "version": "v1",
+      "video": "out/absav-hook-c-v1.mp4",
+      "hook": "Pineapple, cardamom and vetiver. 12 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Creed's Absolu Aventus. 12 twins, from 9 houses, in 3 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "absav-hook-d",
+      "label": "D",
+      "story": "absav-hook-d",
+      "version": "v1",
+      "video": "out/absav-hook-d-v1.mp4",
+      "hook": "13 bottles. 12 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Creed's Absolu Aventus. Every other bottle here is one of its twins, from 9 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
+  "extra": {
+    "notes": "Viewer request. 12 twins named for ABSOLU Aventus (not the 2010 Aventus) by reviewers, retailers or the maker. Left out: 9 weak 'likely's, 6 catalogue twins nobody ties to Absolu, and DUA's Absolu twin (its name is a myth name, playbook rule 2). Twist from the catalogue: Supremacy CE 10,137 ratings vs Absolu Aventus 2023 3,353. Clips: Creed's own TikToks (@creedfragrance)."
+  },
+  "notes": "v1 (2026-12-12): viewer request. Bottle cut-outs checked against their source photos for caps and necks."
+}

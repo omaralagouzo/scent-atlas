@@ -1,0 +1,47 @@
+{
+  "id": "twins-victory-elixir",
+  "title": "Invictus Victory Elixir",
+  "series": "most-copied",
+  "episode": 24,
+  "made": "2026-12-12",
+  "story": "twins-victory-elixir",
+  "version": "v1",
+  "video": "out/twins-victory-elixir-v1.mp4",
+  "cover": "out/covers/twins-victory-elixir.jpg",
+  "hook": "8 perfumes, all trying to smell like this one trophy.",
+  "caption": "8 perfumes, all trying to smell like this one trophy. It's Rabanne's Invictus Victory Elixir: 8 twins, from 6 houses, all in one country.\n\nInvictus means unconquered, so this one is a trophy: black fading into deep blue, with a golden V for victory. Three perfumers built it in 2023: lavender from Provence and cardamom, over incense, patchouli and vanilla. And yet people keep smelling coconut and pineapple in it. Neither one is in the notes.\n\nSo which twins do people reach for? Fragrance World Just Azraq, Armaf The Pride Admiral and, at number one, Armaf Tag Him Uomo Rosso, about $25. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@rabanne",
+      "who": "Rabanne (the perfume; its photos are in the video)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [
+    {
+      "id": "vicel-hook-a",
+      "label": "A",
+      "story": "vicel-hook-a",
+      "version": "v1",
+      "video": "out/vicel-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's Rabanne's Invictus Victory Elixir. 8 twins, from 6 houses, all in one country.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "vicel-hook-b",
+      "label": "B",
+      "story": "vicel-hook-b",
+      "version": "v1",
+      "video": "out/vicel-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "It's Rabanne's Invictus Victory Elixir. 8 twins, from 6 houses, all in one country.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    }
+  ],
+  "extra": {
+    "notes": "Viewer request; its own episode, not twins-invictus. 8 twins named for Victory Elixir, all from the UAE. Left out: Maison Alhambra Summit Elixir (a confirmed twin, but every photo has the box or fruit in front of the bottle), 2 'likely's, twins of other Invictus bottles, 4 catalogue twins no source ties to Victory Elixir. Photos: Rabanne's official packshot and campaign still."
+  },
+  "notes": "v1 (2026-12-12): viewer request. Bottle cut-outs checked against their source photos for caps and necks."
+}

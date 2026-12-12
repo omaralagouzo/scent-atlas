@@ -1,0 +1,67 @@
+{
+  "id": "twins-sedley",
+  "title": "Sedley",
+  "series": "most-copied",
+  "episode": 21,
+  "made": "2026-12-12",
+  "story": "twins-sedley",
+  "version": "v1",
+  "video": "out/twins-sedley-v1.mp4",
+  "cover": "out/covers/twins-sedley.jpg",
+  "hook": "9 perfumes, all trying to smell like this one blue bottle.",
+  "caption": "9 perfumes, all trying to smell like this one blue bottle. It's Parfums de Marly's Sedley: 9 twins, from 8 houses, in at least 3 countries.\n\nIn 2019 Parfums de Marly wanted hot and cold in one see-through bottle: warm citrus against cool spearmint. Two perfumers built it: bergamot and spearmint on top, geranium and lavender in the heart, sandalwood underneath. Fans gave it a nickname, Sprite in a bottle, so every twin gets judged on one thing: does it get the fizz?\n\nSo which twins get the fizz? Fragrance World Posh Sirius, Armaf Valer and, at number one, Lattafa Maahir Legacy: about $30, not $285. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@parfumsdemarly_paris",
+      "who": "Parfums de Marly (the perfume; its clip is in the video)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [
+    {
+      "id": "sedley-hook-a",
+      "label": "A",
+      "story": "sedley-hook-a",
+      "version": "v1",
+      "video": "out/sedley-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Parfums de Marly's Sedley. And those two? Just two of its 9 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "sedley-hook-b",
+      "label": "B",
+      "story": "sedley-hook-b",
+      "version": "v1",
+      "video": "out/sedley-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Parfums de Marly's Sedley has been copied 9 times, by 8 houses, in at least 3 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "sedley-hook-c",
+      "label": "C",
+      "story": "sedley-hook-c",
+      "version": "v1",
+      "video": "out/sedley-hook-c-v1.mp4",
+      "hook": "Bergamot, spearmint and sandalwood. 9 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Parfums de Marly's Sedley. 9 twins, from 8 houses, in at least 3 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "sedley-hook-d",
+      "label": "D",
+      "story": "sedley-hook-d",
+      "version": "v1",
+      "video": "out/sedley-hook-d-v1.mp4",
+      "hook": "10 bottles. 9 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Parfums de Marly's Sedley. Every other bottle here is one of its twins, from 8 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
+  "extra": {
+    "notes": "Viewer request. 9 confirmed twins; countries known for 7 of them (UAE 5, USA 1, Germany 1), so 'at least 3'. Left out: Rasasi Kun Mukhtalifan and Blue for Men ('likely' only; Blue for Men is older than Sedley). Price: $285 / 75 ml (PdM US). Clip: Parfums de Marly's own TikTok."
+  },
+  "notes": "v1 (2026-12-12): viewer request. Bottle cut-outs checked against their source photos for caps and necks."
+}

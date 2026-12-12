@@ -1,0 +1,52 @@
+{
+  "id": "twins-ombre-nomade",
+  "title": "Ombre Nomade",
+  "series": "most-copied",
+  "episode": 23,
+  "made": "2026-12-12",
+  "story": "twins-ombre-nomade",
+  "version": "v1",
+  "video": "out/twins-ombre-nomade-v1.mp4",
+  "cover": "out/covers/twins-ombre-nomade.jpg",
+  "hook": "7 perfumes, all trying to smell like this one dark bottle.",
+  "caption": "7 perfumes, all trying to smell like this one dark bottle. It's Louis Vuitton's Ombre Nomade: 7 twins, from 7 houses, in 2 countries.\n\nIt was Louis Vuitton's first oud. The team spent months hunting for it, and found it on a family-run plantation in Bangladesh. Jacques Cavallier made it in 2018: raspberry and saffron over oud, rose and incense. And his own boast about how long it lasts? 'It crosses five showers, I can tell you.'\n\nSo which twins get closest? The Shadow by FA Paris, Lattafa Al Qiam Gold and, at number one, Maison Alhambra Jean Lowe Noir: about $35, not $455. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume)",
+      "required": false
+    },
+    {
+      "handle": "@colognecollection",
+      "who": "the unboxing clip in the oud beat",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [
+    {
+      "id": "ombre-hook-a",
+      "label": "A",
+      "story": "ombre-hook-a",
+      "version": "v1",
+      "video": "out/ombre-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Louis Vuitton's Ombre Nomade. And those two? Just two of its 7 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "ombre-hook-b",
+      "label": "B",
+      "story": "ombre-hook-b",
+      "version": "v1",
+      "video": "out/ombre-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "It's Louis Vuitton's Ombre Nomade. 7 twins, from 7 houses, in 2 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    }
+  ],
+  "extra": {
+    "notes": "Viewer request. 7 confirmed twins (UAE 4, USA 3): fewer than most episodes but enough for the format, so it stays Most Copied. Our catalogue lists none (no dupe links), so every twin is from research. Left out: 7 'likely's (one weak source each), Al Haramain Oudh 36 Nuit (older than Ombre Nomade). Price: $455 / 100 ml (LV US). Clip: @colognecollection's unboxing (10-14 s, no overlay)."
+  },
+  "notes": "v1 (2026-12-12): viewer request. Bottle cut-outs checked against their source photos for caps and necks."
+}

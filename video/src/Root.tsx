@@ -55,6 +55,11 @@ import { hookVariants as erbaHooks } from './stories/erba-hooks'
 import { hookVariants as millionHooks } from './stories/million-hooks'
 import { hookVariants as tobaccoHooks } from './stories/tobacco-hooks'
 import { hookVariants as dhiHooks } from './stories/dhi-hooks'
+import { hookVariants as absavHooks } from './stories/absav-hooks'
+import { hookVariants as sedleyHooks } from './stories/sedley-hooks'
+import { hookVariants as ahsHooks } from './stories/ahs-hooks'
+import { hookVariants as ombreHooks } from './stories/ombre-hooks'
+import { hookVariants as vicelHooks } from './stories/vicel-hooks'
 import { beats as twinsGoodGirl } from './stories/twins-good-girl'
 import { beats as flan } from './stories/flan'
 import { beats as axLab } from './stories/ax-lab'
@@ -159,6 +164,11 @@ export function Root() {
       {Object.entries(millionHooks).map(([k, b]) => storyComposition(`million-hook-${k}`, b))}
       {Object.entries(tobaccoHooks).map(([k, b]) => storyComposition(`tobacco-hook-${k}`, b))}
       {Object.entries(dhiHooks).map(([k, b]) => storyComposition(`dhi-hook-${k}`, b))}
+      {Object.entries(absavHooks).map(([k, b]) => storyComposition(`absav-hook-${k}`, b))}
+      {Object.entries(sedleyHooks).map(([k, b]) => storyComposition(`sedley-hook-${k}`, b))}
+      {Object.entries(ahsHooks).map(([k, b]) => storyComposition(`ahs-hook-${k}`, b))}
+      {Object.entries(ombreHooks).filter(([k]) => ['a', 'b'].includes(k)).map(([k, b]) => storyComposition(`ombre-hook-${k}`, b))}
+      {Object.entries(vicelHooks).filter(([k]) => ['a', 'b'].includes(k)).map(([k, b]) => storyComposition(`vicel-hook-${k}`, b))}
       {storyComposition('twins-good-girl', twinsGoodGirl)}
       {storyComposition('flan', flan)}
       {storyComposition('ax-lab', axLab)}

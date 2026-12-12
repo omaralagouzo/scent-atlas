@@ -448,6 +448,8 @@ in the video"). Every post gets a designed cover, never a frame of the video:
   - Re-take when a line can be misheard badly ("Got a Velixir" → "God of Elixir").
 - **Lines:**
   - One clip per beat in `public/vo/<id>/` (committed, paid once). Re-record one line with `--only <beat>`.
+  - **Trial reels: record only `--only hook,super`**, then copy the episode's other clips and their manifest entries
+    (the rest of a trial is word for word the episode). A full run re-buys every line (2026-12-12: it emptied the quota).
   - After every take: Whisper read-back, then `python3 scripts/cuecheck.py <story>` (every cue lands on its word).
   - Years before "…" get clipped; a year needs ~0.6s.
 - **Names to watch:** Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit, Bujairami (IPA in the file).
@@ -536,6 +538,22 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-12. Most-copied x5, viewer requests (Absolu Aventus, Sedley, Allure Homme Sport, Ombre Nomade, Victory Elixir).**
+  - All five had enough researched twins for the format (7-12); Ombre Nomade's catalogue lists none, so all seven come from
+    research. Twins dropped for a reason, said in the post notes: a myth-name twin (rule 2), a twin whose only photo is a
+    different bottle or hides it behind the box, "likely"s with one weak source, twins older than the original.
+  - Every peak got real media in the safe card (`framed`): the brand's own TikToks (Creed, Parfums de Marly, Chanel), an
+    unboxing close-up, the brand's packshot and campaign still; bottle-to-bottle peaks for the timeline beats (2023 -> 2025
+    matte black, Jacques -> Olivier Polge's Superleggera).
+  - **Trial reels cost only their two new lines.** `voiceover.mts <p>-hook-<k>` records every line of the script, and a
+    trial's script is the episode's lines plus its intro, so each trial re-bought the whole episode: 15 trials used up the
+    ElevenLabs quota (40,000 credits) and four trials have no voice yet. Record a trial with `--only hook,super`, then copy
+    the episode's other clips and manifest entries into `public/vo/<p>-hook-<k>/`. The a/b hook lines are the same on
+    every episode: copy them from any earlier trial. A super that is word for word the episode's reveal reuses its clip.
+  - A missing clip can get word timings from Whisper (`word_timestamps=True`) mapped onto the script's words, when the
+    words match one to one.
+  - Template: the reveal pill says "1 country" (singular) when the twins all come from one country.
 
 - **2026-12-12. ADG Profumo v3 (owner fixes): Suqraat's cap, the rest of the twins on the podium.**
   - rembg dropped Lattafa Suqraat's silver cap and neck (and Jazzab Silver's): a pale metal cap on a white photo reads as

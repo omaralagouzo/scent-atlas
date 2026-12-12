@@ -1,0 +1,67 @@
+{
+  "id": "twins-allure-sport",
+  "title": "Allure Homme Sport",
+  "series": "most-copied",
+  "episode": 22,
+  "made": "2026-12-12",
+  "story": "twins-allure-sport",
+  "version": "v1",
+  "video": "out/twins-allure-sport-v1.mp4",
+  "cover": "out/covers/twins-allure-sport.jpg",
+  "hook": "9 perfumes, all trying to smell like this one silver bottle.",
+  "caption": "9 perfumes, all trying to smell like this one silver bottle. It's Chanel's Allure Homme Sport: 9 twins, from 9 houses, in 5 countries.\n\nIn 2004 Chanel shaped its bottle like their J12 watch: metal grey, a black rubber cap and 'sport' in red. Jacques Polge made it: orange, blood mandarin and sea notes over a creamy base of musk and tonka. Twenty years later his son Olivier, now Chanel's perfumer, made it lighter: Superleggera.\n\nSo which twins do people reach for? Lattafa Confidential Platinum, Missoni Wave and, at number one, Maison Alhambra Alpine Homme Sport. Even the name sounds the same. About $20. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@chanel.beauty",
+      "who": "Chanel Beauty (the perfume; its clip is in the video)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "trials": [
+    {
+      "id": "ahs-hook-a",
+      "label": "A",
+      "story": "ahs-hook-a",
+      "version": "v1",
+      "video": "out/ahs-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one. Chanel's Allure Homme Sport. And those two? Just two of its 9 twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "ahs-hook-b",
+      "label": "B",
+      "story": "ahs-hook-b",
+      "version": "v1",
+      "video": "out/ahs-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Chanel's Allure Homme Sport has been copied 9 times, by 9 houses, in 5 countries.",
+      "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "ahs-hook-c",
+      "label": "C",
+      "story": "ahs-hook-c",
+      "version": "v1",
+      "video": "out/ahs-hook-c-v1.mp4",
+      "hook": "Blood mandarin, sea notes and tonka. 9 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Chanel's Allure Homme Sport. 9 twins, from 9 houses, in 5 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "ahs-hook-d",
+      "label": "D",
+      "story": "ahs-hook-d",
+      "version": "v1",
+      "video": "out/ahs-hook-d-v1.mp4",
+      "hook": "10 bottles. 9 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Chanel's Allure Homme Sport. Every other bottle here is one of its twins, from 9 houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
+    }
+  ],
+  "extra": {
+    "notes": "Viewer request. 9 confirmed twins (UAE 3, USA 2, Italy 2, Poland 1, UK 1). Left out: Milton-Lloyd Colour Me Silver Sport (its only photo is the plain, non-Sport bottle), 4 'likely's, 8 catalogue twins no source calls twins. Superleggera 2024 by Olivier Polge (limited; back Feb 2026). Clip: Chanel's own TikTok."
+  },
+  "notes": "v1 (2026-12-12): viewer request. Bottle cut-outs checked against their source photos for caps and necks."
+}
