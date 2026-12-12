@@ -1,0 +1,20 @@
+{
+ "_doc": "Media for this episode (most-copied series, 2026-12-12, viewer request): an unboxing close-up of the bottle (@colognecollection, no text overlay in this window; muted, credited). LV's hi-res PNG is blocked (403): the bottle is the fimgs cut. Files are not committed.",
+ "clips": [
+  {
+   "id": "on-unbox",
+   "url": "https://www.tiktok.com/@colognecollection/video/7166201373191654661",
+   "start": 10.0,
+   "dur": 4.0,
+   "credit": "@colognecollection"
+  },
+  {
+   "id": "on-bag",
+   "url": "https://www.tiktok.com/@colognecollection/video/7166201373191654661",
+   "start": 0.0,
+   "dur": 3.0,
+   "credit": "@colognecollection"
+  }
+ ],
+ "images": []
+}

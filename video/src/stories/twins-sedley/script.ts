@@ -1,0 +1,24 @@
+// The most-copied series: Parfums de Marly Sedley (viewer request, 2026-12-12). Sources (never on screen):
+// - Twins = research (twins.json via scripts/twins_curate.py from sedley.json): 9 confirmed twins (Lattafa Maahir Legacy, Armaf
+//   Valer, Fragrance World Posh Sirius, Dua Leedys, Fragrance World's own "Sedley", Mijou Scent 8, Bujairami Ignite, Fragrenza
+//   Sedrano, Lunar & Co. Sedlair); 8 houses; countries known for 7 (UAE 5, USA 1, Germany 1), so "at least three". Left out:
+//   Rasasi Kun Mukhtalifan and Blue for Men ("likely" only; Blue for Men is older than Sedley).
+// - Launch: June 2019, Nordstrom exclusive; concept "Hot and cold. Two points of attraction in a transparent bottle": citrus
+//   lightness against the strength of mint (nstperfume.com, parfums-de-marly.com). Two Firmenich perfumers (Olivier Cresp,
+//   Hamid Merati-Kashani). Notes now: bergamot, spearmint, orange; geranium, lavandin, pine; sandalwood, Ambrox, white musk.
+// - "Sprite / 7-Up in a bottle": the top Parfumo review title; clone reviewers judge copies on "the fizzy sprite feel" (Parfumo,
+//   YouTube).
+// - Podium (research top 3): #1 Lattafa Maahir Legacy (~$30, the default Sedley clone, 4,245 catalogue ratings), #2 Armaf Valer
+//   (2025, "the best PDM Sedley dupe on the market"), #3 Fragrance World Posh Sirius (2025, ~$30). Sedley: $285 / 75 ml (US site).
+export const voice = { model: 'eleven_v4', tempo: 1.25 } // content pace (playbook rule 15)
+
+export const script: Record<string, string> = {
+  hook: '[intrigued, fast-paced] Nine perfumes, all trying to smell like this one blue bottle.',
+  reveal: "[intrigued, fast-paced] It's Parfums de Marly's Sedley. Nine twins, from eight houses, in at least three countries.",
+  hotcold: '[curious, fast-paced] In twenty nineteen, Parfums de Marly wanted hot and cold, in one see-through bottle. Warm citrus against cool spearmint.',
+  origin: '[curious, fast-paced] Two perfumers built it: bergamot and spearmint on top, geranium and lavender in the heart, sandalwood underneath.',
+  sprite: '[intrigued, fast-paced] Fans gave it a nickname: Sprite in a bottle. So every twin gets judged on one thing: does it get the fizz?',
+  favs: "[excited, fast-paced] So which twins get the fizz? Number three: Fragrance World's Posh Sirius. Number two: Armaf's Valer. And number one: Lattafa's Maahir Legacy. About thirty dollars, not two hundred and eighty-five.",
+  app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
+  cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
+}

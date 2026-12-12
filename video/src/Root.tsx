@@ -29,6 +29,11 @@ import { beats as twinsYslY } from './stories/twins-ysl-y'
 import { beats as twinsSwyIntensely } from './stories/twins-swy-intensely'
 import { beats as twinsImagination } from './stories/twins-imagination'
 import { beats as twinsAdgProfumo } from './stories/twins-adg-profumo'
+import { beats as twinsAbsoluAventus } from './stories/twins-absolu-aventus'
+import { beats as twinsSedley } from './stories/twins-sedley'
+import { beats as twinsAllureSport } from './stories/twins-allure-sport'
+import { beats as twinsOmbreNomade } from './stories/twins-ombre-nomade'
+import { beats as twinsVictoryElixir } from './stories/twins-victory-elixir'
 import { beats as twinsMyslf } from './stories/twins-myslf'
 import { beats as twinsErbaPura } from './stories/twins-erba-pura'
 import { beats as twinsOneMillion } from './stories/twins-one-million'
@@ -128,6 +133,11 @@ export function Root() {
       {storyComposition('twins-swy-intensely', twinsSwyIntensely)}
       {storyComposition('twins-imagination', twinsImagination)}
       {storyComposition('twins-adg-profumo', twinsAdgProfumo)}
+      {storyComposition('twins-absolu-aventus', twinsAbsoluAventus)}
+      {storyComposition('twins-sedley', twinsSedley)}
+      {storyComposition('twins-allure-sport', twinsAllureSport)}
+      {storyComposition('twins-ombre-nomade', twinsOmbreNomade)}
+      {storyComposition('twins-victory-elixir', twinsVictoryElixir)}
       {storyComposition('twins-myslf', twinsMyslf)}
       {storyComposition('twins-erba-pura', twinsErbaPura)}
       {storyComposition('twins-one-million', twinsOneMillion)}

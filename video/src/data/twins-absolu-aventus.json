@@ -10,13 +10,12 @@
   "votes": 3353
  },
  "gender_rank": 297,
- "twins": 13,
- "twin_houses": 10,
- "twin_countries": 4,
+ "twins": 12,
+ "twin_houses": 9,
+ "twin_countries": 3,
  "by_country": {
   "UAE": 10,
   "Spain": 1,
-  "USA": 1,
   "UK": 1
  },
  "first_twin_year": 2024,
@@ -25,8 +24,8 @@
   "2025": 5,
   "2026": 2
  },
- "copied_rank": 63,
- "more_copied": 62,
+ "copied_rank": 72,
+ "more_copied": 71,
  "ranking": [
   {
    "id": 9828,
@@ -216,15 +215,6 @@
    "brand": "Bujairami",
    "country": "UAE",
    "year": 2025,
-   "votes": 0,
-   "confidence": "confirmed"
-  },
-  {
-   "id": "x-dua-fragrances-poseidon-s-absolu-elixir",
-   "name": "Poseidon's Absolu Elixir",
-   "brand": "The Dua Brand",
-   "country": "USA",
-   "year": null,
    "votes": 0,
    "confidence": "confirmed"
   },

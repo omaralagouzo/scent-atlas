@@ -156,7 +156,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         </div>
         {d.visible && <Bottle id={O} x={880} floor={1500} h={300} lift={d.lift} scaleY={d.scaleY} reflection={0.15} />}
         <div style={{ position: 'absolute', left: 0, right: 0, top: 1560, display: 'flex', justifyContent: 'center', gap: 16 }}>
-          {([[`${D.twins}`, 'twins', cTwins], [`${D.twin_houses}`, 'houses', cHouses], [`${D.twin_countries}`, 'countries', cCountries]] as [string, string, number][]).map(([n, l, at]) => {
+          {([[`${D.twins}`, 'twins', cTwins], [`${D.twin_houses}`, 'houses', cHouses], [`${D.twin_countries}`, D.twin_countries === 1 ? 'country' : 'countries', cCountries]] as [string, string, number][]).map(([n, l, at]) => {
             const p = ramp(frame, at - 4, at + 8, out3)
             return (
               <span key={l} style={{ padding: '14px 26px', borderRadius: 24, background: '#fff', boxShadow: '0 20px 34px -22px rgba(60,40,20,.5)', opacity: p, transform: `translateY(${(1 - p) * 30}px)` }}>

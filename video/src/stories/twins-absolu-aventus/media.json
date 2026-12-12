@@ -1,0 +1,20 @@
+{
+ "_doc": "Media for this episode (most-copied series, 2026-12-12, viewer request): Creed's own TikTok clips of the black Absolu Aventus bottle (muted, credited). Bottle cutouts: fimgs; 2025 bottle 106624. Files are not committed.",
+ "clips": [
+  {
+   "id": "aa-macro",
+   "url": "https://www.tiktok.com/@creedfragrance/video/7655744081452191008",
+   "start": 0.0,
+   "dur": 1.5,
+   "credit": "@creedfragrance"
+  },
+  {
+   "id": "aa-piano",
+   "url": "https://www.tiktok.com/@creedfragrance/video/7717352812362927399",
+   "start": 1.0,
+   "dur": 2.4,
+   "credit": "@creedfragrance"
+  }
+ ],
+ "images": []
+}

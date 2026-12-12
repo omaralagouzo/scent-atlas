@@ -1,0 +1,20 @@
+{
+ "_doc": "Media for this episode (most-copied series, 2026-12-12, viewer request): Chanel's own TikTok clips (muted, credited). Bottles: fimgs; Superleggera 95753 flood-cut. Files are not committed.",
+ "clips": [
+  {
+   "id": "ahs-motion",
+   "url": "https://www.tiktok.com/@chanel.beauty/video/7467151626076261634",
+   "start": 0.0,
+   "dur": 3.0,
+   "credit": "@chanel.beauty"
+  },
+  {
+   "id": "ahs-superleggera",
+   "url": "https://www.tiktok.com/@chanel.beauty/video/7603439564073569558",
+   "start": 0.0,
+   "dur": 3.0,
+   "credit": "@chanel.beauty"
+  }
+ ],
+ "images": []
+}
