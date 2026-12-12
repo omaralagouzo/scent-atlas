@@ -348,8 +348,8 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     const votes = (id: number | string) => D.twin_list.find((t) => t.id === id)?.votes ?? 0
     const R = F.rest
     const cRest = useAt(R?.when ?? { at: 0 }, 6)
-    const rFloor = R?.floor ?? 690
-    const rH = R?.h ?? 105
+    const rFloor = R?.floor ?? 702
+    const rH = R?.h ?? 120
     const rW = (R?.ids ?? []).map((id) => rH * aspect(id))
     const rGap = 44
     const rX0 = 540 - (rW.reduce((a, b) => a + b, 0) + rGap * Math.max(0, rW.length - 1)) / 2
