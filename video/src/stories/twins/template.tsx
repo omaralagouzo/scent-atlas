@@ -77,7 +77,10 @@ export interface TwinsCfg {
   /** how many peaks play before the origin beat (default 0: origin right after the reveal) */
   originAfter?: number
   /** the favourite twins on a podium (owner 2026-12-08: the original's story, then the twins people love most) */
-  favs?: { id?: string; picks: { id: number | string; name: string; house: string; when: At; place: 1 | 2 | 3; tag?: string }[]; lines: Card[] }
+  favs?: { id?: string; picks: { id: number | string; name: string; house: string; when: At; place: 1 | 2 | 3; tag?: string }[]; lines: Card[]
+    /** the rest of the twins as tiny real bottles in a row at the top middle, between the caption and the podium (owner 2026-12-12);
+     *  the podium drops are shortened so no falling bottle crosses the row */
+    rest?: { ids: (number | string)[]; when: At; floor?: number; h?: number } }
   /** the twin with more ratings than the original (when the data has it) */
   twist?: { twin: At; ratings: At; win: At; lines: Card[]; names: [string, string] }
   /** each year's twins stacked (optional since 2026-12-08: the favourites podium can replace it) */
@@ -343,8 +346,21 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     const times = ats.map((a) => useAt(a, 20))
     const POS: Record<number, { x: number; top: number }> = { 1: { x: 540, top: 1080 }, 2: { x: 225, top: 1170 }, 3: { x: 855, top: 1220 } }
     const votes = (id: number | string) => D.twin_list.find((t) => t.id === id)?.votes ?? 0
+    const R = F.rest
+    const cRest = useAt(R?.when ?? { at: 0 }, 6)
+    const rFloor = R?.floor ?? 690
+    const rH = R?.h ?? 105
+    const rW = (R?.ids ?? []).map((id) => rH * aspect(id))
+    const rGap = 44
+    const rX0 = 540 - (rW.reduce((a, b) => a + b, 0) + rGap * Math.max(0, rW.length - 1)) / 2
+    const rX = rW.map((w, i) => rX0 + rW.slice(0, i).reduce((a, b) => a + b + rGap, 0) + w / 2)
     return (
       <Stage from="neutral" to="warm" t={0.35}>
+        {/* the rest of the twins: tiny real bottles popping in one by one at the top middle */}
+        {R && R.ids.map((id, i) => {
+          const p = ramp(frame, cRest + i * 3, cRest + i * 3 + 10, out3)
+          return <Bottle key={'r' + i} id={id} x={rX[i]} floor={rFloor} h={rH} lift={(1 - p) * 22} opacity={p} reflection={0} />
+        })}
         {/* the plinths stand from the first frame; the twins land on their names */}
         {F.picks.map((pk, i) => {
           const { x, top } = POS[pk.place]
@@ -353,11 +369,11 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         {F.picks.map((pk, i) => {
           const at = times[i]
           const { x, top } = POS[pk.place]
+          const h = pk.place === 1 ? 330 : 270
           // eslint-disable-next-line react-hooks/rules-of-hooks
-          const d = useDrop(at + 2, 300, 12)
+          const d = useDrop(at + 2, R ? Math.max(30, Math.min(300, top + 2 - h - rFloor - 6)) : 300, 12)
           const p = ramp(frame, at, at + 10, out3)
           const run = ramp(frame, at + 2, at + 24, out3)
-          const h = pk.place === 1 ? 330 : 270
           return (
             <div key={'b' + i}>
               {d.visible && <Bottle id={pk.id} x={x} floor={top + 2} h={h} lift={d.lift} scaleY={d.scaleY} reflection={0} />}
@@ -375,6 +391,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         <Lines cards={F.lines} />
         <Watermark />
         {F.picks.map((pk, i) => <Sfx key={'g' + i} at={times[i] + 2} src="glass-set-down" volume={0.4} />)}
+        {R && <Sfx at={cRest} src="ticks" volume={0.2} dur={R.ids.length * 3 + 6} />}
         {F.picks.map((pk, i) => <Sfx key={'c' + i} at={times[i] + 2} src="counter-run" volume={0.18} dur={22} />)}
       </Stage>
     )

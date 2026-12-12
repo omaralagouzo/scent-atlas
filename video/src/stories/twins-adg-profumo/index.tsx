@@ -62,6 +62,8 @@ export const beats = twinsBeats({
       { id: 75471, name: 'Suqraat', house: 'Lattafa', place: 2, when: { cue: 'Lattafa' }, tag: 'about $25' },
       { id: 92629, name: 'Jorge di Profumo', house: 'Maison Alhambra', place: 1, when: { cue: 'Maison' }, tag: 'about $20' },
     ],
+    // the other six twins (twins.json), tiny, at the top middle (owner 2026-12-12)
+    rest: { ids: [67145, 138751, 115541, 107463, 86311, 'x-ca-perfume-aqua-di-giorgi-profumo'], when: { cue: 'which', offset: 6 } },
     lines: [
       { segs: [{ t: 'The twins that', cue: 'which' }, { t: 'keep it alive.', big: true, hl: HL.twist, cue: 'keep', br: true }], size: 140 },
       { segs: [{ t: 'Number one:', cue: 'Maison' }, { t: 'about $20.', big: true, hl: HL.num, cue: 'twenty', br: true }], size: 150 },
