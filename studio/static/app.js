@@ -190,7 +190,7 @@ function shell(tab, inner) {
 }
 
 function cover(p, v, cls = '') {
-  const c = (v && v.cover) || p.cover
+  const c = (v && v.cover) || p.cover || (p.images && p.images[0])
   const d = (v && v.video?.duration) || p.video?.duration
   return `<div class="cv ${cls}">${c ? `<img loading="lazy" src="${c.url}" alt="">` : `<div class="ph">${esc(p.title)}</div>`}${d ? `<span class="dur">${dur(d)}</span>` : ''}</div>`
 }
@@ -330,7 +330,7 @@ async function fetchFile(url, name, type, onProgress) {
  *  straight from a tap, so the file is ready before it is asked for. Desktop: a plain download. */
 async function saveMedia(btn, m, kind) {
   if (!m) return
-  const type = kind === 'cover' ? 'image/jpeg' : 'video/mp4'
+  const type = kind === 'video' ? 'video/mp4' : /\.png$/i.test(m.filename) ? 'image/png' : 'image/jpeg'
   if (!canShareFiles()) {
     const a = Object.assign(document.createElement('a'), { href: `${m.url}?dl=1`, download: m.filename })
     document.body.appendChild(a); a.click(); a.remove()
@@ -400,6 +400,15 @@ function viewPost(id) {
       <div class="hk">“${esc(t.hook)}”</div>${t.idea ? `<div class="idea">${esc(t.idea)}</div>` : ''}
     </div>`).join('')}</div></div>` : ''
 
+  const imgs = p.images || []
+  const groups = [...new Set(imgs.map((m) => m.group || 'Images'))]
+  const gallery = imgs.length ? `<div class="box"><h3>Images <span class="r"><button class="btn sm" id="imgall">${I.save}Save all ${imgs.length}</button></span></h3>
+    ${groups.map((g) => `<div class="igroup"><div class="ghead">${esc(g)} <span class="muted num">${imgs.filter((m) => (m.group || 'Images') === g).length}</span></div>
+    <div class="imgs">${imgs.filter((m) => (m.group || 'Images') === g).map((m) => `<div class="img">
+      <a href="${m.url}" target="_blank" rel="noopener"><img loading="lazy" src="${m.url}" alt="" style="aspect-ratio:${m.width && m.height ? `${m.width}/${m.height}` : 'auto'}"></a>
+      <button class="btn sm" style="width:100%" data-img="${m.id}">${I.save}Save ${imgs.indexOf(m) - imgs.findIndex((x) => (x.group || 'Images') === g) + 1}</button></div>`).join('')}</div></div>`).join('')}
+  </div>` : ''
+
   const mrows = vs.filter((v) => p.metrics[v.id])
   const maxViews = Math.max(1, ...mrows.map((v) => p.metrics[v.id].views || 0))
   const results = `<div class="box"><h3>Results <span class="r"><button class="btn sm" id="addm">+ Add numbers</button></span></h3>
@@ -433,7 +442,7 @@ function viewPost(id) {
     <button class="navbtn" id="nextp" ${nav.next ? '' : 'disabled'} aria-label="Next post" title="Next (→)">${I.back.replace('<svg', '<svg style="transform:scaleX(-1)"')}</button></div>
   <div class="post ${S.navDir ? `anim-${S.navDir}` : ''}">
     <div class="stage">
-      <div class="player">${cur.video ? `<video id="vid" src="${cur.video.url}" poster="${cur.cover?.url || p.cover?.url || ''}" controls playsinline preload="metadata"></video>` : cur.cover ? `<img src="${cur.cover.url}" alt="">` : ''}</div>
+      <div class="player">${cur.video ? `<video id="vid" src="${cur.video.url}" poster="${cur.cover?.url || p.cover?.url || ''}" controls playsinline preload="metadata"></video>` : cur.cover ? `<img src="${cur.cover.url}" alt="">` : imgs.length ? `<img src="${imgs[0].url}" alt="">` : ''}</div>
       ${vs.length > 1 ? `<div class="vtabs">${vs.map((v) => `<button data-pick="${v.id}" class="${v.id === cur.id ? 'on' : ''}">${v.id === 'main' ? 'Main' : esc(v.label)}${v.state === 'posted' ? `<span class="ok">${I.check}</span>` : ''}</button>`).join('')}</div>` : ''}
       <div class="acts">
         <button class="btn primary wide lg" id="savev" ${cur.video ? '' : 'disabled'}>${I.save}Save ${cur.id === 'main' ? 'video' : `trial ${esc(cur.label)}`}${cur.video ? ` <span class="muted" style="color:rgba(255,255,255,.8);font-weight:500">${mb(cur.video.size)}</span>` : ''}</button>
@@ -460,6 +469,7 @@ function viewPost(id) {
 
       ${pinned ? `<div class="box"><h3>Pin this comment <span class="r"><button class="btn sm" data-copy="${esc(pinned)}">${I.copy}Copy</button></span></h3><p class="prompt">${esc(pinned)}</p></div>` : ''}
 
+      ${gallery}
       ${trials}
       ${results}
       ${fb}
@@ -557,6 +567,13 @@ function bindPost(id) {
   if (S.files.has(cur.video?.url) && canShareFiles()) { sv.innerHTML = `${I.save}Tap to save`; sv.classList.add('ok') }
   const sc = document.getElementById('savec')
   sc.onclick = () => saveMedia(sc, p.cover, 'cover')
+  const imgs = p.images || []
+  document.querySelectorAll('[data-img]').forEach((b) => {
+    const m = imgs.find((x) => String(x.id) === b.dataset.img)
+    b.onclick = () => saveMedia(b, m, 'image')
+  })
+  const ia = document.getElementById('imgall')
+  if (ia) ia.onclick = () => imgs.forEach((m, i) => setTimeout(() => { const a = Object.assign(document.createElement('a'), { href: `${m.url}?dl=1`, download: m.filename }); document.body.appendChild(a); a.click(); a.remove() }, i * 500))
   const da = document.getElementById('dlall')
   if (da) da.onclick = () => vs.filter((v) => v.video).forEach((v, i) => setTimeout(() => { const a = Object.assign(document.createElement('a'), { href: `${v.video.url}?dl=1`, download: v.video.filename }); document.body.appendChild(a); a.click(); a.remove() }, i * 700))
   document.getElementById('skip').onclick = async () => {

@@ -1,0 +1,100 @@
+{
+  "title": "Add Scent Atlas to your home screen (carousel + stories)",
+  "series": "standalone",
+  "made": "2026-12-12",
+  "caption": "Put Scent Atlas on your home screen, like an app. No app store, nothing to download.\n\niPhone, Safari: ••• › Share › Add to Home Screen › Add\niPhone, Chrome: Share › Add to Home Screen › Add\nAndroid, Chrome: ⋮ › Add to home screen › Add\n\nYour shelf, rankings and finds, one tap away. Save this for later and send it to the friend whose shelf you want to see.\n\nOpen scentatlas.app on your phone to start.\n\n#fragrance #perfume #perfumecollection #fragrancecommunity #scentatlas",
+  "notes": "Instagram carousel (7 slides, 4:5) and 6 stories (9:16). Post the carousel in order. Story 6 leaves space at the bottom for a link sticker to scentatlas.app.",
+  "images": [
+    {
+      "slot": "carousel-01",
+      "file": "carousel-01-cover.jpg",
+      "group": "Carousel",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "slot": "carousel-02",
+      "file": "carousel-02-why.jpg",
+      "group": "Carousel",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "slot": "carousel-03",
+      "file": "carousel-03-iphone-safari.jpg",
+      "group": "Carousel",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "slot": "carousel-04",
+      "file": "carousel-04-iphone-chrome.jpg",
+      "group": "Carousel",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "slot": "carousel-05",
+      "file": "carousel-05-android-chrome.jpg",
+      "group": "Carousel",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "slot": "carousel-06",
+      "file": "carousel-06-done.jpg",
+      "group": "Carousel",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "slot": "carousel-07",
+      "file": "carousel-07-share.jpg",
+      "group": "Carousel",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "slot": "story-01",
+      "file": "story-01-hook.jpg",
+      "group": "Stories",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "slot": "story-02",
+      "file": "story-02-iphone-safari.jpg",
+      "group": "Stories",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "slot": "story-03",
+      "file": "story-03-iphone-chrome.jpg",
+      "group": "Stories",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "slot": "story-04",
+      "file": "story-04-android-chrome.jpg",
+      "group": "Stories",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "slot": "story-05",
+      "file": "story-05-done.jpg",
+      "group": "Stories",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "slot": "story-06",
+      "file": "story-06-try.jpg",
+      "group": "Stories",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

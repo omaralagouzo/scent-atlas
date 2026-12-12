@@ -12,6 +12,7 @@ TOKEN = "test-token"
 def c(tmp_path, monkeypatch):
     monkeypatch.setenv("STUDIO_DATA", str(tmp_path))
     monkeypatch.setenv("STUDIO_PUBLISH_TOKEN", TOKEN)
+    monkeypatch.setenv("STUDIO_SEED", str(tmp_path / "no-seed"))
     import studio.server as srv
     importlib.reload(srv)
     return TestClient(srv.app, base_url="https://testserver")
@@ -157,3 +158,34 @@ def test_idea_bucket(c):
     assert c.delete(f"/api/ideas/{mine['id']}", headers=W).status_code == 200
     # sessions read the bucket with the token
     assert len(c.get("/api/publish/ideas", headers=H).json()) == 2
+
+
+def test_seeded_image_set(tmp_path, monkeypatch):
+    seed = tmp_path / "seed" / "ig-set"
+    seed.mkdir(parents=True)
+    (seed / "a.jpg").write_bytes(b"\xff\xd8first")
+    (seed / "b.jpg").write_bytes(b"\xff\xd8second")
+    (seed / "post.json").write_text('{"title": "Set", "caption": "Cap", "images": ['
+                                    '{"slot": "carousel-01", "file": "a.jpg", "group": "Carousel", "width": 1080, "height": 1350},'
+                                    '{"slot": "story-01", "file": "b.jpg", "group": "Stories"},'
+                                    '{"slot": "bad", "file": "../x.jpg"}]}')
+    monkeypatch.setenv("STUDIO_DATA", str(tmp_path / "data"))
+    monkeypatch.setenv("STUDIO_PUBLISH_TOKEN", TOKEN)
+    monkeypatch.setenv("STUDIO_SEED", str(tmp_path / "seed"))
+    import studio.server as srv
+    importlib.reload(srv)
+    c = TestClient(srv.app, base_url="https://testserver")
+    signin(c)
+    p = c.get("/api/posts/ig-set").json()
+    assert p["caption"] == "Cap"
+    assert [(i["slot"], i["group"]) for i in p["images"]] == [("carousel-01", "Carousel"), ("story-01", "Stories")]
+    r = c.get(p["images"][0]["url"] + "?dl=1")
+    assert r.status_code == 200 and r.content == b"\xff\xd8first" and "attachment" in r.headers["content-disposition"]
+    # loading again adds nothing; the owner's state is kept
+    c.post("/api/posts/ig-set/state", json={"variant": "main", "state": "posted"}, headers=W)
+    assert srv.import_seeds(srv.S()) == 0
+    assert c.get("/api/posts/ig-set").json()["state"] == "posted"
+    # sessions can add images over the API too
+    r = c.put("/api/publish/media/ig-set?kind=image&variant=story-02&version=Stories&filename=c.jpg", content=b"img", headers=H)
+    assert r.status_code == 200, r.text
+    assert len(c.get("/api/posts/ig-set").json()["images"]) == 3

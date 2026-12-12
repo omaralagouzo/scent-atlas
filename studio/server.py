@@ -46,6 +46,8 @@ MIN_PASSWORD = 4
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{0,80}$")
 FILE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,120}$")
 VARIANT_MAIN = "main"
+SEED = Path(os.environ.get("STUDIO_SEED") or (HERE / "seed"))  # image sets shipped with the code (studio/seed/<post-id>/post.json + images), loaded at start
+IMAGE_TYPES = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}
 STATES = {"ready", "posted", "skipped"}
 METRIC_FIELDS = ("views", "reach", "avg_watch_s", "skip_rate", "likes", "comments", "shares", "saves", "follows")
 
@@ -153,6 +155,10 @@ def S() -> Store:
         except OSError:
             DATA = (HERE.parent / "studio-data").resolve()
         store = Store(DATA)
+        try:
+            import_seeds(store)
+        except Exception as e:  # a bad seed must never keep the page from opening
+            print(f"studio: seed import failed: {e!r}")
     return store
 
 
@@ -429,6 +435,8 @@ def post_json(p: sqlite3.Row, full: bool = True) -> dict:
         "video": media_json(cur.get((VARIANT_MAIN, "video"))), "cover": media_json(cur.get((VARIANT_MAIN, "cover"))),
         "trials": trials, "feedback": fb, "metrics": latest_metrics(pid),
         "history": [media_json(m) for m in media if not m["current"] and m["kind"] == "video" and m["variant"] == VARIANT_MAIN],
+        "images": sorted(({**media_json(m), "slot": m["variant"], "group": m["version"]}
+                          for m in media if m["current"] and m["kind"] == "image"), key=lambda i: i["slot"]),
     }
     return out
 
@@ -573,6 +581,41 @@ async def add_metrics(pid: str, request: Request):
     return get_post(pid, request)
 
 
+def import_seeds(st: Store, seed_dir: Path | None = None) -> int:
+    """Load image sets shipped in studio/seed/<post-id>/post.json (+ the images it names) into the store. Idempotent:
+    an image whose bytes are already current in its slot is skipped, and the owner's state on the post is kept."""
+    seed_dir = seed_dir or SEED
+    added = 0
+    for pj in sorted(seed_dir.glob("*/post.json")):
+        pid = pj.parent.name
+        if not ID_RE.match(pid):
+            continue
+        p = json.loads(pj.read_text())
+        with st.tx() as db:
+            upsert_post(db, pid, p)
+        for im in p.get("images") or []:
+            slot, fname = str(im.get("slot") or ""), str(im.get("file") or "")
+            src = pj.parent / fname
+            if not ID_RE.match(slot) or not FILE_RE.match(fname) or src.suffix.lower() not in IMAGE_TYPES or not src.is_file():
+                continue
+            data = src.read_bytes()
+            sha = hashlib.sha256(data).hexdigest()
+            if st.one("SELECT 1 FROM media WHERE post_id=? AND variant=? AND kind='image' AND current=1 AND sha256=?",
+                      pid, slot, sha):
+                continue
+            rel = Path("media") / pid / f"{slot}-image-{sha[:10]}-{fname}"
+            (st.data / rel).parent.mkdir(parents=True, exist_ok=True)
+            (st.data / rel).write_bytes(data)
+            with st.tx() as db:
+                db.execute("UPDATE media SET current=0 WHERE post_id=? AND variant=? AND kind='image'", (pid, slot))
+                db.execute("INSERT INTO media(post_id,variant,kind,version,filename,path,size,sha256,duration,width,height,"
+                           "current,created_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,1,?)",
+                           (pid, slot, "image", str(im.get("group") or ""), fname, str(rel), len(data), sha, None,
+                            im.get("width"), im.get("height"), time.time()))
+            added += 1
+    return added
+
+
 # -- media
 
 @app.get("/media/{mid}/{filename}")
@@ -613,7 +656,7 @@ async def publish_series(request: Request):
 
 
 KNOWN = {"id", "title", "series", "episode", "made", "story", "version", "hook", "caption", "tags", "comment_prompt",
-         "notes", "trials", "video", "cover"}
+         "notes", "trials", "video", "cover", "images"}
 
 
 @app.put("/api/publish/posts/{pid}")
@@ -622,42 +665,46 @@ async def publish_post(pid: str, request: Request):
     if not ID_RE.match(pid):
         raise HTTPException(400, "bad post id")
     p = await body(request)
+    with S().tx() as db:
+        upsert_post(db, pid, p)
+    return {"ok": True, "post": pid}
+
+
+def upsert_post(db, pid: str, p: dict) -> None:
     now = time.time()
     extra = {k: v for k, v in p.items() if k not in KNOWN}
-    with S().tx() as db:
-        old = db.execute("SELECT * FROM posts WHERE id=?", (pid,)).fetchone()
-        vals = (str(p.get("title") or pid), str(p.get("series") or "standalone"), p.get("episode"),
-                str(p.get("story") or pid), str(p.get("version") or ""), str(p.get("made") or ""),
-                str(p.get("hook") or ""), str(p.get("caption") or ""), json.dumps(p.get("tags") or []),
-                str(p.get("comment_prompt") or ""), str(p.get("notes") or ""), json.dumps(extra))
-        if old:
-            db.execute("UPDATE posts SET title=?, series=?, episode=?, story=?, version=?, made=?, hook=?, caption=?, "
-                       "tags=?, comment_prompt=?, notes=?, extra=?, updated_at=? WHERE id=?", (*vals, now, pid))
-            if old["version"] != vals[4]:
-                S().event(db, "new_version", pid, VARIANT_MAIN, version=vals[4], was=old["version"])
+    old = db.execute("SELECT * FROM posts WHERE id=?", (pid,)).fetchone()
+    vals = (str(p.get("title") or pid), str(p.get("series") or "standalone"), p.get("episode"),
+            str(p.get("story") or pid), str(p.get("version") or ""), str(p.get("made") or ""),
+            str(p.get("hook") or ""), str(p.get("caption") or ""), json.dumps(p.get("tags") or []),
+            str(p.get("comment_prompt") or ""), str(p.get("notes") or ""), json.dumps(extra))
+    if old:
+        db.execute("UPDATE posts SET title=?, series=?, episode=?, story=?, version=?, made=?, hook=?, caption=?, "
+                   "tags=?, comment_prompt=?, notes=?, extra=?, updated_at=? WHERE id=?", (*vals, now, pid))
+        if old["version"] != vals[4]:
+            S().event(db, "new_version", pid, VARIANT_MAIN, version=vals[4], was=old["version"])
+    else:
+        db.execute("INSERT INTO posts(title,series,episode,story,version,made,hook,caption,tags,comment_prompt,"
+                   "notes,extra,id,created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                   (*vals, pid, now, now))
+        S().event(db, "published", pid, VARIANT_MAIN, title=vals[0])
+    keep = []
+    for i, t in enumerate(p.get("trials") or []):
+        tid = str(t.get("id") or "")
+        if not ID_RE.match(tid):
+            raise HTTPException(400, f"bad trial id {tid!r}")
+        keep.append(tid)
+        tv = (pid, str(t.get("label") or chr(65 + i)), str(t.get("story") or tid), str(t.get("version") or ""),
+              str(t.get("hook") or ""), str(t.get("super_hook") or ""), str(t.get("idea") or ""), i)
+        if db.execute("SELECT 1 FROM trials WHERE id=?", (tid,)).fetchone():
+            db.execute("UPDATE trials SET post_id=?, label=?, story=?, version=?, hook=?, super_hook=?, idea=?, "
+                       "sort=?, removed=0, updated_at=? WHERE id=?", (*tv, now, tid))
         else:
-            db.execute("INSERT INTO posts(title,series,episode,story,version,made,hook,caption,tags,comment_prompt,"
-                       "notes,extra,id,created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                       (*vals, pid, now, now))
-            S().event(db, "published", pid, VARIANT_MAIN, title=vals[0])
-        keep = []
-        for i, t in enumerate(p.get("trials") or []):
-            tid = str(t.get("id") or "")
-            if not ID_RE.match(tid):
-                raise HTTPException(400, f"bad trial id {tid!r}")
-            keep.append(tid)
-            tv = (pid, str(t.get("label") or chr(65 + i)), str(t.get("story") or tid), str(t.get("version") or ""),
-                  str(t.get("hook") or ""), str(t.get("super_hook") or ""), str(t.get("idea") or ""), i)
-            if db.execute("SELECT 1 FROM trials WHERE id=?", (tid,)).fetchone():
-                db.execute("UPDATE trials SET post_id=?, label=?, story=?, version=?, hook=?, super_hook=?, idea=?, "
-                           "sort=?, removed=0, updated_at=? WHERE id=?", (*tv, now, tid))
-            else:
-                db.execute("INSERT INTO trials(post_id,label,story,version,hook,super_hook,idea,sort,id,created_at,"
-                           "updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?)", (*tv, tid, now, now))
-                S().event(db, "trial_added", pid, tid, label=tv[1])
-        db.execute(f"UPDATE trials SET removed=1 WHERE post_id=? AND id NOT IN ({','.join('?' * len(keep)) or 'NULL'})",
-                   (pid, *keep))
-    return {"ok": True, "post": pid}
+            db.execute("INSERT INTO trials(post_id,label,story,version,hook,super_hook,idea,sort,id,created_at,"
+                       "updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?)", (*tv, tid, now, now))
+            S().event(db, "trial_added", pid, tid, label=tv[1])
+    db.execute(f"UPDATE trials SET removed=1 WHERE post_id=? AND id NOT IN ({','.join('?' * len(keep)) or 'NULL'})",
+               (pid, *keep))
 
 
 @app.put("/api/publish/media/{pid}")
@@ -665,11 +712,15 @@ async def publish_media(pid: str, request: Request, variant: str = VARIANT_MAIN,
                         filename: str = "", version: str = "", duration: float | None = None,
                         width: int | None = None, height: int | None = None):
     need_token(request)
-    if kind not in {"video", "cover"}:
-        raise HTTPException(400, "kind: video | cover")
+    if kind not in {"video", "cover", "image"}:
+        raise HTTPException(400, "kind: video | cover | image")
     if not FILE_RE.match(filename or ""):
         raise HTTPException(400, "bad filename")
-    _variant_row(pid, variant)
+    if kind == "image":  # a post's image set (carousel slides, stories): variant = the image's slot, version = its group
+        if not ID_RE.match(variant) or not S().one("SELECT 1 FROM posts WHERE id=?", pid):
+            raise HTTPException(400, "image: needs an existing post and a slot id as variant")
+    else:
+        _variant_row(pid, variant)
     tmp = S().data / "tmp" / f"up-{secrets.token_hex(8)}"
     h, size = hashlib.sha256(), 0
     try:
