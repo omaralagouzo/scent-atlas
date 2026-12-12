@@ -537,6 +537,15 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-12. ADG Profumo v3 (owner fixes): Suqraat's cap, the rest of the twins on the podium.**
+  - rembg dropped Lattafa Suqraat's silver cap and neck (and Jazzab Silver's): a pale metal cap on a white photo reads as
+    background. Re-cut with the white flood-fill. **Check every bottle's cap and neck on a source-vs-cutout contact sheet before
+    a render**, and prefer the flood-fill for any photo on white (rembg only for photos on colour or scenes).
+  - Product photos that include the box, notes (fruit) or a second vial: crop to the bottle, or mask it by hand; if the bottle
+    is hidden behind props in every photo, leave that twin out (Summit Elixir) rather than show half a bottle.
+  - The podium can show the rest of the twins: `favs.rest` (tiny real bottles in a row at the top middle, between the caption
+    and the #1 bottle; the drops are shortened so nothing crosses the row). Under the plinths would sit below the safe area.
+
 - **2026-12-09. Andrés Croxatto v2: the creator corrected his city.**
   - Andrés DM'd the owner: he lives in Sevilla, not Valencia. He offered to share the video once it was fixed.
   - v1 had "Valencia" from one secondary source. A creator's home city, age or family facts come from their own

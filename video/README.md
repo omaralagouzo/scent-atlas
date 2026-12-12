@@ -33,7 +33,8 @@ video/
   src/stories/twins/   the most-copied series template (twinsBeats + shared captions); each twins-<id>/ is a config.
                        Options: favs (the favourites podium), framed peaks (FramedReel), originAfter, optional yearly/twist
                        (studio peaks take `wall` = one house's real twins dropping in, e.g. Invictus's 11 from Zara;
-                       `bottles` take `leave`; favs picks take a price `tag`; the CTA shows the podium's #1).
+                       `bottles` take `leave`; favs picks take a price `tag`; `favs.rest` puts the other twins as tiny bottles at the top
+                       middle of the podium; the CTA shows the podium's #1).
                        Twins come from research: twins-<id>/twins.json (scripts/twins_curate.py), not the dupe table
   src/stories/nose/kit.tsx  the Behind the Nose kit (Flan layout): reelBeat (clips/stills in a safe-zone FramedReel, cue-cut,
                        pills, stamp, dust), seriesBeat, montageBeat (catchphrase hits in their own voice), profileBeat
