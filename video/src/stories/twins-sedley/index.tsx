@@ -23,8 +23,8 @@ export const beats = twinsBeats({
     // beat: hotcold
     { id: 'hotcold', framed: true,
       shots: [
-        { src: 'img/p/56273.jpg', when: { at: 0 }, contain: true, fill: '#fff', zoom: [1.25, 1.35] },
-        { src: C('sd-sun'), when: { cue: 'hot', offset: -2 }, credit: '@parfumsdemarly_paris', focus: ['80% 55%', '84% 55%'] },
+        { src: 'img/p/56273.jpg', when: { at: 0 }, contain: true, fill: '#fff', zoom: [1.2, 1.4] },
+        { src: C('sd-sun'), when: { cue: 'see', offset: -3 }, credit: '@parfumsdemarly_paris', focus: ['100% 55%', '100% 55%'], zoom: [1.45, 1.5] },
         { src: 'img/notes/bergamot.jpg', when: { cue: 'Warm', offset: -2 }, zoom: [1.05, 1.12] },
         { src: 'img/notes/spearmint.jpg', when: { cue: 'cool', offset: -2 }, zoom: [1.05, 1.12] },
       ],
@@ -33,7 +33,7 @@ export const beats = twinsBeats({
         { segs: [{ t: 'Hot and cold,', big: true, hl: HL.twist, cue: 'hot' }, { t: 'in one see-through bottle.', cue: 'see', br: true }], size: 150 },
         { segs: [{ t: 'Warm citrus,', big: true, hl: HL.citrus, cue: 'Warm' }, { t: 'cool spearmint.', big: true, hl: HL.blue, cue: 'cool', br: true }], size: 120 },
       ],
-      sfx: [{ src: 'card-swipe', when: { cue: 'hot', offset: -2 }, volume: 0.22 }, { src: 'pop', when: { cue: 'cool' }, volume: 0.25 }] },
+      sfx: [{ src: 'card-swipe', when: { cue: 'see', offset: -3 }, volume: 0.22 }, { src: 'pop', when: { cue: 'cool' }, volume: 0.25 }] },
     // beat: sprite
     { id: 'sprite',
       wall: { ids: [82727, 132262, 114244, ...REST], when: { cue: 'every', offset: -2 }, cols: 5, h: 150, top: 760 },
