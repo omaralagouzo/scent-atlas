@@ -42,6 +42,8 @@ ADMIN_TTL = 12 * 3600
 MIN_ADMIN_PASSWORD = 16
 HERE = Path(__file__).resolve().parent
 ADMIN_PAGE = HERE / "static" / "next" / "admin.html"   # built from web/admin.html
+ADMIN_ICONS = HERE / "admin_icons"   # home-screen icons for the admin (moth + "A"), drawn by admin_icons/make_icons.py
+ADMIN_ICON_FILES = ("apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png")
 
 
 def totp_key(secret: str | None) -> bytes | None:
@@ -392,3 +394,23 @@ def add_admin_pages(app, settings):
     @app.get("/admin/", include_in_schema=False)
     def admin_route():
         return admin_page(settings)
+
+    # Add to Home Screen: its own icon and manifest, served under /admin so they live wherever the admin lives
+    # (only on ADMIN_HOST when that is set) and the shortcut opens the admin, not the store
+    @app.get("/admin/manifest.webmanifest", include_in_schema=False)
+    def admin_manifest():
+        if not admin_enabled(settings):
+            raise HTTPException(404, "Not Found")
+        start = "/" if settings.admin_host else "/admin"
+        icon = lambda f, size, purpose: {"src": f"/admin/{f}", "sizes": size, "type": "image/png", "purpose": purpose}
+        body = {"name": "Scent Atlas admin", "short_name": "Admin", "start_url": start, "scope": "/",
+                "display": "browser", "background_color": "#fdfbf9", "theme_color": "#fdfbf9",
+                "icons": [icon("icon-192.png", "192x192", "any"), icon("icon-512.png", "512x512", "any"),
+                          icon("icon-maskable-512.png", "512x512", "maskable")]}
+        return Response(json.dumps(body), media_type="application/manifest+json", headers=ROBOTS)
+
+    @app.get("/admin/{name}", include_in_schema=False)
+    def admin_icon(name: str):
+        if name not in ADMIN_ICON_FILES or not admin_enabled(settings):
+            raise HTTPException(404, "Not Found")
+        return FileResponse(ADMIN_ICONS / name, media_type="image/png", headers=ROBOTS)

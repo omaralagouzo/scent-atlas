@@ -164,6 +164,14 @@ def test_admin_host_serves_only_the_admin(tmp_path, tiny_db, built_admin):
     assert pub.get("/admin").status_code == 404 and pub.get("/api/admin/me").status_code == 404
     assert pub.get("/api/status").status_code == 200 and pub.get("/").status_code == 200
 
+    m = adm.get("/admin/manifest.webmanifest")                                    # Add to Home Screen opens the admin
+    assert m.status_code == 200 and m.json()["start_url"] == "/" and m.json()["short_name"] == "Admin"
+    for icon in m.json()["icons"]:
+        r = adm.get(icon["src"])
+        assert r.status_code == 200 and r.headers["content-type"] == "image/png" and r.content[:4] == b"\x89PNG"
+    assert adm.get("/admin/apple-touch-icon.png").status_code == 200 and adm.get("/admin/admin.py").status_code == 404
+    assert pub.get("/admin/manifest.webmanifest").status_code == 404 and pub.get("/admin/icon-512.png").status_code == 404
+
 
 def test_admin_host_is_allowed_automatically():
     import config

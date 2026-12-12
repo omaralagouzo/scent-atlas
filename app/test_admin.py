@@ -48,6 +48,16 @@ def built_admin(tmp_path, monkeypatch):
     return page
 
 
+def test_admin_home_screen_icon_and_manifest(app, tmp_path, tiny_db):
+    c = TestClient(app)
+    m = c.get("/admin/manifest.webmanifest")                                      # no ADMIN_HOST: the admin is /admin
+    assert m.status_code == 200 and m.json()["start_url"] == "/admin" and "noindex" in m.headers["x-robots-tag"]
+    assert c.get("/admin/icon-192.png").content[:4] == b"\x89PNG"
+    assert c.get("/admin/nope.png").status_code == 404 and c.get("/admin/..%2Fadmin.py").status_code == 404
+    off = TestClient(make_app(tmp_path / "off", tiny_db, admin_password=None))
+    assert off.get("/admin/manifest.webmanifest").status_code == 404 and off.get("/admin/icon-512.png").status_code == 404
+
+
 def test_admin_page_is_noindex_and_not_linked_publicly(app, built_admin):
     c = TestClient(app)
     r = c.get("/admin")
