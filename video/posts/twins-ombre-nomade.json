@@ -43,6 +43,26 @@
       "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
       "super_hook": "It's Louis Vuitton's Ombre Nomade. 8 twins, from 7 houses, in 2 countries.",
       "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "ombre-hook-c",
+      "label": "C",
+      "story": "ombre-hook-c",
+      "version": "v2",
+      "video": "out/ombre-hook-c-v2.mp4",
+      "hook": "Raspberry, saffron and oud. 8 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Louis Vuitton's Ombre Nomade. 8 twins, from 7 houses, in 2 countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "ombre-hook-d",
+      "label": "D",
+      "story": "ombre-hook-d",
+      "version": "v2",
+      "video": "out/ombre-hook-d-v2.mp4",
+      "hook": "9 bottles. 8 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one. Louis Vuitton's Ombre Nomade. Every other bottle here is one of its twins, from seven houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
     }
   ],
   "extra": {

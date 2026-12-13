@@ -432,7 +432,12 @@ const D_TOP = 640
 const D_BOTTOM = 1490
 function findGrid(ids: Id[]) {
   const n = ids.length
-  const cols = n <= 16 ? 4 : n <= 25 ? 5 : 6
+  const base = n <= 16 ? 4 : n <= 25 ? 5 : 6
+  // never leave one bottle alone on the last row (9 = 4 + 4 + 1 on Ombre Nomade / Victory Elixir D): an even split
+  // one column narrower or wider wins, else any split without a lone bottle
+  const lone = (c: number) => n > c && n % c === 1
+  const cols = !lone(base) ? base
+    : [base - 1, base + 1].find(c => n % c === 0) ?? [base - 1, base + 1].find(c => !lone(c)) ?? base
   const rows = Math.ceil(n / cols)
   const cell = Math.min(230, (D_BOTTOM - D_TOP) / rows)
   const h = cell * 0.8

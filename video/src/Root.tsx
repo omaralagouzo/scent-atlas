@@ -167,8 +167,8 @@ export function Root() {
       {Object.entries(absavHooks).map(([k, b]) => storyComposition(`absav-hook-${k}`, b))}
       {Object.entries(sedleyHooks).map(([k, b]) => storyComposition(`sedley-hook-${k}`, b))}
       {Object.entries(ahsHooks).map(([k, b]) => storyComposition(`ahs-hook-${k}`, b))}
-      {Object.entries(ombreHooks).filter(([k]) => ['a', 'b'].includes(k)).map(([k, b]) => storyComposition(`ombre-hook-${k}`, b))}
-      {Object.entries(vicelHooks).filter(([k]) => ['a', 'b'].includes(k)).map(([k, b]) => storyComposition(`vicel-hook-${k}`, b))}
+      {Object.entries(ombreHooks).filter(([k]) => ['a', 'b', 'c', 'd'].includes(k)).map(([k, b]) => storyComposition(`ombre-hook-${k}`, b))}
+      {Object.entries(vicelHooks).filter(([k]) => ['a', 'b', 'c', 'd'].includes(k)).map(([k, b]) => storyComposition(`vicel-hook-${k}`, b))}
       {storyComposition('twins-good-girl', twinsGoodGirl)}
       {storyComposition('flan', flan)}
       {storyComposition('ax-lab', axLab)}

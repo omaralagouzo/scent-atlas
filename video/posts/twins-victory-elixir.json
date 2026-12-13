@@ -38,6 +38,26 @@
       "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
       "super_hook": "It's Rabanne's Invictus Victory Elixir. 8 twins, from 6 houses, all in one country.",
       "idea": "the copier: a light bar copies the bottle and its twins fan out around it"
+    },
+    {
+      "id": "vicel-hook-c",
+      "label": "C",
+      "story": "vicel-hook-c",
+      "version": "v1",
+      "video": "out/vicel-hook-c-v1.mp4",
+      "hook": "Lavender, cardamom and vanilla. 8 perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Rabanne's Invictus Victory Elixir. 8 twins, from 6 houses, all in one country.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "vicel-hook-d",
+      "label": "D",
+      "story": "vicel-hook-d",
+      "version": "v1",
+      "video": "out/vicel-hook-d-v1.mp4",
+      "hook": "9 bottles. 8 are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this trophy. Rabanne's Invictus Victory Elixir. Every other bottle here is one of its twins, from six houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring searches and locks on it"
     }
   ],
   "extra": {
