@@ -62,6 +62,8 @@ class Settings:
     admin_host: str | None = None            # ADMIN_HOST, e.g. admin.scentatlas.app: the admin lives only there
     google_client_id: str | None = None      # GOOGLE_CLIENT_ID: OAuth client for "Continue with Google" (with the secret)
     google_client_secret: str | None = field(default=None, repr=False)  # GOOGLE_CLIENT_SECRET
+    resend_api_key: str | None = field(default=None, repr=False)  # RESEND_API_KEY: sends password reset emails
+    mail_from: str | None = None             # MAIL_FROM, e.g. "Scent Atlas <no-reply@scentatlas.app>"
     extra: dict = field(default_factory=dict)
 
     @classmethod
@@ -99,6 +101,8 @@ class Settings:
             admin_host=admin_host,
             google_client_id=(e.get("GOOGLE_CLIENT_ID") or "").strip() or None,
             google_client_secret=(e.get("GOOGLE_CLIENT_SECRET") or "").strip() or None,
+            resend_api_key=(e.get("RESEND_API_KEY") or "").strip() or None,
+            mail_from=(e.get("MAIL_FROM") or "").strip().strip("'\"").strip() or None,
         )
 
     def with_(self, **kw) -> "Settings":

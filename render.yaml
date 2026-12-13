@@ -32,6 +32,10 @@ services:
         value: "1"
       - key: ADMIN_PASSWORD           # >= 8 chars enables /admin (account recovery); set the value in the dashboard
         sync: false
+      - key: RESEND_API_KEY           # Resend API key (sending only): turns on "Forgot password?" emails
+        sync: false
+      - key: MAIL_FROM                # e.g. Scent Atlas <no-reply@scentatlas.app>; the domain must be verified in Resend
+        sync: false
       - key: MALLOC_ARENA_MAX         # keeps glibc from multiplying arenas per thread (lower RSS)
         value: "2"
       - key: PYTHONUNBUFFERED

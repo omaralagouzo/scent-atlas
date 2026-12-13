@@ -88,8 +88,12 @@ export const href = (path: string, params: Record<string, any> = {}) => buildHas
 export function sync(path: string, paramsObj: Record<string, any>, { push = false } = {}) {
   const p = toParams(paramsObj)
   currentKey = viewKey(path, p)
-  const open = parseHash().params.get('p')
-  if (open) p.set('p', open)
+  // Keep what the view doesn't own: an open panel (p) and an emailed password-reset link (reset).
+  const cur = parseHash().params
+  for (const k of ['p', 'reset']) {
+    const v = cur.get(k)
+    if (v) p.set(k, v)
+  }
   const hash = buildHash(path, p)
   const same = (a: string, b: string) => {
     try {
