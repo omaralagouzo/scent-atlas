@@ -36,6 +36,8 @@ video/
                        `bottles` take `leave`; favs picks take a price `tag`; `favs.rest` puts the other twins as tiny bottles at the top
                        middle of the podium; the CTA shows the podium's #1).
                        Twins come from research: twins-<id>/twins.json (scripts/twins_curate.py), not the dupe table
+                       (a twin's optional `house` merges two brand names of one house in the house count); the hook
+                       wall (TwinWall) balances its rows: up to 8 in one row, else even rows of at most 7.
   src/stories/nose/kit.tsx  the Behind the Nose kit (Flan layout): reelBeat (clips/stills in a safe-zone FramedReel, cue-cut,
                        pills, stamp, dust), seriesBeat, montageBeat (catchphrase hits in their own voice), profileBeat
                        (a cropped profile-stats capture with rings), tasteBeat (yes/no note chips), shelfBeat (their

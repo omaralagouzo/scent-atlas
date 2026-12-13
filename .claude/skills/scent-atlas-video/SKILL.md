@@ -552,6 +552,14 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     script and storyboard: the voice-ready config, media and a storyboard file (`research/jaysmellys-v3.md`) wait for credits.
   - `voiceover.mts` deletes manifest entries whose beat is not in the script; an unused take (`signature.mp3`) lost its
     timings that way. Reusing it needed Whisper word timestamps written back into the manifest.
+  - Recorded the same day after the owner moved ElevenLabs from Starter to Creator: the session key belongs to that
+    account. v3 runs 76.8 s (person-first episodes run long, like Top Frag v2); the cover dropped its "9.7M views" badge
+    for "Meet Jaysmellys". QA blinks were his own clips' text glitches (expected).
+  - Same day, **Ombre Nomade v2** (owner): a new twin (French Avenue's Les Extraits Absolus Shadow, 2026) put first on
+    the podium even with no ratings; curated twins now carry `house`, so two names from one house (FA Paris's The
+    Shadow = French Avenue) count once. `TwinWall` balances its rows (8 bottles in one row, not 7 + a lone 1). A count
+    change ripples into the trial reels: a trial reusing the episode's line takes the new clip, a trial with its own
+    line ("two of its eight twins") is re-recorded, and its table shows the new #2 and #3.
 
 - **2026-12-12. Most-copied x5, viewer requests (Absolu Aventus, Sedley, Allure Homme Sport, Ombre Nomade, Victory Elixir).**
   - All five had enough researched twins for the format (7-12); Ombre Nomade's catalogue lists none, so all seven come from
