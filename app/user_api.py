@@ -431,9 +431,17 @@ def make_router(ctx: Ctx) -> APIRouter:
                    "It works for 30 minutes. Check your spam folder too.")
     BAD_LINK = "This reset link has expired or was already used. Ask for a new one from the sign-in box."
 
-    def site_origin(request: Request) -> str:
+    def site_origin(request: Request) -> str | None:
+        """Where the emailed link points. CANONICAL_HOST when set; otherwise the request's host, but only when
+        ALLOWED_HOSTS names it (a bare "*" doesn't count), so a forged Host header can't send a link elsewhere."""
+        if settings.canonical_host:
+            return f"https://{settings.canonical_host}"
+        host = auth.host_only(request.headers.get("host", ""))
+        named = any(p == host or (p.startswith("*.") and host.endswith(p[1:]))
+                    for p in (h.strip().lower() for h in settings.allowed_hosts) if p != "*")
+        if not host or not named:
+            return None
         scheme = "https" if is_https(request, settings) else "http"
-        host = settings.canonical_host or request.headers.get("host") or "localhost"
         return f"{scheme}://{host}"
 
     def send_reset_email(ident: str, origin: str):
@@ -474,7 +482,11 @@ def make_router(ctx: Ctx) -> APIRouter:
             ok, retry = limiter.hit(key)
             if not ok:
                 raise HTTPException(429, "Too many reset requests. Please try again later.", headers={"Retry-After": str(retry)})
-        background.add_task(send_reset_email, ident, site_origin(request))
+        origin = site_origin(request)
+        if origin:
+            background.add_task(send_reset_email, ident, origin)
+        else:
+            log.warning("password reset email not sent: request host is not in ALLOWED_HOSTS")
         return {"ok": True, "message": FORGOT_SENT}
 
     @router.post("/auth/reset")

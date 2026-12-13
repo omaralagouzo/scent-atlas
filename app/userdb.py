@@ -889,6 +889,8 @@ class UserStore:
             with self.eng.begin() as c:
                 if not c.execute(users.update().where(users.c.id == uid).values(**vals)).rowcount:
                     raise LookupError("user")
+                if email is not None:   # a reset link already emailed to the old address stops working
+                    c.execute(password_resets.delete().where(password_resets.c.user_id == uid))
         except IntegrityError:
             with self.eng.connect() as c:
                 if username is not None and c.execute(sa.select(users.c.id).where(

@@ -826,3 +826,36 @@ def test_deleting_an_account_removes_its_reset_links(app, outbox):
     assert c.post("/api/auth/delete", headers=H, json={"password": PW}).status_code == 200
     with app.state.store.eng.connect() as con:
         assert con.execute(sa.select(sa.func.count()).select_from(userdb.password_resets)).scalar() == 0
+
+
+def test_reset_link_never_points_at_a_forged_host(tmp_path, tiny_db, outbox):
+    app = make_app(tmp_path, tiny_db, allowed_hosts=("*",))
+    c = TestClient(app)
+    signup(c)
+    r = c.post("/api/auth/forgot", headers={**H, "Host": "evil.example"}, json={"identifier": "alice"})
+    assert r.status_code == 200 and outbox == []        # same answer, but no link built from an unnamed host
+    canon = make_app(tmp_path, tiny_db, allowed_hosts=("*",), canonical_host="scentatlas.app")
+    TestClient(canon).post("/api/auth/forgot", headers={**H, "Host": "evil.example"}, json={"identifier": "alice"})
+    assert outbox and outbox[-1]["text"].count("https://scentatlas.app/#/notes?reset=") == 1
+
+
+def test_token_is_only_in_the_email_and_stored_hashed(app, outbox):
+    c = TestClient(app)
+    signup(c)
+    r = c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"})
+    token = reset_token(outbox[-1])
+    assert token not in r.text and token not in c.get("/api/me").text
+    with app.state.store.eng.connect() as con:
+        stored = con.execute(sa.select(userdb.password_resets.c.token_hash)).scalar()
+    assert stored != token and len(stored) == 64
+
+
+def test_email_change_cancels_open_reset_links(app, outbox):
+    c = TestClient(app)
+    signup(c)
+    store = app.state.store
+    c.post("/api/auth/forgot", headers=H, json={"identifier": "alice"})
+    token = reset_token(outbox[-1])
+    uid = store.find_user("alice")["id"]
+    store.update_user(uid, email="alice.new@example.com")
+    assert c.post("/api/auth/reset", headers=H, json={"token": token, "new_password": "new-horse-staple-7"}).status_code == 400
