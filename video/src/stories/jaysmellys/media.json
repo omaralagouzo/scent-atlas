@@ -1,5 +1,5 @@
 {
- "_doc": "Third-party media for Behind the Nose: Jaysmellys (2026-12-06): his own TikTok @jaysmellys clips (credited on screen), re-fetched by scripts/fetch_media.py; audio kept only on his 'in a bottle' lines and 'This is our bottle of Blonde Amber'. Stills (brand packshots, YouTube thumbnails, frames from his TikToks, profile captures with the management email masked) saved by hand to public/img/jaysmellys/ with credits.jsonl. Avoided: his 'fragrances I hate' / worst-of videos, crude lines, clips with TJTalksScents or other people's faces, the 2025 personal-story video, non-fragrance lifestyle videos. Files are not committed.",
+ "_doc": "Third-party media for Behind the Nose: Jaysmellys (2026-12-06): his own TikTok @jaysmellys clips (credited on screen), re-fetched by scripts/fetch_media.py; audio kept only on his 'in a bottle' lines and 'This is our bottle of Blonde Amber'. Stills (brand packshots, YouTube thumbnails, frames from his TikToks, profile captures with the management email masked) saved by hand to public/img/jaysmellys/ with credits.jsonl. Avoided: his 'fragrances I hate' / worst-of videos, crude lines, clips with TJTalksScents or other people's faces, the 2025 personal-story video, non-fragrance lifestyle videos. Files are not committed. v3 (2026-12-13): his Feb 2025 Q&A by the London railings, his own voice on 'just needed purpose' / 'bored... my normal nine to five', muted on his first fragrance and his favourite houses.",
  "clips": [
   {
    "id": "js-rizz",
@@ -143,6 +143,50 @@
    "url": "https://www.tiktok.com/@jaysmellys/video/7608637274087165186",
    "start": 0.0,
    "dur": 2.5,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-qa-purpose",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7475806958348406038",
+   "start": 54.8,
+   "dur": 1.15,
+   "credit": "@jaysmellys",
+   "audio": true
+  },
+  {
+   "id": "js-qa-bored",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7475806958348406038",
+   "start": 56.15,
+   "dur": 3.5,
+   "credit": "@jaysmellys",
+   "audio": true
+  },
+  {
+   "id": "js-qa-first",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7475806958348406038",
+   "start": 42.8,
+   "dur": 2.4,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-qa-coolwater",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7475806958348406038",
+   "start": 47.3,
+   "dur": 2.4,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-qa-eros",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7475806958348406038",
+   "start": 51.4,
+   "dur": 2.4,
+   "credit": "@jaysmellys"
+  },
+  {
+   "id": "js-qa-houses",
+   "url": "https://www.tiktok.com/@jaysmellys/video/7475806958348406038",
+   "start": 8.4,
+   "dur": 4.2,
    "credit": "@jaysmellys"
   }
  ]

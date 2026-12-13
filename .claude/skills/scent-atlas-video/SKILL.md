@@ -539,6 +539,20 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-13. Behind the Nose #6 Jaysmellys, v3 (owner: the person, not his numbers; like Top Frag v2).**
+  - Personal facts came from his own videos, not press: his Q&A (why he started: "bored in life… my normal nine to
+    five"; first fragrance Cool Water, first worn-all-the-time Versace Eros; houses Roja, Goldfield & Banks, Initio), his
+    birthday vlog ("31 years old", April 2025) and his Instagram bio on screen ("London"). His own Q&A voice plays as a
+    `montageBeat` in place of narration. Unconfirmed items (job today, first job in a two-voice Q&A) are left out and
+    listed in the research file.
+  - TikTok via yt-dlp: `-f bestaudio` returns the **music track**, not the speech; download a video format and extract
+    its audio. Q&As answer over captions and sound, so Whisper them and read the question cards on frames.
+  - ElevenLabs balance: the session key lacks `user_read` (the subscription endpoint returns 401); a 2-character
+    text-to-speech request answers "You have N credits remaining" when the quota is out. At 0 the brief said stop after
+    script and storyboard: the voice-ready config, media and a storyboard file (`research/jaysmellys-v3.md`) wait for credits.
+  - `voiceover.mts` deletes manifest entries whose beat is not in the script; an unused take (`signature.mp3`) lost its
+    timings that way. Reusing it needed Whisper word timestamps written back into the manifest.
+
 - **2026-12-12. Most-copied x5, viewer requests (Absolu Aventus, Sedley, Allure Homme Sport, Ombre Nomade, Victory Elixir).**
   - All five had enough researched twins for the format (7-12); Ombre Nomade's catalogue lists none, so all seven come from
     research. Twins dropped for a reason, said in the post notes: a myth-name twin (rule 2), a twin whose only photo is a
