@@ -191,6 +191,7 @@ def test_list_users_counts_filter_and_no_hashes(app):
     assert r.status_code == 200
     users = {u["username"]: u for u in r.json()["users"]}
     assert set(users) == {"alice", "bob"}
+    assert (r.json()["total"], r.json()["matched"]) == (2, None)
     al = users["alice"]
     assert (al["owned"], al["sessions"], al["friends"], al["reviews"], al["views_30d"]) == (1, 2, 0, 0, 0)
     assert al["email"] == "alice@example.com" and al["created_at"] and al["last_login_at"] and al["last_seen_at"]
@@ -200,6 +201,8 @@ def test_list_users_counts_filter_and_no_hashes(app):
     assert [u["username"] for u in a.get("/api/admin/users", params={"q": "ROBERT"}).json()["users"]] == ["bob"]
     assert [u["username"] for u in a.get("/api/admin/users", params={"q": "ali"}).json()["users"]] == ["alice"]
     assert a.get("/api/admin/users", params={"q": "%"}).json()["users"] == []   # wildcards are escaped
+    one = a.get("/api/admin/users", params={"q": "ali"}).json()
+    assert (one["total"], one["matched"]) == (2, 1)                       # total counts everyone, matched the search
 
 
 def test_revoke_sessions_rename_and_delete(app):

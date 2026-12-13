@@ -1184,14 +1184,31 @@ class UserStore:
             cnt(reviews).label("reviews"),
             cnt(sessions, sessions.c.expires_at > now).label("sessions"),
         ).order_by(users.c.created_at.desc(), users.c.id.desc()).limit(limit)
-        qn = (q or "").strip().lower()
-        if qn:
-            like = "%" + qn.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_") + "%"
-            full = sa.func.lower(sa.func.coalesce(users.c.first_name, "") + " " + sa.func.coalesce(users.c.last_name, ""))
-            query = query.where(sa.or_(users.c.username_lower.like(like, escape="\\"), users.c.email_lower.like(like, escape="\\"),
-                                       full.like(like, escape="\\")))
+        match = self._people_match(q)
+        if match is not None:
+            query = query.where(match)
         with self.eng.connect() as c:
             return [dict(r) for r in c.execute(query).mappings()]
+
+    @staticmethod
+    def _people_match(q: str = ""):
+        """The admin People search (username, email or full name contains q), or None when there is no search."""
+        qn = (q or "").strip().lower()
+        if not qn:
+            return None
+        like = "%" + qn.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_") + "%"
+        full = sa.func.lower(sa.func.coalesce(users.c.first_name, "") + " " + sa.func.coalesce(users.c.last_name, ""))
+        return sa.or_(users.c.username_lower.like(like, escape="\\"), users.c.email_lower.like(like, escape="\\"),
+                      full.like(like, escape="\\"))
+
+    def admin_people_count(self, q: str = "") -> int:
+        """How many accounts the admin People search matches (every account when q is empty), with no row limit."""
+        query = sa.select(sa.func.count()).select_from(users)
+        match = self._people_match(q)
+        if match is not None:
+            query = query.where(match)
+        with self.eng.connect() as c:
+            return int(c.execute(query).scalar() or 0)
 
     # ------------------------------------------------------------------ signature bottles and the friends leaderboard
     def top_bottles(self, uids) -> dict[int, int]:

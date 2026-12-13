@@ -34,22 +34,41 @@ const COLS = [
 export function People() {
   const [q, setQ] = useState('')
   const dq = useDebounced(q.trim(), 200)
-  const { data, error, loading, reload } = useLoad<{ users: Account[] }>('/users', { q: dq })
+  const { data, error, loading, reload } = useLoad<{ users: Account[]; total?: number; matched?: number | null }>('/users', { q: dq })
   const [openId, setOpenId] = useState<number | null>(null)
   const users = data?.users
+  // the list holds at most the newest 1000; total and matched are the real counts from the server
+  const total = data?.total ?? users?.length
+  const found = dq ? (data?.matched ?? users?.length) : total
   const open = users?.find((u) => u.id === openId) || null
 
   return (
     <>
-      <PageHead title="People" lede="Every account. Open one to see what they've been doing and to manage it." />
+      <PageHead title="People" lede="Every account. Open one to see what they've been doing and to manage it.">
+        {total != null && (
+          <div className="text-right">
+            <div className="font-mono text-2xl font-semibold tracking-[-0.03em] tabular-nums sm:text-[28px]">{num(total)}</div>
+            <div className="text-xs text-muted-foreground">account{total === 1 ? '' : 's'} in total</div>
+          </div>
+        )}
+      </PageHead>
       <div className="mb-3 flex flex-wrap items-center gap-3">
         <div className="relative w-full max-w-sm">
           <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
           <Input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name, username or email" aria-label="Search accounts" autoComplete="off" className="pl-9" />
         </div>
-        {users && (
+        {users && found != null && (
           <span className="text-sm text-muted-foreground">
-            <span className="font-mono">{num(users.length)}</span> account{users.length === 1 ? '' : 's'}
+            {users.length < found ? (
+              <>
+                Showing the newest <span className="font-mono">{num(users.length)}</span> of <span className="font-mono">{num(found)}</span>
+                {dq ? ' matches' : ' accounts'}
+              </>
+            ) : (
+              <>
+                <span className="font-mono">{num(found)}</span> {dq ? (found === 1 ? 'match' : 'matches') : found === 1 ? 'account' : 'accounts'}
+              </>
+            )}
           </span>
         )}
       </div>
