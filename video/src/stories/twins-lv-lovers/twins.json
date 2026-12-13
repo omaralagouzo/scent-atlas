@@ -1,0 +1,90 @@
+{
+ "from": "lv-lovers-use.json",
+ "twins": [
+  {
+   "id": 141816,
+   "name": "Sunlight Lovers",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/sunlight-lovers-revamp-front-2026_6788e718-ec7d-4bcd-a5f2-140aae6460d1.webp?v=1772203403",
+   "source": "https://theduabrand.com/products/sunlight-lovers"
+  },
+  {
+   "id": "x-bujairami-very-demure",
+   "name": "Very Demure",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-7_882a8dd4-f420-48f8-8d1c-e2c47e22d524.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/very-demure-inspired-by-lovers-louis-vuitton"
+  },
+  {
+   "id": "x-montagne-parfums-luvrs",
+   "name": "LUVRS",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5b947453e749403412d5025a/a68850a3-3f17-4f86-be3e-382932cc6e88/LUVRS.jpg",
+   "source": "https://www.montagneparfums.com/fragrance/luvrs-inspired-by-louis-vuitton-lovers"
+  },
+  {
+   "id": 107101,
+   "name": "Symphony Harmony",
+   "brand": "Le Falcone",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0988/3064/7668/files/Symphony_Harmony1_1781269985.webp?v=1781270606",
+   "source": "https://emiratesoud.co.uk/products/symphony-harmony-le-falcone"
+  },
+  {
+   "id": "x-ca-perfume-polished-grove",
+   "name": "Polished Grove",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/100ml-polished-grove-cologne-inspired-by-louis-vuitton-lovers.jpg?v=1792393044",
+   "source": "https://caperfume.com/products/polished-grove-cologne-for-men"
+  },
+  {
+   "id": "x-alexandria-fragrances-mi-amor",
+   "name": "Mi Amor",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/miamor30ml.jpg?v=1722528368",
+   "source": "https://alexandriafragrances.com/products/mi-amor"
+  },
+  {
+   "id": "x-alt-fragrances-haters",
+   "name": "Haters",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/Haters_924.png?v=1762182076",
+   "source": "https://altfragrances.com/products/haters"
+  },
+  {
+   "id": 127609,
+   "name": "Himeros",
+   "brand": "Velixir",
+   "country": "USA",
+   "year": null,
+   "verdict": "likely",
+   "image_url": "https://cdn.shopify.com/s/files/1/0802/8405/7829/files/CATALOGLV-07.jpg?v=1773368291",
+   "source": "https://velixirparfums.com/products/velixir-himeros-for-unisex-eau-de-parfum"
+  }
+ ],
+ "top3": [
+  "x-montagne-parfums-luvrs",
+  141816,
+  "x-bujairami-very-demure"
+ ]
+}

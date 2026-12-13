@@ -29,7 +29,7 @@ shown (rule 2); its twin appears as "Velixir" with the bottle.
 | 14 | Rose des Vents (2016) | 5 | 0 | Most Copied |
 | 15 | On The Beach (2021) | 5 | 1 | Most Copied |
 | 16 | Rain Tea (2025) = Tea Storm (2026) | 5 | 2 | Most Copied |
-| 17 | LV Lovers / LVERS (2024) | 4 | 2 | Fragrance-focused (**the first one**) |
+| 17 | LV Lovers / LVERS (2024) | 7 | 1 | **Most Copied** (deep research found Montagne LUVRS, ALT. Haters, Le Falconé confirmed) |
 | 18 | Nouveau Monde (2018) | 4 | 0 | Fragrance-focused |
 | 19 | Cactus Garden (2019) | 4 | 4 | Fragrance-focused |
 | 20 | Sun Song (2019, + 2025 re-edition) | 4 | 2 | Fragrance-focused |
@@ -49,7 +49,7 @@ shown (rule 2); its twin appears as "Velixir" with the bottle.
 | 34 | Sur la Route (2018) | 2 | 1 | Fragrance-focused |
 | 35 | Pur Oud (2021) | 2 | 1 | Fragrance-focused |
 | 36 | Ambre Levant (2026) | 2 | 0 | Fragrance-focused |
-| 37 | Heures d'Absence (2020) | 2 | 3 | Fragrance-focused |
+| 37 | Heures d'Absence (2020) | 2 | 3 | Fragrance-focused (**the first one**: LV's first perfume, 1927, its formula lost) |
 | 38 | Apogée (2016) | 1 | 0 | Fragrance-focused |
 | 39 | Mille Feux (2016) | 1 | 1 | Fragrance-focused |
 | 40 | Cosmic Cloud (2021) | 1 | 2 | Fragrance-focused |

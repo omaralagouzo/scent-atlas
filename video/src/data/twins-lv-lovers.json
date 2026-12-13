@@ -1,0 +1,203 @@
+{
+ "generated": "2026-12-13",
+ "catalog_count": 140297,
+ "original": {
+  "id": 93785,
+  "name": "LV Lovers",
+  "brand": "Louis Vuitton",
+  "year": 2024,
+  "gender": "men",
+  "votes": 1656
+ },
+ "gender_rank": 635,
+ "twins": 8,
+ "twin_houses": 8,
+ "twin_countries": 3,
+ "by_country": {
+  "USA": 6,
+  "UAE": 1,
+  "Australia": 1
+ },
+ "first_twin_year": 2024,
+ "per_year": {
+  "2024": 1,
+  "2025": 1,
+  "2026": 1
+ },
+ "copied_rank": 128,
+ "more_copied": 127,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 107101,
+  "name": "Symphony Harmony",
+  "brand": "Le Falconé Perfumes",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 57,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 107101,
+   "name": "Symphony Harmony",
+   "brand": "Le Falconé Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 57,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 141816,
+   "name": "Sunlight Lovers",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-very-demure",
+   "name": "Very Demure",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-montagne-parfums-luvrs",
+   "name": "LUVRS",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-polished-grove",
+   "name": "Polished Grove",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alexandria-fragrances-mi-amor",
+   "name": "Mi Amor",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alt-fragrances-haters",
+   "name": "Haters",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 127609,
+   "name": "Himeros",
+   "brand": "Velixir",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "likely",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  "x-montagne-parfums-luvrs",
+  141816,
+  "x-bujairami-very-demure"
+ ]
+}
