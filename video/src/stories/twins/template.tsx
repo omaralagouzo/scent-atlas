@@ -42,7 +42,7 @@ export interface TwinsData {
 
 /** a time on a beat's line: a cue word (+ offset), or a frame */
 export interface At { cue?: string; nth?: number; offset?: number; at?: number }
-function useAt(a: At | undefined, fallback = 0) {
+export function useAt(a: At | undefined, fallback = 0) {
   const c = useCue(a?.cue ?? '\u0000', a?.at ?? fallback, { nth: a?.nth ?? 1 })
   return (a?.cue ? c : a?.at ?? fallback) + (a?.offset ?? 0)
 }
@@ -114,6 +114,134 @@ function TwinWall({ ids, at, focusAt, cols: colsIn, top = 650, h = 112 }: { ids:
     </>
   )
 }
+
+export type AppCfg = TwinsCfg['app']
+/** the app beat: the original's smells-like page scrolling in the phone, the twins card sliding in */
+export function makeApp(app: AppCfg) {
+  return function App() {
+  const frame = useCurrentFrame()
+  const cAll = useAt(app.all, 40)
+  const cCard = useAt(app.card, 70)
+  const ph = ramp(frame, 0, 16, out3)
+  const card = ramp(frame, cCard - 10, cCard + 4, out3)
+  return (
+    <Stage from="warm">
+      <div style={{ position: 'absolute', left: 80, top: 600, transform: `translateY(${(1 - ph) * 200}px) rotate(${(1 - ph) * -6}deg)`, opacity: ph }}>
+        <PhoneMock w={450} screen={app.screen} stops={[[0, 0], [cAll - 12, 0], [cAll + 12, app.scrollTo]]} />
+      </div>
+      <Img src={staticFile(app.dupes)} style={{ position: 'absolute', left: 500, top: 980, width: 540, borderRadius: 22, boxShadow: '0 30px 50px -28px rgba(60,40,20,.5)', opacity: card,
+        transform: `translateX(${(1 - card) * 60}px)` }} />
+      <Lines cards={app.lines} />
+      <Watermark />
+      <Sfx at={cAll + 12} src="tick" volume={0.4} />
+      <Sfx at={cCard} src="pop" volume={0.3} />
+    </Stage>
+  )
+}
+}
+
+export type CtaCfg = TwinsCfg['cta']
+/** the last beat: the comment ask over two bottles (owner 2026-12-03: the video ends here) */
+export function makeCta(cta: CtaCfg, left: number | string, right: number | string) {
+  return function Cta() {
+  const cComment = useAt(cta.comment, 10)
+  const cPosted = useAt(cta.posted, 50)
+  const cFollow = useAt(cta.follow, 80)
+  return (
+    <Stage from="warm">
+      <Bottle id={left} x={300} floor={1500} h={280} reflection={0.15} />
+      <Bottle id={right} x={780} floor={1500} h={300} reflection={0.15} />
+      <CommentBox x={90} y={800} w={900} word={cta.text} at={cComment} post={cPosted} handle="@you" />
+      {cta.follow && <FollowButton x={540} y={1600} at={cFollow - 8} tap={cFollow + 6} />}
+      <Lines cards={cta.lines} />
+      <Watermark />
+      <Sfx at={cPosted} src="pop" volume={0.35} />
+      {cta.follow && <Sfx at={cFollow + 6} src="tick" volume={0.45} />}
+    </Stage>
+  )
+}
+}
+
+/** a story peak (full-screen or framed shots, bottles, pills, a twin wall): shared by the twins and frag templates */
+export function makePeak(pk: PeakCfg, O: number | string) {
+  function Peak({ dur }: { dur: number }) {
+    const frame = useCurrentFrame()
+    // a fixed number of hooks per peak: resolve every timed thing up front
+    const shotAts = (pk.shots ?? []).map((s) => s.when)
+    const pillAts = (pk.pills ?? []).map((p) => p.when)
+    const bottleAts = (pk.bottles ?? []).map((b) => b.when)
+    const leaveAts = (pk.bottles ?? []).map((b) => b.leave ?? { at: 1e6 })
+    const sfxAts = (pk.sfx ?? []).map((s) => s.when)
+    const all = [...shotAts, ...pillAts, ...bottleAts, ...leaveAts, ...sfxAts, pk.dust, pk.wall?.when]
+    // eslint-disable-next-line react-hooks/rules-of-hooks
+    const times = all.map((a) => useAt(a, 0))
+    let k = 0
+    const tShots = shotAts.map(() => times[k++])
+    const tPills = pillAts.map(() => times[k++])
+    const tBottles = bottleAts.map(() => times[k++])
+    const tLeave = leaveAts.map(() => times[k++])
+    const tSfx = sfxAts.map(() => times[k++])
+    const tDust = times[k++]
+    const tWall = times[k]
+    const photo = plateOn(pk.shots) && !pk.framed
+    const body = (
+      <>
+        {(pk.bottles ?? []).map((b, i) => {
+          const at = tBottles[i]
+          const q = ramp(frame, tLeave[i] - 2, tLeave[i] + 10, out3)
+          const p = ramp(frame, at - 2, at + 10, out3) * (1 - q)
+          return p > 0 ? (
+            <div key={i}>
+              <Bottle id={b.id} x={b.x} floor={1400} h={b.h} reflection={0.14} opacity={p} lift={(1 - p) * 200} blur={q * 6} />
+              {b.label && <div style={{ position: 'absolute', left: b.x - 170, width: 340, top: 1430, textAlign: 'center', fontFamily: font.sans, fontWeight: 700, fontSize: 30, color: sand[800], opacity: p }}>{b.label}</div>}
+            </div>
+          ) : null
+        })}
+        {(pk.pills ?? []).map((pl, i) => {
+          const p = ramp(frame, tPills[i] - 4, tPills[i] + 8, out3)
+          return (
+            <div key={'p' + i} style={{ position: 'absolute', left: 0, right: 0, top: pl.top ?? (photo ? 1400 : pk.framed ? 1580 : 1520), textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 30}px) scale(${0.9 + 0.1 * p})` }}>
+              <span style={{ display: 'inline-block', padding: '16px 32px', borderRadius: 999, background: 'rgba(253,250,245,.94)', boxShadow: '0 24px 40px -22px rgba(30,20,10,.55)', fontFamily: font.sans,
+                fontWeight: 700, fontSize: 40, color: sand[900], fontVariantNumeric: 'tabular-nums' }}>{pl.text}</span>
+            </div>
+          )
+        })}
+        {pk.dust && <DustBurst x={540} y={1150} start={tDust} count={220} radius={320} />}
+        <Lines plate={photo} cards={pk.lines} />
+        <Watermark chip={photo} />
+        {(pk.sfx ?? []).map((s, i) => <Sfx key={'s' + i} at={tSfx[i]} src={s.src} volume={s.volume ?? 0.3} dur={s.dur} />)}
+      </>
+    )
+    if (photo) {
+      const shots: Shot[] = (pk.shots ?? []).map((s, i) => ({ ...s, at: tShots[i] }))
+      return (
+        <AbsoluteFill style={{ background: '#fbf8f3' }}>
+          <ImageReel end={dur} shots={shots} />
+          {body}
+        </AbsoluteFill>
+      )
+    }
+    if (pk.framed && pk.shots?.length) {
+      const shots: Shot[] = pk.shots.map((s, i) => ({ ...s, at: tShots[i] }))
+      return (
+        <Stage from="warm" to="neutral" t={0.3}>
+          <FramedReel end={dur} shots={shots} />
+          {body}
+        </Stage>
+      )
+    }
+    return (
+      <Stage from="warm" to="neutral" t={0.3}>
+        {pk.wall && <TwinWall ids={pk.wall.ids} at={tWall} focusAt={1e9} cols={pk.wall.cols} h={pk.wall.h} top={pk.wall.top} />}
+        {!pk.bottles?.length && <Bottle id={O} x={540} floor={1400} h={480} reflection={0.18} opacity={ramp(frame, 0, 8) * (pk.wall ? 1 - ramp(frame, tWall - 10, tWall) : 1)} />}
+        {body}
+      </Stage>
+    )
+  }
+  Peak.displayName = `Peak_${pk.id}`
+  return Peak
+}
+
 
 export function twinsBeats(cfg: TwinsCfg): Beat[] {
   const D = cfg.data
@@ -220,85 +348,6 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         <Sfx at={n1} src="pop" volume={0.3} />
       </Stage>
     )
-  }
-
-  function makePeak(pk: PeakCfg) {
-    function Peak({ dur }: { dur: number }) {
-      const frame = useCurrentFrame()
-      // a fixed number of hooks per peak: resolve every timed thing up front
-      const shotAts = (pk.shots ?? []).map((s) => s.when)
-      const pillAts = (pk.pills ?? []).map((p) => p.when)
-      const bottleAts = (pk.bottles ?? []).map((b) => b.when)
-      const leaveAts = (pk.bottles ?? []).map((b) => b.leave ?? { at: 1e6 })
-      const sfxAts = (pk.sfx ?? []).map((s) => s.when)
-      const all = [...shotAts, ...pillAts, ...bottleAts, ...leaveAts, ...sfxAts, pk.dust, pk.wall?.when]
-      // eslint-disable-next-line react-hooks/rules-of-hooks
-      const times = all.map((a) => useAt(a, 0))
-      let k = 0
-      const tShots = shotAts.map(() => times[k++])
-      const tPills = pillAts.map(() => times[k++])
-      const tBottles = bottleAts.map(() => times[k++])
-      const tLeave = leaveAts.map(() => times[k++])
-      const tSfx = sfxAts.map(() => times[k++])
-      const tDust = times[k++]
-      const tWall = times[k]
-      const photo = plateOn(pk.shots) && !pk.framed
-      const body = (
-        <>
-          {(pk.bottles ?? []).map((b, i) => {
-            const at = tBottles[i]
-            const q = ramp(frame, tLeave[i] - 2, tLeave[i] + 10, out3)
-            const p = ramp(frame, at - 2, at + 10, out3) * (1 - q)
-            return p > 0 ? (
-              <div key={i}>
-                <Bottle id={b.id} x={b.x} floor={1400} h={b.h} reflection={0.14} opacity={p} lift={(1 - p) * 200} blur={q * 6} />
-                {b.label && <div style={{ position: 'absolute', left: b.x - 170, width: 340, top: 1430, textAlign: 'center', fontFamily: font.sans, fontWeight: 700, fontSize: 30, color: sand[800], opacity: p }}>{b.label}</div>}
-              </div>
-            ) : null
-          })}
-          {(pk.pills ?? []).map((pl, i) => {
-            const p = ramp(frame, tPills[i] - 4, tPills[i] + 8, out3)
-            return (
-              <div key={'p' + i} style={{ position: 'absolute', left: 0, right: 0, top: pl.top ?? (photo ? 1400 : pk.framed ? 1580 : 1520), textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 30}px) scale(${0.9 + 0.1 * p})` }}>
-                <span style={{ display: 'inline-block', padding: '16px 32px', borderRadius: 999, background: 'rgba(253,250,245,.94)', boxShadow: '0 24px 40px -22px rgba(30,20,10,.55)', fontFamily: font.sans,
-                  fontWeight: 700, fontSize: 40, color: sand[900], fontVariantNumeric: 'tabular-nums' }}>{pl.text}</span>
-              </div>
-            )
-          })}
-          {pk.dust && <DustBurst x={540} y={1150} start={tDust} count={220} radius={320} />}
-          <Lines plate={photo} cards={pk.lines} />
-          <Watermark chip={photo} />
-          {(pk.sfx ?? []).map((s, i) => <Sfx key={'s' + i} at={tSfx[i]} src={s.src} volume={s.volume ?? 0.3} dur={s.dur} />)}
-        </>
-      )
-      if (photo) {
-        const shots: Shot[] = (pk.shots ?? []).map((s, i) => ({ ...s, at: tShots[i] }))
-        return (
-          <AbsoluteFill style={{ background: '#fbf8f3' }}>
-            <ImageReel end={dur} shots={shots} />
-            {body}
-          </AbsoluteFill>
-        )
-      }
-      if (pk.framed && pk.shots?.length) {
-        const shots: Shot[] = pk.shots.map((s, i) => ({ ...s, at: tShots[i] }))
-        return (
-          <Stage from="warm" to="neutral" t={0.3}>
-            <FramedReel end={dur} shots={shots} />
-            {body}
-          </Stage>
-        )
-      }
-      return (
-        <Stage from="warm" to="neutral" t={0.3}>
-          {pk.wall && <TwinWall ids={pk.wall.ids} at={tWall} focusAt={1e9} cols={pk.wall.cols} h={pk.wall.h} top={pk.wall.top} />}
-          {!pk.bottles?.length && <Bottle id={O} x={540} floor={1400} h={480} reflection={0.18} opacity={ramp(frame, 0, 8) * (pk.wall ? 1 - ramp(frame, tWall - 10, tWall) : 1)} />}
-          {body}
-        </Stage>
-      )
-    }
-    Peak.displayName = `Peak_${pk.id}`
-    return Peak
   }
 
   function Twist() {
@@ -425,63 +474,24 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     )
   }
 
-  function App() {
-    const frame = useCurrentFrame()
-    const cAll = useAt(cfg.app.all, 40)
-    const cCard = useAt(cfg.app.card, 70)
-    const ph = ramp(frame, 0, 16, out3)
-    const card = ramp(frame, cCard - 10, cCard + 4, out3)
-    return (
-      <Stage from="warm">
-        <div style={{ position: 'absolute', left: 80, top: 600, transform: `translateY(${(1 - ph) * 200}px) rotate(${(1 - ph) * -6}deg)`, opacity: ph }}>
-          <PhoneMock w={450} screen={cfg.app.screen} stops={[[0, 0], [cAll - 12, 0], [cAll + 12, cfg.app.scrollTo]]} />
-        </div>
-        <Img src={staticFile(cfg.app.dupes)} style={{ position: 'absolute', left: 500, top: 980, width: 540, borderRadius: 22, boxShadow: '0 30px 50px -28px rgba(60,40,20,.5)', opacity: card,
-          transform: `translateX(${(1 - card) * 60}px)` }} />
-        <Lines cards={cfg.app.lines} />
-        <Watermark />
-        <Sfx at={cAll + 12} src="tick" volume={0.4} />
-        <Sfx at={cCard} src="pop" volume={0.3} />
-      </Stage>
-    )
-  }
-
   // the last beat: the video ends on the comment ask (owner, 2026-12-03)
   // the twin the comment names: the podium's #1 when there is one, else the most-rated twin
   const ctaTwin = cfg.favs?.picks.find((p) => p.place === 1)?.id ?? D.top_twin.id
-  function Cta() {
-    const cComment = useAt(cfg.cta.comment, 10)
-    const cPosted = useAt(cfg.cta.posted, 50)
-    const cFollow = useAt(cfg.cta.follow, 80)
-    return (
-      <Stage from="warm">
-        <Bottle id={ctaTwin} x={300} floor={1500} h={280} reflection={0.15} />
-        <Bottle id={O} x={780} floor={1500} h={300} reflection={0.15} />
-        <CommentBox x={90} y={800} w={900} word={cfg.cta.text} at={cComment} post={cPosted} handle="@you" />
-        {cfg.cta.follow && <FollowButton x={540} y={1600} at={cFollow - 8} tap={cFollow + 6} />}
-        <Lines cards={cfg.cta.lines} />
-        <Watermark />
-        <Sfx at={cPosted} src="pop" volume={0.35} />
-        {cfg.cta.follow && <Sfx at={cFollow + 6} src="tick" volume={0.45} />}
-      </Stage>
-    )
-  }
-
   const S = cfg.script
   const beats: Beat[] = [
     { id: 'hook', dur: 30, Comp: Hook, vo: S.hook },
     { id: 'reveal', dur: 30, Comp: Reveal, enter: 'blur', enterDur: 8, vo: S.reveal },
   ]
-  const peakBeats = cfg.peaks.map((pk): Beat => ({ id: pk.id, dur: 30, Comp: makePeak(pk), enter: pk.enter ?? 'blur', enterDur: 8, vo: S[pk.id] }))
+  const peakBeats = cfg.peaks.map((pk): Beat => ({ id: pk.id, dur: 30, Comp: makePeak(pk, O), enter: pk.enter ?? 'blur', enterDur: 8, vo: S[pk.id] }))
   const nBefore = cfg.originAfter ?? 0
   beats.push(...peakBeats.slice(0, nBefore), { id: 'origin', dur: 30, Comp: Origin, enter: 'blur', enterDur: 8, vo: S.origin }, ...peakBeats.slice(nBefore))
   if (cfg.favs) beats.push({ id: cfg.favs.id ?? 'favs', dur: 30, Comp: Favs, enter: 'blur', enterDur: 8, vo: S[cfg.favs.id ?? 'favs'] })
   if (cfg.twist) beats.push({ id: 'twist', dur: 30, Comp: Twist, enter: 'blur', enterDur: 8, vo: S.twist })
   if (cfg.yearly) beats.push({ id: 'yearly', dur: 30, Comp: Yearly, enter: 'blur', enterDur: 8, vo: S.yearly })
   beats.push(
-    { id: 'app', dur: 30, Comp: App, enter: 'blur', enterDur: 8, vo: S.app },
+    { id: 'app', dur: 30, Comp: makeApp(cfg.app), enter: 'blur', enterDur: 8, vo: S.app },
     // the last beat holds ~1 s after the last word so the comment posts, then the video ends
-    { id: 'cta', dur: 136, Comp: Cta, enter: 'blur', enterDur: 8, vo: S.cta },
+    { id: 'cta', dur: 136, Comp: makeCta(cfg.cta, ctaTwin, O), enter: 'blur', enterDur: 8, vo: S.cta },
   )
   return beats
 }
