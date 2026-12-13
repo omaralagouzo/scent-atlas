@@ -82,9 +82,8 @@ export const COVERS: Record<string, CoverProps> = {
     extras: [{ kind: 'badge', big: '1,000', small: 'samples', x: 860, y: 1060, rotate: 8, size: 100 }],
   },
   jaysmellys: {
-    series: NOSE, ep: 6, kicker: 'His biggest video ever', headline: '*Rizz*\nin a bottle', size: 170, disc: { y: 1290, r: 420 },
+    series: NOSE, ep: 6, kicker: 'Meet Jaysmellys', headline: '*Rizz*\nin a bottle', size: 170, disc: { y: 1290, r: 420 },
     hero: { kind: 'face', key: 'jaysmellys', w: 1150 },
-    extras: [{ kind: 'badge', big: '9.7M', small: 'views', x: 860, y: 1080, rotate: 8, size: 100 }],
   },
   andresperfumeman: {
     series: NOSE, ep: 7, kicker: '59 of his 60 TikToks passed 1M', headline: 'That word?\n*¡Espectacular!*', disc: { y: 1270, r: 430 },

@@ -92,8 +92,11 @@ export interface TwinsCfg {
 const plateOn = (shots?: PeakShot[]) => !!shots?.length
 
 // ------------------------------------------------------------------------------------------------ the wall of real twins
-function TwinWall({ ids, at, focusAt, cols = 7, top = 650, h = 112 }: { ids: (number | string)[]; at: number; focusAt: number; cols?: number; top?: number; h?: number }) {
+function TwinWall({ ids, at, focusAt, cols: colsIn, top = 650, h = 112 }: { ids: (number | string)[]; at: number; focusAt: number; cols?: number; top?: number; h?: number }) {
   const frame = useCurrentFrame()
+  // balanced rows: up to 8 in one row, else even rows of at most 7 (8 twins wrapped as 7 + a lone 1 on Ombre Nomade v2)
+  const n = ids.length
+  const cols = colsIn ?? (n <= 8 ? Math.max(n, 1) : Math.ceil(n / Math.ceil(n / 7)))
   const focus = ramp(frame, focusAt - 6, focusAt + 8)
   const gapX = 900 / cols
   return (

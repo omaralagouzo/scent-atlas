@@ -28,13 +28,13 @@ export const beats: Beat[] = [
   // beat: series
   seriesBeat(script.series, { episode: 6, name: { cue: 'Jaysmellys' }, clip: C('js-top10-intro'), credit: H }),
   // beat: why (his own voice, from his Q&A: "What made you start TikTok?")
-  montageBeat('why', { hits: [{ src: C('js-qa-purpose'), len: 34, word: '"JUST NEEDED PURPOSE."', focus: '50% 40%' }, { src: C('js-qa-bored'), len: 104, word: '"…MY NORMAL 9 TO 5."', focus: '50% 40%' }], word: '', credit: H }),
+  montageBeat('why', { hits: [{ src: C('js-qa-purpose'), len: 34, word: '"JUST NEEDED PURPOSE."', focus: '50% 40%' }, { src: C('js-qa-bored'), len: 104, word: '"BORED IN LIFE."', focus: '50% 40%' }], word: '', credit: H }),
   // beat: first (his first loves and his three houses, from the same Q&A)
   reelBeat('first', script.first, {
     shots: [{ src: C('js-qa-first'), when: { at: 0 }, focus: LOW, credit: H }, { src: C('js-qa-coolwater'), when: { cue: 'Cool', offset: -6 }, focus: ['50% 30%', '50% 32%'], credit: H },
-      { src: C('js-qa-eros'), when: { cue: 'Versace', offset: -6 }, focus: ['50% 30%', '50% 32%'], credit: H }, { src: C('js-qa-houses'), when: { cue: 'Roja', offset: -10 }, focus: TOP, credit: H }],
+      { src: C('js-qa-eros'), when: { cue: 'Versace', offset: -6 }, focus: ['50% 30%', '50% 32%'], credit: H }, { src: C('js-qa-houses'), when: { cue: 'favourite', offset: -4 }, focus: TOP, credit: H }],
     lines: [big('Cool Water', 'Cool', HL.blue, 160), big('Versace Eros', 'Versace', HL.gold, 160), lead('his houses:', 'favourite', 'Roja · Goldfield & Banks · Initio', 'Roja', HL.gold, 100)],
-    sfx: [{ src: 'pop', when: { cue: 'Cool' }, volume: 0.3 }, { src: 'pop', when: { cue: 'Versace' }, volume: 0.3 }, { src: 'card-swipe', when: { cue: 'Roja', offset: -10 }, volume: 0.25 }],
+    sfx: [{ src: 'pop', when: { cue: 'Cool' }, volume: 0.3 }, { src: 'pop', when: { cue: 'Versace' }, volume: 0.3 }, { src: 'card-swipe', when: { cue: 'favourite', offset: -4 }, volume: 0.25 }],
   }),
   // beat: taste
   tasteBeat('taste', script.taste, {
