@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "catalog_count": 140297,
  "original": {
   "id": 49755,
@@ -10,11 +10,11 @@
   "votes": 7451
  },
  "gender_rank": 74,
- "twins": 7,
+ "twins": 8,
  "twin_houses": 7,
  "twin_countries": 2,
  "by_country": {
-  "UAE": 4,
+  "UAE": 5,
   "USA": 3
  },
  "first_twin_year": 2020,
@@ -22,10 +22,11 @@
   "2020": 2,
   "2022": 1,
   "2023": 1,
-  "2024": 1
+  "2024": 1,
+  "2026": 1
  },
- "copied_rank": 150,
- "more_copied": 149,
+ "copied_rank": 128,
+ "more_copied": 127,
  "ranking": [
   {
    "id": 9828,
@@ -107,7 +108,8 @@
   "country": "UAE",
   "year": 2023,
   "votes": 698,
-  "confidence": "confirmed"
+  "confidence": "confirmed",
+  "house": null
  },
  "top_twin_beats_original": false,
  "flankers": [],
@@ -119,7 +121,8 @@
    "country": "UAE",
    "year": 2023,
    "votes": 698,
-   "confidence": "confirmed"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 82816,
@@ -128,7 +131,8 @@
    "country": "UAE",
    "year": 2022,
    "votes": 557,
-   "confidence": "confirmed"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 122808,
@@ -137,7 +141,8 @@
    "country": "UAE",
    "year": 2020,
    "votes": 32,
-   "confidence": "confirmed"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 115059,
@@ -146,7 +151,8 @@
    "country": "UAE",
    "year": 2024,
    "votes": 24,
-   "confidence": "confirmed"
+   "confidence": "confirmed",
+   "house": "French Avenue"
   },
   {
    "id": 92987,
@@ -155,7 +161,8 @@
    "country": "USA",
    "year": null,
    "votes": 10,
-   "confidence": "confirmed"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 87054,
@@ -164,7 +171,8 @@
    "country": "USA",
    "year": null,
    "votes": 9,
-   "confidence": "confirmed"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 86340,
@@ -173,13 +181,24 @@
    "country": "USA",
    "year": 2020,
    "votes": 9,
-   "confidence": "confirmed"
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-french-avenue-les-extraits-absolus-shadow",
+   "name": "Les Extraits Absolus Shadow",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": "French Avenue"
   }
  ],
  "curated": true,
  "top3": [
+  "x-french-avenue-les-extraits-absolus-shadow",
   95137,
-  82816,
-  115059
+  82816
  ]
 }

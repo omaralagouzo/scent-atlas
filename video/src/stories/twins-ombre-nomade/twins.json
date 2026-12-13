@@ -2,6 +2,18 @@
  "from": "ombre-nomade.json",
  "twins": [
   {
+   "id": "x-french-avenue-les-extraits-absolus-shadow",
+   "name": "Les Extraits Absolus Shadow",
+   "brand": "French Avenue",
+   "house": "French Avenue",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.147041.jpg",
+   "fragrantica_id": 147041,
+   "source": "https://arabicparfums.com/en/products/les-extraits-absolus-shadow-french-avenue"
+  },
+  {
    "id": 95137,
    "name": "Jean Lowe Noir",
    "brand": "Maison Alhambra",
@@ -29,7 +41,8 @@
    "year": 2024,
    "verdict": "confirmed",
    "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/The-Shadow-Extrait-De-Parfum-60ml-French-Avenue-283071031.jpg?v=1792693206",
-   "source": "https://www.tiktok.com/@noseyourscent/video/7405601476099198251"
+   "source": "https://www.tiktok.com/@noseyourscent/video/7405601476099198251",
+   "house": "French Avenue"
   },
   {
    "id": 122808,
@@ -73,8 +86,8 @@
   }
  ],
  "top3": [
+  "x-french-avenue-les-extraits-absolus-shadow",
   95137,
-  82816,
-  115059
+  82816
  ]
 }

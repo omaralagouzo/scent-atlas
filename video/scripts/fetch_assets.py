@@ -410,7 +410,7 @@ def story_baccarat_rouge(db: sqlite3.Connection, api: str) -> dict:
         "generated": time.strftime("%Y-%m-%d"),
         "catalog_count": count("select count(*) from perfumes"),
         "twins": len(twins),
-        "twin_houses": len({t["brand"] for t in twins}),
+        "twin_houses": len({t.get("house") or t["brand"] for t in twins}),
         "twin_countries": len({t["country"] for t in twins if t["country"]}),
         "rank": next(i + 1 for i, r in enumerate(ranking) if r["id"] == br),
         "ranking": ranking,
@@ -445,7 +445,7 @@ def story_most_copied(db: sqlite3.Connection, api: str) -> dict:
         "catalog_count": one("select count(*) from perfumes"),
         "originals_with_twins": one("select count(distinct target_id) from perfume_dupes"),
         "twins": len(twins),
-        "twin_houses": len({t["brand"] for t in twins}),
+        "twin_houses": len({t.get("house") or t["brand"] for t in twins}),
         "twin_countries": len(by_country),
         "by_country": dict(sorted(by_country.items(), key=lambda kv: -kv[1])),
         "first_twin_year": years[0] if years else None,
@@ -568,7 +568,8 @@ def story_twins(db: sqlite3.Connection, pid: int, base: str, curated: dict | Non
         for c in curated["twins"]:
             row = db.execute("select name, brand, country, year, rating_count from perfumes where id=?", (c["id"],)).fetchone() if isinstance(c["id"], int) else None
             twins.append({"id": c["id"], "name": c["name"], "brand": row[1] if row else c["brand"], "country": (row[2] if row and row[2] else c["country"]),
-                          "year": (row[3] if row and row[3] else c["year"]), "votes": (row[4] or 0) if row else 0, "confidence": c["verdict"]})
+                          "year": (row[3] if row and row[3] else c["year"]), "votes": (row[4] or 0) if row else 0, "confidence": c["verdict"],
+                          "house": c.get("house")})  # house: one maker under two labels (FA Paris Niche = French Avenue) counts once
             if not row and c.get("image_url"):
                 download(c["image_url"], IMG / "p" / f"{c['id']}.jpg")
         twins.sort(key=lambda t: -t["votes"])
@@ -593,7 +594,7 @@ def story_twins(db: sqlite3.Connection, pid: int, base: str, curated: dict | Non
         "original": {"id": o[0], "name": o[1], "brand": o[2], "year": o[3], "gender": o[4], "votes": o[5]},
         "gender_rank": one("select count(*)+1 from perfumes where gender=? and rating_count>?", o[4], o[5]),
         "twins": len(twins),
-        "twin_houses": len({t["brand"] for t in twins}),
+        "twin_houses": len({t.get("house") or t["brand"] for t in twins}),
         "twin_countries": len(by_country),
         "by_country": dict(sorted(by_country.items(), key=lambda kv: -kv[1])),
         "first_twin_year": years[0] if years else None,

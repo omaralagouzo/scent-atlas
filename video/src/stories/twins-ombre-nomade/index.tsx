@@ -1,6 +1,6 @@
 // The most-copied series: Louis Vuitton Ombre Nomade (viewer request, 2026-12-12). LV's first oud (found on a family-run
 // plantation in Bangladesh), Jacques Cavallier's notes, his "five showers" boast, then the twins people reach for on a
-// podium (the rest tiny above it). Twins = the researched list (twins.json). Template in ../twins; sources in script.ts.
+// podium (the rest tiny above it). Twins = the researched list (twins.json). v2: + French Avenue's new Shadow (2026) at #1. Template in ../twins; sources in script.ts.
 import data from '../../data/twins-ombre-nomade.json'
 import { ctaCues, ctaLines, HL, hookLines, revealLines } from '../twins/lines'
 import { twinsBeats, type TwinsData } from '../twins/template'
@@ -14,10 +14,10 @@ export const beats = twinsBeats({
   home: [48.86, 2.35],
   originAfter: 1,
   // beat: hook
-  hook: { num: { cue: 'Seven' }, thisOne: { cue: 'this' }, lines: hookLines(7, 'Seven', 'dark bottle', HL.amber) },
+  hook: { num: { cue: 'Eight' }, thisOne: { cue: 'this' }, lines: hookLines(8, 'Eight', 'dark bottle', HL.amber) },
   // beat: reveal
-  reveal: { name: { cue: 'Ombre' }, twins: { cue: 'Seven' }, houses: { cue: 'seven', nth: 2 }, countries: { cue: 'two' },
-    lines: revealLines('Ombre Nomade', 'Ombre', 7, 'Seven', 'from 7 houses, in 2 countries.', HL.amber) },
+  reveal: { name: { cue: 'Ombre' }, twins: { cue: 'Eight' }, houses: { cue: 'seven' }, countries: { cue: 'two' },
+    lines: revealLines('Ombre Nomade', 'Ombre', 8, 'Eight', 'from 7 houses, in 2 countries.', HL.amber) },
   peaks: [
     // beat: oud
     { id: 'oud', framed: true,
@@ -50,14 +50,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 115059, name: 'The Shadow', house: 'FA Paris', place: 3, when: { cue: 'Shadow' } },
-      { id: 82816, name: 'Al Qiam Gold', house: 'Lattafa', place: 2, when: { cue: 'Lattafa' } },
-      { id: 95137, name: 'Jean Lowe Noir', house: 'Maison Alhambra', place: 1, when: { cue: 'Maison' }, tag: 'about $35' },
+      { id: 82816, name: 'Al Qiam Gold', house: 'Lattafa', place: 3, when: { cue: 'Lattafa' } },
+      { id: 95137, name: 'Jean Lowe Noir', house: 'Maison Alhambra', place: 2, when: { cue: 'Maison' } },
+      { id: 'x-french-avenue-les-extraits-absolus-shadow', name: 'Les Extraits Absolus Shadow', house: 'French Avenue', place: 1, when: { cue: 'French' }, tag: 'new · 2026' },
     ],
-    rest: { ids: [122808, 87054, 86340, 92987], when: { cue: 'which', offset: 6 } },
+    rest: { ids: [115059, 122808, 87054, 86340, 92987], when: { cue: 'which', offset: 6 } },
     lines: [
       { segs: [{ t: 'The twins that', cue: 'which' }, { t: 'get closest.', big: true, hl: HL.twist, cue: 'closest', br: true }], size: 150 },
-      { segs: [{ t: 'Number one:', cue: 'Maison' }, { t: 'about $35.', big: true, hl: HL.num, cue: 'thirty', br: true }], size: 150 },
+      { segs: [{ t: 'Number one,', cue: 'brand' }, { t: 'brand new.', big: true, hl: HL.twist, cue: 'brand', br: true }], size: 150 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-ombre-like.jpg', dupes: 'screens/tw-ombre-ui-like.png', scrollTo: 1342, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -66,5 +66,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: 'Jean Lowe Noir, no contest.', lines: ctaLines() },
+  cta: { ...ctaCues, text: 'The new Shadow, no contest.', lines: ctaLines() },
 })
