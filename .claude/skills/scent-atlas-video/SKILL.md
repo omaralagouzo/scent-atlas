@@ -560,6 +560,11 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     Shadow = French Avenue) count once. `TwinWall` balances its rows (8 bottles in one row, not 7 + a lone 1). A count
     change ripples into the trial reels: a trial reusing the episode's line takes the new clip, a trial with its own
     line ("two of its eight twins") is re-recorded, and its table shows the new #2 and #3.
+  - Trials C and D (Ombre Nomade, Victory Elixir) later that day: seed a trial's `public/vo/<trial>/` from the episode's
+    clips (minus hook/reveal; C's super IS the episode's reveal clip), then `--only hook` for C, `--only hook,super` for
+    D: four reels cost six short lines. Register new letters in `Root.tsx` (its filter listed only a and b). The D
+    "find the original" grid (`findGrid`) left 9 bottles as 4 + 4 + 1; it now picks a column count with no lone bottle
+    (3 x 3).
 
 - **2026-12-12. Most-copied x5, viewer requests (Absolu Aventus, Sedley, Allure Homme Sport, Ombre Nomade, Victory Elixir).**
   - All five had enough researched twins for the format (7-12); Ombre Nomade's catalogue lists none, so all seven come from
