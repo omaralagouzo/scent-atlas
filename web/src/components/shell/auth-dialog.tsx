@@ -294,7 +294,8 @@ export function ResetPasswordDialog() {
   }
   return (
     <Dialog open={open} onOpenChange={(o) => !o && close()}>
-      <DialogContent className="sm:max-w-[400px]">
+      {/* A stray tap outside, or focus leaving for a password manager, must not throw the one-time link away. */}
+      <DialogContent className="sm:max-w-[400px]" onInteractOutside={(e) => e.preventDefault()}>
         <DialogHeader>
           <DialogTitle>Choose a new password</DialogTitle>
           <DialogDescription>This signs you out on your other devices.</DialogDescription>
