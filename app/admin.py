@@ -276,8 +276,10 @@ def make_admin_router(ctx) -> APIRouter:
 
     @router.get("/users", dependencies=[Depends(require_admin)])
     def list_users(q: str = ""):
-        rows = store.admin_people(q[:80], since=int(time.time()) - 30 * 86400)   # selects safe columns only (never the hash)
-        return {"users": [{
+        q = q[:80]
+        rows = store.admin_people(q, since=int(time.time()) - 30 * 86400)   # selects safe columns only (never the hash)
+        # the list stops at the newest 1000; total and matched are real counts, so the page can say how many there are
+        return {"total": store.count_users(), "matched": store.admin_people_count(q) if q.strip() else None, "users": [{
             "id": u["id"], "username": u["username"], "email": u["email"], **social_api.name_fields(u),
             "created_at": u["created_at"], "last_login_at": u["last_login_at"],
             "last_seen_at": max((t for t in (u["last_view"], u["last_session"], u["last_login_at"]) if t), default=None),
