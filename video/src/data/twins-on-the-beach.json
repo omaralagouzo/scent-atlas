@@ -1,0 +1,213 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 66060,
+  "name": "On The Beach",
+  "brand": "Louis Vuitton",
+  "year": 2021,
+  "gender": "unisex",
+  "votes": 1470
+ },
+ "gender_rank": 912,
+ "twins": 9,
+ "twin_houses": 9,
+ "twin_countries": 4,
+ "by_country": {
+  "USA": 3,
+  "Australia": 2,
+  "UAE": 1,
+  "UK": 1
+ },
+ "first_twin_year": 2021,
+ "per_year": {
+  "2021": 1,
+  "2024": 2
+ },
+ "copied_rank": 108,
+ "more_copied": 107,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 114440,
+  "name": "Santorini Beaches",
+  "brand": "Volaré",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 54,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 114440,
+   "name": "Santorini Beaches",
+   "brand": "Volaré",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 54,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 85658,
+   "name": "#BeachVibes",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "votes": 5,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-asten-luxe-vision-by-the-seashore",
+   "name": "By The Seashore",
+   "brand": "ASTEN",
+   "country": null,
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-sandy-shores",
+   "name": "Sandy Shores",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alexandria-fragrances-love-on-the-beach",
+   "name": "Love on the Beach",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-yuzu-hillside",
+   "name": "Yuzu Hillside",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-perfume-parlour-sunbathing-0012",
+   "name": "Sunbathing",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-palermo-perfumes-inspired-on-the-beach",
+   "name": "On The Beach impression",
+   "brand": "Palermo Perfumes",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-gold-star-fragrances-otb",
+   "name": "OTB#",
+   "brand": "Gold Star Fragrances",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  114440,
+  85658,
+  "x-asten-luxe-vision-by-the-seashore"
+ ]
+}

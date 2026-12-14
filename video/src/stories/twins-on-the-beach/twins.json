@@ -1,0 +1,100 @@
+{
+ "from": "on-the-beach-use.json",
+ "twins": [
+  {
+   "id": 114440,
+   "name": "Santorini Beaches",
+   "brand": "Volaré",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.114440.jpg",
+   "source": "https://www.tiktok.com/@noseyourscent/video/7403093509361650990"
+  },
+  {
+   "id": 85658,
+   "name": "#BeachVibes",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/beachvibes-front-revamp-2026_f1ac9339-e7d7-4ee8-9510-37c7da84b4aa.webp?v=1772205718",
+   "source": "https://theduabrand.com/products/beachvibes"
+  },
+  {
+   "id": "x-asten-luxe-vision-by-the-seashore",
+   "name": "By The Seashore",
+   "brand": "ASTEN",
+   "country": null,
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.123321.jpg",
+   "source": "https://pickmyclone.com/fragrance/louis-vuitton-on-the-beach"
+  },
+  {
+   "id": "x-bujairami-sandy-shores",
+   "name": "Sandy Shores",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/sandy-shores-fond-alb.png?v=1787946048",
+   "source": "https://bujairami.com.au/products/sea-of-emotions-inspired-louis-vuitton-by-on-the-beach"
+  },
+  {
+   "id": "x-alexandria-fragrances-love-on-the-beach",
+   "name": "Love on the Beach",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0161/0301/4448/files/love-on-the-beach-inspired-by-on-the-beach-lv527804761-1862412.png?v=1784435911",
+   "source": "https://alexandriafragrances.com/products/love-on-the-beach-inspired-by-on-the-beach-louis-vuitton"
+  },
+  {
+   "id": "x-ca-perfume-yuzu-hillside",
+   "name": "Yuzu Hillside",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/yuzu-hillside-citrus-aromatic-perfume-100ml-lv-on-the-beach-dupe.jpg?v=1795080715",
+   "source": "https://caperfume.com/products/yuzu-hillside-fragrance"
+  },
+  {
+   "id": "x-perfume-parlour-sunbathing-0012",
+   "name": "Sunbathing",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0769/1737/5254/files/Sunbathing_fa03a721-1b01-48f1-a199-c25c083b8b13.png?v=1711566456",
+   "source": "https://perfume-parlour.co.uk/products/sunbathing-0012"
+  },
+  {
+   "id": "x-palermo-perfumes-inspired-on-the-beach",
+   "name": "On The Beach impression",
+   "brand": "Palermo Perfumes",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0580/2498/4782/files/Mens_Shade_2_64c0d74a-f9f3-4870-8385-782f0179f77f.png?v=1769751594",
+   "source": "https://palermoperfumes.com.au/products/inspired-on-the-beach-louis-vuitton-mens-713"
+  },
+  {
+   "id": "x-gold-star-fragrances-otb",
+   "name": "OTB#",
+   "brand": "Gold Star Fragrances",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0949/4662/3807/files/1oz_OTB_InspiredbyOnTheBeachbyLouisVuitton_UN.webp?v=1791084229",
+   "source": "https://www.goldstarfragrances.com/products/otb-inspired-by-on-the-beach-by-louis-vuitton-un"
+  }
+ ],
+ "top3": [
+  114440,
+  85658,
+  "x-asten-luxe-vision-by-the-seashore"
+ ]
+}

@@ -25,8 +25,8 @@ export const beats = twinsBeats({
     // beat: first
     { id: 'first', framed: true,
       shots: [
-        { src: I('lineup'), when: { at: 0 }, focus: ['50% 55%', '50% 55%'], zoom: [1.0, 1.04] },
-        { src: I('lineup'), when: { cue: 'first', offset: -6 }, focus: ['14% 55%', '14% 55%'], zoom: [2.3, 2.45] },
+        { src: I('lineup'), when: { at: 0 }, contain: true, fill: '#fff', zoom: [1.0, 1.03] },
+        { src: I('lineup'), when: { cue: 'first', offset: -6 }, focus: ['8% 55%', '9% 55%'], zoom: [1.3, 1.4] },
       ],
       pills: [{ text: '7 perfumes, September 2016', when: { cue: 'seven' } }, { text: "LV's first in ~70 years", when: { cue: 'seventy' } }],
       lines: [
