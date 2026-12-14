@@ -540,7 +540,8 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 ## 12. Lessons log (newest first; add an entry every video)
 
 - **2026-12-13/14. The Louis Vuitton line: LV Lovers, Pacific Chill, Afternoon Swim, Attrape-Rêves, L'Immensité, Symphony,
-  City of Stars, Météore, Stellar Times (Most Copied #25-33) and the Fragrance Story pilot (Heures d'Absence).**
+  City of Stars, Météore, Stellar Times, Moon Tale, Rain Tea, Spell On You, eLVes, Rose des Vents, On The Beach,
+  California Dream, Les Sables Roses (Most Copied #25-41) and the Fragrance Story pilot (Heures d'Absence).**
   - Owner brief: every LV fragrance (except Imagination and Ombre Nomade) gets a video. 5+ counted twins = Most Copied;
     fewer = a new fragrance-focused format, **one pilot first, published, then stop for approval** before making the rest.
     The census (`video/research/lv-line.md`) counts a twin only for a named spray house with an "inspired by" page or
@@ -584,6 +585,22 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     still) when our `notes/` photo reads wrong for the line ("blood orange" ≠ a plain orange).
   - Cut-outs with a box behind the bottle (French Avenue Lumière Elle, a retailer watermark on the box): crop to the
     rows above the box edge (find it from the alpha profile), then update `cuts.json`.
+  - #34-41 (one series, one template, so the voice was the cost): the app and CTA lines are word-for-word the same in
+    every episode, so their mp3s and manifest entries are copied from the last episode and only the new beats are
+    recorded (`voiceover.mts --only hook,reveal,…`): about 650-800 characters an episode.
+  - A myth word in a twin's name or brand ("Mythique", "Ethereal Myth", Mythic Essence, a sea god's name on Dua's second
+    California Dream twin) becomes "<Brand>'s version" with the printed label blurred and the twin kept off the podium;
+    a second twin from the same house with such a name is simply left out. Twins whose only name is the original's
+    ("Les Sables Roses EDP") become "<Original> impression".
+  - Landscape stills in a framed card: a lineup or packshot on white is letterboxed (`contain: true, fill: '#fff'`) and
+    then zoomed gently on the part the voice names (Rose des Vents in the 2016 lineup, the box in the California Dream
+    packshot); a photo with a central subject (the dune) can cover-crop with `focus` on the bottle.
+  - Voice: "three fifty" was heard as $3.50; say "three hundred and fifty" (or "nearly four hundred"). Big captions hold
+    until the next phrase: when a card's lead cue lands under a second after the last big word, move it to the next
+    big word's cue ("TEA STORM." held 0.6 s until the lead moved to `bottle`).
+  - Research shots with props (fruit, spices, flowers, a box, the original beside the twin) need a crop to the bottle
+    and `keepbig`; when rembg keeps only the cap of a clear bottle (divain), or flowers overlap the glass (OPUX), or the
+    file is a logo (Arum Noir), leave the twin out and lower the count, never show a broken cut-out.
 
 - **2026-12-13. Behind the Nose #6 Jaysmellys, v3 (owner: the person, not his numbers; like Top Frag v2).**
   - Personal facts came from his own videos, not press: his Q&A (why he started: "bored in life… my normal nine to

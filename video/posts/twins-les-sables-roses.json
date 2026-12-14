@@ -1,0 +1,25 @@
+{
+ "id": "twins-les-sables-roses",
+ "title": "Les Sables Roses",
+ "series": "most-copied",
+ "episode": 41,
+ "made": "2026-12-14",
+ "story": "twins-les-sables-roses",
+ "version": "v1",
+ "video": "out/twins-les-sables-roses-v1.mp4",
+ "cover": "out/covers/twins-les-sables-roses.jpg",
+ "hook": "30 perfumes, all trying to smell like this one rose and oud bottle.",
+ "caption": "30 perfumes, all trying to smell like this one rose and oud bottle. It's Louis Vuitton's Les Sables Roses: 30 twins, from 29 houses, in 7 countries.\n\nThe name means the pink sands. And it launched in Dubai first, at The Dubai Mall, in April 2019. Jacques Cavallier set rose over oud, and the rose is a memory: his mother put rose water on his face every morning. The oud? Louis Vuitton says it's the world's biggest buyer of oud for perfume.\n\nNumber three: Zara's Fashionably London, from a TikTok with 150,000 views. Number two: Emir's Arena, about $26. And number one: Bujairami's Breathless, about $40, against nearly $400. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the dune campaign still)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which twin do you think smells closest?",
+ "extra": {
+  "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 35 twins found, 30 shown from 29 houses in 7 countries (Spain, Australia, Germany, UK, USA, UAE, France). Left out: two with no photo and three with unusable photos (OPUX, divain, Similar Parfum). 'The pink sands' (LV copy). Launched first in the Middle East, 18 April 2019, at Louis Vuitton in The Dubai Mall (Mojeh). Cavallier: 'my mother would apply rose water on my face when I was a child every morning' (Mojeh). LV says it is the world's leading buyer of oud for perfumery (brand claim, WWD 2026). No LV TikTok for this one: the dune still is LV's campaign image via Harper's Bazaar Arabia. Podium = research top 3: Bujairami Breathless (maker: 'Inspired by Les Sables Roses', A$60 vs ~$395), Emir Lueur d'Espoir Arena (~$26, two YouTube dupe reviews), Zara N°04 Fashionably London (a 152.7K-view TikTok)."
+ },
+ "notes": "v1 (2026-12-14). Peaks: the pink sands launched in Dubai first (LV's dune still), rose over oud and his mother's rose water, LV's claim to be the world's biggest oud buyer for perfume. Podium Breathless, Lueur d'Espoir Arena, Fashionably London; the other 27 tiny above it."
+}
