@@ -1,0 +1,25 @@
+{
+ "id": "frag-le-jour-se-leve",
+ "title": "Le Jour se Lève",
+ "series": "frag-story",
+ "episode": 20,
+ "made": "2026-12-14",
+ "story": "frag-le-jour-se-leve",
+ "version": "v1",
+ "video": "out/frag-le-jour-se-leve-v1.mp4",
+ "cover": "out/covers/frag-le-jour-se-leve.jpg",
+ "hook": "Le Jour se Lève. Louis Vuitton wanted to bottle a sunrise. But you can't put sunlight in a bottle. So what did he use instead?",
+ "caption": "Le Jour se Lève. Louis Vuitton wanted to bottle a sunrise. But you can't put sunlight in a bottle. So what did he use instead?\n\nLe Jour se Lève means the day rises. He wanted the first light of morning, right before a departure. Louis Vuitton launched seven perfumes at once. Two years later, this was number eight. Its jasmine is sambac, from China: the same jasmine that scents green tea across Asia.\n\nMandarin and blackcurrant on top, sambac jasmine at the heart, and soft musks at the base. Two houses have copied it: Bujairami, and CA Perfume.\n\nHis sunlight is a mandarin. In his words: the optimism of its flesh, the freshness of its zest, and the flower of the tree, all in one fruit. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite perfume for the morning.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's your favourite perfume for the morning?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). 'Short of capturing the sun's glistening rays… the next best ingredient' (Tatler, Mar 2018); the mandarin quote is the perfumer's own (A&E / Tatler, Jan 2018). The eighth women's scent, two years after the 2016 launch of seven (press 2018). Sambac jasmine, 'the same variety used for green teas in Asia'. Twins: Bujairami The Day Rises, CA Perfume Le Jour S'Eveille."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}

@@ -237,6 +237,18 @@ export const COVERS: Record<string, CoverProps> = {
     kicker: 'Louis Vuitton wanted a sunrise', headline: "but you can't bottle\n*sunlight*", disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 48305, h: 820, floor: 1630 },
   },
+  'frag-dancing-blossom': {
+    kicker: 'Four flowers in one perfume', headline: 'and one of them\n*smells like a fruit*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 68358, h: 820, floor: 1630 },
+  },
+  'frag-cosmic-cloud': {
+    kicker: 'No sugar in its notes', headline: 'so why does it\n*smell sweet?*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 68355, h: 820, floor: 1630 },
+  },
+  'frag-rhapsody': {
+    kicker: 'Rhapsody belongs to a family', headline: 'named after\n*an island*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 68359, h: 820, floor: 1630 },
+  },
   'frag-dans-la-peau': {
     kicker: 'Real Louis Vuitton leather inside', headline: 'how do you put\n*a bag in a bottle?*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 40500, h: 820, floor: 1630 },

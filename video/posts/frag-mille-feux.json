@@ -1,0 +1,25 @@
+{
+ "id": "frag-mille-feux",
+ "title": "Mille Feux",
+ "series": "frag-story",
+ "episode": 19,
+ "made": "2026-12-14",
+ "story": "frag-mille-feux",
+ "version": "v1",
+ "video": "out/frag-mille-feux-v1.mp4",
+ "cover": "out/covers/frag-mille-feux.jpg",
+ "hook": "Mille Feux. A Louis Vuitton leather perfume, with a raspberry on top. So why is there fruit in a leather perfume?",
+ "caption": "Mille Feux. A Louis Vuitton leather perfume, with a raspberry on top. So why is there fruit in a leather perfume?\n\nMille Feux means a thousand lights. Louis Vuitton calls it an ode to light: a golden ray, a starlit sky, fireworks. And the leather is real: the same leather infusion as Dans la Peau, made from the house's own leather. The flower is osmanthus from China, extracted right after picking. Louis Vuitton says it smells of apricot.\n\nRaspberry on top, osmanthus, iris and saffron at the heart, and leather at the base. Two houses have copied it: Bujairami, and HK Perfumes.\n\nThe answer is a handbag. He watched a craftsman make a red Capucines bag. Not sure about red flowers, he reached for a red fruit: raspberry. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the colour you'd turn into a perfume.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which colour would you turn into a perfume?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). The red Capucines bag and raspberry in place of red flowers are the perfumer's own words (Buro 24/7, 2017); same leather infusion as Dans la Peau (Cavallier). LV: 'an ode to light'; osmanthus from China, extracted right after picking, apricot scent (LV). Twins: Bujairami Fashionista, HK Perfumes Phenomenal."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}
