@@ -1,0 +1,130 @@
+{
+ "from": "city-of-stars-use.json",
+ "twins": [
+  {
+   "id": 124584,
+   "name": "Houdini",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Blue_a8d3413b-5f99-48e7-8773-f0bf216e8a44.jpg?v=1779054458",
+   "source": "https://bujairami.com.au/products/houdini-inspired-by-city-of-stars-louis-vuitton"
+  },
+  {
+   "id": "x-velixir-cos",
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.127608.jpg",
+   "source": "https://www.tiktok.com/@tygartate/video/7691029127268142354"
+  },
+  {
+   "id": "x-volare-golden-hour",
+   "name": "Golden Hour",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/15816.jpg?v=1771065569",
+   "source": "https://arabicparfums.com/en/products/golden-hour-volare-100ml"
+  },
+  {
+   "id": "x-bujairami-stellar",
+   "name": "Stellar",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-6_185c08f0-dc48-4518-b9db-d0739c7069c2.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/stellar-inspired-by-city-of-stars-by-louis-vuitton"
+  },
+  {
+   "id": "x-jo-milano-paris-game-of-spades-all-in",
+   "name": "Game of Spades All In",
+   "brand": "Jo Milano",
+   "country": "UK",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0635/1182/2505/files/GOSAllIn.jpg?v=1769299431",
+   "source": "https://www.tiktok.com/@seductiveexcellence/video/7602129909246479629"
+  },
+  {
+   "id": "x-khadlaj-perfumes-onyx-galaxy",
+   "name": "Onyx Galaxy",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0014/6086/3022/files/onyx_galaxy_khadlaj-private-blends-australia.jpg?v=1795479855",
+   "source": "https://www.chaosfragrances.com/blogs/fragrance-guides/khadlaj-onyx-galaxy-review"
+  },
+  {
+   "id": "x-lucianno-star-dust",
+   "name": "Star Dust",
+   "brand": "Lucianno",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0215/6845/4756/files/luciannostardust-man.jpg?v=1775844259",
+   "source": "https://fragflex.com/products/luciannostardust-man"
+  },
+  {
+   "id": 119712,
+   "name": "Starlight",
+   "brand": "MAD Parfumeur",
+   "country": null,
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfume_social/eb/ebbfe7-starlight-mad-parfumeur_1200.jpg?format=jpg&quality=90",
+   "source": "https://www.parfumo.com/Perfumes/mad-parfumeur/starlight"
+  },
+  {
+   "id": "x-alt-fragrances-starlit-city",
+   "name": "Starlit City",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/Starlit_City_425.png?v=1762182090",
+   "source": "https://altfragrances.com/products/starlit-city"
+  },
+  {
+   "id": 85934,
+   "name": "City of Dua",
+   "brand": "Dua Fragrances",
+   "country": "USA",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/city-of-dua-revamp-front-2026_fcaa3bf6-0cc9-4fc3-9a73-698482f160b2.webp?v=1772205085",
+   "source": "https://theduabrand.com/products/city-of-dua"
+  },
+  {
+   "id": "x-alexandria-fragrances-city-of-angels",
+   "name": "City of Angels",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0161/0301/4448/files/city-of-angels-inspired-by-lv-louis-vuitton-city-of-stars556178632-8378186.png?v=1784830285",
+   "source": "https://alexandria-fragrances.com/products/city-of-angels-inspired-by-louis-vuitton-city-of-stars"
+  },
+  {
+   "id": "x-hkperfumes-canyon",
+   "name": "Canyon",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Canyon-Inspired-By-City-of-Stars-Inspired-By-City-Of-Stars-1364526211.jpg?v=1755151613",
+   "source": "https://www.hkperfumes.com/products/canyon-inspired-by-city-of-stars-1"
+  }
+ ],
+ "top3": [
+  124584,
+  "x-velixir-cos",
+  "x-volare-golden-hour"
+ ]
+}

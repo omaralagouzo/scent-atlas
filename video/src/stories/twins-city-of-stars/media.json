@@ -1,0 +1,11 @@
+{
+ "_doc": "Media for this episode (LV line, 2026-12-14): Louis Vuitton's 2026 road-trip film and its 2024 Ocean BLVD animation (windows with no people and no overlay; the CITY OF STARS marquee is a sign in the scene; avoid 1.46-6.37 of the animation, illustrated people). Stills in public/img/twins-city-of-stars/ (not committed): Alex Israel's painting and the launch-rooftop trunk (LV via Whitewall).",
+ "clips": [
+  {"id": "boulevard", "url": "https://www.tiktok.com/@louisvuitton/video/7674164581182213408", "start": 0.0, "dur": 1.1, "stretch": 2.6, "credit": "@louisvuitton"},
+  {"id": "hills", "url": "https://www.tiktok.com/@louisvuitton/video/7674164581182213408", "start": 2.2, "dur": 2.0, "stretch": 3.0, "credit": "@louisvuitton"},
+  {"id": "carpet", "url": "https://www.tiktok.com/@louisvuitton/video/7674164581182213408", "start": 4.28, "dur": 0.85, "stretch": 2.6, "credit": "@louisvuitton"},
+  {"id": "marquee", "url": "https://www.tiktok.com/@louisvuitton/video/7398473983475158305", "start": 6.4, "dur": 2.7, "credit": "@louisvuitton"},
+  {"id": "stage", "url": "https://www.tiktok.com/@louisvuitton/video/7398473983475158305", "start": 9.2, "dur": 2.8, "credit": "@louisvuitton"}
+ ],
+ "images": []
+}

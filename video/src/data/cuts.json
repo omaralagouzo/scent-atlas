@@ -571,9 +571,17 @@
 431,
 711
 ],
+"119252": [
+621,
+943
+],
 "119273": [
 706,
 1301
+],
+"119712": [
+570,
+1232
 ],
 "119721": [
 628,
@@ -630,6 +638,10 @@
 "121374": [
 837,
 2380
+],
+"121554": [
+351,
+836
 ],
 "121556": [
 367,
@@ -698,6 +710,10 @@
 "124581": [
 1337,
 2616
+],
+"124584": [
+1179,
+2072
 ],
 "126071": [
 424,
@@ -2119,9 +2135,17 @@
 561,
 1552
 ],
+"85690": [
+561,
+1552
+],
 "85913": [
 383,
 1053
+],
+"85934": [
+561,
+1551
 ],
 "86": [
 420,
@@ -2338,6 +2362,10 @@
 "92629": [
 547,
 1154
+],
+"92852": [
+445,
+1102
 ],
 "92987": [
 384,
@@ -2719,6 +2747,10 @@
 1426,
 1830
 ],
+"x-alexandria-fragrances-city-of-angels": [
+834,
+1365
+],
 "x-alexandria-fragrances-dream-catcher": [
 946,
 1478
@@ -2734,6 +2766,10 @@
 "x-alexandria-fragrances-orchestra": [
 833,
 1364
+],
+"x-alt-fragrances-asteroid": [
+321,
+667
 ],
 "x-alt-fragrances-crescendo": [
 320,
@@ -2763,6 +2799,10 @@
 325,
 670
 ],
+"x-alt-fragrances-starlit-city": [
+321,
+667
+],
 "x-ard-al-zaafaran-imagination-privee-couture-collection": [
 742,
 1177
@@ -2783,6 +2823,10 @@
 630,
 923
 ],
+"x-bujairami-astro": [
+767,
+1415
+],
 "x-bujairami-dreamy-escape": [
 766,
 1437
@@ -2798,6 +2842,14 @@
 "x-bujairami-night-out": [
 768,
 1781
+],
+"x-bujairami-rizz": [
+499,
+1437
+],
+"x-bujairami-stellar": [
+767,
+1415
 ],
 "x-bujairami-very-demure": [
 765,
@@ -2817,6 +2869,10 @@
 ],
 "x-ca-perfume-garden-terrace": [
 856,
+1436
+],
+"x-ca-perfume-golden-peel": [
+855,
 1436
 ],
 "x-ca-perfume-grapefruit-glass": [
@@ -2891,9 +2947,17 @@
 454,
 827
 ],
+"x-hkperfumes-canyon": [
+1091,
+1994
+],
 "x-j-del-pozo-halloween-halloween-man": [
 587,
 1128
+],
+"x-jo-milano-paris-game-of-spades-all-in": [
+441,
+1044
 ],
 "x-jo-milano-paris-game-of-spades-bonus-parfum": [
 437,
@@ -2902,6 +2966,10 @@
 "x-khadlaj-epoque-artistique": [
 263,
 447
+],
+"x-khadlaj-perfumes-onyx-galaxy": [
+525,
+1372
 ],
 "x-khalis-suspiro-abra-pure": [
 260,
@@ -2915,6 +2983,14 @@
 239,
 629
 ],
+"x-lucianno-cosmic-rock": [
+654,
+1538
+],
+"x-lucianno-star-dust": [
+662,
+1522
+],
 "x-lunar-co-sedlair-formerly-medley": [
 761,
 1053
@@ -2927,6 +3003,10 @@
 793,
 905
 ],
+"x-maison-des-parfums-mirabilia": [
+781,
+993
+],
 "x-mijou-fragrances-scent-8": [
 395,
 714
@@ -2934,6 +3014,10 @@
 "x-missoni-wave": [
 1240,
 2047
+],
+"x-mod-fragrances-lumiere": [
+1036,
+2702
 ],
 "x-montagne-parfums-afternoon-dive": [
 548,
@@ -2962,6 +3046,10 @@
 "x-montagne-parfums-luvrs": [
 548,
 1362
+],
+"x-montagne-parfums-meteorite": [
+483,
+1200
 ],
 "x-my-perfumes-mpf-wicked-elixir": [
 258,
@@ -3035,6 +3123,14 @@
 494,
 1068
 ],
+"x-velixir-cos": [
+390,
+838
+],
+"x-velixir-met": [
+390,
+838
+],
 "x-velixir-sy": [
 689,
 1480
@@ -3054,6 +3150,10 @@
 "x-volare-amazon-rainfall": [
 326,
 746
+],
+"x-volare-golden-hour": [
+347,
+758
 ],
 "x-yom-layl-dream-litchi": [
 675,

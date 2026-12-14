@@ -1,0 +1,256 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 62251,
+  "name": "Météore",
+  "brand": "Louis Vuitton",
+  "year": 2020,
+  "gender": "men",
+  "votes": 3304
+ },
+ "gender_rank": 300,
+ "twins": 13,
+ "twin_houses": 12,
+ "twin_countries": 4,
+ "by_country": {
+  "USA": 5,
+  "UAE": 2,
+  "Australia": 2,
+  "Indonesia": 1
+ },
+ "first_twin_year": 2021,
+ "per_year": {
+  "2021": 1,
+  "2023": 1,
+  "2024": 1,
+  "2025": 2,
+  "2026": 2
+ },
+ "copied_rank": 63,
+ "more_copied": 62,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 119252,
+  "name": "Shiyaaka Snow",
+  "brand": "Khadlaj Perfumes",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 1240,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 119252,
+   "name": "Shiyaaka Snow",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 1240,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 121554,
+   "name": "Game of Spades Double Bonus",
+   "brand": "Jo Milano Paris",
+   "country": null,
+   "year": 2025,
+   "votes": 141,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 92852,
+   "name": "Le Meteore",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2023,
+   "votes": 20,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 85690,
+   "name": "#TheMeteore",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "votes": 17,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-maison-des-parfums-mirabilia",
+   "name": "Mirabilia",
+   "brand": "Maison des Parfums",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-velixir-met",
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-rizz",
+   "name": "Rizz",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-montagne-parfums-meteorite",
+   "name": "Meteorite",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-lucianno-cosmic-rock",
+   "name": "Cosmic Rock",
+   "brand": "Lucianno",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alt-fragrances-asteroid",
+   "name": "Asteroid",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-mod-fragrances-lumiere",
+   "name": "Lumière",
+   "brand": "Môd Fragrances",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-astro",
+   "name": "Astro",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-golden-peel",
+   "name": "Golden Peel",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  119252,
+  "x-maison-des-parfums-mirabilia",
+  "x-velixir-met"
+ ]
+}
