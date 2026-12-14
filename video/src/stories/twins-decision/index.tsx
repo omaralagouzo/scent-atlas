@@ -29,7 +29,7 @@ export const beats = twinsBeats({
     { id: 'summit', framed: true,
       shots: [
         { src: I('amouage-jabal-shams-juniper-tree'), when: { at: 0 }, zoom: [1.0, 1.08] },
-        { src: I('amouage-decision-existence-on-juniper-wood'), when: { cue: 'twisted', offset: -3 }, zoom: [1.0, 1.06] },
+        { src: I('amouage-jabal-shams-juniper-tree'), when: { cue: 'twisted', offset: -3 }, focus: ['45% 40%', '45% 38%'], zoom: [1.45, 1.55] },
       ],
       pills: [{ text: 'Jebel Shams, Oman', when: { cue: 'Jebel' } }],
       lines: [

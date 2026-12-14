@@ -539,6 +539,30 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-14. The Amouage + Byredo run: Fragrance Story #29-32 (Sunshine, Honour, Memoir, Epic) and Most Copied #42-49
+  (Guidance, Outlands, Reflection Man, Interlude Man, Decision, Jubilation XXV, Mojave Ghost, Bal d'Afrique).**
+  - The split rule from the request: 5+ *confirmed* twins makes a Most Copied episode, fewer a Fragrance Story. Count
+    after research, not before: Jubilation XXV moved to Most Copied when research confirmed 6. Tell the requester when a
+    title changes format.
+  - Most Copied prep for research-only twins (not in the catalogue): a confirmed-only copy of the research, then
+    `twins_curate`, copy local twin photos to `public/img/p/x-*.jpg`, `fetch_assets --story twins-<slug>`
+    (`TWIN_EPISODES` entry first), then `cutout.py`. Drop a twin whose only photo shows the wrong bottle (an Absolu,
+    another line) rather than show a wrong product.
+  - Twins episodes need their app crops too: `public/screens/<prefix>-ui-like.png` = the like capture cropped at the
+    first card row (y = (top − 14) × 2.5, 880 px tall); `scrollTo` = top − 250.
+  - Religious words hide on labels, not only in names: CA Perfume's Jubilation twin carries a church word, so its label
+    text is masked on the cutout, its name is shown as its number, and it stays off the podium (rule 2).
+  - Peak photos must show *this* perfume: Amouage's newer Reflection Man photo has gold-tinted juice that doesn't match
+    the clear hero bottle (use the classic bottle on the stage colour), and a Decision press shot paired it with another
+    Amouage bottle (swapped for the juniper tree). Look for second products in every press still.
+  - A pill under a framed photo stays for the whole beat: when the shot changes, hand over to a second pill at the
+    new cue ("Australian sandalwood" -> "French oak barrels"), or the label contradicts the photo.
+  - Cover headlines must not spoil the loop's answer (Honour's opera): keep the answer for the video.
+  - Whisper hears French perfumer names loosely ("Lucas, you're Zach" for Sieuzac) and drops "Number three:" from
+    podium lines; re-read with `wh.py` without a prompt before re-taking. Non-rhotic "Barley" reads "Bali": fine.
+  - A Fragrance Story render queue (`rq.sh`) adds the `frag-` prefix itself: pass bare slugs, or the render fails on
+    `frag-frag-…`. Twins renders go straight to `render.mjs`, two lanes started 75 s apart.
+
 - **2026-12-14. Fragrance Story: the LV run of 24 (episodes #5-#28, the `frag` template, Studio only).**
   - Owner on the four pilots: "They're great"; then all 24 remaining LV perfumes, each under a minute (~55 s or less).
     A video runs the voice total (app line included) plus ~4-5 s, so keep a story's voice at ~50 s or less; cut a line
