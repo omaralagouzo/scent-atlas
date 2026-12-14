@@ -539,6 +539,29 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-14. Fragrance Story: the LV run of 24 (episodes #5-#28, the `frag` template, Studio only).**
+  - Owner on the four pilots: "They're great"; then all 24 remaining LV perfumes, each under a minute (~55 s or less).
+    A video runs the voice total (app line included) plus ~4-5 s, so keep a story's voice at ~50 s or less; cut a line
+    that repeats the hook (Étoile Filante's "first revelation" repeated "first smelled at eleven" and went).
+  - Batch habits that worked: one shared app line (`app.mp3` copied from `frag-contre-moi`, seeded into each manifest
+    before recording the rest), Whisper on every line, `cuecheck`, then a render queue two at a time. Read the render
+    log's time against the last edit: a "still broken" render was an old file from before the fix.
+  - Every peak needs something on stage from frame 0: a studio peak whose bottles drop on their words left an empty
+    stage; stand the first bottle `{ at: 0 }`.
+  - Two big caption lines in one card collided on long phrases: one big phrase per card, a small lead-in.
+  - Film stills can carry burned-in captions ("…ITON" of "LOUIS VUITTON" at the crop edge): crop the source and move the
+    focus; check every still at its crop on the 1-fps sheet.
+  - Transparent product PNGs imported onto black: lay them on the stage colour (250,247,242) before saving as JPG.
+    Twin photos with props (a box, fruit, wood chips, a tube) need a crop of the source before `cutout.py`, or
+    keep-largest-blob after it.
+  - A twin whose name is a deity name (Velixir's twins of Ink Mark and Cœur Battant) is said only as "Velixir's version"
+    and its bottle is not on stage (rule 2); the row shows the others plus a "+ one more" pill.
+  - Cover kicker pattern: a lead-in line + a twist headline with the hook's question ("Louis Vuitton took over the
+    Louvre" / "and turned it *into what?*").
+  - Covers renders (`covers.mjs`) leave a webpack bundle in `/tmp` each run; with renders in parallel the disk filled
+    once (EPIPE). Clear `/tmp/remotion-webpack-bundle-*` between batches.
+  - A clip with a hot true peak (-0.2 dBTP) is re-mastered audio-only (`loudnorm TP=-1.5`, video copied).
+
 - **2026-12-14. Fragrance Story #2-4: Myriad, Cactus Garden, Dans la Peau** (the format pilot wasn't enough to judge, so three
   more in its style and length, Studio only, the other 24 held).
   - Pick a review set for contrast: the costliest story with real brand video (Myriad: LV's own TikToks), a
