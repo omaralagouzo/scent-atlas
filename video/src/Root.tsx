@@ -43,6 +43,8 @@ import { beats as twinsSymphony } from './stories/twins-symphony'
 import { beats as twinsCityOfStars } from './stories/twins-city-of-stars'
 import { beats as twinsMeteore } from './stories/twins-meteore'
 import { beats as twinsStellarTimes } from './stories/twins-stellar-times'
+import { beats as twinsMoonTale } from './stories/twins-moon-tale'
+import { beats as twinsRainTea } from './stories/twins-rain-tea'
 import { beats as twinsVictoryElixir } from './stories/twins-victory-elixir'
 import { beats as twinsMyslf } from './stories/twins-myslf'
 import { beats as twinsErbaPura } from './stories/twins-erba-pura'
@@ -162,6 +164,8 @@ export function Root() {
       {storyComposition('twins-city-of-stars', twinsCityOfStars)}
       {storyComposition('twins-meteore', twinsMeteore)}
       {storyComposition('twins-stellar-times', twinsStellarTimes)}
+      {storyComposition('twins-moon-tale', twinsMoonTale)}
+      {storyComposition('twins-rain-tea', twinsRainTea)}
       {storyComposition('twins-victory-elixir', twinsVictoryElixir)}
       {storyComposition('twins-myslf', twinsMyslf)}
       {storyComposition('twins-erba-pura', twinsErbaPura)}

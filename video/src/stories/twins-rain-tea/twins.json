@@ -1,0 +1,170 @@
+{
+ "from": "rain-tea-use.json",
+ "twins": [
+  {
+   "id": "x-velixir-rt",
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0775/1063/9854/files/velixirharmonia_92e9fd32-fbeb-4dfd-920d-a354a27a0f76.png?v=1785380800",
+   "source": "https://www.youtube.com/watch?v=Jw-umP1PuLU"
+  },
+  {
+   "id": "x-volare-rain-treasure",
+   "name": "Rain Treasure",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/rain-treasure-volar-fond-alb.png?v=1790013615",
+   "source": "https://www.youtube.com/watch?v=TYQywPTlRb8"
+  },
+  {
+   "id": "x-bujairami-tea-splash",
+   "name": "Tea Splash",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/tea-splash-fond-alb.png?v=1784313457",
+   "source": "https://bujairami.com.au/products/tea-splash-inspired-by-rain-tea-louis-vuitton"
+  },
+  {
+   "id": "x-alexandria-fragrances-tea-rainfall",
+   "name": "Tea Rainfall",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/100ML_1c4780bb-4204-49cd-8b4a-3ec2b2065e27.jpg?v=1765518217",
+   "source": "https://alexandriafragrances.com/products/tea-rainfall"
+  },
+  {
+   "id": 141526,
+   "name": "Tea in the Rain",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/tea-in-the-rain-front-revamp-2026_0208e406-a1cb-4d71-8715-775b351d04a7.webp?v=1772202287",
+   "source": "https://theduabrand.com/products/tea-in-the-rain"
+  },
+  {
+   "id": "x-mod-fragrances-drizzling-tea",
+   "name": "Drizzling Tea",
+   "brand": "Mod Fragrances",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0728/9631/5713/files/Drizzling_Tea_MOD_Fragrances_Perfume_Bottle_MainImage.jpg?v=1780391734",
+   "source": "https://modfragrances.com/products/drizzling-tea"
+  },
+  {
+   "id": "x-yom-layl-yu-cha",
+   "name": "Yu Cha",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-26-100ml-front_1d971d7b-b9b0-48fe-87c6-b3fb2c9db508.jpg?v=1705197840",
+   "source": "https://yomlayl.com/products/yu-cha"
+  },
+  {
+   "id": "x-divain-divain-1313",
+   "name": "divain.1313",
+   "brand": "divain.",
+   "country": "Spain",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0758/4015/9943/files/divain-1313-en.webp?v=1789764398",
+   "source": "https://divainparfums.co.uk/products/divain-1313"
+  },
+  {
+   "id": "x-az-perfumes-lunethea-n41",
+   "name": "Lunethea N°41",
+   "brand": "AZ Perfumes",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0716/8770/0705/files/lunethea-041_final_63f571ba-6a5b-4981-bb84-4b5cf259d532.webp?v=1741432422",
+   "source": "https://azperfumes.co/products/lunethea-n-41"
+  },
+  {
+   "id": "x-hk-perfumes-arctic-flow",
+   "name": "Arctic Flow",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Arctic-Flow-Inspired-by-Rain-Tea-Louis-Vuitton-Inspired-by-LouisVuitton-1374008276.png?v=1776441862",
+   "source": "https://www.hkperfumes.com/products/arctic-flow-inspired-by-rain-tea-louis-vuitton"
+  },
+  {
+   "id": "x-banadir-fragrance-banadir-128",
+   "name": "Banadir 128",
+   "brand": "Banadir Fragrance",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0775/1063/9854/files/3EF9CC1E-2C10-48F2-B095-D8E748EB97A6.jpg?v=1794501373",
+   "source": "https://decantified.com/products/banadir-128-by-banadir-fragrance-sample-decant"
+  },
+  {
+   "id": "x-amir-scent-bar-rain-tea",
+   "name": "Rain Tea",
+   "brand": "Amir Scent Bar",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0873/0601/0909/files/AmirScentBar-Main-Bottle-100ml-2026.png?v=1793104418",
+   "source": "https://amirscentbar.com/products/rain-tea"
+  },
+  {
+   "id": "x-the-dupe-spot-523",
+   "name": "#523",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0574/1841/6333/files/Ombre-Nomade-by-Louis-Vuitton-dupe-100ml-new1.jpg?v=1779933968",
+   "source": "https://www.thedupespot.com.au/products/our-duplication-of-rain-tea-by-louis-vuitton-523-eta-nov-1st"
+  },
+  {
+   "id": "x-perfume-parlour-rain-tea-essence",
+   "name": "Rain Tea Essence",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0769/1737/5254/files/Rain_Tea_Essence.webp?v=1775054905",
+   "source": "https://perfume-parlour.co.uk/products/rain-tea-essence"
+  },
+  {
+   "id": "x-ra-frego-tea-drops",
+   "name": "Tea Drops",
+   "brand": "Ra'Frego",
+   "country": "Israel",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://files.cdn-files-a.com/uploads/5232090/800_6acb5b4cdb9e0.png",
+   "source": "https://www.rafrego.co.il/store/tea-drops"
+  },
+  {
+   "id": "x-fragbar-rain-tea",
+   "name": "Rain Tea",
+   "brand": "FragBar",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/2330/3165/files/FragBar_Louis_Vuitton_Rain_Tea.png?v=1792641484",
+   "source": "https://fragbar.com/products/rain-tea"
+  }
+ ],
+ "top3": [
+  "x-velixir-rt",
+  "x-volare-rain-treasure",
+  "x-bujairami-tea-splash"
+ ]
+}

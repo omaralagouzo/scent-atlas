@@ -507,6 +507,14 @@
 993,
 1455
 ],
+"115406": [
+600,
+1440
+],
+"115408": [
+600,
+1440
+],
 "115524": [
 581,
 2076
@@ -923,6 +931,10 @@
 358,
 1015
 ],
+"138914": [
+612,
+1507
+],
 "139000": [
 1715,
 2688
@@ -944,6 +956,14 @@
 770
 ],
 "141169": [
+379,
+966
+],
+"141516": [
+379,
+967
+],
+"141526": [
 379,
 966
 ],
@@ -2815,6 +2835,10 @@
 661,
 1636
 ],
+"x-alexandria-fragrances-lunar-tale": [
+660,
+1636
+],
 "x-alexandria-fragrances-mi-amor": [
 660,
 1636
@@ -2822,6 +2846,10 @@
 "x-alexandria-fragrances-orchestra": [
 833,
 1364
+],
+"x-alexandria-fragrances-tea-rainfall": [
+660,
+1636
 ],
 "x-alt-fragrances-asteroid": [
 321,
@@ -2847,6 +2875,10 @@
 321,
 667
 ],
+"x-alt-fragrances-lunar-story": [
+321,
+667
+],
 "x-alt-fragrances-one-billion": [
 321,
 667
@@ -2858,6 +2890,14 @@
 "x-alt-fragrances-starlit-city": [
 321,
 667
+],
+"x-amir-scent-bar-moon-tale": [
+328,
+975
+],
+"x-amir-scent-bar-rain-tea": [
+328,
+975
 ],
 "x-ard-al-zaafaran-imagination-privee-couture-collection": [
 742,
@@ -2871,9 +2911,21 @@
 768,
 1788
 ],
+"x-az-perfumes-lunethea-n39": [
+768,
+1788
+],
+"x-az-perfumes-lunethea-n41": [
+768,
+1788
+],
 "x-azzurra-parfums-emerald-wade": [
 580,
 970
+],
+"x-banadir-fragrance-banadir-128": [
+399,
+1041
 ],
 "x-barrett-fragrances-captivation": [
 630,
@@ -2899,6 +2951,10 @@
 637,
 1200
 ],
+"x-bujairami-moon-splash": [
+413,
+982
+],
 "x-bujairami-night-out": [
 768,
 1781
@@ -2910,6 +2966,10 @@
 "x-bujairami-stellar": [
 767,
 1415
+],
+"x-bujairami-tea-splash": [
+433,
+938
 ],
 "x-bujairami-very-demure": [
 765,
@@ -2959,6 +3019,10 @@
 468,
 783
 ],
+"x-divain-divain-1313": [
+472,
+1359
+],
 "x-divain-divain-685": [
 434,
 1328
@@ -2974,6 +3038,10 @@
 "x-dua-fragrances-the-dua-brand-true-self": [
 379,
 966
+],
+"x-fragbar-rain-tea": [
+353,
+864
 ],
 "x-fragrance-world-sedley-1983-line": [
 227,
@@ -3006,6 +3074,14 @@
 "x-grandeur-elite-soaked-sun-exclusif": [
 399,
 1124
+],
+"x-hk-perfumes-arctic-flow": [
+515,
+927
+],
+"x-hk-perfumes-moon-circuit": [
+515,
+927
 ],
 "x-hk-perfumes-want-it": [
 1231,
@@ -3087,9 +3163,17 @@
 1240,
 2047
 ],
+"x-mod-fragrances-drizzling-tea": [
+723,
+1773
+],
 "x-mod-fragrances-lumiere": [
 1036,
 2702
+],
+"x-mod-fragrances-lunar-fable": [
+723,
+1773
 ],
 "x-montagne-parfums-afternoon-dive": [
 548,
@@ -3127,6 +3211,10 @@
 258,
 846
 ],
+"x-neex-pink-monsoon": [
+547,
+1013
+],
 "x-north-stag-paris-corner-trois-iii-expressions": [
 1069,
 1879
@@ -3143,9 +3231,21 @@
 255,
 576
 ],
+"x-perfume-parlour-moon-whisper": [
+1141,
+2913
+],
+"x-perfume-parlour-rain-tea-essence": [
+1096,
+2913
+],
 "x-qawafi-voyage-nova": [
 389,
 954
+],
+"x-ra-frego-tea-drops": [
+327,
+499
 ],
 "x-riiffs-exclusive-prive-gold": [
 427,
@@ -3175,6 +3275,14 @@
 587,
 1032
 ],
+"x-the-dupe-spot-523": [
+504,
+1254
+],
+"x-the-dupe-spot-524": [
+504,
+1254
+],
 "x-the-essence-vault-inspired-by-aventus-absolu-997": [
 479,
 988
@@ -3203,6 +3311,14 @@
 390,
 838
 ],
+"x-velixir-mt": [
+530,
+1133
+],
+"x-velixir-rt": [
+509,
+1093
+],
 "x-velixir-sy": [
 689,
 1480
@@ -3227,8 +3343,24 @@
 347,
 758
 ],
+"x-volare-moon-spell": [
+499,
+948
+],
+"x-volare-rain-treasure": [
+530,
+934
+],
+"x-yom-layl-dancing-moon": [
+679,
+1117
+],
 "x-yom-layl-dream-litchi": [
 675,
+1114
+],
+"x-yom-layl-yu-cha": [
+683,
 1114
 ]
 }

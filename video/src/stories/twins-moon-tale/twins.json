@@ -1,0 +1,150 @@
+{
+ "from": "moon-tale-use.json",
+ "twins": [
+  {
+   "id": "x-velixir-mt",
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0775/1063/9854/files/selenpic.png?v=1789227683",
+   "source": "https://www.tiktok.com/@niky.cu/video/7656410988958485781"
+  },
+  {
+   "id": "x-alt-fragrances-lunar-story",
+   "name": "Lunar Story",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/Lunar_Story_426.png?v=1775482365",
+   "source": "https://altfragrances.com/products/lunar-story"
+  },
+  {
+   "id": "x-bujairami-moon-splash",
+   "name": "Moon Splash",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-46.jpg?v=1776043721",
+   "source": "https://bujairami.com.au/products/moon-splash-inspired-by-moon-tale-louis-vuitton"
+  },
+  {
+   "id": 141516,
+   "name": "Chronicles of the Moon",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/chronicles-of-the-moon-front-revamp-2026_24e3e0d5-792d-4dea-8589-904a26e9dbcd.webp?v=1772206938",
+   "source": "https://theduabrand.com/products/chronicles-of-the-moon"
+  },
+  {
+   "id": "x-alexandria-fragrances-lunar-tale",
+   "name": "Lunar Tale",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/100ML_f9e4e034-a06e-4453-99ec-e68f4f6e519e.jpg?v=1765518287",
+   "source": "https://alexandriafragrances.com/products/lunar-tale"
+  },
+  {
+   "id": "x-volare-moon-spell",
+   "name": "Moon Spell",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/moon-spell-volar-fond-alb.png?v=1790073904",
+   "source": "https://arabicparfums.com/products/moon-spell-volare-100ml"
+  },
+  {
+   "id": "x-mod-fragrances-lunar-fable",
+   "name": "Lunar Fable",
+   "brand": "Mod Fragrances",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0728/9631/5713/files/Lunar_Fable_MOD_Fragrances_Perfume_Bottle_MainImage.jpg?v=1780396808",
+   "source": "https://modfragrances.com/products/lunar-fable"
+  },
+  {
+   "id": "x-perfume-parlour-moon-whisper",
+   "name": "Moon Whisper",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0769/1737/5254/files/Moon_Whisper.webp?v=1775054960",
+   "source": "https://perfume-parlour.co.uk/products/moon-whisper"
+  },
+  {
+   "id": "x-yom-layl-dancing-moon",
+   "name": "Dancing Moon",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-14-100ml-front_87cd3b3f-d6ff-43c8-879c-93648e10fa6c.jpg?v=1753380058",
+   "source": "https://yomlayl.com/products/dancing-moon"
+  },
+  {
+   "id": "x-neex-pink-monsoon",
+   "name": "Pink Monsoon",
+   "brand": "NEEX",
+   "country": "Canada",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0561/8352/1429/files/NEEX_PINK_MONSOON_1.png?v=1789429999",
+   "source": "https://neex.ca/products/neex-pink-monsoon-inspired-moon-tale-perfume"
+  },
+  {
+   "id": "x-az-perfumes-lunethea-n39",
+   "name": "Lunethea N°39",
+   "brand": "AZ Perfumes",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0716/8770/0705/files/lunethea-039_final_1b5e5a20-02b8-47d2-9161-4c7fc39261d4.webp?v=1741432426",
+   "source": "https://azperfumes.co/products/lunethea-n-39"
+  },
+  {
+   "id": "x-hk-perfumes-moon-circuit",
+   "name": "Moon Circuit",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Moon-Circuit-Inspired-by-Moon-Tale-Louis-Vuitton-Inspired-by-LouisVuitton-1374008858.png?v=1774179989",
+   "source": "https://www.hkperfumes.com/products/moon-circuit-inspired-by-moon-tale-louis-vuitton"
+  },
+  {
+   "id": "x-amir-scent-bar-moon-tale",
+   "name": "Moon Tale",
+   "brand": "Amir Scent Bar",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0873/0601/0909/files/AmirScentBar-Main-Bottle-100ml-2026.png?v=1793104418",
+   "source": "https://amirscentbar.com/products/moon-tale"
+  },
+  {
+   "id": "x-the-dupe-spot-524",
+   "name": "#524",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0574/1841/6333/files/Ombre-Nomade-by-Louis-Vuitton-dupe-100ml-new1.jpg?v=1779933968",
+   "source": "https://www.thedupespot.com.au/products/our-duplication-of-moon-tale-by-louis-vuitton-524-eta-nov-1st"
+  }
+ ],
+ "top3": [
+  "x-velixir-mt",
+  "x-alt-fragrances-lunar-story",
+  "x-bujairami-moon-splash"
+ ]
+}
