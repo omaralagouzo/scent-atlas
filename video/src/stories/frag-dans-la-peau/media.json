@@ -1,0 +1,35 @@
+{
+ "_doc": "Media for Fragrance Story #4 (2026-12-14). No LV video of Dans la Peau is downloadable (YouTube blocks); stills only, saved to public/img/frag-dans-la-peau/ (not committed). Twin cut-outs from maker pages (modfragrances.com Within, yomlayl.com Tenenbaum).",
+ "images": [
+  {
+   "id": "cap",
+   "url": "https://i.ytimg.com/vi/9to0lvd5z4M/maxresdefault.jpg",
+   "credit": "Louis Vuitton (Les Parfums film, YouTube thumbnail)"
+  },
+  {
+   "id": "seven",
+   "url": "https://beauty-gazette.com/wp-content/uploads/2016/08/img_8790.jpg",
+   "credit": "Louis Vuitton (via Beauty Gazette)"
+  },
+  {
+   "id": "circle",
+   "url": "https://www.disneyrollergirl.net/wp-content/uploads/Louis-Vuitton-fragrance-in-seven-varieties-3.jpg",
+   "credit": "Louis Vuitton (via DisneyRollerGirl)"
+  },
+  {
+   "id": "trunk",
+   "url": "https://www.disneyrollergirl.net/wp-content/uploads/Louis-Vuitton-eau-de-parfum-raw-ingredients.jpg",
+   "credit": "DisneyRollerGirl (Navaz Batliwalla), 2016"
+  },
+  {
+   "id": "shelf",
+   "url": "https://www.disneyrollergirl.net/wp-content/uploads/4-Louis-Vuitton-eau-de-parfum-raw-ingredients-.jpg",
+   "credit": "DisneyRollerGirl (Navaz Batliwalla), 2016"
+  },
+  {
+   "id": "workshop",
+   "url": "https://cdn.tatlerasia.com/tatlerasia/i/2022/03/23153731-ateliers-de-la-drome-olivier-pilcher_cover_1500x1017.jpg",
+   "credit": "Olivier Pilcher / Assouline (via Tatler Asia)"
+  }
+ ]
+}

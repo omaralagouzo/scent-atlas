@@ -35,6 +35,9 @@ import { beats as twinsAllureSport } from './stories/twins-allure-sport'
 import { beats as twinsOmbreNomade } from './stories/twins-ombre-nomade'
 import { beats as twinsLvLovers } from './stories/twins-lv-lovers'
 import { beats as fragHeuresDabsence } from './stories/frag-heures-dabsence'
+import { beats as fragMyriad } from './stories/frag-myriad'
+import { beats as fragCactusGarden } from './stories/frag-cactus-garden'
+import { beats as fragDansLaPeau } from './stories/frag-dans-la-peau'
 import { beats as twinsPacificChill } from './stories/twins-pacific-chill'
 import { beats as twinsAfternoonSwim } from './stories/twins-afternoon-swim'
 import { beats as twinsAttrapeReves } from './stories/twins-attrape-reves'
@@ -162,6 +165,9 @@ export function Root() {
       {storyComposition('twins-ombre-nomade', twinsOmbreNomade)}
       {storyComposition('twins-lv-lovers', twinsLvLovers)}
       {storyComposition('frag-heures-dabsence', fragHeuresDabsence)}
+      {storyComposition('frag-myriad', fragMyriad)}
+      {storyComposition('frag-cactus-garden', fragCactusGarden)}
+      {storyComposition('frag-dans-la-peau', fragDansLaPeau)}
       {storyComposition('twins-pacific-chill', twinsPacificChill)}
       {storyComposition('twins-afternoon-swim', twinsAfternoonSwim)}
       {storyComposition('twins-attrape-reves', twinsAttrapeReves)}

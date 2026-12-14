@@ -539,6 +539,20 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-14. Fragrance Story #2-4: Myriad, Cactus Garden, Dans la Peau** (the format pilot wasn't enough to judge, so three
+  more in its style and length, Studio only, the other 24 held).
+  - Pick a review set for contrast: the costliest story with real brand video (Myriad: LV's own TikToks), a
+    mystery-ingredient loop for a perfume the brand no longer sells (Cactus Garden: no cactus in it, the heart is maté),
+    and a process story with the fewest twins (Dans la Peau: real LV leather soaked in alcohol, 2 twins).
+  - One config per episode on `fragBeats` (~140 lines), about 59-60 s each against the pilot's 62 s: the format
+    reuses well. The app line is the same for every episode: copy its mp3 and manifest entry instead of paying for it
+    again.
+  - A process story told in the perfumer's own interview words ("it was a disaster") makes the strongest loop:
+    every peak is a step of the attempt, and the payoff is the method.
+  - Read each framed shot on the 1-fps sheet: a slowed 1.9 s clip followed by a still cut from the same clip reads
+    as one frozen shot for 6 s (Myriad's black-gold beat). Add a different shot (the trunk) on the next cue word.
+  - `HL.green` added to the caption highlights (green bottles and notes).
+
 - **2026-12-13/14. The Louis Vuitton line: LV Lovers, Pacific Chill, Afternoon Swim, Attrape-Rêves, L'Immensité, Symphony,
   City of Stars, Météore, Stellar Times, Moon Tale, Rain Tea, Spell On You, eLVes, Rose des Vents, On The Beach,
   California Dream, Les Sables Roses (Most Copied #25-41) and the Fragrance Story pilot (Heures d'Absence).**

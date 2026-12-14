@@ -165,6 +165,18 @@ export const COVERS: Record<string, CoverProps> = {
     kicker: "Louis Vuitton's first perfume", headline: 'nobody knows\nwhat it *smelled like*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 59485, h: 820, floor: 1630 },
   },
+  'frag-myriad': {
+    kicker: 'Louis Vuitton bought all of it', headline: 'so nobody else\ncould have *this oud*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 85363, h: 820, floor: 1630 },
+  },
+  'frag-cactus-garden': {
+    kicker: 'Louis Vuitton named it after a cactus', headline: "but there's\n*no cactus* in it", disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 53946, h: 820, floor: 1630 },
+  },
+  'frag-dans-la-peau': {
+    kicker: 'Real Louis Vuitton leather inside', headline: 'how do you put\n*a bag in a bottle?*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 40500, h: 820, floor: 1630 },
+  },
   'chanel-no5': {
     kicker: 'The most famous perfume on earth', headline: 'started as\n*sample No. 5*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 28711, h: 820, floor: 1630 },

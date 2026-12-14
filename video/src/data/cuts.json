@@ -1247,6 +1247,10 @@
 477,
 1120
 ],
+"40500": [
+493,
+1140
+],
 "40862": [
 672,
 1065
@@ -1510,6 +1514,10 @@
 "53342": [
 805,
 819
+],
+"53946": [
+456,
+1090
 ],
 "53947": [
 490,
@@ -2251,6 +2259,10 @@
 518,
 1108
 ],
+"85363": [
+508,
+1200
+],
 "85658": [
 561,
 1552
@@ -2931,6 +2943,14 @@
 660,
 1636
 ],
+"x-alexandria-sunny-desert": [
+661,
+1636
+],
+"x-alhambra-verde-aura": [
+541,
+1396
+],
 "x-alt-fragrances-asteroid": [
 321,
 667
@@ -3047,9 +3067,17 @@
 630,
 923
 ],
+"x-bujairami-arizona": [
+765,
+1442
+],
 "x-bujairami-astro": [
 767,
 1415
+],
+"x-bujairami-at-last": [
+764,
+1439
 ],
 "x-bujairami-breathless": [
 500,
@@ -3220,6 +3248,14 @@
 966
 ],
 "x-dua-fragrances-the-dua-brand-true-self": [
+379,
+966
+],
+"x-dua-garden-of-thorns": [
+379,
+966
+],
+"x-dua-oud-kissed-roses": [
 379,
 966
 ],
@@ -3445,6 +3481,10 @@
 ],
 "x-mod-fragrances-lunar-fable": [
 723,
+1773
+],
+"x-mod-within": [
+724,
 1773
 ],
 "x-montagne-parfums-afternoon-dive": [
@@ -3763,6 +3803,14 @@
 530,
 934
 ],
+"x-yom-layl-bay-had": [
+553,
+929
+],
+"x-yom-layl-cactarium": [
+517,
+862
+],
 "x-yom-layl-cali-mood": [
 679,
 1117
@@ -3782,6 +3830,10 @@
 "x-yom-layl-perfume-bar-tilsm": [
 680,
 1114
+],
+"x-yom-layl-tenenbaum": [
+680,
+1120
 ],
 "x-yom-layl-yu-cha": [
 683,

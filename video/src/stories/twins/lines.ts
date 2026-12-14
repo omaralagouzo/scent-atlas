@@ -2,7 +2,7 @@
 import type { Card } from '../../engine/components/lines'
 import { ember } from '../../engine/theme'
 
-export const HL = { num: '#e6dccd', gold: '#f2d6a8', twist: ember[200], blue: '#cfe0ef', smoke: '#d9d4cc', citrus: '#f6e7a4', rose: '#f3d3d8', amber: '#f2c98e' }
+export const HL = { num: '#e6dccd', gold: '#f2d6a8', twist: ember[200], blue: '#cfe0ef', smoke: '#d9d4cc', citrus: '#f6e7a4', rose: '#f3d3d8', amber: '#f2c98e', green: '#d3eac0' }
 
 /** "37 perfumes… all trying to smell like this one bottle." */
 export const hookLines = (n: number, numCue: string, thing = 'bottle', hl = HL.gold): Card[] => [

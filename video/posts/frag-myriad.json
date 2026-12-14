@@ -1,0 +1,25 @@
+{
+ "id": "frag-myriad",
+ "title": "Myriad",
+ "series": "frag-story",
+ "episode": 2,
+ "made": "2026-12-14",
+ "story": "frag-myriad",
+ "version": "v1",
+ "video": "out/frag-myriad-v1.mp4",
+ "cover": "out/covers/frag-myriad.jpg",
+ "hook": "Myriad. Its perfumer spent three years hunting for one ingredient. And when he found it, Louis Vuitton made sure nobody else could have it.",
+ "caption": "Myriad. Its perfumer spent three years hunting for one ingredient, and when he found it, Louis Vuitton made sure nobody else could have it.\n\nThat ingredient is oud, perfumery's black gold. In Jacques Cavallier's own words, it costs as much as gold. On top sits a cap by Frank Gehry, the architect's first ever perfume bottle: he found its shape by crumpling a sheet of aluminium in his hands.\n\nWhy Myriad? Louis Vuitton says oud splits like light through a diamond, into a myriad of shades: black, made of a thousand colours. Inside: saffron, then Bulgarian rose and May rose from Grasse, over oud, cacao and musk. He says the rose makes the oud more tactile.\n\nOnly a few houses have copied it: Bujairami's At Last, The Dua Brand's Oud Kissed Roses and Yom & Layl's version. So what did Louis Vuitton do? They say the oud comes from one supplier in Bangladesh, and they reserved all of it. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the most expensive perfume you own.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume, the clips from their Myriad TikToks and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's the most expensive perfume you own?",
+ "extra": {
+  "notes": "Fragrance Story #2, one of three made so the owner can judge the format (with Cactus Garden and Dans la Peau). Chosen for contrast: the most expensive story (oud, Gehry cap), the only one of the three with real LV video (three Myriad TikToks, Nov 2023, @louisvuitton). Loop: 'What did LV do?' over the oud wood, answered at the payoff (one supplier in Bangladesh, all of it reserved: LV's claim). Twins: 3 (maker pages): Bujairami At Last, Dua Oud Kissed Roses, Yom & Layl Bay-Had (said as 'Yom & Layl's version')."
+ },
+ "notes": "v1 (2026-12-14), in the pilot's style and length, for the owner's review of the format."
+}
