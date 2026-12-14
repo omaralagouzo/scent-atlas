@@ -1,0 +1,67 @@
+{
+ "_doc": "Media for this episode (LV line, 2026-12-14): Louis Vuitton's own May 2024 Attrape-Rêves TikToks (three 20 s films), windows checked frame by frame: no people, no text (people appear in A 6.0-9.0, 11.7-13.5, 15-17.3; B 1.56-2.52, 7.3-9.9, 12-15.5; C 1.3-13.2, 15.9-20). Files are not committed.",
+ "clips": [
+  {
+   "id": "engrave",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7365813134109560096",
+   "start": 2.05,
+   "dur": 1.25,
+   "credit": "@louisvuitton",
+   "stretch": 2.6
+  },
+  {
+   "id": "trunk",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7365813288401161504",
+   "start": 2.6,
+   "dur": 1.25,
+   "credit": "@louisvuitton",
+   "stretch": 2.6
+  },
+  {
+   "id": "cocoa",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7365813134109560096",
+   "start": 3.42,
+   "dur": 1.0,
+   "credit": "@louisvuitton",
+   "stretch": 2.6
+  },
+  {
+   "id": "peony",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7365813134109560096",
+   "start": 10.05,
+   "dur": 1.55,
+   "credit": "@louisvuitton",
+   "stretch": 2.8
+  },
+  {
+   "id": "case",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7365813288401161504",
+   "start": 4.0,
+   "dur": 3.2,
+   "credit": "@louisvuitton"
+  },
+  {
+   "id": "lava",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7365813416826653984",
+   "start": 13.3,
+   "dur": 2.5,
+   "credit": "@louisvuitton"
+  },
+  {
+   "id": "stack",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7365813288401161504",
+   "start": 10.0,
+   "dur": 1.8,
+   "credit": "@louisvuitton",
+   "stretch": 2.6
+  },
+  {
+   "id": "hero",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7365813288401161504",
+   "start": 16.7,
+   "dur": 3.2,
+   "credit": "@louisvuitton"
+  }
+ ],
+ "images": []
+}

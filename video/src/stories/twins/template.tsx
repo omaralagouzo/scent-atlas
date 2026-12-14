@@ -438,7 +438,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
                 <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 26, color: sand[600], marginTop: 6 }}>{pk.house}</div>
                 <div style={{ display: 'inline-block', marginTop: 14, padding: '8px 18px', borderRadius: 999, background: pk.place === 1 ? ember[500] : '#fff', color: pk.place === 1 ? '#fff' : sand[900],
                   boxShadow: '0 16px 28px -18px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 28, fontVariantNumeric: 'tabular-nums',
-                  visibility: pk.tag || votes(pk.id) ? 'visible' : 'hidden' }}>{pk.tag ?? `${fmt(Math.round(votes(pk.id) * run))} ratings`}</div>
+                  visibility: pk.tag || votes(pk.id) >= 25 ? 'visible' : 'hidden' }}>{pk.tag ?? `${fmt(Math.round(votes(pk.id) * run))} ratings`}</div>
               </div>
               {pk.place === 1 && <DustBurst x={x} y={top - 160} start={at + 2} count={200} radius={260} />}
             </div>

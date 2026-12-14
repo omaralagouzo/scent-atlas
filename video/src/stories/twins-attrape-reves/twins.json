@@ -1,0 +1,190 @@
+{
+ "from": "attrape-reves-use.json",
+ "twins": [
+  {
+   "id": 123640,
+   "name": "Divine",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Rayhaan-Divine-Perfume-100ml-EDP-by-Rayhaan-183497594.jpg",
+   "source": "https://www.tiktok.com/@perfumesiren/video/7625051719394725133"
+  },
+  {
+   "id": "x-qawafi-voyage-nova",
+   "name": "Voyage Nova",
+   "brand": "Qawafi",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://vanityaisle.com/wp-content/uploads/2026/10/qawafi-voyage-nova-eau-de-parfum-1.webp",
+   "source": "https://www.tiktok.com/@marwan_awan/video/7651352629699693855"
+  },
+  {
+   "id": 142314,
+   "name": "Woody Lychee",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0047/4067/7699/files/Woody_Lychee.jpg",
+   "source": "https://dossier.co/products/woody-lychee"
+  },
+  {
+   "id": "x-velixir-ar",
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0802/8405/7829/files/CATALOGLV-03.jpg",
+   "source": "https://decantified.com/products/aphrodite-by-velixir-1ml-sample-decant"
+  },
+  {
+   "id": "x-divain-divain-685",
+   "name": "Divain 685",
+   "brand": "Divain",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0758/4015/9943/files/divain-685-en.webp",
+   "source": "https://divainparfums.co.uk/products/divain-685"
+  },
+  {
+   "id": 86040,
+   "name": "Dreamcatcher",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/dreamcatcher-revamp-front-2026_dd81ccfd-2ce3-4fcf-9943-b43386d7dcae.webp",
+   "source": "https://theduabrand.com/products/dreamcatcher"
+  },
+  {
+   "id": "x-alt-fragrances-dream-chaser",
+   "name": "Dream Chaser",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://altfragrances.com/cdn/shop/files/DreamChaser_925.png",
+   "source": "https://altfragrances.com/products/dream-chaser"
+  },
+  {
+   "id": 124581,
+   "name": "Boujee",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-26_e624894c-d968-4c1f-8d68-a20233f22717.jpg",
+   "source": "https://bujairami.com.au/products/boujee-inspired-by-attrape-reves-louis-vuitton-for-women"
+  },
+  {
+   "id": "x-montagne-parfums-dream-catcher",
+   "name": "Dream Catcher",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5b947453e749403412d5025a/e0c9c780-9a27-4621-b2c2-1724e481c98d/DREAM+CATCHER.jpg",
+   "source": "https://montagneparfums.com/fragrance/dream-catcher-inspired-by-louis-vuitton-attrape-rves"
+  },
+  {
+   "id": 114438,
+   "name": "Arôme de Rêverie",
+   "brand": "Volaré",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/16669.jpg",
+   "source": "https://arabicparfums.com/en/collections/inspirados-en-lv-attrape-reves/products/arome-de-reverie-volare-100ml"
+  },
+  {
+   "id": 138755,
+   "name": "Hulm",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/hulm-riiffs-est-ndar.png",
+   "source": "https://arabicparfums.com/en/collections/inspirados-en-lv-attrape-reves/products/hulm-riiffs"
+  },
+  {
+   "id": 139000,
+   "name": "Fairy Tale",
+   "brand": "Cranford",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/fairy-tale-cranford-fond-alb.png",
+   "source": "https://arabicparfums.com/en/collections/inspirados-en-lv-attrape-reves/products/fairy-tale-cranford"
+  },
+  {
+   "id": "x-alexandria-fragrances-dream-catcher",
+   "name": "Dream Catcher",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0161/0301/4448/files/dream-catcher-inspired-by-attrape-reves-by-louis-vuitton-9163593.png",
+   "source": "https://www.alexandriauk.com/products/inspired-by-attrape-reves-by-louis-vuitton"
+  },
+  {
+   "id": "x-hk-perfumes-wild-magic",
+   "name": "Wild Magic",
+   "brand": "HK Perfumes",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Wild-Magic-_-Inspired-by-Attrape-Reves-Women_s-Perfume-1365411011.png",
+   "source": "https://www.hkperfumes.com/products/episode-114-inspired-by-attrape-reves"
+  },
+  {
+   "id": "x-az-perfumes-lunethea-n27",
+   "name": "Lunethea N°27",
+   "brand": "AZ Perfumes",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0716/8770/0705/files/lunethea-027_final_c81f8aca-4fb5-4130-a135-b98f80246a3f.webp",
+   "source": "https://azperfumes.co/products/lunethea-n-27"
+  },
+  {
+   "id": "x-ca-perfume-petal-toss",
+   "name": "Petal Toss",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/petal-toss-100ml-eau-de-parfum-lv-attrape-reves-dupe.jpg",
+   "source": "https://caperfume.com/products/petal-toss-perfume-for-women"
+  },
+  {
+   "id": "x-nu-scent-nyrah",
+   "name": "Nyrah",
+   "brand": "Nü Scent",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0699/0338/4767/files/LVAttrape1.png",
+   "source": "https://www.nuscent.com.au/products/nyrah-inspired-by-lv-attrape-reves"
+  },
+  {
+   "id": "x-yom-layl-dream-litchi",
+   "name": "Dream Litchi",
+   "brand": "Yom & Layl",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-09-100ml-front_f6d9c955-f129-42d2-af0d-d327f27b5e57.jpg",
+   "source": "https://yomlayl.com/products/dream-litchi"
+  }
+ ],
+ "top3": [
+  123640,
+  "x-qawafi-voyage-nova",
+  142314
+ ]
+}

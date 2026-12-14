@@ -1,0 +1,305 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 51016,
+  "name": "Attrape-Rêves",
+  "brand": "Louis Vuitton",
+  "year": 2018,
+  "gender": "women",
+  "votes": 2684
+ },
+ "gender_rank": 657,
+ "twins": 18,
+ "twin_houses": 18,
+ "twin_countries": 5,
+ "by_country": {
+  "USA": 7,
+  "UAE": 4,
+  "Australia": 2,
+  "Indonesia": 1,
+  "Spain": 1
+ },
+ "first_twin_year": 2023,
+ "per_year": {
+  "2023": 2,
+  "2025": 2,
+  "2026": 3
+ },
+ "copied_rank": 33,
+ "more_copied": 32,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 123640,
+  "name": "Divine",
+  "brand": "Rayhaan",
+  "country": "UAE",
+  "year": 2026,
+  "votes": 378,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 123640,
+   "name": "Divine",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 378,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86040,
+   "name": "Dreamcatcher",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2023,
+   "votes": 17,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 138755,
+   "name": "Hulm",
+   "brand": "Riiffs Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 17,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 114438,
+   "name": "Arôme de Rêverie",
+   "brand": "Volaré",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 15,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 124581,
+   "name": "Boujee",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "votes": 13,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 142314,
+   "name": "Woody Lychee",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": null,
+   "votes": 1,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-qawafi-voyage-nova",
+   "name": "Voyage Nova",
+   "brand": "Qawafi",
+   "country": null,
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-velixir-ar",
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-divain-divain-685",
+   "name": "Divain 685",
+   "brand": "Divain",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alt-fragrances-dream-chaser",
+   "name": "Dream Chaser",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-montagne-parfums-dream-catcher",
+   "name": "Dream Catcher",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 139000,
+   "name": "Fairy Tale",
+   "brand": "Cranford",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alexandria-fragrances-dream-catcher",
+   "name": "Dream Catcher",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-wild-magic",
+   "name": "Wild Magic",
+   "brand": "HK Perfumes",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-az-perfumes-lunethea-n27",
+   "name": "Lunethea N°27",
+   "brand": "AZ Perfumes",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-petal-toss",
+   "name": "Petal Toss",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-nu-scent-nyrah",
+   "name": "Nyrah",
+   "brand": "Nü Scent",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-dream-litchi",
+   "name": "Dream Litchi",
+   "brand": "Yom & Layl",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  123640,
+  "x-qawafi-voyage-nova",
+  142314
+ ]
+}

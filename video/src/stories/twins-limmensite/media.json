@@ -1,0 +1,9 @@
+{
+ "_doc": "Media for this episode (LV line, 2026-12-14): Louis Vuitton's only L'Immensité TikTok (Aug 2023), windows with no people and no text (most of the clip is a shirtless model: avoid 0-2.4, 3.4-7.6, 8.5-9.5), slowed. Stills in public/img/twins-limmensite/ (not committed): the 2018 press bottle and ingredients shots (Squarespace), the LV x Yayoi Kusama dotted bottle (Hypebeast via The Dieline).",
+ "clips": [
+  {"id": "rock", "url": "https://www.tiktok.com/@louisvuitton/video/7266051238188404000", "start": 2.42, "dur": 0.9, "stretch": 2.4, "credit": "@louisvuitton"},
+  {"id": "foam", "url": "https://www.tiktok.com/@louisvuitton/video/7266051238188404000", "start": 7.62, "dur": 0.85, "stretch": 2.2, "credit": "@louisvuitton"},
+  {"id": "blossom", "url": "https://www.tiktok.com/@louisvuitton/video/7266051238188404000", "start": 9.52, "dur": 0.95, "stretch": 2.2, "credit": "@louisvuitton"}
+ ],
+ "images": []
+}

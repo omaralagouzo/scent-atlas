@@ -1,0 +1,150 @@
+{
+ "from": "limmensite-use.json",
+ "twins": [
+  {
+   "id": 83666,
+   "name": "Jean Lowe Immortal",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/jean-lowe-immortel-maison-al-hambra-parfum-cu-ingrediente.png?v=1772105514",
+   "source": "https://www.tiktok.com/@realscentaddict/video/7289459492440296746"
+  },
+  {
+   "id": 139834,
+   "name": "Next Level",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/soghaat-next-level-est-ndar.png?v=1782990618",
+   "source": "https://bujairami.com.au/products/next-level-extrait-inspired-by-lv-limmensite"
+  },
+  {
+   "id": "x-bujairami-night-out",
+   "name": "Night Out",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-6_185c08f0-dc48-4518-b9db-d0739c7069c2.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/night-out-inspired-by-l-immensite-louis-vuitton"
+  },
+  {
+   "id": 87044,
+   "name": "Immense",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/800x800_Bottles_60ml_Immense.png?v=1762181971",
+   "source": "https://altfragrances.com/products/immense"
+  },
+  {
+   "id": 107351,
+   "name": "Aromatic Ginger",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0047/4067/7699/files/Aromatic_Ginger.jpg?v=1779188977",
+   "source": "https://dossier.co/products/aromatic-ginger"
+  },
+  {
+   "id": 86681,
+   "name": "Vastness of Citrus",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/vastness-of-citrus-revamp-front-2026_b9672ef1-2c45-4beb-bcec-b5d424e76558.webp?v=1772205814",
+   "source": "https://theduabrand.com/products/vastness-of-citrus"
+  },
+  {
+   "id": "x-montagne-parfums-immensity",
+   "name": "Immensity",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5b947453e749403412d5025a/1691179322319-UNKZGLYQS4Q3IGB1R45O/IMMENSITY.jpg?format=1000w",
+   "source": "https://www.montagneparfums.com/search?q=immensity"
+  },
+  {
+   "id": "x-barrett-fragrances-captivation",
+   "name": "Captivation",
+   "brand": "Barrett Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0621/5722/6145/files/CAPTIVATION_9afe2091-a65c-4e6e-82f4-b263ee65c3de.png?v=1793835124",
+   "source": "https://barrettfragrances.com/products/captivation-inspired-by-limmensite"
+  },
+  {
+   "id": "x-parfums-vintage-aegis",
+   "name": "Aegis",
+   "brand": "Parfums Vintage",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://static.wixstatic.com/media/db84d2_3ad08781ed104c2fbd52466fc3b6f2d9~mv2.jpg",
+   "source": "https://www.parfumsvintage.com/product-page/aegis"
+  },
+  {
+   "id": "x-alexandria-fragrances-l-immensity",
+   "name": "L'Immensity",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/L_Immensity.jpg?v=1688246451",
+   "source": "https://alexandriafragrances.com/products/limmensity"
+  },
+  {
+   "id": 128505,
+   "name": "Jacques Yves L'Infinite",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/10920.jpg?v=1771062887",
+   "source": "https://www.tiktok.com/@amoy_piranian/video/7519473845389085973"
+  },
+  {
+   "id": 85192,
+   "name": "L'Impression",
+   "brand": "Flavia",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/1710.jpg?v=1771057584",
+   "source": "https://arabicparfums.com/collections/inspirados-en-lv-limmensite"
+  },
+  {
+   "id": 111093,
+   "name": "The Immencity",
+   "brand": "Milestone Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/16491.jpg?v=1771067983",
+   "source": "https://www.tiktok.com/@wyxloop/video/7418676542173105450"
+  },
+  {
+   "id": 114432,
+   "name": "Luminous Waves",
+   "brand": "Volaré",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/15810.jpg?v=1771065540",
+   "source": "https://www.tiktok.com/@noseyourscent/video/7403093509361650990"
+  }
+ ],
+ "top3": [
+  83666,
+  139834,
+  87044
+ ]
+}
