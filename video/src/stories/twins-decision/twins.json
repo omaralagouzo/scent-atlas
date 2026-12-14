@@ -1,0 +1,70 @@
+{
+ "from": "decision.confirmed.json",
+ "twins": [
+  {
+   "id": "x-rayhaan-vantage",
+   "name": "Vantage",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0589/3849/0927/files/front.jpg?v=1789920880",
+   "source": "https://www.youtube.com/watch?v=A5P4yvkraxs"
+  },
+  {
+   "id": "x-maison-asrar-ameer",
+   "name": "Ameer",
+   "brand": "Maison Asrar",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0703/6000/6968/files/Ameer_Maison_Asrar_Perfume_White_Background_Bottle.webp?v=1792841200",
+   "source": "https://www.youtube.com/watch?v=OsSDhRK_tuc"
+  },
+  {
+   "id": 117781,
+   "name": "Final Verdict",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/final-verdict-revamp-front-2026_5132566f-0af4-448c-af30-7cab70696c99.webp?v=1772202618",
+   "source": "https://theduabrand.com/products/final-verdict"
+  },
+  {
+   "id": "x-oakcha-point-of-no-return",
+   "name": "Point of No Return",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_POINT-OF-NO-RETURN_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793482191",
+   "source": "https://oakcha.com/products/point-of-no-return"
+  },
+  {
+   "id": "x-bujairami-resolution",
+   "name": "Resolution",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-32_cf9f8421-1cb8-45a6-99bd-3caaa970f57e.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/resolution-inspired-by-decision-amouage"
+  },
+  {
+   "id": 132740,
+   "name": "No Comment",
+   "brand": "Assaf",
+   "country": "Saudi Arabia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.132740.jpg",
+   "source": "https://www.parfumo.com/Perfumes/assaf/no-comment"
+  }
+ ],
+ "top3": [
+  "x-rayhaan-vantage",
+  "x-maison-asrar-ameer",
+  117781
+ ]
+}

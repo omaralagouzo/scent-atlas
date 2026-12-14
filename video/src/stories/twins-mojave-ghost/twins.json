@@ -1,0 +1,160 @@
+{
+ "from": "mojave-ghost.confirmed.json",
+ "twins": [
+  {
+   "id": 92983,
+   "name": "Desert Glass",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_DESERT-GLASS_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793481652",
+   "source": "https://www.oakcha.com/products/desert-glass"
+  },
+  {
+   "id": 123206,
+   "name": "Desert Spirit",
+   "brand": "Fine'ry. (Target)",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://target.scene7.com/is/image/Target/GUEST_123c8f0f-8738-480d-817b-9bc1cce3152c?wid=1500&hei=1500&fmt=pjpeg",
+   "source": "https://www.tiktok.com/@natynatmarie/video/7598374501469916446"
+  },
+  {
+   "id": 83875,
+   "name": "Wednesday - I'm Most Grateful",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.83875.jpg",
+   "source": "https://www.tiktok.com/@bloombellefragrances/video/7293197670636735749"
+  },
+  {
+   "id": 142313,
+   "name": "Musky Violet",
+   "brand": "Dossier",
+   "country": "USA (made in France)",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0047/4067/7699/files/Musky_Violet_c219ebc1-a924-4a80-8eac-d61cb021d5b9.jpg?v=1779275663",
+   "source": "https://dossier.co/products/musky-violet"
+  },
+  {
+   "id": 87009,
+   "name": "Desert Phantom",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/800x800_Bottles_60ml_DesertPhantom.png?v=1762181933",
+   "source": "https://altfragrances.com/products/desert-phantom"
+  },
+  {
+   "id": 86397,
+   "name": "Mojave Sand",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/mojave-sand-front-revamp-2026_aed8b815-f6c8-40ad-8faf-4d724036a386.webp?v=1772205725",
+   "source": "https://theduabrand.com/products/mojave-sand"
+  },
+  {
+   "id": "x-bujairami-ghost",
+   "name": "Ghost",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-7_882a8dd4-f420-48f8-8d1c-e2c47e22d524.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/ghost-inspired-by-mojave-ghost-byredo"
+  },
+  {
+   "id": 92860,
+   "name": "Violet Sandalwood",
+   "brand": "Sand + Fog",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0304/2607/1173/files/violet-sandalwood-100-ml-eau-de-toilette-5205257.jpg?v=1794515708",
+   "source": "https://sandandfog.com/products/violet-sandalwood-100-ml-eau-de-toilette"
+  },
+  {
+   "id": "x-modern-memory-mojave-flower",
+   "name": "Mojave Flower",
+   "brand": "Modern Memory",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://image.review-rating.com/xNjFHME1xSVQ5Qkw.jpg",
+   "source": "https://www.tiktok.com/@ambivertbabe/video/7374914649055071531"
+  },
+  {
+   "id": "x-divain-divain-246",
+   "name": "divain.246",
+   "brand": "divain.",
+   "country": "Spain",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0037/1556/3635/files/1_246.webp?v=1780391640",
+   "source": "https://divainparfums.com/en-eu/products/divain-246-similar-to-mojave-ghost-from-byredo-unisex"
+  },
+  {
+   "id": "x-alexandria-fragrances-ghostbusters",
+   "name": "Ghostbusters",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/Ghostbusters.jpg?v=1688246538",
+   "source": "https://alexandriafragrances.com/products/ghostbusters-inspired-by-mojave-ghost-byredo"
+  },
+  {
+   "id": "x-ca-perfume-mojave-ghost-alternative",
+   "name": "Mojave Ghost (alternative)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/mojave_ghost_perfume_spray_1_98c75537-de7e-44d8-b22b-3075b3c4aa03.jpg?v=1773534846",
+   "source": "https://caperfume.com/products/mojave-ghost-inspired-by-mojave-ghost-fragrance"
+  },
+  {
+   "id": "x-fragrenza-mojara",
+   "name": "Mojara",
+   "brand": "Fragrenza",
+   "country": "UK",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0027/8708/2353/files/mojara-product-clean.jpg?v=1795740833",
+   "source": "https://fragrenza.com/products/mojara"
+  },
+  {
+   "id": "x-wicked-good-desert-spirit",
+   "name": "Desert Spirit",
+   "brand": "Wicked Good",
+   "country": "USA",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/2527/4000/files/Desert_Spirit_Perfume_Fragrance_Perfume_Fragrance_inspired_Perfume_Fragrance_Scent_-_Best_Dupe_2024_png.png?v=1758844891",
+   "source": "https://wicked-good.co/products/mojave-ghost-perfume-dupe"
+  },
+  {
+   "id": "x-chez-pierre-bailey",
+   "name": "Bailey",
+   "brand": "Chez Pierre",
+   "country": "Netherlands",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.sanity.io/images/eskc0cbs/production/975627f8d27480b9836777cafe9be450e6a1b98d-1080x1080.png",
+   "source": "https://chez-pierre-v3.vercel.app/blog/best-byredo-mojave-ghost-dupes"
+  }
+ ],
+ "top3": [
+  92983,
+  83875,
+  92860
+ ]
+}

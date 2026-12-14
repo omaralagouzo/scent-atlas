@@ -38,6 +38,10 @@ import { beats as fragHeuresDabsence } from './stories/frag-heures-dabsence'
 import { beats as fragMyriad } from './stories/frag-myriad'
 import { beats as fragCactusGarden } from './stories/frag-cactus-garden'
 import { beats as fragDansLaPeau } from './stories/frag-dans-la-peau'
+import { beats as fragEpicWoman } from './stories/frag-epic-woman'
+import { beats as fragMemoirMan } from './stories/frag-memoir-man'
+import { beats as fragHonourWoman } from './stories/frag-honour-woman'
+import { beats as fragSunshineWoman } from './stories/frag-sunshine-woman'
 import { beats as fragEtoileFilante } from './stories/frag-etoile-filante'
 import { beats as fragCoeurBattant } from './stories/frag-coeur-battant'
 import { beats as fragInkMark } from './stories/frag-ink-mark'
@@ -192,6 +196,10 @@ export function Root() {
       {storyComposition('frag-myriad', fragMyriad)}
       {storyComposition('frag-cactus-garden', fragCactusGarden)}
       {storyComposition('frag-dans-la-peau', fragDansLaPeau)}
+      {storyComposition('frag-epic-woman', fragEpicWoman)}
+      {storyComposition('frag-memoir-man', fragMemoirMan)}
+      {storyComposition('frag-honour-woman', fragHonourWoman)}
+      {storyComposition('frag-sunshine-woman', fragSunshineWoman)}
       {storyComposition('frag-etoile-filante', fragEtoileFilante)}
       {storyComposition('frag-coeur-battant', fragCoeurBattant)}
       {storyComposition('frag-ink-mark', fragInkMark)}

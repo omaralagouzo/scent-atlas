@@ -269,6 +269,22 @@ export const COVERS: Record<string, CoverProps> = {
     kicker: 'He first smelled it at eleven', headline: 'then found it again\n*far from home*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 64314, h: 820, floor: 1630 },
   },
+  'frag-sunshine-woman': {
+    kicker: 'Amouage’s yellow bottle', headline: 'The *dog* behind\nthis collection', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 28182, h: 820, floor: 1630 },
+  },
+  'frag-honour-woman': {
+    kicker: 'Amouage’s white bottle', headline: 'Researched where\nperfumers *never go*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 12762, h: 820, floor: 1630 },
+  },
+  'frag-memoir-man': {
+    kicker: 'Amouage’s black bottle', headline: 'Chapter four of\na *story*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 10145, h: 820, floor: 1630 },
+  },
+  'frag-epic-woman': {
+    kicker: 'Amouage’s green bottle', headline: 'It began with\nan *opera*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 6538, h: 820, floor: 1630 },
+  },
   'frag-dans-la-peau': {
     kicker: 'Real Louis Vuitton leather inside', headline: 'how do you put\n*a bag in a bottle?*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 40500, h: 820, floor: 1630 },

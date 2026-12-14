@@ -1,0 +1,100 @@
+{
+ "from": "interlude-man.confirmed.json",
+ "twins": [
+  {
+   "id": 66534,
+   "name": "Midnight Oud",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/e7/e7171f-midnight-oud-eau-de-parfum-ard-al-zaafaran_1200.jpg",
+   "source": "https://www.youtube.com/watch?v=d7wf7IUBew8"
+  },
+  {
+   "id": 64372,
+   "name": "Supremacy Incense",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0655/0473/9421/files/SupremacyIncense-Product-01_7fe9df00-71bb-4edd-84c3-20ade057be51.jpg?v=1727708212",
+   "source": "https://www.youtube.com/watch?v=DrihabsqBjU"
+  },
+  {
+   "id": 54282,
+   "name": "Shaghaf Oud Abyad",
+   "brand": "Swiss Arabian",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Shaghaf-Oud-Abyad-Perfume-75ml-Swiss-Arabian-173901375.jpg?v=1752376159",
+   "source": "https://arabicparfums.com/products/shaghaf-oud-abyad-swiss-arabian-75ml"
+  },
+  {
+   "id": 104798,
+   "name": "Abraaj Valour",
+   "brand": "Fragrance World (FA Paris)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.104798.jpg",
+   "source": "https://www.youtube.com/watch?v=XzUqOnsguBQ"
+  },
+  {
+   "id": 95512,
+   "name": "Ethnic Oud",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.95512.jpg",
+   "source": "https://soghaat.co.uk/ethnic-oud-perfume-100ml-edp-by-maison-alhambra/"
+  },
+  {
+   "id": "x-paris-corner-killer-oud-killer-oud",
+   "name": "Killer Oud",
+   "brand": "Paris Corner (Killer Oud)",
+   "country": "UAE",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.87244.jpg",
+   "source": "https://scentverdict.com/brand/killer-oud"
+  },
+  {
+   "id": 40078,
+   "name": "King's Precious Oud",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/kings-precious-oud-front-revamp-2026_ce479069-55ff-4590-b720-99156af19e98.webp?v=1772206634",
+   "source": "https://theduabrand.com/products/kings-precious-oud"
+  },
+  {
+   "id": "x-bujairami-smokescreen-extrait",
+   "name": "Smokescreen (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Cleardiamond-cutbottlewithbeigeaccents.png?v=1791266012",
+   "source": "https://bujairami.com.au/products/smokescreen-inspired-by-interlude-man-amouage-extrait"
+  },
+  {
+   "id": 103823,
+   "name": "Evolution",
+   "brand": "Zimaya (Afnan)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/ca/ca5b95-evolution-zimaya_1200.jpg",
+   "source": "https://arabicparfums.com/en/products/evolution-zimaya"
+  }
+ ],
+ "top3": [
+  66534,
+  64372,
+  54282
+ ]
+}

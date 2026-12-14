@@ -1,0 +1,177 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 2366,
+  "name": "Jubilation XXV Man",
+  "brand": "Amouage",
+  "year": 2007,
+  "gender": "men",
+  "votes": 6849
+ },
+ "gender_rank": 117,
+ "twins": 6,
+ "twin_houses": 6,
+ "twin_countries": 2,
+ "by_country": {
+  "USA": 4,
+  "UAE": 2
+ },
+ "first_twin_year": 2017,
+ "per_year": {
+  "2017": 1,
+  "2023": 1
+ },
+ "copied_rank": 179,
+ "more_copied": 178,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 47801,
+  "name": "Golden Rush",
+  "brand": "Alexandria Fragrances",
+  "country": "USA",
+  "year": 2017,
+  "votes": 78,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 47801,
+   "name": "Golden Rush",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2017,
+   "votes": 78,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 104777,
+   "name": "Mouj Jubilee XXVI",
+   "brand": "Milestone Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 67,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 39643,
+   "name": "Ecstasy",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "votes": 36,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-paris-corner-jubilant-killer-oud-line",
+   "name": "Jubilant (Killer Oud line)",
+   "brand": "Paris Corner",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-blackberry-cathedral-n1051",
+   "name": "Blackberry Cathedral (N°1051)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-fragrenza-oudelation-man",
+   "name": "Oudelation Man",
+   "brand": "Fragrenza",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": []
+}

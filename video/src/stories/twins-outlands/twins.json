@@ -1,0 +1,120 @@
+{
+ "from": "outlands.confirmed.json",
+ "twins": [
+  {
+   "id": 118549,
+   "name": "Terra",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0589/3849/0927/files/1Terra.jpg?v=1780998096",
+   "source": "https://www.youtube.com/watch?v=HHInHGf1rJY"
+  },
+  {
+   "id": 115548,
+   "name": "Ramad Oriental",
+   "brand": "Arabiyat Prestige (My Perfumes)",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.115548.jpg",
+   "source": "https://www.youtube.com/watch?v=svl0doAWmyA"
+  },
+  {
+   "id": "x-bujairami-boss-life-extrait",
+   "name": "Boss Life (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Bujairami-Boss-Life-Extrait-de-Parfum-100ml-Bujairami-Sydney-184776437.png?v=1771975768",
+   "source": "https://bujairami.com.au/products/boss-life-inspired-by-outlands-amouage"
+  },
+  {
+   "id": 123008,
+   "name": "Boss Life Extreme",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Boss-Life-Extreme-100ml-Extrait-De-Parfum-Bujairami-285819036.png?v=1796241072",
+   "source": "https://bujairami.com.au/products/boss-life-extreme-inspired-by-outlands-amouage-extrait"
+  },
+  {
+   "id": 135426,
+   "name": "Creative Art",
+   "brand": "Lattafa Pride",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.135426.jpg",
+   "source": "https://arabicparfums.com/products/creative-art-lattafa-pride"
+  },
+  {
+   "id": "x-french-avenue-fragrance-world-unknown-les-extraits-absolus",
+   "name": "Unknown (Les Extraits Absolus)",
+   "brand": "French Avenue (Fragrance World)",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Unknown-Les-Extraits-Absolus-Extrait-De-Parfum-60ml-French-Avenue-283070945.jpg?v=1792693135",
+   "source": "https://emiratesoud.co.uk/products/unknown-extrait-de-parfum-french-avenue"
+  },
+  {
+   "id": 110141,
+   "name": "Lands Of The Unknown",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/lands-of-the-unknown-revamp-front-2026_fe95cd30-0ce2-494c-9823-ed3afeaa4b6c.webp?v=1772203043",
+   "source": "https://theduabrand.com/products/lands-of-the-unknown"
+  },
+  {
+   "id": "x-faan-honour-amjad-collection",
+   "name": "Honour (Amjad collection)",
+   "brand": "Faan",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/cd/cda387_honour-faan_1200.jpg",
+   "source": "https://www.parfumo.com/Perfumes/faan/honour/reviews/725496"
+  },
+  {
+   "id": "x-alexandria-fragrances-outlander",
+   "name": "Outlander",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/OUTLANDER100MLcopy.png?v=1781717605",
+   "source": "https://alexandriafragrances.com/products/outlander"
+  },
+  {
+   "id": "x-hk-perfumes-chef-kiss",
+   "name": "Chef Kiss",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Chef-Kiss-Inspired-By-Amouage-Outlands-Inspired-By-Outlands-Amouage-1364527945.jpg?v=1755153116",
+   "source": "https://www.hkperfumes.com/products/chef-kiss-inspired-by-amouage-outlands"
+  },
+  {
+   "id": "x-fragrenza-landora",
+   "name": "Landora",
+   "brand": "Fragrenza",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0027/8708/2353/files/landora-product-clean.jpg?v=1795740828",
+   "source": "https://www.fragrenza.com/products/landora"
+  }
+ ],
+ "top3": [
+  118549,
+  115548,
+  null
+ ]
+}

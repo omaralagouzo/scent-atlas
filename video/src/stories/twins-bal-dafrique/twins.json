@@ -1,0 +1,180 @@
+{
+ "from": "bal-dafrique.confirmed.json",
+ "twins": [
+  {
+   "id": 111002,
+   "name": "Ambery Vetiver",
+   "brand": "Dossier",
+   "country": "USA (made in France)",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0047/4067/7699/files/Ambery_Vetiver_3ae17fd2-bed6-4367-9087-386a0726cb8c.jpg?v=1786532130",
+   "source": "https://dossier.co/products/ambery-vetiver"
+  },
+  {
+   "id": 98985,
+   "name": "Emir Vibrant Vetiver Delight",
+   "brand": "Paris Corner (Emir line)",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0600/3163/1613/products/vet-delight_2033918d-5864-4c42-a4c0-8b57640cf66d.jpg?v=1680458116",
+   "source": "https://www.tiktok.com/@yanlexir/video/7478482871091547400"
+  },
+  {
+   "id": 92996,
+   "name": "Gold Gem",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_GOLD-GEM_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793481653",
+   "source": "https://www.oakcha.com/products/gold-gem"
+  },
+  {
+   "id": 86453,
+   "name": "Paris 1920",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2018,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/paris-1920-revamp-front-2026_4b8ccb70-c1f1-4d05-a9d6-4cdbcf58a41d.webp?v=1772206503",
+   "source": "https://theduabrand.com/products/paris-1920"
+  },
+  {
+   "id": 142188,
+   "name": "Confessions",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-6_185c08f0-dc48-4518-b9db-d0739c7069c2.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/confessions-inspired-by-bal-d-afrique-byredo"
+  },
+  {
+   "id": 79836,
+   "name": "White Tulip & Barley",
+   "brand": "Massimo Dutti",
+   "country": "Spain",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.79836.jpg",
+   "source": "https://www.whowhatwear.com/massimo-dutti-perfume-dupes"
+  },
+  {
+   "id": 52887,
+   "name": "Africano",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2018,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/Africano_8b8836cb-25f0-4bb7-9a51-102493d46829.jpg?v=1688240364",
+   "source": "https://www.parfumo.com/Perfumes/Alexandria_Fragrances/Africano"
+  },
+  {
+   "id": "x-ca-perfume-ballet-d-afrique",
+   "name": "Ballet D'afrique",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/ballet_dafrique_perfume_spray_2_8fced4a0-cc5f-4ee1-be50-0b26c7a0c1fe.jpg?v=1774891236",
+   "source": "https://caperfume.com/pages/inspired-by/bal-d-afrique"
+  },
+  {
+   "id": "x-fragrenza-selva-africana",
+   "name": "Selva Africana",
+   "brand": "Fragrenza",
+   "country": "UK",
+   "year": 2019,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0027/8708/2353/files/selva_africana.jpg?v=1773250424",
+   "source": "https://fragrenza.com/products/selva-africana"
+  },
+  {
+   "id": "x-aromara-mirage",
+   "name": "Mirage",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0936/8659/5959/files/hf_20261004_012753_486a6281-083c-4b62-8dd0-3f88253e3df7.png?v=1791077423",
+   "source": "https://www.scento.com/blog/best-bal-dafrique-dupes-alternatives.md"
+  },
+  {
+   "id": "x-wicked-good-africa",
+   "name": "Africa",
+   "brand": "Wicked Good",
+   "country": "USA",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/2527/4000/files/Bald_AfriquebyBryredoinspiredPerfumeFragranceScent-BestDupe2024.png?v=1757351336",
+   "source": "https://wicked-good.co/products/bal-d-afrique-byredo-type"
+  },
+  {
+   "id": "x-hk-perfumes-spring-flower",
+   "name": "Spring Flower",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Spring-Flower-inspired-By-Byredo-Bal-d_Afrique-Inspired-By-D_afrique-Byredo-1364551211.jpg?v=1754722150",
+   "source": "https://hkperfumes.com/products/spring-flower-inspired-by-byredo-bal-dafrique"
+  },
+  {
+   "id": 88723,
+   "name": "Find Comfort (body mist / lotion)",
+   "brand": "Rare Beauty",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.88723.jpg",
+   "source": "https://www.tiktok.com/@highonlifestylee/video/7320063519909530911"
+  },
+  {
+   "id": "x-scentleys-bal-africa",
+   "name": "Bal Africa",
+   "brand": "Scentleys",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://scentleys.co.uk/wp-content/uploads/2025/09/scentleys-bottle.jpg",
+   "source": "https://scentverdict.com/perfume/scentleys-bal-africa-edp"
+  },
+  {
+   "id": "x-khalis-luxury-ball-de-africa",
+   "name": "Ball de Africa",
+   "brand": "Khalis Luxury",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0775/1063/9854/files/balldeafrica_52e7ef5f-a846-4435-a0a7-a7d894f8ad1a.png?v=1793850358",
+   "source": "https://decantified.com/products/ball-de-africa-by-khalis-luxury-1ml-sample-decant"
+  },
+  {
+   "id": 85201,
+   "name": "B'Afric",
+   "brand": "Flavia",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.85201.jpg",
+   "source": "https://mydrxm.com/products/flavia-b-afric-parfum-100-ml"
+  },
+  {
+   "id": "x-chez-pierre-african-day",
+   "name": "African Day",
+   "brand": "Chez Pierre",
+   "country": "Netherlands",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0781/7858/2585/files/Bal-D_afrique-Byredo-Dupe-_-African-Day-3-29.webp?v=1772115530",
+   "source": "https://perfumenez.com/?p=2879"
+  }
+ ],
+ "top3": [
+  98985,
+  111002,
+  79836
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "frag-honour-woman",
+ "title": "Honour Woman",
+ "series": "frag-story",
+ "episode": 30,
+ "made": "2026-12-14",
+ "story": "frag-honour-woman",
+ "version": "v1",
+ "video": "out/frag-honour-woman-v1.mp4",
+ "cover": "out/covers/frag-honour-woman.jpg",
+ "hook": "Honour, by Amouage. Before writing this perfume, its perfumer did her research somewhere perfumers almost never go. So where?",
+ "caption": "Honour, by Amouage. Before writing this perfume, its perfumer did her research somewhere perfumers almost never go. So where?\n\nEvery white flower in it plays a feeling: jasmine is attachment, gardenia is secret love, and lily of the valley is purity of heart. Amouage says it's twenty-eight percent perfume oil. Its extrait has a number in its name: Honour forty-three. Forty-three percent.\n\nPepper and rhubarb on top, tuberose and jasmine at the heart, and amber at the base. Four houses made their own version: Dua, CA Perfume, HK Perfumes, and Fragrenza.\n\nThe opera. Its perfumer, Alexandra Carlin, went to see Madama Butterfly at the Opéra Bastille in Paris, then told the story in white flowers. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the opera, film or book you'd turn into a perfume.",
+ "tags": [
+  {
+   "handle": "@amouage",
+   "who": "Amouage (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which opera, film or book would you turn into a perfume?",
+ "extra": {
+  "notes": "Fragrance Story (Amouage run). Perfumer Alexandra Carlin went to the Opera Bastille to see Madama Butterfly to understand the story and the music (Christopher Chong, CaFleurebon 2011). Chong cast each white flower as a feeling: jasmine attachment, gardenia secret love, lily of the valley purity of heart (same). Amouage: 28% perfume oil; Honour 43 raises it to 43% (their claim). Twins (maker pages): Dua Glory For Her, CA Perfume White Vow, HK Perfumes Optimistic, Fragrenza Pepper X Woman. The name's origin is left out on purpose. Credits: poster by Leopoldo Metlicovitz, 1904 (public domain, Archivio Storico Ricordi)."
+ },
+ "notes": "v1 (2026-12-14), from the Amouage + Byredo run (owner: Amouage's top ~10 plus Byredo Bal d'Afrique and Mojave Ghost; 5+ confirmed twins = Most Copied, fewer = Fragrance Story; each under ~55 s)."
+}

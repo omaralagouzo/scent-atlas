@@ -1,0 +1,66 @@
+{
+ "from": "jubilation-xxv.confirmed.json",
+ "twins": [
+  {
+   "id": 39643,
+   "name": "Ecstasy",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/ecstasy-front-revamp-2026_e6534ea6-5f80-4679-a248-f30479dce402.webp?v=1772206643",
+   "source": "https://theduabrand.com/products/ecstasy"
+  },
+  {
+   "id": 47801,
+   "name": "Golden Rush",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/GoldenRush.jpg?v=1688243054",
+   "source": "https://alexandriafragrances.com/products/golden-rush"
+  },
+  {
+   "id": "x-paris-corner-jubilant-killer-oud-line",
+   "name": "Jubilant (Killer Oud line)",
+   "brand": "Paris Corner",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.bjutip.com/image/catalog/Perfumes/Unisex/6246717622171.jpg",
+   "source": "https://www.youtube.com/watch?v=F7sFaHfwWVw"
+  },
+  {
+   "id": 104777,
+   "name": "Mouj Jubilee XXVI",
+   "brand": "Milestone Perfumes (Emper)",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.104777.jpg",
+   "source": "https://www.youtube.com/watch?v=zLfepsmFZi4"
+  },
+  {
+   "id": "x-ca-perfume-blackberry-cathedral-n1051",
+   "name": "Blackberry Cathedral (N°1051)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/CA-PS-100ML-1051-BLACKBERRY_CATHEDRAL.jpg?v=1791344484",
+   "source": "https://caperfume.com/products/blackberry-cathedral-cologne-for-men"
+  },
+  {
+   "id": "x-fragrenza-oudelation-man",
+   "name": "Oudelation Man",
+   "brand": "Fragrenza",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0027/8708/2353/files/oudelation-fixed.png?v=1780191935",
+   "source": "https://www.fragrenza.com/products/oudelation"
+  }
+ ],
+ "top3": []
+}

@@ -1,0 +1,215 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 920,
+  "name": "Reflection Man",
+  "brand": "Amouage",
+  "year": 2006,
+  "gender": "men",
+  "votes": 10563
+ },
+ "gender_rank": 72,
+ "twins": 9,
+ "twin_houses": 9,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 5,
+  "USA": 2,
+  "Brazil": 1,
+  "Australia": 1
+ },
+ "first_twin_year": 2016,
+ "per_year": {
+  "2016": 1,
+  "2017": 1,
+  "2020": 2,
+  "2025": 1
+ },
+ "copied_rank": 108,
+ "more_copied": 107,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 86143,
+  "name": "Shiyaaka Silver (Shiyaaka for Men)",
+  "brand": "Khadlaj Perfumes",
+  "country": "UAE",
+  "year": null,
+  "votes": 1574,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 86143,
+   "name": "Shiyaaka Silver (Shiyaaka for Men)",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": null,
+   "votes": 1574,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 117529,
+   "name": "Magnetiq (Extrait)",
+   "brand": "Aromatix X French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 622,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 19868,
+   "name": "Mystique Homme",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": null,
+   "votes": 262,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 47959,
+   "name": "The Run Way",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2017,
+   "votes": 135,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 61576,
+   "name": "Prodige",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2020,
+   "votes": 94,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 107854,
+   "name": "Mouj Affection",
+   "brand": "Milestone Perfumes",
+   "country": "UAE",
+   "year": null,
+   "votes": 67,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86018,
+   "name": "Desert Reflection",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2016,
+   "votes": 23,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-paris-corner-killer-oud-killer-oud-revolution",
+   "name": "Killer Oud Revolution",
+   "brand": "Paris Corner (Killer Oud)",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-cascade",
+   "name": "Cascade",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  null,
+  "x-paris-corner-killer-oud-killer-oud-revolution",
+  86018
+ ]
+}

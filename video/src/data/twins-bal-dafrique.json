@@ -1,0 +1,307 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 6458,
+  "name": "Bal d'Afrique",
+  "brand": "Byredo",
+  "year": 2009,
+  "gender": "unisex",
+  "votes": 18810
+ },
+ "gender_rank": 9,
+ "twins": 17,
+ "twin_houses": 17,
+ "twin_countries": 6,
+ "by_country": {
+  "USA": 8,
+  "UAE": 3,
+  "UK": 3,
+  "Spain": 1,
+  "Australia": 1,
+  "Netherlands": 1
+ },
+ "first_twin_year": 2018,
+ "per_year": {
+  "2018": 2,
+  "2019": 1,
+  "2021": 3,
+  "2022": 2,
+  "2023": 3,
+  "2025": 1,
+  "2026": 2
+ },
+ "copied_rank": 39,
+ "more_copied": 38,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 98985,
+  "name": "Emir Vibrant Vetiver Delight",
+  "brand": "PARIS CORNER",
+  "country": "UAE",
+  "year": 2022,
+  "votes": 520,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 108421,
+   "name": "Bal d'Afrique Absolu",
+   "year": 2025,
+   "twins": 6
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 98985,
+   "name": "Emir Vibrant Vetiver Delight",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 520,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 88723,
+   "name": "Find Comfort (body mist / lotion)",
+   "brand": "Rare Beauty",
+   "country": "USA",
+   "year": 2023,
+   "votes": 515,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 79836,
+   "name": "White Tulip & Barley",
+   "brand": "Massimo Dutti",
+   "country": "Spain",
+   "year": 2021,
+   "votes": 196,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 52887,
+   "name": "Africano",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2018,
+   "votes": 73,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 85201,
+   "name": "B'Afric",
+   "brand": "Flavia",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 71,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 92996,
+   "name": "Gold Gem",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2021,
+   "votes": 59,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 111002,
+   "name": "Ambery Vetiver",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": 2021,
+   "votes": 49,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86453,
+   "name": "Paris 1920",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2018,
+   "votes": 19,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 142188,
+   "name": "Confessions",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-ballet-d-afrique",
+   "name": "Ballet D'afrique",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-fragrenza-selva-africana",
+   "name": "Selva Africana",
+   "brand": "Fragrenza",
+   "country": "UK",
+   "year": 2019,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-aromara-mirage",
+   "name": "Mirage",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-wicked-good-africa",
+   "name": "Africa",
+   "brand": "Wicked Good",
+   "country": "USA",
+   "year": 2022,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-spring-flower",
+   "name": "Spring Flower",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2023,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-scentleys-bal-africa",
+   "name": "Bal Africa",
+   "brand": "Scentleys",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-khalis-luxury-ball-de-africa",
+   "name": "Ball de Africa",
+   "brand": "Khalis Luxury",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-chez-pierre-african-day",
+   "name": "African Day",
+   "brand": "Chez Pierre",
+   "country": "Netherlands",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  98985,
+  111002,
+  79836
+ ]
+}

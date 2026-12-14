@@ -1,0 +1,286 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 27040,
+  "name": "Mojave Ghost",
+  "brand": "Byredo",
+  "year": 2014,
+  "gender": "unisex",
+  "votes": 10577
+ },
+ "gender_rank": 35,
+ "twins": 15,
+ "twin_houses": 15,
+ "twin_countries": 5,
+ "by_country": {
+  "USA": 10,
+  "Spain": 2,
+  "Australia": 1,
+  "UK": 1,
+  "Netherlands": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 1,
+  "2021": 3,
+  "2022": 2,
+  "2023": 1,
+  "2024": 1,
+  "2025": 2,
+  "2026": 3
+ },
+ "copied_rank": 51,
+ "more_copied": 50,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 92860,
+  "name": "Violet Sandalwood",
+  "brand": "Sand + Fog",
+  "country": "USA",
+  "year": null,
+  "votes": 206,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 97879,
+   "name": "Mojave Ghost Absolu",
+   "year": 2024,
+   "twins": 2
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 92860,
+   "name": "Violet Sandalwood",
+   "brand": "Sand + Fog",
+   "country": "USA",
+   "year": null,
+   "votes": 206,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 83875,
+   "name": "Wednesday - I'm Most Grateful",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2023,
+   "votes": 116,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 123206,
+   "name": "Desert Spirit",
+   "brand": "Fine'ry.",
+   "country": "USA",
+   "year": 2025,
+   "votes": 115,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 92983,
+   "name": "Desert Glass",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2021,
+   "votes": 94,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 87009,
+   "name": "Desert Phantom",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2021,
+   "votes": 18,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86397,
+   "name": "Mojave Sand",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "votes": 15,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 142313,
+   "name": "Musky Violet",
+   "brand": "Dossier",
+   "country": "USA",
+   "year": 2025,
+   "votes": 2,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-ghost",
+   "name": "Ghost",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-modern-memory-mojave-flower",
+   "name": "Mojave Flower",
+   "brand": "Modern Memory",
+   "country": "USA",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-divain-divain-246",
+   "name": "divain.246",
+   "brand": "divain.",
+   "country": "Spain",
+   "year": 2020,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alexandria-fragrances-ghostbusters",
+   "name": "Ghostbusters",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2022,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-mojave-ghost-alternative",
+   "name": "Mojave Ghost (alternative)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-fragrenza-mojara",
+   "name": "Mojara",
+   "brand": "Fragrenza",
+   "country": "UK",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-wicked-good-desert-spirit",
+   "name": "Desert Spirit",
+   "brand": "Wicked Good",
+   "country": "USA",
+   "year": 2022,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-chez-pierre-bailey",
+   "name": "Bailey",
+   "brand": "Chez Pierre",
+   "country": "Netherlands",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  92983,
+  83875,
+  92860
+ ]
+}
