@@ -539,6 +539,30 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-13/14. The Louis Vuitton line: LV Lovers, Pacific Chill, Afternoon Swim (Most Copied #25-27) and the
+  Fragrance Story pilot (Heures d'Absence).**
+  - Owner brief: every LV fragrance (except Imagination and Ombre Nomade) gets a video. 5+ counted twins = Most Copied;
+    fewer = a new fragrance-focused format, **one pilot first, published, then stop for approval** before making the rest.
+    The census (`video/research/lv-line.md`) counts a twin only for a named spray house with an "inspired by" page or
+    2+ independent sources; numbered impression shops and numbered name-copies (Lorinna "Pacific Chill 131") are left
+    out. Every Most Copied episode still gets its own deep research pass; it moved counts a lot (LV Lovers 5 → 8,
+    Pacific Chill 22, Afternoon Swim 17 → 21).
+  - Fragrance Story (`src/stories/frag/template.tsx`, `fragBeats`): the name first, a hook line, an open-loop card (a
+    photo + a teaser question) that stays beside the bottle until the payoff, then the history, notes, its few twins,
+    the app. The loop card sits beside the bottle (x 735), never over it; a plinth names the house, not a year that
+    contradicts the bottle on it.
+  - Velixir twins carry deity names (rule 2): call one "Velixir" or "Velixir's version", blur the printed name on the
+    cut-out, and give each twin its own image id (two Velixir twins once collided on `x-velixir-velixir`).
+  - Cues match case-insensitively: in "Twenty two twins, from twenty one houses" the houses cue is `twenty` with `nth: 2`
+    (`nth: 1` hit "Twenty"). Read cuecheck's mapping, not only its FALLBACK count.
+  - Clip windows: a framed shot must last until the next shot's cue, or the card shows whatever the clip ends on
+    (Pacific Chill's juice window ran into the next cut, a person). Check the last frames of every clip
+    (`-sseof -0.4`), slow short clean windows with `media.json` `"stretch": seconds` (fetch_media: setpts +
+    minterpolate blend), and crop a split-screen source to one half with `focus` + `zoom`.
+  - Engine: pills that share a spot hand over (the earlier one fades as the next appears); `favs.rest` takes `h` and
+    `gap` (19 tiny bottles fit at h 58, gap 12). French names: IPA in `pronunciations.json` ("Heures" /œʁ/, "d'Absence")
+    fixed "Herd absence".
+
 - **2026-12-13. Behind the Nose #6 Jaysmellys, v3 (owner: the person, not his numbers; like Top Frag v2).**
   - Personal facts came from his own videos, not press: his Q&A (why he started: "bored in life… my normal nine to
     five"; first fragrance Cool Water, first worn-all-the-time Versace Eros; houses Roja, Goldfield & Banks, Initio), his
