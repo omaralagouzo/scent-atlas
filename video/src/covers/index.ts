@@ -40,6 +40,8 @@ import spellOnYou from '../data/twins-spell-on-you.json'
 import elves from '../data/twins-elves.json'
 import roseDesVents from '../data/twins-rose-des-vents.json'
 import onTheBeach from '../data/twins-on-the-beach.json'
+import californiaDream from '../data/twins-california-dream.json'
+import lesSablesRoses from '../data/twins-les-sables-roses.json'
 import vicel from '../data/twins-victory-elixir.json'
 import mostCopied from '../data/most-copied.json'
 
@@ -144,6 +146,8 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-elves': twins(elves as unknown as TwinsData, 37),
   'twins-rose-des-vents': twins(roseDesVents as unknown as TwinsData, 38),
   'twins-on-the-beach': twins(onTheBeach as unknown as TwinsData, 39),
+  'twins-california-dream': twins(californiaDream as unknown as TwinsData, 40),
+  'twins-les-sables-roses': twins(lesSablesRoses as unknown as TwinsData, 41),
   'twins-victory-elixir': twins(vicel as TwinsData, 24, `${vicel.twins} perfumes\ncopy *this trophy*`),
 
   // ---------------------------------------------------------------------------------------- standalones

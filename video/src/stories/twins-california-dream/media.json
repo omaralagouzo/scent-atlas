@@ -1,0 +1,11 @@
+{
+ "_doc": "Media for this episode (LV line, 2026-12-14): Louis Vuitton's 2026 Alex Israel road-trip film (@louisvuitton TikTok, no people, no text before 10 s). drive = the pink-sunset coast road, hood = the bottle on the car hood (LA skyline, then the sunset road), sea = the bottle on a pedestal by the sunset sea.",
+ "clips": [
+  {"id": "drive", "url": "https://www.tiktok.com/@louisvuitton/video/7673797727444094241", "start": 0, "dur": 1.25, "credit": "@louisvuitton"},
+  {"id": "hood", "url": "https://www.tiktok.com/@louisvuitton/video/7673797727444094241", "start": 2.75, "dur": 2.25, "credit": "@louisvuitton"},
+  {"id": "sea", "url": "https://www.tiktok.com/@louisvuitton/video/7673797727444094241", "start": 5.0, "dur": 1.0, "credit": "@louisvuitton"}
+ ],
+ "images": [
+  {"id": "packshot", "url": "https://imgix.bustle.com/wmag/2020/05/200ML_COLOGNE_CALIFORNIA-DREAM_CYLINDREETUI_JPEG-RVB.jpg?w=2000", "credit": "Louis Vuitton via W Magazine"}
+ ]
+}

@@ -10,12 +10,12 @@
   "votes": 1823
  },
  "gender_rank": 665,
- "twins": 30,
- "twin_houses": 30,
+ "twins": 28,
+ "twin_houses": 28,
  "twin_countries": 8,
  "by_country": {
-  "USA": 7,
   "Spain": 7,
+  "USA": 6,
   "Australia": 2,
   "UAE": 2,
   "UK": 2,
@@ -30,8 +30,8 @@
   "2024": 1,
   "2026": 1
  },
- "copied_rank": 8,
- "more_copied": 7,
+ "copied_rank": 11,
+ "more_copied": 10,
  "ranking": [
   {
    "id": 9828,
@@ -284,26 +284,6 @@
    "name": "Californian Nights N°676",
    "brand": "ÉPRIS",
    "country": "Germany",
-   "year": null,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
-   "id": "x-arum-noir-pacific-dream",
-   "name": "Pacific Dream",
-   "brand": "Arum Noir",
-   "country": "USA",
-   "year": null,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
-   "id": "x-varnevoo-cali-dreamer",
-   "name": "Cali Dreamer",
-   "brand": "Varnevoo",
-   "country": null,
    "year": null,
    "votes": 0,
    "confidence": "confirmed",

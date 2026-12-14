@@ -10,14 +10,14 @@
   "votes": 2239
  },
  "gender_rank": 495,
- "twins": 33,
- "twin_houses": 32,
+ "twins": 30,
+ "twin_houses": 29,
  "twin_countries": 7,
  "by_country": {
-  "Spain": 10,
+  "Spain": 8,
   "Australia": 5,
-  "UK": 5,
   "Germany": 4,
+  "UK": 4,
   "USA": 3,
   "UAE": 2,
   "France": 1
@@ -26,8 +26,8 @@
  "per_year": {
   "2025": 2
  },
- "copied_rank": 7,
- "more_copied": 6,
+ "copied_rank": 8,
+ "more_copied": 7,
  "ranking": [
   {
    "id": 9828,
@@ -166,16 +166,6 @@
    "house": null
   },
   {
-   "id": "x-divain-divain-680",
-   "name": "divain.680",
-   "brand": "divain",
-   "country": "Spain",
-   "year": null,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
    "id": 141946,
    "name": "Oasis of Roses",
    "brand": "The Dua Brand",
@@ -259,16 +249,6 @@
    "id": "x-serene-scents-les-sables-roses-edp",
    "name": "Les Sables Roses impression",
    "brand": "Serene Scents",
-   "country": "UK",
-   "year": null,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
-   "id": "x-opux-696",
-   "name": "696",
-   "brand": "OPUX",
    "country": "UK",
    "year": null,
    "votes": 0,
@@ -419,16 +399,6 @@
    "id": "x-mystical-luxe-n373",
    "name": "N373",
    "brand": "Mystical Luxe",
-   "country": "Spain",
-   "year": null,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
-   "id": "x-similar-parfum-lisboa-11",
-   "name": "Lisboa 11",
-   "brand": "Similar Parfum",
    "country": "Spain",
    "year": null,
    "votes": 0,
