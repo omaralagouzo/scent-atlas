@@ -166,7 +166,7 @@ export const COVERS: Record<string, CoverProps> = {
     hero: { kind: 'bottle', id: 59485, h: 820, floor: 1630 },
   },
   'frag-myriad': {
-    kicker: 'Louis Vuitton bought all of it', headline: 'so nobody else\ncould have *this oud*', disc: { y: 1220, r: 420 },
+    kicker: 'Louis Vuitton says it reserved it all', headline: 'so nobody else\ncould have *this oud*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 85363, h: 820, floor: 1630 },
   },
   'frag-cactus-garden': {
