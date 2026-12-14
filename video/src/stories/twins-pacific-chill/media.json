@@ -20,16 +20,18 @@
   {
    "id": "juice",
    "url": "https://www.tiktok.com/@louisvuitton/video/7242635144731905306",
-   "start": 11.0,
-   "dur": 2.8,
-   "credit": "@louisvuitton"
+   "start": 11.7,
+   "dur": 1.85,
+   "credit": "@louisvuitton",
+   "stretch": 4.6
   },
   {
    "id": "kiwi",
    "url": "https://www.tiktok.com/@louisvuitton/video/7242635144731905306",
    "start": 23.5,
    "dur": 2.5,
-   "credit": "@louisvuitton"
+   "credit": "@louisvuitton",
+   "stretch": 3.9
   },
   {
    "id": "trunk",
@@ -43,7 +45,7 @@
    "url": "https://www.tiktok.com/@louisvuitton/video/7242721731637464347",
    "start": 4.0,
    "dur": 0.8,
-   "stretch": 2.2,
+   "stretch": 2.9,
    "credit": "@louisvuitton"
   }
  ],

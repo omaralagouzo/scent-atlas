@@ -80,7 +80,7 @@ export interface TwinsCfg {
   favs?: { id?: string; picks: { id: number | string; name: string; house: string; when: At; place: 1 | 2 | 3; tag?: string }[]; lines: Card[]
     /** the rest of the twins as tiny real bottles in a row at the top middle, between the caption and the podium (owner 2026-12-12);
      *  the podium drops are shortened so no falling bottle crosses the row */
-    rest?: { ids: (number | string)[]; when: At; floor?: number; h?: number } }
+    rest?: { ids: (number | string)[]; when: At; floor?: number; h?: number; gap?: number } }
   /** the twin with more ratings than the original (when the data has it) */
   twist?: { twin: At; ratings: At; win: At; lines: Card[]; names: [string, string] }
   /** each year's twins stacked (optional since 2026-12-08: the favourites podium can replace it) */
@@ -407,7 +407,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     const rFloor = R?.floor ?? 702
     const rH = R?.h ?? 120
     const rW = (R?.ids ?? []).map((id) => rH * aspect(id))
-    const rGap = 44
+    const rGap = R?.gap ?? 44
     const rX0 = 540 - (rW.reduce((a, b) => a + b, 0) + rGap * Math.max(0, rW.length - 1)) / 2
     const rX = rW.map((w, i) => rX0 + rW.slice(0, i).reduce((a, b) => a + b + rGap, 0) + w / 2)
     return (

@@ -35,6 +35,7 @@ import { beats as twinsAllureSport } from './stories/twins-allure-sport'
 import { beats as twinsOmbreNomade } from './stories/twins-ombre-nomade'
 import { beats as twinsLvLovers } from './stories/twins-lv-lovers'
 import { beats as fragHeuresDabsence } from './stories/frag-heures-dabsence'
+import { beats as twinsPacificChill } from './stories/twins-pacific-chill'
 import { beats as twinsVictoryElixir } from './stories/twins-victory-elixir'
 import { beats as twinsMyslf } from './stories/twins-myslf'
 import { beats as twinsErbaPura } from './stories/twins-erba-pura'
@@ -146,6 +147,7 @@ export function Root() {
       {storyComposition('twins-ombre-nomade', twinsOmbreNomade)}
       {storyComposition('twins-lv-lovers', twinsLvLovers)}
       {storyComposition('frag-heures-dabsence', fragHeuresDabsence)}
+      {storyComposition('twins-pacific-chill', twinsPacificChill)}
       {storyComposition('twins-victory-elixir', twinsVictoryElixir)}
       {storyComposition('twins-myslf', twinsMyslf)}
       {storyComposition('twins-erba-pura', twinsErbaPura)}
