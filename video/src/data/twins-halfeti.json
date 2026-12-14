@@ -1,0 +1,220 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 31396,
+  "name": "Halfeti",
+  "brand": "Penhaligon's",
+  "year": 2015,
+  "gender": "unisex",
+  "votes": 5461
+ },
+ "gender_rank": 129,
+ "twins": 8,
+ "twin_houses": 8,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 3,
+  "USA": 3,
+  "Australia": 1,
+  "France": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 1,
+  "2021": 1,
+  "2022": 1,
+  "2023": 1,
+  "2025": 1,
+  "2026": 3
+ },
+ "copied_rank": 128,
+ "more_copied": 127,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 78382,
+  "name": "Mohra",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2022,
+  "votes": 826,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 64560,
+   "name": "Halfeti Cedar",
+   "year": 2020,
+   "twins": 2
+  },
+  {
+   "id": 61523,
+   "name": "Halfeti Leather",
+   "year": 2020,
+   "twins": 1
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 78382,
+   "name": "Mohra",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 826,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 112886,
+   "name": "Tiger (Cal Cologne Edition)",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 792,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 113932,
+   "name": "Emir Factory Edition: Warm Leather",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 32,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86696,
+   "name": "Village of Karaotlak",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "votes": 6,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-oud-dream",
+   "name": "Oud Dream",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-halfetical",
+   "name": "Halfetical",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-chez-pierre-arabian-night",
+   "name": "Arabian Night",
+   "brand": "Chez Pierre",
+   "country": "France",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-monopoly",
+   "name": "Monopoly",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2023,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  78382,
+  112886,
+  113932
+ ]
+}

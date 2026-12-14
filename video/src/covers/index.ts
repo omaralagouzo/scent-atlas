@@ -51,6 +51,9 @@ import twJubilationXxv from '../data/twins-jubilation-xxv.json'
 import twMojaveGhost from '../data/twins-mojave-ghost.json'
 import twBalDafrique from '../data/twins-bal-dafrique.json'
 import twBoisImperial from '../data/twins-bois-imperial.json'
+import twHalfeti from '../data/twins-halfeti.json'
+import twNaxos from '../data/twins-naxos.json'
+import twBlondeAmber from '../data/twins-blonde-amber.json'
 import vicel from '../data/twins-victory-elixir.json'
 import mostCopied from '../data/most-copied.json'
 
@@ -166,6 +169,9 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-mojave-ghost': twins(twMojaveGhost as unknown as TwinsData, 48),
   'twins-bal-dafrique': twins(twBalDafrique as unknown as TwinsData, 49),
   'twins-bois-imperial': twins(twBoisImperial as unknown as TwinsData, 50),
+  'twins-halfeti': twins(twHalfeti as unknown as TwinsData, 51),
+  'twins-naxos': twins({ ...twNaxos, twin_list: twNaxos.twin_list.filter((t) => t.id !== 71569) } as unknown as TwinsData, 52), // Mead: no bottle photo
+  'twins-blonde-amber': twins(twBlondeAmber as unknown as TwinsData, 53),
   'twins-victory-elixir': twins(vicel as TwinsData, 24, `${vicel.twins} perfumes\ncopy *this trophy*`),
 
   // ---------------------------------------------------------------------------------------- standalones

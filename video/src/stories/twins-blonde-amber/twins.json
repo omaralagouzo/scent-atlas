@@ -1,0 +1,100 @@
+{
+ "from": "blonde-amber.confirmed.json",
+ "twins": [
+  {
+   "id": 116876,
+   "name": "Amber Empire",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/www.imperian.co.uk_2_b1354d31-1052-4956-b97a-169dfdd064dd.png",
+   "source": "https://arabicparfums.com/en/products/amber-empire-french-avenue"
+  },
+  {
+   "id": 92425,
+   "name": "Art of Arabia III",
+   "brand": "Lattafa (Lattafa Pride)",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0127/7840/5947/files/lattafa-art-of-arabia-iii-eau-de-parfum-100ml-image-1.webp",
+   "source": "https://trb-cosmetics.com/products/lattafa-art-of-arabia-iii-edp"
+  },
+  {
+   "id": 115637,
+   "name": "Faris Al Arab",
+   "brand": "Maison Asrar",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/FAris1-Photoroom.jpg",
+   "source": "https://arabicparfums.com/en/products/faris-al-arab-maison-asrar"
+  },
+  {
+   "id": 120486,
+   "name": "Onyx Gold",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Onyx-Gold-Perfume-100ml-EDP-Khadlaj-179979420.jpg",
+   "source": "https://www.youtube.com/watch?v=xLC0Eq0KceM"
+  },
+  {
+   "id": 117832,
+   "name": "Mafia Boss",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://filledwithbarakah.com/cdn/shop/files/FC1779F0-A054-40BA-A0F4-CF270B5441F5.jpg",
+   "source": "https://husainfragrance.co.za/products/bujairami-mafia-boss-extrait-de-parfum-inspired-by-clive-christian-blonde-amber"
+  },
+  {
+   "id": 85758,
+   "name": "Amber Who Is Blonde!",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://theduabrand.com/cdn/shop/files/amber-who-is-blonde-revamp-front-2026_1eb7c35a-affb-48ba-9a39-ac148aff2f89.webp",
+   "source": "https://theduabrand.com/products/amber-who-is-blonde"
+  },
+  {
+   "id": 114806,
+   "name": "Lawrence",
+   "brand": "Athena Fragrances",
+   "country": "Egypt (per our catalogue/Fragrantica; site sells in SAR/AED; not certain)",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://athenafragrances.com/products/lawrence"
+  },
+  {
+   "id": "x-montagne-parfums-amber-elixir",
+   "name": "Amber Elixir",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5b947453e749403412d5025a/bb919fd1-3771-4013-aeed-33cdc3b74763/AMBER+ELIXIR.jpg?format=2500w",
+   "source": "https://montagneparfums.com/fragrance/amber-elixir-inspired-by-clive-christian-blonde-amber"
+  },
+  {
+   "id": "x-alexandria-fragrances-legally-blonde",
+   "name": "Legally Blonde",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/99FC19B5-6B3B-4051-9001-485F3292B10D.jpg",
+   "source": "https://alexandriafragrances.com/products/legally-amber"
+  }
+ ],
+ "top3": [
+  116876,
+  92425,
+  115637
+ ]
+}

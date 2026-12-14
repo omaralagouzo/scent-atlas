@@ -1,0 +1,160 @@
+{
+ "from": "naxos.confirmed.json",
+ "twins": [
+  {
+   "id": 120606,
+   "name": "Italia",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/collections/inspirados-en-xerjoff-naxos"
+  },
+  {
+   "id": 115754,
+   "name": "Ateeq",
+   "brand": "Nusuk",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/ateeq-nusuk"
+  },
+  {
+   "id": 98759,
+   "name": "Voux Elegante",
+   "brand": "Emir (Paris Corner)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://filledwithbarakah.com/products/voux-elegante-eau-de-parfum-100ml-by-emir-paris-corner-inspired-by-naxos"
+  },
+  {
+   "id": 50895,
+   "name": "1981X",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2018,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://alexandriafragrances.com/products/1981x"
+  },
+  {
+   "id": 109711,
+   "name": "Fierte Luna",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/collections/inspirados-en-xerjoff-naxos"
+  },
+  {
+   "id": 115636,
+   "name": "Muharib",
+   "brand": "Maison Asrar",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=LsFiO_Za0Uo"
+  },
+  {
+   "id": 71569,
+   "name": "Mead",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=Uirg6_x9llk"
+  },
+  {
+   "id": 96078,
+   "name": "King Tobacco",
+   "brand": "Laverne",
+   "country": "Saudi Arabia",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/collections/inspirados-en-xerjoff-naxos"
+  },
+  {
+   "id": 115543,
+   "name": "Ramad",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/collections/inspirados-en-xerjoff-naxos"
+  },
+  {
+   "id": 118591,
+   "name": "Magma Ember Dusk",
+   "brand": "Atralia",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/magma-ember-dusk-atralia"
+  },
+  {
+   "id": 113851,
+   "name": "Mexican Bronco",
+   "brand": "Volaré",
+   "country": "UAE",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=gkK-eAOFg94"
+  },
+  {
+   "id": 86207,
+   "name": "Fortune",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2018,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://theduabrand.com/products/fortune"
+  },
+  {
+   "id": 93425,
+   "name": "Fulad Azm",
+   "brand": "Nabeel",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/collections/inspirados-en-xerjoff-naxos"
+  },
+  {
+   "id": 125775,
+   "name": "Mystic White",
+   "brand": "Câline",
+   "country": "Germany",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=1vju40rfWAo"
+  },
+  {
+   "id": "x-echo-perfumes-tobacco-and-honey",
+   "name": "Tobacco and Honey",
+   "brand": "Echo Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0657/4371/6451/files/1.png?v=1765852190",
+   "source": "https://echoperfumelab.com/products/tobacco-and-honey-inspired-by-1861-naxos"
+  }
+ ],
+ "top3": [
+  120606,
+  115754,
+  98759
+ ]
+}

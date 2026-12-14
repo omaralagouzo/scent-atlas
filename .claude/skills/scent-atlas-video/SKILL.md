@@ -547,6 +547,19 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-14. Most Copied #51-53: Halfeti, Naxos, Blonde Amber (three research agents in parallel, one per perfume).**
+  - All three passed 5+ confirmed twins; Halfeti's catalogue had only 3 links, research found 8 (makers' own "inspired by"
+    pages). Count after research, never from the catalogue alone.
+  - A confirmed twin with no bottle photo (Nuancielo Mead: a label tile) stays in the counts but comes off every wall:
+    pass the template a `twin_list` without it (`{ ...data, twin_list: … }`) and do the same in `covers/index.ts`.
+  - `mc_prep` keeps a research id (`x-…`) when the name doesn't match the catalogue ("Emir (Paris Corner)" vs "PARIS
+    CORNER"): look the twin up and use its catalogue id, or the podium shows no rating count.
+  - Countries from research arrive as prose ("France/Slovenia", "Arabia saudi", "USA (label: …)"): normalise them in
+    both twins.json and the data file, and drop an uncertain one (the reveal then names houses only).
+  - The render bundles every registered story: register a story only once its `index.tsx` exists, or every render fails.
+  - Lead-in and big words in one card must land in voice order ("Granted by" came after "Queen Victoria"): cue the lead on
+    an earlier word.
+
 - **2026-12-14. Most Copied #50: Bois Impérial (owner's request: Assaf Attacks among the twins), and the countdown rule.**
   - Owner: some videos jumped into "number three, two, one" without saying what was ranked; now rule 13 (the measure first).
     Audit at the time: #32-#49 counted down with no measure (#14 ADG Profumo borderline: "which twins keep it alive?");

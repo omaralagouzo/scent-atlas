@@ -1,0 +1,90 @@
+{
+ "from": "halfeti.confirmed.json",
+ "twins": [
+  {
+   "id": 78382,
+   "name": "Mohra",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0754/4936/8799/files/Mohra-1.png?v=1747421551",
+   "source": "https://trb-cosmetics.com/products/mohra"
+  },
+  {
+   "id": 112886,
+   "name": "Tiger (Cal Cologne Edition)",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0589/3849/0927/files/1Tiger.jpg?v=1780998332",
+   "source": "https://vivir.com/article/rayhaan-tiger"
+  },
+  {
+   "id": 113932,
+   "name": "Emir Factory Edition: Warm Leather",
+   "brand": "Paris Corner (Emir)",
+   "country": "UAE",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://arabicparfums.com/cdn/shop/files/warm-leather-emir-100ml.png?v=1771057823",
+   "source": "https://arabicparfums.com/en/products/warm-leather-emir-by-paris-corner-edp-100ml"
+  },
+  {
+   "id": 86696,
+   "name": "Village of Karaotlak",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/village-of-karaotlak-front-revamp-2026_b985fea6-4ead-4fb4-a769-fbde44643cb4.webp?v=1772206250",
+   "source": "https://theduabrand.com/products/village-of-karaotlak"
+  },
+  {
+   "id": "x-bujairami-oud-dream",
+   "name": "Oud Dream",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-5_4ede085c-685b-4b20-a195-9db44d9f4fb6.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/oud-dream-inspired-by-penhaligon-s-halfeti-1"
+  },
+  {
+   "id": "x-ca-perfume-halfetical",
+   "name": "Halfetical",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/halfetical_perfume_spray_1_36c50c7a-6e08-40c5-bb9f-380ab7162a17.jpg?v=1774896425",
+   "source": "https://caperfume.com/pages/inspired-by/halfeti"
+  },
+  {
+   "id": "x-chez-pierre-arabian-night",
+   "name": "Arabian Night",
+   "brand": "Chez Pierre",
+   "country": "France",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0781/7858/2585/files/Halfeti-Penhaligon_s-Perfume-Dupe-_-Arabian-Night-3-30.webp?v=1772454019",
+   "source": "https://chez-pierre.com/products/arabian-night"
+  },
+  {
+   "id": "x-hk-perfumes-monopoly",
+   "name": "Monopoly",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Monopoly-Inspired-By-Penhaligon_s-Halfeti-Inspired-By-Penhalion_s-Halfeti-1364448255.jpg?v=1754547947",
+   "source": "https://hkperfumes.com/products/monopoly-inspired-by-penhaligons-halfeti"
+  }
+ ],
+ "top3": [
+  78382,
+  112886,
+  113932
+ ]
+}
