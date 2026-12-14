@@ -406,9 +406,11 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     const R = F.rest
     const cRest = useAt(R?.when ?? { at: 0 }, 6)
     const rFloor = R?.floor ?? 702
-    const rH = R?.h ?? 120
-    const rW = (R?.ids ?? []).map((id) => rH * aspect(id))
     const rGap = R?.gap ?? 44
+    // the row fits inside the safe width (x 100-980): a long row of wide bottles shrinks instead of running off screen
+    const rAsp = (R?.ids ?? []).reduce<number>((a, id) => a + aspect(id), 0)
+    const rH = Math.min(R?.h ?? 120, rAsp ? (880 - rGap * Math.max(0, (R?.ids.length ?? 1) - 1)) / rAsp : 120)
+    const rW = (R?.ids ?? []).map((id) => rH * aspect(id))
     const rX0 = 540 - (rW.reduce((a, b) => a + b, 0) + rGap * Math.max(0, rW.length - 1)) / 2
     const rX = rW.map((w, i) => rX0 + rW.slice(0, i).reduce((a, b) => a + b + rGap, 0) + w / 2)
     return (

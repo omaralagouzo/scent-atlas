@@ -601,6 +601,8 @@ in the video"). Every post gets a designed cover, never a frame of the video:
   - Research shots with props (fruit, spices, flowers, a box, the original beside the twin) need a crop to the bottle
     and `keepbig`; when rembg keeps only the cap of a clear bottle (divain), or flowers overlap the glass (OPUX), or the
     file is a logo (Arum Noir), leave the twin out and lower the count, never show a broken cut-out.
+  - Engine: the podium's row of other twins (`favs.rest`) now shrinks its `h` to fit x 100-980; Les Sables Roses' 27
+    twins (some wide) ran off both edges at h 62 and QA flagged 392 frames of "text at the edge" (their labels).
 
 - **2026-12-13. Behind the Nose #6 Jaysmellys, v3 (owner: the person, not his numbers; like Top Frag v2).**
   - Personal facts came from his own videos, not press: his Q&A (why he started: "bored in life… my normal nine to
