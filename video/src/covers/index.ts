@@ -250,7 +250,7 @@ export const COVERS: Record<string, CoverProps> = {
     hero: { kind: 'bottle', id: 68359, h: 820, floor: 1630 },
   },
   'frag-fantasmagory': {
-    kicker: 'Fantasmagory is named after an old show', headline: 'so why does it\n*smell of vanilla?*', disc: { y: 1220, r: 420 },
+    kicker: 'Named after an old show', headline: 'so why does it\n*smell of vanilla?*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 116625, h: 820, floor: 1630 },
   },
   'frag-sun-song': {

@@ -1,0 +1,25 @@
+{
+ "id": "frag-sun-song",
+ "title": "Sun Song",
+ "series": "frag-story",
+ "episode": 25,
+ "made": "2026-12-14",
+ "story": "frag-sun-song",
+ "version": "v1",
+ "video": "out/frag-sun-song-v1.mp4",
+ "cover": "out/covers/frag-sun-song.jpg",
+ "hook": "Sun Song. Louis Vuitton brought it back in twenty twenty-five, in a bottle that looks tinted, like sunglasses. Why?",
+ "caption": "Sun Song. Louis Vuitton brought it back in twenty twenty-five, in a bottle that looks tinted, like sunglasses. Why?\n\nIt first came out in twenty nineteen: a Los Angeles summer, in a bottle. Then it went off sale, until the comeback. Its heart is orange blossom, three ways: neroli, absolute, and petitgrain. And all three come from one tree, the bitter orange.\n\nLemon on top, orange blossom at the heart, and musk at the base. Six houses have copied it, and their names all sing: Solar Serenade, Solar Symphony, The Sun Sings.\n\nBecause it is a sunglass lens. The artist Alex Israel makes giant ones, and one was on the twenty nineteen box. For the comeback, Louis Vuitton wrapped the whole bottle in it. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite orange blossom perfume.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's your favourite orange blossom perfume?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). Launched April 2019 with Cactus Garden and Afternoon Swim (LV's Los Angeles summer trio); re-edition 2025 (pre-sale 19 June, stores 3 July; Neo2, Beauty Scene). The 2025 gradient bottle is by Alex Israel, from his artwork 'Summer', a giant sunglass lens; the 2019 box carried an oversized burnt-yellow sunglass lens from his Lens series (Wallpaper). Heart: neroli, orange blossom absolute, petitgrain, all from the bitter orange tree (LV 2025). Twins: ALT. Solar Serenade, Alexandria Solar Symphony, Dua The Sun Sings, Mod Radiant Musk, Bujairami Citrus Fever, Volare Rise & Shine."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}

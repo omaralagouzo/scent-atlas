@@ -1,0 +1,25 @@
+{
+ "id": "frag-fantasmagory",
+ "title": "Fantasmagory",
+ "series": "frag-story",
+ "episode": 24,
+ "made": "2026-12-14",
+ "story": "frag-fantasmagory",
+ "version": "v1",
+ "video": "out/frag-fantasmagory-v1.mp4",
+ "cover": "out/covers/frag-fantasmagory.jpg",
+ "hook": "Fantasmagory. It's named after a show from the seventeen hundreds. So what does an old show have to do with vanilla?",
+ "caption": "Fantasmagory. It's named after a show from the seventeen hundreds. So what does an old show have to do with vanilla?\n\nIts vanilla comes from Papua New Guinea. And the pods are frozen before they're extracted, to keep them pure. Then Italian almond, creamy like amaretto. And a flash of ginger that sparkles, rather than burns. The juice glows yellow, and in some light it turns green. It's the seventh extrait, from October twenty twenty-five.\n\nGinger on top, almond at the heart, and vanilla at the base. Two houses have copied it already: Dua, and Bujairami.\n\nThe show was a phantasmagoria: a light show that blurred dream and illusion. Louis Vuitton's trick is the same: dark vanilla pods, turned into a perfume that glows. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the sweetest perfume you own.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's the sweetest perfume you own?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). Press kit (Hypebeast MY, Fame, Bagaholicboy): named after 18th-century phantasmagoria light shows that blurred dream and illusion; tahitensis vanilla from Papua New Guinea, pods cryogenically frozen before CO2 extraction; Italian almond 'reminiscent of amaretto'; CO2 ginger, 'a flash of warmth that sparkles rather than burns'. Yellow juice with green glints. The seventh Les Extraits, launched 16 October 2025. Twins: Dua Illusions of Vanilla, Bujairami Say Less."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}
