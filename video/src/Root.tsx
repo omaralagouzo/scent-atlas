@@ -38,6 +38,12 @@ import { beats as fragHeuresDabsence } from './stories/frag-heures-dabsence'
 import { beats as fragMyriad } from './stories/frag-myriad'
 import { beats as fragCactusGarden } from './stories/frag-cactus-garden'
 import { beats as fragDansLaPeau } from './stories/frag-dans-la-peau'
+import { beats as fragPurSantal } from './stories/frag-pur-santal'
+import { beats as fragPurAmbre } from './stories/frag-pur-ambre'
+import { beats as fragPurOud } from './stories/frag-pur-oud'
+import { beats as fragFleurDuDesert } from './stories/frag-fleur-du-desert'
+import { beats as fragNuitDeFeu } from './stories/frag-nuit-de-feu'
+import { beats as fragAmbreLevant } from './stories/frag-ambre-levant'
 import { beats as twinsPacificChill } from './stories/twins-pacific-chill'
 import { beats as twinsAfternoonSwim } from './stories/twins-afternoon-swim'
 import { beats as twinsAttrapeReves } from './stories/twins-attrape-reves'
@@ -168,6 +174,12 @@ export function Root() {
       {storyComposition('frag-myriad', fragMyriad)}
       {storyComposition('frag-cactus-garden', fragCactusGarden)}
       {storyComposition('frag-dans-la-peau', fragDansLaPeau)}
+      {storyComposition('frag-pur-santal', fragPurSantal)}
+      {storyComposition('frag-pur-ambre', fragPurAmbre)}
+      {storyComposition('frag-pur-oud', fragPurOud)}
+      {storyComposition('frag-fleur-du-desert', fragFleurDuDesert)}
+      {storyComposition('frag-nuit-de-feu', fragNuitDeFeu)}
+      {storyComposition('frag-ambre-levant', fragAmbreLevant)}
       {storyComposition('twins-pacific-chill', twinsPacificChill)}
       {storyComposition('twins-afternoon-swim', twinsAfternoonSwim)}
       {storyComposition('twins-attrape-reves', twinsAttrapeReves)}

@@ -178,9 +178,12 @@ export function fragBeats(cfg: FragCfg): Beat[] {
     const h = n <= 3 ? 330 : n <= 4 ? 290 : 240
     const gap = Math.min(250, 900 / n)
     const x0 = 540 - ((n - 1) * gap) / 2
+    // the hero holds the plinth until the first copy drops (no empty stage while the line builds up to the names)
+    const heroOut = ramp(frame, times[0] - 10, times[0] + 2)
     return (
       <Stage from="warm" to="neutral" t={0.35}>
         <Plinth x={540} top={1370} w={Math.min(980, gap * n + 80)} h={260} at={0} />
+        {heroOut < 1 && <Bottle id={H} x={540} floor={1372} h={380} reflection={0} opacity={(1 - heroOut) * ramp(frame, 0, 8)} />}
         {W.picks.map((t, i) => {
           // eslint-disable-next-line react-hooks/rules-of-hooks
           const d = useDrop(times[i] + 2, 260, 12)

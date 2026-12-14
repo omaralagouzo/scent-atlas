@@ -2987,6 +2987,10 @@
 335,
 1475
 ],
+"x-alexandria-desert-haze": [
+661,
+1636
+],
 "x-alexandria-fragrances-city-of-angels": [
 834,
 1365
@@ -3023,6 +3027,10 @@
 660,
 1636
 ],
+"x-alexandria-night-of-fire": [
+506,
+857
+],
 "x-alexandria-sunny-desert": [
 661,
 1636
@@ -3030,6 +3038,10 @@
 "x-alhambra-verde-aura": [
 541,
 1396
+],
+"x-alt-amber-hour": [
+626,
+1264
 ],
 "x-alt-fragrances-asteroid": [
 321,
@@ -3163,6 +3175,10 @@
 500,
 1437
 ],
+"x-bujairami-dancing-oud": [
+765,
+1435
+],
 "x-bujairami-dreamy-escape": [
 766,
 1437
@@ -3226,6 +3242,10 @@
 "x-bujairami-very-demure": [
 765,
 1438
+],
+"x-bujairami-ya-habibi": [
+500,
+1437
 ],
 "x-byza-0215-everything-softly-in-focus": [
 577,
@@ -3323,6 +3343,14 @@
 379,
 965
 ],
+"x-dua-darkside-of-leather": [
+379,
+966
+],
+"x-dua-desert-flower": [
+379,
+965
+],
 "x-dua-fragrances-poseidon-s-absolu-elixir": [
 379,
 966
@@ -3333,6 +3361,10 @@
 ],
 "x-dua-garden-of-thorns": [
 379,
+966
+],
+"x-dua-golden-hour-amber": [
+380,
 966
 ],
 "x-dua-oud-kissed-roses": [
@@ -3395,6 +3427,10 @@
 804,
 370
 ],
+"x-french-avenue-the-fire": [
+451,
+1187
+],
 "x-gold-star-fragrances-otb": [
 345,
 863
@@ -3430,6 +3466,10 @@
 "x-hk-perfumes-yeah": [
 1445,
 2603
+],
+"x-hk-rose-wood": [
+581,
+1075
 ],
 "x-hkperfumes-cali-light": [
 440,
@@ -3727,6 +3767,34 @@
 344,
 754
 ],
+"x-pur-ambre-dua": [
+379,
+966
+],
+"x-pur-ambre-hkperfumes": [
+730,
+1372
+],
+"x-pur-oud-alexandria": [
+660,
+1636
+],
+"x-pur-oud-aromara": [
+560,
+1433
+],
+"x-pur-oud-dua": [
+379,
+965
+],
+"x-pur-oud-hkperfumes": [
+697,
+1240
+],
+"x-pur-santal-dua": [
+379,
+965
+],
 "x-qawafi-voyage-nova": [
 389,
 954
@@ -3917,6 +3985,14 @@
 ],
 "x-yom-layl-yu-cha": [
 683,
+1114
+],
+"x-yomlayl-ambre-spark": [
+676,
+1113
+],
+"x-yomlayl-soif-damour": [
+680,
 1114
 ],
 "x-zara-n04-fashionably-london": [

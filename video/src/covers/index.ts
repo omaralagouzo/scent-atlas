@@ -173,6 +173,30 @@ export const COVERS: Record<string, CoverProps> = {
     kicker: 'Louis Vuitton named it after a cactus', headline: "but there's\n*no cactus* in it", disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 53946, h: 820, floor: 1630 },
   },
+  'frag-ambre-levant': {
+    kicker: "Louis Vuitton's newest amber", headline: 'is not made of\n*amber stone*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 122775, h: 820, floor: 1630 },
+  },
+  'frag-nuit-de-feu': {
+    kicker: 'A Louis Vuitton desert perfume', headline: 'so why is it called\n*night of fire?*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 60031, h: 820, floor: 1630 },
+  },
+  'frag-fleur-du-desert': {
+    kicker: 'The flowers of Grasse', headline: 'so why did LV\n*take them to the desert?*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 73006, h: 820, floor: 1630 },
+  },
+  'frag-pur-oud': {
+    kicker: 'Louis Vuitton Pur Oud', headline: 'has only\n*three ingredients*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 66436, h: 820, floor: 1630 },
+  },
+  'frag-pur-ambre': {
+    kicker: 'Real ambergris inside', headline: "you can't grow it,\n*so where is it found?*", disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 90204, h: 820, floor: 1630 },
+  },
+  'frag-pur-santal': {
+    kicker: "Louis Vuitton's secret sandalwood", headline: 'so where\n*does it grow?*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 90205, h: 820, floor: 1630 },
+  },
   'frag-dans-la-peau': {
     kicker: 'Real Louis Vuitton leather inside', headline: 'how do you put\n*a bag in a bottle?*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 40500, h: 820, floor: 1630 },
