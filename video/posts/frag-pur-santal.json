@@ -1,0 +1,25 @@
+{
+ "id": "frag-pur-santal",
+ "title": "Pur Santal",
+ "series": "frag-story",
+ "episode": 15,
+ "made": "2026-12-14",
+ "story": "frag-pur-santal",
+ "version": "v1",
+ "video": "out/frag-pur-santal-v1.mp4",
+ "cover": "out/covers/frag-pur-santal.jpg",
+ "hook": "Pur Santal. One wood, almost alone. And its perfumer says it's the same sandalwood he hides in Louis Vuitton's other perfumes. So where does it grow?",
+ "caption": "Pur Santal. One wood, almost alone. And its perfumer says it's the same sandalwood he hides in Louis Vuitton's other perfumes. So where does it grow?\n\nLouis Vuitton says its creamy, velvety sandalwood can smell like skin itself. And his favourite way to wear it: Pur Ambre first. Then a few sprays of Pur Santal on top.\n\nAround the wood, just two airy, musky florals, at maximum concentration. So far, only one house has copied it: Dua.\n\nSo where does it grow? Sri Lanka. Natural Sri Lankan sandalwood oil, the very one, he says, he uses across Louis Vuitton. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite sandalwood perfume.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's your favourite sandalwood perfume?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). Sri Lankan sandalwood used across LV perfumes is the perfumer's own claim (Daman, 2024), said as 'he says'. His favourite way to wear it: Pur Ambre first, Pur Santal on top (Daman). LV copy: 'can evoke that of the skin itself', 'maximum concentration'. Twin: Dua Pure Santal."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}

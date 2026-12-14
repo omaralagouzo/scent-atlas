@@ -1,0 +1,25 @@
+{
+ "id": "frag-au-hasard",
+ "title": "Au Hasard",
+ "series": "frag-story",
+ "episode": 16,
+ "made": "2026-12-14",
+ "story": "frag-au-hasard",
+ "version": "v1",
+ "video": "out/frag-au-hasard-v1.mp4",
+ "cover": "out/covers/frag-au-hasard.jpg",
+ "hook": "Au Hasard. It smells of pear liqueur. But Louis Vuitton's list of notes has no pear in it. So where does the pear come from?",
+ "caption": "Au Hasard. It smells of pear liqueur. But Louis Vuitton's list of notes has no pear in it. So where does the pear come from?\n\nSeventy men's perfumes were planned. Only five made it. And this one is literally called by chance. Louis Vuitton calls it an olfactory UFO: a sandalwood, heading into the unknown. That sandalwood is grown sustainably in Sri Lanka. Launch press says it has all the qualities of Indian sandalwood, now out of reach.\n\nCardamom and mandarin on top, ambrette at the heart, and sandalwood underneath. Almost nobody has copied it. One house has: Bujairami. And they named theirs Fate.\n\nSo, the pear? It's a seed: ambrette. Louis Vuitton says it smells of pear liqueur first, then soft, cottony musk. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment a perfume you found completely by chance.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What perfume did you find completely by chance?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). LV's key notes list no pear; LV says ambrette first evokes pear liqueur, then cottony musk. Seventy men's perfumes planned, five made (L'Officiel USA 2018). 'An olfactory UFO' (LV). Sri Lankan sandalwood, sustainably grown (press kit). Twin: Bujairami Fate (the only spray-house twin found)."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}

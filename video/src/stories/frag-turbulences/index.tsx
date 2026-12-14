@@ -30,7 +30,7 @@ export const beats = fragBeats({
       sfx: [{ src: 'pop', when: { cue: 'jasmine' }, volume: 0.22 }, { src: 'pop', when: { cue: 'tuberoses' }, volume: 0.22 }] },
     // beat: breeze
     { id: 'breeze', framed: true,
-      shots: [{ src: I('garden-fontaines-parfumees-lv-film'), when: { at: 0 }, focus: ['58% 40%', '58% 45%'], zoom: [1.08, 1.18] }],
+      shots: [{ src: I('garden-fontaines-parfumees-lv-film'), when: { at: 0 }, focus: ['60% 35%', '60% 40%'], zoom: [1.05, 1.15] }],
       pills: [{ text: 'sea breeze · morning', when: { cue: 'sea' } }, { text: 'mountain breeze · night', when: { cue: 'mountain' } }],
       lines: [
         { segs: [{ t: 'The secret is', cue: 'secret' }, { t: 'the air.', big: true, hl: HL.blue, cue: 'air', br: true }], size: 160 },
