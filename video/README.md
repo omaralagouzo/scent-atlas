@@ -39,7 +39,8 @@ video/
                        (a twin's optional `house` merges two brand names of one house in the house count); the hook
                        wall (TwinWall) balances its rows: up to 8 in one row, else even rows of at most 7.
                        `favs.rest` takes `h` and `gap` (19 tiny bottles fit at h 58, gap 12); a peak's pills that share a spot
-                       hand over (the earlier one fades as the next appears).
+                       hand over (the earlier one fades as the next appears). A podium twin's ratings pill hides
+                       under 25 votes; a country pin within ~10 degrees of home hangs its label below (`GPin.below`).
   src/stories/frag/    the Fragrance Story template (fragBeats, 2026-12-13): for a perfume with fewer than 5 twins. Beats
                        name (plinth + dust) -> peaks (the shared twins peak kit) -> notes (tiers of note photos) -> twins (its
                        few twins on plinths) -> payoff -> app -> cta; `loop` keeps an open-loop card (a photo + a teaser

@@ -539,8 +539,8 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
-- **2026-12-13/14. The Louis Vuitton line: LV Lovers, Pacific Chill, Afternoon Swim (Most Copied #25-27) and the
-  Fragrance Story pilot (Heures d'Absence).**
+- **2026-12-13/14. The Louis Vuitton line: LV Lovers, Pacific Chill, Afternoon Swim, Attrape-Rêves, L'Immensité, Symphony
+  (Most Copied #25-30) and the Fragrance Story pilot (Heures d'Absence).**
   - Owner brief: every LV fragrance (except Imagination and Ombre Nomade) gets a video. 5+ counted twins = Most Copied;
     fewer = a new fragrance-focused format, **one pilot first, published, then stop for approval** before making the rest.
     The census (`video/research/lv-line.md`) counts a twin only for a named spray house with an "inspired by" page or
@@ -562,6 +562,18 @@ in the video"). Every post gets a designed cover, never a frame of the video:
   - Engine: pills that share a spot hand over (the earlier one fades as the next appears); `favs.rest` takes `h` and
     `gap` (19 tiny bottles fit at h 58, gap 12). French names: IPA in `pronunciations.json` ("Heures" /œʁ/, "d'Absence")
     fixed "Herd absence".
+  - App captures print other perfumes' names: read every card the phone shows. Attrape-Rêves' page had two deity-named
+    cards (blurred on the capture, css boxes); the floating UI crop moved to a lower row of two real twins.
+  - Myth words hide on twins' labels too: Velixir's Concordia (a Roman goddess) is blurred, Parfums Vintage's "Aegis" is
+    cropped off. Look at every cut-out's printed text, not only the product name in the data.
+  - Engine: the ratings pill under a podium twin hides below 25 votes ("1 ratings" read as a flop); globe pins within
+    ~10 degrees of home hang their label below the pin (`GPin.below`: "UK 1" sat on "Louis Vuitton" in Paris);
+    `twins_curate.py` matches a research `catalogue_name` given as "Name | Brand" (two of Symphony's top 3 were dropped
+    for "no photo" because the whole label was searched).
+  - Cues: `useCue` ignores apostrophes and accents ("L'Immensité" is cued `Limmens`), and a number word can hit a year
+    first ("twenty twenty three, … just three" needs `three` with `nth: 2`). When the brand has no TikTok of the perfume,
+    use its own sister-perfume film in windows with no label (Symphony's metal shots are from the Myriad film), say so in
+    media.json, and carry the facts on stills (the press render, campaign shots).
 
 - **2026-12-13. Behind the Nose #6 Jaysmellys, v3 (owner: the person, not his numbers; like Top Frag v2).**
   - Personal facts came from his own videos, not press: his Q&A (why he started: "bored in life… my normal nine to

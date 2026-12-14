@@ -14,7 +14,7 @@ const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const
 const inOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
 const out3 = (t: number) => 1 - Math.pow(1 - t, 3)
 
-export interface GPin { lat: number; lon: number; at: number; label?: string; out?: number; dim?: number; big?: boolean }
+export interface GPin { lat: number; lon: number; at: number; label?: string; out?: number; dim?: number; big?: boolean; below?: boolean } // below: the label hangs under the pin (a neighbour's label is above)
 export interface GRoute { from: [number, number]; to: [number, number]; at: number; dur?: number; out?: number; lift?: number }
 export interface GView { at: number; lat: number; lon: number; dist: number }
 
@@ -124,7 +124,7 @@ export function LightGlobe({ views, pins = [], routes = [], width = 1080, height
         const dim = p.dim !== undefined ? interpolate(frame, [p.dim, p.dim + 12], [1, 0.4], clamp) : 1
         if (pr.facing < 0.15 || s <= 0) return null
         return (
-          <div key={i} style={{ position: 'absolute', left: pr.x, top: pr.y, transform: `translate(-50%, -150%) scale(${0.8 + 0.2 * s})`, opacity: s * (1 - out) * dim * Math.min(1, (pr.facing - 0.15) * 4),
+          <div key={i} style={{ position: 'absolute', left: pr.x, top: pr.y, transform: `translate(-50%, ${p.below ? '50%' : '-150%'}) scale(${0.8 + 0.2 * s})`, opacity: s * (1 - out) * dim * Math.min(1, (pr.facing - 0.15) * 4),
             padding: '10px 20px', borderRadius: 999, background: 'rgba(255,255,255,.92)', boxShadow: '0 12px 26px -16px rgba(60,40,20,.5)', whiteSpace: 'nowrap',
             fontFamily: font.sans, fontWeight: 650, fontSize: p.big ? 34 : 28, letterSpacing: '-0.02em', color: sand[900],
             textDecoration: p.dim !== undefined && frame > p.dim ? 'line-through' : undefined, textDecorationColor: ember[500] }}>{p.label}</div>

@@ -286,7 +286,8 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         <div style={{ position: 'absolute', left: 0, top: 600 }}>
           <LightGlobe width={1080} height={940} views={[{ at: 0, lat: 30, lon: 10, dist: 3.7 }, { at: dur, lat: 24, lon: 18, dist: 4.4 }]}
             pins={[{ lat: cfg.home[0], lon: cfg.home[1], at: 4, label: D.original.brand, big: true },
-              ...countries.slice(0, 5).map(([c, n], i) => ({ lat: COUNTRY[c][0], lon: COUNTRY[c][1], at: cCountries - 8 + i * 4, label: `${COUNTRY_NAME[c] ?? c} ${n}` }))]}
+              ...countries.slice(0, 5).map(([c, n], i) => ({ lat: COUNTRY[c][0], lon: COUNTRY[c][1], at: cCountries - 8 + i * 4, label: `${COUNTRY_NAME[c] ?? c} ${n}`,
+                below: Math.hypot(COUNTRY[c][0] - cfg.home[0], COUNTRY[c][1] - cfg.home[1]) < 10 && COUNTRY[c][0] !== cfg.home[0] }))]}
             routes={countries.filter(([c]) => COUNTRY[c][0] !== cfg.home[0]).map(([c], i) => ({ from: cfg.home, to: COUNTRY[c], at: cHouses - 10 + i * 5, dur: 22, lift: 0.3 }))} />
         </div>
         {d.visible && <Bottle id={O} x={880} floor={1500} h={300} lift={d.lift} scaleY={d.scaleY} reflection={0.15} />}
