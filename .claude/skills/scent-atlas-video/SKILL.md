@@ -539,8 +539,8 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
-- **2026-12-13/14. The Louis Vuitton line: LV Lovers, Pacific Chill, Afternoon Swim, Attrape-Rêves, L'Immensité, Symphony
-  (Most Copied #25-30) and the Fragrance Story pilot (Heures d'Absence).**
+- **2026-12-13/14. The Louis Vuitton line: LV Lovers, Pacific Chill, Afternoon Swim, Attrape-Rêves, L'Immensité, Symphony,
+  City of Stars, Météore, Stellar Times (Most Copied #25-33) and the Fragrance Story pilot (Heures d'Absence).**
   - Owner brief: every LV fragrance (except Imagination and Ombre Nomade) gets a video. 5+ counted twins = Most Copied;
     fewer = a new fragrance-focused format, **one pilot first, published, then stop for approval** before making the rest.
     The census (`video/research/lv-line.md`) counts a twin only for a named spray house with an "inspired by" page or
@@ -574,6 +574,16 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     first ("twenty twenty three, … just three" needs `three` with `nth: 2`). When the brand has no TikTok of the perfume,
     use its own sister-perfume film in windows with no label (Symphony's metal shots are from the Myriad film), say so in
     media.json, and carry the facts on stills (the press render, campaign shots).
+  - No usable LV clip (Météore, Stellar Times): build the set piece from real bottles instead. "Bottle number six of the
+    men's line" dropped the five 2018 bottles one by one, then Météore bigger with a "No. 6" label (peak `bottles`);
+    "people went looking for twins" drops every real twin as a wall (peak `wall`, cued a few frames before the word).
+  - Whisper is not the judge of a French name on its own: it heard "Météore" as "Meteors" until given an
+    `initial_prompt`; the IPA entry plus a prompted read-back settled it. `cuecheck` does not fold accents like `useCue`
+    does: cue a plain neighbour word ("Vuitton") rather than the accented name.
+  - Note photos over a framed card can come straight from the press (a blood-orange slice from LV's own City of Stars
+    still) when our `notes/` photo reads wrong for the line ("blood orange" ≠ a plain orange).
+  - Cut-outs with a box behind the bottle (French Avenue Lumière Elle, a retailer watermark on the box): crop to the
+    rows above the box edge (find it from the alpha profile), then update `cuts.json`.
 
 - **2026-12-13. Behind the Nose #6 Jaysmellys, v3 (owner: the person, not his numbers; like Top Frag v2).**
   - Personal facts came from his own videos, not press: his Q&A (why he started: "bored in life… my normal nine to
