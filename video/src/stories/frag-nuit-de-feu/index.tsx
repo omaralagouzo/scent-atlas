@@ -33,7 +33,7 @@ export const beats = fragBeats({
       shots: [{ src: I('incense_oud_smoke_press'), when: { at: 0 }, focus: ['50% 40%', '50% 50%'], zoom: [1.05, 1.18] }],
       pills: [{ text: 'white · Somaliland', when: { cue: 'white' } }, { text: 'black · extracted with smoke', when: { cue: 'black' } }, { text: 'a woody resin', when: { cue: 'resin' } }],
       lines: [
-        { segs: [{ t: 'Three', big: true, hl: HL.amber, cue: 'three' }, { t: 'incenses.', big: true, hl: HL.smoke, cue: 'incenses' }], size: 160 },
+        { segs: [{ t: 'Then,', cue: 'three' }, { t: 'three incenses.', big: true, hl: HL.amber, cue: 'incenses', br: true }], size: 150 },
       ],
       sfx: [{ src: 'pop', when: { cue: 'white' }, volume: 0.22 }, { src: 'pop', when: { cue: 'black' }, volume: 0.22 }, { src: 'pop', when: { cue: 'resin' }, volume: 0.22 }] },
     // beat: first

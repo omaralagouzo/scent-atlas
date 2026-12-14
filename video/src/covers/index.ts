@@ -197,6 +197,22 @@ export const COVERS: Record<string, CoverProps> = {
     kicker: "Louis Vuitton's secret sandalwood", headline: 'so where\n*does it grow?*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 90205, h: 820, floor: 1630 },
   },
+  'frag-nouveau-monde': {
+    kicker: "Louis Vuitton's first men's perfumes", headline: 'started with\n*one cup of chocolate*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 49753, h: 820, floor: 1630 },
+  },
+  'frag-orage': {
+    kicker: 'Orage means storm', headline: "but there's\n*no rain in it*", disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 49752, h: 820, floor: 1630 },
+  },
+  'frag-sur-la-route': {
+    kicker: 'Louis Vuitton Sur la Route', headline: 'Peru balsam\n*not from Peru*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 49754, h: 820, floor: 1630 },
+  },
+  'frag-au-hasard': {
+    kicker: 'It smells of pear', headline: "but there's\n*no pear in it*", disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 49756, h: 820, floor: 1630 },
+  },
   'frag-dans-la-peau': {
     kicker: 'Real Louis Vuitton leather inside', headline: 'how do you put\n*a bag in a bottle?*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 40500, h: 820, floor: 1630 },

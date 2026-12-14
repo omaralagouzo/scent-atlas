@@ -1,0 +1,25 @@
+{
+ "id": "frag-nuit-de-feu",
+ "title": "Nuit de Feu",
+ "series": "frag-story",
+ "episode": 8,
+ "made": "2026-12-14",
+ "story": "frag-nuit-de-feu",
+ "version": "v1",
+ "video": "out/frag-nuit-de-feu-v1.mp4",
+ "cover": "out/covers/frag-nuit-de-feu.jpg",
+ "hook": "Nuit de Feu. A Louis Vuitton perfume about the desert. But its name means night of fire. So why fire?",
+ "caption": "Nuit de Feu. A Louis Vuitton perfume about the desert. But its name means night of fire. So why fire?\n\nFirst, it holds real leather, gathered at Louis Vuitton's own workshop, open since 1859. Then, three incenses: white incense from Somaliland, black incense extracted with smoke, and a woody resin. It was made for the Middle East, and launched there first, months before the rest of the world.\n\nWhite incense on top, real leather at the heart, and Assam oud at the base. Six houses have copied it, among them French Avenue, Dua, Alexandria, and HK Perfumes.\n\nSo why fire? Because desert nights freeze. Louis Vuitton pictures travellers around a crackling fire under the stars. And its smoke is the incense in this bottle. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the perfume that smells like a campfire to you.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's your favourite campfire perfume?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). The fire is the incense: a desert campfire on a freezing night, its smoke. Real leather from LV's Asnières workshop (since 1859), three incenses, launched in the Middle East first (2020). 6 twins; 4 with photos shown (French Avenue The Fire, Dua, Alexandria, HK Perfumes). The perfumer's 'sacred' incense quotes are left out (rule 2). Sources in src/stories/frag-nuit-de-feu/script.ts."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}

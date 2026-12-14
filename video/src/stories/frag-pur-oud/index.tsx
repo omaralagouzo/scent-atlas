@@ -46,9 +46,9 @@ export const beats = fragBeats({
   ],
   // beat: notes
   notes: {
-    tiers: [{ tier: 'Ingredient 1', img: 'img/notes/oud.jpg', name: 'Oud', when: { cue: 'oud' } }],
+    tiers: [{ tier: 'Ingredient 1', img: 'img/notes/oud.jpg', name: 'Oud', when: { cue: 'pure' } }],
     lines: [
-      { segs: [{ t: 'Ingredient one:', cue: 'Ingredient' }, { t: 'oud.', big: true, hl: HL.amber, cue: 'oud', br: true }], size: 160 },
+      { segs: [{ t: 'Ingredient one:', cue: 'Ingredient' }, { t: 'pure oud.', big: true, hl: HL.amber, cue: 'pure', br: true }], size: 160 },
     ] },
   // beat: twins
   twins: {

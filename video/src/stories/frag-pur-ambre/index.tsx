@@ -31,7 +31,7 @@ export const beats = fragBeats({
     { id: 'ocean', framed: true,
       shots: [{ src: I('ambergris-skagway-museum'), when: { at: 0 }, focus: ['50% 50%', '45% 50%'], zoom: [1.05, 1.2] }],
       lines: [
-        { segs: [{ t: 'The stone', big: true, hl: HL.blue, cue: 'stone' }, { t: 'of the ocean.', big: true, hl: HL.blue, cue: 'ocean', br: true }], size: 150 },
+        { segs: [{ t: 'The stone', cue: 'stone' }, { t: 'of the ocean.', big: true, hl: HL.blue, cue: 'ocean', br: true }], size: 150 },
         { segs: [{ t: 'It washes', cue: 'washes' }, { t: 'ashore.', big: true, hl: HL.gold, cue: 'ashore', br: true }], size: 160 },
       ] },
   ],

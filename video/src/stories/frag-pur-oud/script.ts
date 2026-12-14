@@ -14,7 +14,7 @@ export const script: Record<string, string> = {
   dose: '[curious, fast-paced] Oud makes up ten percent of the formula. A dose Louis Vuitton itself calls immoderate.',
   launch: '[intrigued, fast-paced] At launch, there were only two thousand bottles, at twelve hundred euros each.',
   buyer: "[curious, fast-paced] It started a whole collection. And its perfumer says Louis Vuitton is now the world's biggest buyer of oud for perfume.",
-  notes: '[warm, fast-paced] Ingredient one, you can guess: oud.',
+  notes: "[warm, fast-paced] Ingredient one is the one you'd guess. It's pure oud.",
   twins: '[curious, fast-paced] Four houses have copied it: Dua, Alexandria, Aromara, and HK.',
   payoff: '[intrigued, fast-paced] And the other two? Just two soft musks. Why so few? He wanted people to smell true oud, and let it speak on its own.',
   app: '[warm, fast-paced] Open it in Scent Atlas, and see its notes, and what smells closest.',
