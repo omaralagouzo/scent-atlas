@@ -213,6 +213,18 @@ export const COVERS: Record<string, CoverProps> = {
     kicker: 'It smells of pear', headline: "but there's\n*no pear in it*", disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 49756, h: 820, floor: 1630 },
   },
+  'frag-matiere-noire': {
+    kicker: 'It had a secret code name', headline: 'Matière Noire\n*was called something else*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 40496, h: 820, floor: 1630 },
+  },
+  'frag-turbulences': {
+    kicker: 'One moment from his life', headline: 'bottled in\n*Turbulences*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 40499, h: 820, floor: 1630 },
+  },
+  'frag-contre-moi': {
+    kicker: 'Contre Moi means against me', headline: 'so why give a vanilla\n*that name?*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 40501, h: 820, floor: 1630 },
+  },
   'frag-dans-la-peau': {
     kicker: 'Real Louis Vuitton leather inside', headline: 'how do you put\n*a bag in a bottle?*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 40500, h: 820, floor: 1630 },

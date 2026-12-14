@@ -22,10 +22,10 @@ export const beats = fragBeats({
     // beat: five
     { id: 'five',
       bottles: [
-        { id: 49751, x: 150, h: 330, when: { cue: 'five' } },
-        { id: 49753, x: 345, h: 330, when: { cue: 'five', offset: 3 } },
-        { id: 49752, x: 540, h: 330, when: { cue: 'five', offset: 6 } },
-        { id: 49754, x: 735, h: 330, when: { cue: 'five', offset: 9 } },
+        { id: 49751, x: 150, h: 330, when: { at: 0 } },
+        { id: 49753, x: 345, h: 330, when: { at: 4 } },
+        { id: 49752, x: 540, h: 330, when: { at: 8 } },
+        { id: 49754, x: 735, h: 330, when: { at: 12 } },
         { id: 49756, x: 930, h: 330, when: { cue: 'literally' }, label: 'Au Hasard' },
       ],
       pills: [{ text: 'Au Hasard = by chance', when: { cue: 'chance' } }],

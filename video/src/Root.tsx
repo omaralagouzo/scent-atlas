@@ -38,6 +38,9 @@ import { beats as fragHeuresDabsence } from './stories/frag-heures-dabsence'
 import { beats as fragMyriad } from './stories/frag-myriad'
 import { beats as fragCactusGarden } from './stories/frag-cactus-garden'
 import { beats as fragDansLaPeau } from './stories/frag-dans-la-peau'
+import { beats as fragContreMoi } from './stories/frag-contre-moi'
+import { beats as fragTurbulences } from './stories/frag-turbulences'
+import { beats as fragMatiereNoire } from './stories/frag-matiere-noire'
 import { beats as fragAuHasard } from './stories/frag-au-hasard'
 import { beats as fragSurLaRoute } from './stories/frag-sur-la-route'
 import { beats as fragOrage } from './stories/frag-orage'
@@ -178,6 +181,9 @@ export function Root() {
       {storyComposition('frag-myriad', fragMyriad)}
       {storyComposition('frag-cactus-garden', fragCactusGarden)}
       {storyComposition('frag-dans-la-peau', fragDansLaPeau)}
+      {storyComposition('frag-contre-moi', fragContreMoi)}
+      {storyComposition('frag-turbulences', fragTurbulences)}
+      {storyComposition('frag-matiere-noire', fragMatiereNoire)}
       {storyComposition('frag-au-hasard', fragAuHasard)}
       {storyComposition('frag-sur-la-route', fragSurLaRoute)}
       {storyComposition('frag-orage', fragOrage)}

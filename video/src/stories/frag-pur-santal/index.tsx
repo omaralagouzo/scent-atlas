@@ -29,7 +29,7 @@ export const beats = fragBeats({
     // beat: trick
     { id: 'trick',
       bottles: [
-        { id: 90204, x: 360, h: 470, when: { cue: 'Ambre' }, label: 'Pur Ambre · first' },
+        { id: 90204, x: 360, h: 470, when: { at: 0 }, label: 'Pur Ambre · first' },
         { id: 90205, x: 720, h: 470, when: { cue: 'Santal' }, label: 'Pur Santal · on top' },
       ],
       lines: [

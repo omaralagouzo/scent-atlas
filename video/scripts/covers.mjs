@@ -20,6 +20,8 @@ mkdirSync(outDir, { recursive: true })
 
 const failed = []
 const serveUrl = await bundle({ entryPoint: path.join(root, 'src/index.ts'), publicDir: path.join(root, 'public') })
+// Each bundle copies public/ into /tmp (~1.8 GB by 2026-12-14); covers left theirs behind and filled the disk. Remove on exit.
+process.on('exit', () => { try { rmSync(serveUrl, { recursive: true, force: true }) } catch {} })
 try {
   const all = (await getCompositions(serveUrl, { browserExecutable })).filter((c) => c.id.startsWith('cover-'))
   const todo = ids.length ? all.filter((c) => ids.includes(c.id.slice(6))) : all
