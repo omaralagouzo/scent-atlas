@@ -76,6 +76,11 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
     - **The comment ask is the last thing in the video** (owner, 2026-12-03): viewers leave at "comment…" because it
       sounds like the end, so the video ends there. No end card, payoff or logo beat after the CTA (the corner logo
       is the branding), and keep the whole video short (45-55 s): cut any beat that isn't a peak.
+    - **A ranked countdown first says what it ranks** (owner, 2026-12-14: some videos jumped straight into "number
+      three, number two, number one"). Before "Number three", one short line names the measure, and the podium follows
+      it: "So which twins do people reach for most?" (most ratings / views), "which get closest on the notes?",
+      "the best smelling, by the reviews", "the most popular". Say it in the voice, and caption it if there's room. A
+      per-item reason ("with a video near two million views") doesn't replace it. Every video, every series.
 14. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
 15. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), curious, never hyped.
     **Content pace, not storytelling** (owner, 2026-12-02: the musk video was "way too slow… it needs to say content
@@ -223,6 +228,9 @@ bridges and payoff callbacks it keeps. The story does not start at zero: it star
 **No mid-video comment prompts** (rule 13, owner 2026-12-02: the mid-video "comment…" in the Aventus video caused a
 huge drop-off, people thought it was over). Keep every line between hook and CTA sounding mid-story; questions are
 answered or turned by the very next line.
+
+**Countdowns say what they rank** (rule 13): the podium line opens with the measure ("So which twins do people reach for
+most? Number three: …"), never a bare "Number three".
 
 Check a script against the arc before recording: list its peaks with their times (from ~2.7 words a second at 1.2x).
 No stretch longer than ~20s without a new number, contrast or reveal; no peak saved for the middle.
