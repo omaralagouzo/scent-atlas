@@ -4273,6 +4273,24 @@
   "notes": "Studio only (50.1 s)."
  },
  {
+  "id": "NUMBERS-66",
+  "episode": 66,
+  "title": "Most-copied: Essential Parfums Bois Impérial",
+  "hook": "8 perfumes, all trying to smell like this one basil and wood bottle.",
+  "angle": "Made 2026-12-14 (story twins-bois-imperial, episode 50, 50.5 s): Owner's request: Assaf Attacks among the twins, and the first countdown that says what it ranks ('which twins do people reach for most? By ratings'). Peaks: the perfumer's name on the label (half their sales, the founder says), Thai basil over Akigalawood, the wood that grows on no tree. Podium by ratings: Bois Blanc / Hersh Lahab / Assaf Attacks",
+  "status": "rendered",
+  "story": "twins-bois-imperial",
+  "thumb": "perfume:64338",
+  "series": "numbers",
+  "series_name": "The Numbers",
+  "app": "the matching search / filter in the app (accords, notes, years)",
+  "cta_word": "DATA (or the topic word)",
+  "priority": 4,
+  "added_by": "claude",
+  "added": "2026-12-14",
+  "notes": "Studio only (50.5 s)."
+ },
+ {
   "id": "FORMAT-10",
   "series": "format",
   "series_name": "Formats",

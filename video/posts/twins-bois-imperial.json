@@ -1,0 +1,25 @@
+{
+ "id": "twins-bois-imperial",
+ "title": "Bois Impérial",
+ "series": "most-copied",
+ "episode": 50,
+ "made": "2026-12-14",
+ "story": "twins-bois-imperial",
+ "version": "v1",
+ "video": "out/twins-bois-imperial-v1.mp4",
+ "cover": "out/covers/twins-bois-imperial.jpg",
+ "hook": "8 perfumes, all trying to smell like this one basil and wood bottle.",
+ "caption": "8 perfumes, all trying to smell like this one basil and wood bottle. It's Bois Impérial, by Essential Parfums: 8 twins, from 8 houses, in 5 countries.\n\nLook at the label: every bottle they make prints its perfumer's name. And the founder says this one is half their sales. Quentin Bisch made it in 2020: crushed Thai basil, over Akigalawood, a peppery patchouli wood. And that wood grows on no tree: Givaudan makes Akigalawood from leftover patchouli oil, using enzymes.\n\nSo which twins do people reach for most? By ratings, number three: Arabiyat Prestige's Bois Blanc. Number two: Alezz Oud's Hersh Lahab. And number one, the most rated: Assaf's Attacks, about $75, against around $130. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+ "tags": [
+  {
+   "handle": "@essentialparfums",
+   "who": "Essential Parfums (the perfume and the press images); handle to check on their site",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which twin do you think smells closest?",
+ "extra": {
+  "notes": "Owner's request (2026-12-14): Bois Impérial with Assaf Attacks among the twins; the countdown says what it ranks first (new rule). 8 confirmed twins, 8 houses, 5 countries: Assaf Attacks (Saudi Arabia), Alezz Oud Hersh Lahab (Saudi Arabia), Arabiyat Prestige Bois Blanc (UAE), Fragrance World Bois de Bois (UAE), Zimaya Oscar Platinum (UAE), The Dua Brand Imperial Wood (USA, maker: inspired by Bois Impérial), divain.491 (Spain), Chez Pierre Wood Royal (France, maker: Bois Impérial dupe). Assaf Attacks: already in the catalogue as a high-confidence twin; retailers name it a Bois Impérial dupe (arabicparfums.com, scentverse.in), same note list, dupe guides (scentnarrative.com); Assaf itself never says 'inspired by'. Countdown = the twins people reach for most, by rating count in our catalogue (272 / 270 / 110). Label with the perfumer's name (Tatler; Esquire); 'half their sales' is the founder's claim (Paris Match). Akigalawood: Givaudan, from patchouli by-products with enzymes (Glossy). Price EUR 94 / $130 per 100 ml. Audio re-mastered (true peak)."
+ },
+ "notes": "v1 (2026-12-14). Peaks: the perfumer's name on the label (half their sales, the founder says), Thai basil over Akigalawood, the wood that grows on no tree. Countdown by ratings: Bois Blanc, Hersh Lahab, Attacks; the other 5 tiny above it."
+}

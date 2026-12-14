@@ -50,6 +50,7 @@ import twDecision from '../data/twins-decision.json'
 import twJubilationXxv from '../data/twins-jubilation-xxv.json'
 import twMojaveGhost from '../data/twins-mojave-ghost.json'
 import twBalDafrique from '../data/twins-bal-dafrique.json'
+import twBoisImperial from '../data/twins-bois-imperial.json'
 import vicel from '../data/twins-victory-elixir.json'
 import mostCopied from '../data/most-copied.json'
 
@@ -164,6 +165,7 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-jubilation-xxv': twins(twJubilationXxv as unknown as TwinsData, 47),
   'twins-mojave-ghost': twins(twMojaveGhost as unknown as TwinsData, 48),
   'twins-bal-dafrique': twins(twBalDafrique as unknown as TwinsData, 49),
+  'twins-bois-imperial': twins(twBoisImperial as unknown as TwinsData, 50),
   'twins-victory-elixir': twins(vicel as TwinsData, 24, `${vicel.twins} perfumes\ncopy *this trophy*`),
 
   // ---------------------------------------------------------------------------------------- standalones

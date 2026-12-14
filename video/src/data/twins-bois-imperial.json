@@ -1,0 +1,211 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 64338,
+  "name": "Bois Impérial",
+  "brand": "Essential Parfums",
+  "year": 2020,
+  "gender": "unisex",
+  "votes": 16350
+ },
+ "gender_rank": 13,
+ "twins": 8,
+ "twin_houses": 8,
+ "twin_countries": 5,
+ "by_country": {
+  "Saudi Arabia": 2,
+  "UAE": 3,
+  "USA": 1,
+  "Spain": 1,
+  "France": 1
+ },
+ "first_twin_year": 2025,
+ "per_year": {
+  "2025": 3,
+  "2026": 3
+ },
+ "copied_rank": 128,
+ "more_copied": 127,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 123710,
+  "name": "Attacks",
+  "brand": "Assaf",
+  "country": "Saudi Arabia",
+  "year": 2026,
+  "votes": 272,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [
+  {
+   "id": 97259,
+   "name": "Bois Impérial Extrait",
+   "year": 2024,
+   "twins": 1
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 123710,
+   "name": "Attacks",
+   "brand": "Assaf",
+   "country": "Saudi Arabia",
+   "year": 2026,
+   "votes": 272,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 124749,
+   "name": "Hersh Lahab",
+   "brand": "Alezz Oud",
+   "country": "Saudi Arabia",
+   "year": 2025,
+   "votes": 270,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 137297,
+   "name": "Bois Blanc",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 110,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 123015,
+   "name": "Bois de Bois",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 67,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 138869,
+   "name": "Oscar Platinum",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 12,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 141603,
+   "name": "Imperial Wood (Extrait)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "votes": 1,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-divain-divain-491",
+   "name": "divain.491",
+   "brand": "divain",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-chez-pierre-wood-royal",
+   "name": "Wood Royal",
+   "brand": "Chez Pierre",
+   "country": "France",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  123710,
+  137297,
+  123015
+ ]
+}

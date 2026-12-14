@@ -547,6 +547,18 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-14. Most Copied #50: Bois Impérial (owner's request: Assaf Attacks among the twins), and the countdown rule.**
+  - Owner: some videos jumped into "number three, two, one" without saying what was ranked; now rule 13 (the measure first).
+    Audit at the time: #32-#49 counted down with no measure (#14 ADG Profumo borderline: "which twins keep it alive?");
+    the owner decides later on re-renders.
+  - The podium must follow the measure it names: research proposed Bois Blanc at #2, but by ratings Hersh Lahab (270)
+    beats it (110), so the order changed. Check the podium against the stated measure before recording.
+  - A twin the owner names is verified like any other: Attacks was in the catalogue (high, community votes) and research
+    confirmed it (retailers, same note list, dupe guides); the maker never says "inspired by", so the video doesn't claim it.
+  - Catalogue links with no evidence (Zodiac Apex Power, the app's own #1 match) stay out of the twin count; the app beat
+    still shows the app as it is.
+  - A true peak over 0 dBTP after render: re-master the audio only (`loudnorm TP=-1.5`, video copied), then re-run `qa.py`.
+
 - **2026-12-14. The Amouage + Byredo run: Fragrance Story #29-32 (Sunshine, Honour, Memoir, Epic) and Most Copied #42-49
   (Guidance, Outlands, Reflection Man, Interlude Man, Decision, Jubilation XXV, Mojave Ghost, Bal d'Afrique).**
   - The split rule from the request: 5+ *confirmed* twins makes a Most Copied episode, fewer a Fragrance Story. Count

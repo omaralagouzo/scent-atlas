@@ -1,0 +1,90 @@
+{
+ "from": "bois-imperial.confirmed.json",
+ "twins": [
+  {
+   "id": 123710,
+   "name": "Attacks",
+   "brand": "Assaf",
+   "country": "Saudi Arabia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fragrance-gems.eu/cdn/shop/files/assaf-attacks-150ml-9431934.png?v=1787396594&width=3840&quality=80",
+   "source": "https://arabicparfums.com/products/attacks-assaf"
+  },
+  {
+   "id": 137297,
+   "name": "Bois Blanc",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://arabicparfums.com/cdn/shop/files/arabiyat-prestige-bois-blanc-est-ndar.png?v=1783944443&width=2000",
+   "source": "https://arabicparfums.com/en/products/bois-blanc-arabiyat-prestige"
+  },
+  {
+   "id": 123015,
+   "name": "Bois de Bois",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://arabicparfums.com/cdn/shop/files/perfume-con-notas-de-pimienta-albahaca-notas-amaderadas-vetiver-y-menta.png?v=1771093382&width=2000",
+   "source": "https://www.youtube.com/watch?v=x7vXJAmuox0"
+  },
+  {
+   "id": 124749,
+   "name": "Hersh Lahab",
+   "brand": "Alezz Oud",
+   "country": "Saudi Arabia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://arabicparfums.com/cdn/shop/files/lahab-fond-alb.png?v=1785490677&width=2000",
+   "source": "https://www.youtube.com/watch?v=IDfrLdIaVMw"
+  },
+  {
+   "id": 138869,
+   "name": "Oscar Platinum",
+   "brand": "Zimaya (Afnan)",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://take.app/perfumepalacekenya/p/cmt5d13h3000d0akszn4fwnxs"
+  },
+  {
+   "id": 141603,
+   "name": "Imperial Wood (Extrait)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://theduabrand.com/cdn/shop/files/imperial-wood-front-revamp-2026_44ad7652-d9f8-4d43-97b2-f74be72ca688.webp?v=1772202387&width=1445",
+   "source": "https://theduabrand.com/products/imperial-wood"
+  },
+  {
+   "id": "x-divain-divain-491",
+   "name": "divain.491",
+   "brand": "divain",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://divainparfums.com/cdn/shop/files/1_491.webp?v=1780399859&width=1080",
+   "source": "https://divainparfums.com/en-gb/products/div-491"
+  },
+  {
+   "id": "x-chez-pierre-wood-royal",
+   "name": "Wood Royal",
+   "brand": "Chez Pierre",
+   "country": "France",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://chez-pierre.com/cdn/shop/files/Wood-Royal.jpg?v=1780577883",
+   "source": "https://chez-pierre.com/products/wood-royal"
+  }
+ ],
+ "top3": [
+  123710,
+  137297,
+  123015
+ ]
+}
