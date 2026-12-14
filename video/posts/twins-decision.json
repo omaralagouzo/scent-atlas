@@ -1,0 +1,25 @@
+{
+ "id": "twins-decision",
+ "title": "Decision",
+ "series": "most-copied",
+ "episode": 46,
+ "made": "2026-12-14",
+ "story": "twins-decision",
+ "version": "v1",
+ "video": "out/twins-decision-v1.mp4",
+ "cover": "out/covers/twins-decision.jpg",
+ "hook": "6 perfumes, all trying to smell like this one juniper bottle. And it only came out last year.",
+ "caption": "6 perfumes, all trying to smell like this one juniper bottle. And it only came out last year. It's Amouage's Decision: 6 twins, from 6 houses, in 4 countries.\n\nAmouage's creative director hiked up Jebel Shams, Oman's highest mountain, and found juniper trees twisted like sculptures. Quentin Bisch turned them into juniper berry and frankincense, over cedar and vanilla. Up there, lightning splits the junipers open. Many survive and keep growing. So he named it Decision.\n\nNumber three: Dua's Final Verdict. Number two: Maison Asrar's Ameer, about $50. And number one: Rayhaan's Vantage, about $40, against nearly $400. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+ "tags": [
+  {
+   "handle": "@amouage",
+   "who": "Amouage (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which twin do you think smells closest?",
+ "extra": {
+  "notes": "The Amouage + Byredo run (2026-12-14). Twins: 6 confirmed, 6 houses, 4 countries, all within a year of its 2025 launch. Renaud Salmon's Jebel Shams hike, the sculpted junipers, lightning-split trees that survive = the name (Tatler; Robb Report; Amouage film); the hike's length is disputed, so not said. Quentin Bisch: juniper berry, frankincense, cedar, vanilla (amouage.com). Podium: Vantage (~$41), Ameer (~$50; its cap is a cloaked figure, kept), Final Verdict ($60 / 34 ml). Decision $395."
+ },
+ "notes": "v1 (2026-12-14), from the Amouage + Byredo run. Peaks: only out last year, the Jebel Shams junipers, lightning gives it its name. Podium Final Verdict, Ameer, Vantage; the other 3 tiny above it."
+}

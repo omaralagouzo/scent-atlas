@@ -1,0 +1,25 @@
+{
+ "id": "frag-epic-woman",
+ "title": "Epic Woman",
+ "series": "frag-story",
+ "episode": 32,
+ "made": "2026-12-14",
+ "story": "frag-epic-woman",
+ "version": "v1",
+ "video": "out/frag-epic-woman-v1.mp4",
+ "cover": "out/covers/frag-epic-woman.jpg",
+ "hook": "Epic, by Amouage. It started with an opera, and you've almost certainly heard it. Which one?",
+ "caption": "Epic, by Amouage. It started with an opera, and you've almost certainly heard it. Which one?\n\nAmouage built it as a tribute to Arab and Chinese trade on the Silk Road: Chinese tea at its heart, and oud below. Even the bottle joins in: its deep green is the green of jade, traded across Asia for centuries. Then Amouage pushed it to fifty-six percent perfume oil, and called it Epic 56.\n\nCinnamon on top, rose and tea at the heart, and oud at the base. Dua made its own version. Then a second one, for Epic 56.\n\nTurandot, by Puccini: set in old Beijing, and home of Nessun dorma. And the man behind Epic once trained as an opera singer. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the song you'd turn into a perfume.",
+ "tags": [
+  {
+   "handle": "@amouage",
+   "who": "Amouage (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Comment the song you'd turn into a perfume.",
+ "extra": {
+  "notes": "Fragrance Story (Amouage run). 'Inspired by Puccini's Turandot' (Moodie Davitt 2009); Turandot is set in Peking and holds 'Nessun dorma'. Christopher Chong: 'I was training to be an opera singer' (Arab News). A tribute to Arab-Chinese trade on the Silk Road, Chinese tea at the heart (Moodie Davitt 2009). Epic 56: 56% perfume oil (Amouage's claim). Twins (maker): Dua Mrs. Sultan's Elixir, and Mrs. Sultan's Elixir 56 for Epic 56. Photo credits: Tang camel and rider; Qing jadeite snuff bottle (Art Institute of Chicago, public domain); Puccini at the piano, c.1910 (Library of Congress)."
+ },
+ "notes": "v1 (2026-12-14), from the Amouage + Byredo run (owner: Amouage's top ~10 plus Byredo Bal d'Afrique and Mojave Ghost; 5+ confirmed twins = Most Copied, fewer = Fragrance Story; each under ~55 s)."
+}

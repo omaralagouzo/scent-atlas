@@ -10,13 +10,13 @@
   "votes": 18810
  },
  "gender_rank": 9,
- "twins": 17,
- "twin_houses": 17,
+ "twins": 16,
+ "twin_houses": 16,
  "twin_countries": 6,
  "by_country": {
   "USA": 8,
   "UAE": 3,
-  "UK": 3,
+  "UK": 2,
   "Spain": 1,
   "Australia": 1,
   "Netherlands": 1
@@ -31,8 +31,8 @@
   "2025": 1,
   "2026": 2
  },
- "copied_rank": 39,
- "more_copied": 38,
+ "copied_rank": 43,
+ "more_copied": 42,
  "ranking": [
   {
    "id": 9828,
@@ -233,16 +233,6 @@
    "brand": "Fragrenza",
    "country": "UK",
    "year": 2019,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
-   "id": "x-aromara-mirage",
-   "name": "Mirage",
-   "brand": "Aromara",
-   "country": "UK",
-   "year": null,
    "votes": 0,
    "confidence": "confirmed",
    "house": null

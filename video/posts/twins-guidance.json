@@ -1,0 +1,25 @@
+{
+ "id": "twins-guidance",
+ "title": "Guidance",
+ "series": "most-copied",
+ "episode": 42,
+ "made": "2026-12-14",
+ "story": "twins-guidance",
+ "version": "v1",
+ "video": "out/twins-guidance-v1.mp4",
+ "cover": "out/covers/twins-guidance.jpg",
+ "hook": "13 perfumes, all trying to smell like this one pear and hazelnut bottle.",
+ "caption": "13 perfumes, all trying to smell like this one pear and hazelnut bottle. It's Amouage's Guidance: 13 twins, from 12 houses, in 5 countries.\n\nIn Paris, judges smelled it blind, and in 2024 named it the best niche perfume from an independent house. Quentin Bisch set pear and hazelnut over Amouage's rose, frankincense and ambergris. And Amouage says Guidance and its stronger version now make up a quarter of every bottle the house sells.\n\nNumber three: Zara's Stellar Amber, about €25. Number two: Maison Alhambra's Decadent Dream, about $30. And number one: Paris Corner's Bayn Al Asrar, about $30, against nearly $400. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+ "tags": [
+  {
+   "handle": "@amouage",
+   "who": "Amouage (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which twin do you think smells closest?",
+ "extra": {
+  "notes": "The Amouage + Byredo run (2026-12-14). Twins: 13 confirmed (research, confirmed only), 12 houses, 5 countries; Guidance 46's twins not counted. Best Niche Perfume by an Established Independent House, The Fragrance Foundation France awards 2024, judged blind (The National; Perfume Stars). Quentin Bisch: pear and hazelnut over rose, frankincense, ambergris (amouage.com). The quarter-of-all-bottles figure is Amouage's claim (Glossy 2025). Podium: Bayn Al Asrar (~$30-35, a 140K-view dupe review), Decadent Dream (~$25-35), Stellar Amber (~EUR 20-30). Guidance $395 / 100 ml."
+ },
+ "notes": "v1 (2026-12-14), from the Amouage + Byredo run. Peaks: judged blind in Paris (2024 award), pear and hazelnut by Quentin Bisch, Amouage's quarter-of-all-bottles claim. Podium Stellar Amber, Decadent Dream, Bayn Al Asrar; the other 10 tiny above it."
+}

@@ -42,6 +42,14 @@ import roseDesVents from '../data/twins-rose-des-vents.json'
 import onTheBeach from '../data/twins-on-the-beach.json'
 import californiaDream from '../data/twins-california-dream.json'
 import lesSablesRoses from '../data/twins-les-sables-roses.json'
+import twGuidance from '../data/twins-guidance.json'
+import twOutlands from '../data/twins-outlands.json'
+import twReflectionMan from '../data/twins-reflection-man.json'
+import twInterludeMan from '../data/twins-interlude-man.json'
+import twDecision from '../data/twins-decision.json'
+import twJubilationXxv from '../data/twins-jubilation-xxv.json'
+import twMojaveGhost from '../data/twins-mojave-ghost.json'
+import twBalDafrique from '../data/twins-bal-dafrique.json'
 import vicel from '../data/twins-victory-elixir.json'
 import mostCopied from '../data/most-copied.json'
 
@@ -148,6 +156,14 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-on-the-beach': twins(onTheBeach as unknown as TwinsData, 39),
   'twins-california-dream': twins(californiaDream as unknown as TwinsData, 40),
   'twins-les-sables-roses': twins(lesSablesRoses as unknown as TwinsData, 41),
+  'twins-guidance': twins(twGuidance as unknown as TwinsData, 42),
+  'twins-outlands': twins(twOutlands as unknown as TwinsData, 43),
+  'twins-reflection-man': twins(twReflectionMan as unknown as TwinsData, 44),
+  'twins-interlude-man': twins(twInterludeMan as unknown as TwinsData, 45),
+  'twins-decision': twins(twDecision as unknown as TwinsData, 46),
+  'twins-jubilation-xxv': twins(twJubilationXxv as unknown as TwinsData, 47),
+  'twins-mojave-ghost': twins(twMojaveGhost as unknown as TwinsData, 48),
+  'twins-bal-dafrique': twins(twBalDafrique as unknown as TwinsData, 49),
   'twins-victory-elixir': twins(vicel as TwinsData, 24, `${vicel.twins} perfumes\ncopy *this trophy*`),
 
   // ---------------------------------------------------------------------------------------- standalones

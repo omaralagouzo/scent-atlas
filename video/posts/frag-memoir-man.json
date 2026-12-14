@@ -1,0 +1,25 @@
+{
+ "id": "frag-memoir-man",
+ "title": "Memoir Man",
+ "series": "frag-story",
+ "episode": 31,
+ "made": "2026-12-14",
+ "story": "frag-memoir-man",
+ "version": "v1",
+ "video": "out/frag-memoir-man-v1.mp4",
+ "cover": "out/covers/frag-memoir-man.jpg",
+ "hook": "Memoir, by Amouage. Amouage called it chapter four of a story. So which perfume was chapter one?",
+ "caption": "Memoir, by Amouage. Amouage called it chapter four of a story. So which perfume was chapter one?\n\nIt opens on wormwood, the bitter herb that gave absinthe its name, with fresh mint and basil. Its creative director studied literature for years, and built it around one French poet: Charles Baudelaire. Amouage described the black bottle as black fog, rising from the wet cobbled streets of Europe.\n\nMint on top, frankincense and rose at the heart, and leather at the base. Two houses made their own version: HK Perfumes, and Fragrenza.\n\nJubilation. Amouage's twenty-fifth birthday perfume was chapter one. And Memoir, they said, is where that man's identity is finally revealed. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the one perfume that belongs in your memoir.",
+ "tags": [
+  {
+   "handle": "@amouage",
+   "who": "Amouage (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Comment the one perfume that belongs in your memoir.",
+ "extra": {
+  "notes": "Fragrance Story (Amouage run). Memoir = 'fourth in a series of olfactory narratives, following on from Lyric, Jubilation and Epic' (Moodie Davitt 2010); the 2010 press release says the identity of the Amouage Man first introduced for the House's Silver Jubilee is revealed (Perfume Shrine). Opens on wormwood, mint and basil (Amouage). Christopher Chong studied literature (CaFleurebon) and built it around Charles Baudelaire (NST 2010). 'Black fog rising from the wet cobbled streets of Europe' (Amouage, 2010). Twins (maker): HK Perfumes Big Change, Fragrenza Incense Memoir Man. Photo credit: Etienne Carjat, Charles Baudelaire, c.1863 (Art Institute of Chicago, public domain)."
+ },
+ "notes": "v1 (2026-12-14), from the Amouage + Byredo run (owner: Amouage's top ~10 plus Byredo Bal d'Afrique and Mojave Ghost; 5+ confirmed twins = Most Copied, fewer = Fragrance Story; each under ~55 s)."
+}

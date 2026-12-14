@@ -82,6 +82,14 @@ import { beats as twinsRoseDesVents } from './stories/twins-rose-des-vents'
 import { beats as twinsOnTheBeach } from './stories/twins-on-the-beach'
 import { beats as twinsCaliforniaDream } from './stories/twins-california-dream'
 import { beats as twinsLesSablesRoses } from './stories/twins-les-sables-roses'
+import { beats as twinsGuidance } from './stories/twins-guidance'
+import { beats as twinsOutlands } from './stories/twins-outlands'
+import { beats as twinsReflectionMan } from './stories/twins-reflection-man'
+import { beats as twinsInterludeMan } from './stories/twins-interlude-man'
+import { beats as twinsDecision } from './stories/twins-decision'
+import { beats as twinsJubilationXxv } from './stories/twins-jubilation-xxv'
+import { beats as twinsMojaveGhost } from './stories/twins-mojave-ghost'
+import { beats as twinsBalDafrique } from './stories/twins-bal-dafrique'
 import { beats as twinsVictoryElixir } from './stories/twins-victory-elixir'
 import { beats as twinsMyslf } from './stories/twins-myslf'
 import { beats as twinsErbaPura } from './stories/twins-erba-pura'
@@ -240,6 +248,14 @@ export function Root() {
       {storyComposition('twins-on-the-beach', twinsOnTheBeach)}
       {storyComposition('twins-california-dream', twinsCaliforniaDream)}
       {storyComposition('twins-les-sables-roses', twinsLesSablesRoses)}
+      {storyComposition('twins-guidance', twinsGuidance)}
+      {storyComposition('twins-outlands', twinsOutlands)}
+      {storyComposition('twins-reflection-man', twinsReflectionMan)}
+      {storyComposition('twins-interlude-man', twinsInterludeMan)}
+      {storyComposition('twins-decision', twinsDecision)}
+      {storyComposition('twins-jubilation-xxv', twinsJubilationXxv)}
+      {storyComposition('twins-mojave-ghost', twinsMojaveGhost)}
+      {storyComposition('twins-bal-dafrique', twinsBalDafrique)}
       {storyComposition('twins-victory-elixir', twinsVictoryElixir)}
       {storyComposition('twins-myslf', twinsMyslf)}
       {storyComposition('twins-erba-pura', twinsErbaPura)}
