@@ -12,17 +12,17 @@
  "gender_rank": 635,
  "twins": 8,
  "twin_houses": 8,
- "twin_countries": 3,
+ "twin_countries": 4,
  "by_country": {
-  "USA": 6,
+  "USA": 5,
   "UAE": 1,
-  "Australia": 1
+  "Australia": 1,
+  "Indonesia": 1
  },
  "first_twin_year": 2024,
  "per_year": {
   "2024": 1,
-  "2025": 1,
-  "2026": 1
+  "2025": 1
  },
  "copied_rank": 128,
  "more_copied": 127,
@@ -184,11 +184,11 @@
    "house": null
   },
   {
-   "id": 127609,
-   "name": "Himeros",
+   "id": "x-velixir-velixir",
+   "name": "Velixir",
    "brand": "Velixir",
-   "country": "USA",
-   "year": 2026,
+   "country": "Indonesia",
+   "year": null,
    "votes": 0,
    "confidence": "likely",
    "house": null

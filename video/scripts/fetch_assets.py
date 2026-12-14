@@ -639,7 +639,8 @@ TWIN_EPISODES = {"twins-sauvage": (31861, "Sauvage"), "twins-angels-share": (626
                  "twins-one-million": (3747, "1 Million"), "twins-tobacco-vanille": (1825, "Tobacco"), "twins-dior-homme-intense": (13016, "Dior Homme"),
                  "twins-sedley": (56273, "Sedley"), "twins-victory-elixir": (78575, "Invictus Victory Elixir"),
                  "twins-allure-sport": (607, "Allure Homme Sport"), "twins-ombre-nomade": (49755, "Ombre Nomade"),
-                 "twins-absolu-aventus": (84112, "Absolu Aventus"), "twins-lv-lovers": (93785, "LV Lovers")}
+                 "twins-absolu-aventus": (84112, "Absolu Aventus"), "twins-lv-lovers": (93785, "LV Lovers"),
+                 "twins-pacific-chill": (81423, "Pacific Chill"), "twins-afternoon-swim": (53947, "Afternoon Swim")}
 
 STORIES = {"middle-east": story_middle_east, "dupe-myth": story_dupe_myth, "three-notes": story_three_notes, "bujairami": story_bujairami, "sugar-era": story_sugar_era, "velixir": story_velixir, "baccarat-rouge": story_baccarat_rouge, "most-copied": story_most_copied, "nose-blind": story_nose_blind, "chanel-no5": story_chanel_no5, "jeremy-fragrance": story_jeremy_fragrance, "musk": story_musk, "aromatix": story_aromatix,
            **{k: (lambda db, api, _p=v[0], _b=v[1], _k=k: story_twins(db, _p, _b, curated_twins(_k))) for k, v in TWIN_EPISODES.items()}}

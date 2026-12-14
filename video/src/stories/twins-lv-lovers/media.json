@@ -1,0 +1,60 @@
+{
+ "_doc": "Media for this episode (LV line, 2026-12-13): Louis Vuitton's own TikToks for LV Lovers, cut to windows with no people (sun, bottle against the sky, bottle into the sun, the glowing bottle, hands with the iridescent bottle) and the Copper Edition PNG. Files are not committed.",
+ "clips": [
+  {
+   "id": "sun",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7389623343516847392",
+   "start": 3.32,
+   "dur": 0.5,
+   "credit": "@louisvuitton",
+   "stretch": 3.0
+  },
+  {
+   "id": "sky",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7389623343516847392",
+   "start": 6.5,
+   "dur": 0.95,
+   "credit": "@louisvuitton",
+   "stretch": 2.3
+  },
+  {
+   "id": "spray",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7389623343516847392",
+   "start": 7.5,
+   "dur": 0.7,
+   "credit": "@louisvuitton",
+   "stretch": 2.4
+  },
+  {
+   "id": "glow",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7390128214221278497",
+   "start": 0.5,
+   "dur": 1.2,
+   "credit": "@louisvuitton",
+   "stretch": 4.2
+  },
+  {
+   "id": "hands",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7390128214221278497",
+   "start": 4.0,
+   "dur": 0.95,
+   "credit": "@louisvuitton",
+   "stretch": 2.7
+  },
+  {
+   "id": "hero",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7389671426418019616",
+   "start": 8.5,
+   "dur": 1.5,
+   "credit": "@louisvuitton",
+   "stretch": 4.2
+  }
+ ],
+ "images": [
+  {
+   "id": "lvl-copper",
+   "url": "https://i0.wp.com/scentadvice.com/wp-content/uploads/2025/06/lv-parfums-lvers-copper-fragrance-edition-4-1200x1200-1-e1749139992618.png?quality=80&ssl=1",
+   "credit": "Louis Vuitton via ScentAdvice"
+  }
+ ]
+}

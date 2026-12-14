@@ -1,0 +1,230 @@
+{
+ "from": "pacific-chill-use.json",
+ "twins": [
+  {
+   "id": 103352,
+   "name": "Jean Lowe Vibe",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@scentbyjohnny/video/7488458210492517678"
+  },
+  {
+   "id": 109709,
+   "name": "Pacific Aura",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@noseyourscent/video/7512808281358765343"
+  },
+  {
+   "id": 106835,
+   "name": "Rare Reef",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@warrentafah/video/7520309047065693495"
+  },
+  {
+   "id": 135315,
+   "name": "Non Stop",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/nonstop-bujairami-fond-alb.png?v=1789058302",
+   "source": "https://www.tiktok.com/@jackaroofragranceguru/video/7657072198473059604"
+  },
+  {
+   "id": 123815,
+   "name": "No Limit",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-16_5b6c6855-68a2-47ea-86f1-79b6a34576db.jpg?v=1778731154",
+   "source": "https://www.tiktok.com/@nose_blind/video/7463743800607902992"
+  },
+  {
+   "id": "x-azzurra-parfums-emerald-wade",
+   "name": "Emerald Wade",
+   "brand": "Azzurra Parfums",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0014/6590/9313/files/s-l1200_e328f8d9-511e-45d3-a113-feb74bc86543.png?v=1776194555",
+   "source": "https://www.tiktok.com/@noseyourscent/video/7520749181091286327"
+  },
+  {
+   "id": 85913,
+   "name": "Chilling By The Pacific",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/chilling-by-the-pacific-revamp-front-2026_a0a90a11-54ac-4bd6-b772-863a17787d9a.webp?v=1772204294",
+   "source": "https://theduabrand.com/products/chilling-by-the-pacific"
+  },
+  {
+   "id": 94227,
+   "name": "Atlantic Breeze",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/AtlanticBreeze_1023.png?v=1762182028",
+   "source": "https://www.tiktok.com/@fragsonly/video/7619805856573492493"
+  },
+  {
+   "id": "x-montagne-parfums-chilly-pacific",
+   "name": "Chilly Pacific",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/aa/aa4168_chilly-pacific-montagne-parfums_1200.jpg (Parfumo images need a Referer: https://www.parfumo.com/ header)",
+   "source": "https://www.parfumo.com/Perfumes/montagne-parfums/chilly-pacific/reviews/695355"
+  },
+  {
+   "id": 133518,
+   "name": "Tango Noir",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_TANGO-NOIR_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793481887",
+   "source": "https://oakcha.com/products/tango-noir"
+  },
+  {
+   "id": "x-ca-perfume-garden-terrace",
+   "name": "Garden Terrace",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/garden-terrace-100ml-eau-de-parfum-lv-pacific-chill-dupe.jpg?v=1795080716",
+   "source": "https://caperfume.com/products/garden-terrace-fragrance"
+  },
+  {
+   "id": "x-volare-amazon-rainfall",
+   "name": "Amazon Rainfall",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/15817.jpg?v=1771065574",
+   "source": "https://arabicparfums.com/products/amazon-rainfall-volare"
+  },
+  {
+   "id": "x-french-avenue-pinnace-white",
+   "name": "Pinnace White",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/perfume-con-notas-de-naranja-pomelo-menta-grosella-negra-ambroxan-y-almizcle.png?v=1772917733",
+   "source": "https://www.tiktok.com/@fragranceknowledge/video/7502605505647414559"
+  },
+  {
+   "id": 118590,
+   "name": "Absolute Chill",
+   "brand": "Atralia",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/absolute-chill-perfume-product-image.png?v=1771091290",
+   "source": "https://www.tiktok.com/@curlyfragrance/video/7545172397524077857"
+  },
+  {
+   "id": 99140,
+   "name": "Pisa",
+   "brand": "Lattafa Pride",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/image_5d3b746a-26e7-4750-80b9-cf062e079394.png?v=1774904941",
+   "source": "https://arabicparfums.com/products/pisa-lattafa-pride"
+  },
+  {
+   "id": 126085,
+   "name": "Naseem",
+   "brand": "Gulf Orchid",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/456afb_naseem-gulf-orchid_1200.webp?v=1771073983",
+   "source": "https://emiratesoud.co.uk/products/naseem-gulf-orchid"
+  },
+  {
+   "id": 139506,
+   "name": "Hawas La Mer",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/hawas-la-mer-fond-alb.png?v=1787672261",
+   "source": "https://arabicparfums.com/products/hawas-la-mer-rasasi"
+  },
+  {
+   "id": 130638,
+   "name": "Chill Spectrum",
+   "brand": "Ahmed Al Maghribi",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/chill-spectrum-fond-alb.png?v=1786169577",
+   "source": "https://arabicparfums.com/products/chill-spectrum-ahmed-al-maghribi"
+  },
+  {
+   "id": "x-cranford-noir-eclat",
+   "name": "Noir Eclat",
+   "brand": "Cranford",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/noir-clat-cranford-fond-alb.png?v=1790324465",
+   "source": "https://arabicparfums.com/products/noir-eclat-cranford"
+  },
+  {
+   "id": 108887,
+   "name": "Vision",
+   "brand": "Maison Asrar",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/536_8648723b-d9cc-4261-9d9c-269cdd10a875.webp?v=1771079322",
+   "source": "https://arabicparfums.com/products/vision-maison-asrar"
+  },
+  {
+   "id": "x-le-bonheur-bahar-al-arab-almas",
+   "name": "Bahar Al Arab Almas",
+   "brand": "Le Bonheur",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/bahar-al-arab-almas-est-ndar.png?v=1780322938",
+   "source": "https://arabicparfums.com/products/bahar-al-arab-almas-by-le-bonheur"
+  },
+  {
+   "id": "x-jo-milano-paris-game-of-spades-bonus-parfum",
+   "name": "Game of Spades Bonus Parfum",
+   "brand": "Jo Milano Paris",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0635/1182/2505/files/GameofSpadesBonus_17fbdb62-f90c-4343-9b59-3cf05dca861e.png?v=1755014696",
+   "source": "https://www.parfumo.com/Perfumes/Louis_Vuitton/pacific-chill"
+  }
+ ],
+ "top3": [
+  103352,
+  106835,
+  109709
+ ]
+}

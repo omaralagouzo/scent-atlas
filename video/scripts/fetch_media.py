@@ -30,8 +30,9 @@ with tempfile.TemporaryDirectory() as tmp:
         dest = clips / f"{c['id']}.mp4"
         # muted by default; "audio": true keeps the sound (a catchphrase montage plays their own voice)
         audio = ["-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-16:TP=-1.5"] if c.get("audio") else ["-an"]
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["start"]), "-i", str(sources[c["url"]]), "-t", str(c["dur"]), *audio,
-                        "-vf", "scale=720:-2,fps=30", "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(dest)], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["start"]), "-t", str(c["dur"]), "-i", str(sources[c["url"]]), *audio,
+                        # "stretch": seconds plays a very short window slowed down (frame-blended) to fill a longer shot
+                        "-vf", "scale=720:-2,fps=30" + (f",setpts={c['stretch'] / c['dur']}*PTS,minterpolate=fps=30:mi_mode=blend" if c.get("stretch") else ""), "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(dest)], check=True)
         print("clip", dest)
 for i in spec.get("images", []):
     dest = imgs / f"{i['id']}.jpg"

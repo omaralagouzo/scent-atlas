@@ -1,0 +1,336 @@
+{
+ "generated": "2026-12-13",
+ "catalog_count": 140297,
+ "original": {
+  "id": 53947,
+  "name": "Afternoon Swim",
+  "brand": "Louis Vuitton",
+  "year": 2019,
+  "gender": "unisex",
+  "votes": 5601
+ },
+ "gender_rank": 127,
+ "twins": 21,
+ "twin_houses": 20,
+ "twin_countries": 5,
+ "by_country": {
+  "UAE": 11,
+  "USA": 6,
+  "Australia": 2,
+  "Indonesia": 1,
+  "Saudi Arabia": 1
+ },
+ "first_twin_year": 2021,
+ "per_year": {
+  "2021": 2,
+  "2023": 1,
+  "2024": 3,
+  "2025": 4
+ },
+ "copied_rank": 26,
+ "more_copied": 25,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 98695,
+  "name": "Odyssey Limoni",
+  "brand": "Armaf",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 1785,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 98695,
+   "name": "Odyssey Limoni",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 1785,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 100480,
+   "name": "Jean Lowe Azure",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 1274,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 99140,
+   "name": "Pisa",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 747,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 114211,
+   "name": "Adonis Icarus",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 312,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 101170,
+   "name": "Pinnace Oryn",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 298,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 71140,
+   "name": "Afternoon Splash",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2021,
+   "votes": 167,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 111148,
+   "name": "DXB",
+   "brand": "MAISON ASRAR",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 145,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 117834,
+   "name": "Perfect Life",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2023,
+   "votes": 92,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 123002,
+   "name": "Drip",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "votes": 80,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86224,
+   "name": "Gone Swimming",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "votes": 34,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 93000,
+   "name": "Gypsy Beats",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "votes": 18,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-velixir-velixir-s-version",
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-assaf-beach-afternoon",
+   "name": "Beach Afternoon",
+   "brand": "Assaf",
+   "country": "Saudi Arabia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-risala-elite-fantasy-him",
+   "name": "Elite Fantasy Him",
+   "brand": "Risala",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-grandeur-elite-soaked-sun-exclusif",
+   "name": "Soaked Sun Exclusif",
+   "brand": "Grandeur Elite",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-paris-corner-north-stag-expressions-quatre-iv",
+   "name": "North Stag Expressions Quatre IV",
+   "brand": "Paris Corner",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-volare-above-the-clouds",
+   "name": "Above The Clouds",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-montagne-parfums-afternoon-dive",
+   "name": "Afternoon Dive",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alt-fragrances-daytime-drift",
+   "name": "Daytime Drift",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-cold-citrus",
+   "name": "Cold Citrus",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-shaikh-saeed-aqua-atlantis-sunset-mirage",
+   "name": "Aqua Atlantis Sunset Mirage",
+   "brand": "Shaikh Saeed",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  100480,
+  "x-velixir-velixir-s-version",
+  114211
+ ]
+}
