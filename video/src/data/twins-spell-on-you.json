@@ -1,0 +1,222 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 68960,
+  "name": "Spell On You",
+  "brand": "Louis Vuitton",
+  "year": 2021,
+  "gender": "women",
+  "votes": 900
+ },
+ "gender_rank": 2120,
+ "twins": 10,
+ "twin_houses": 10,
+ "twin_countries": 3,
+ "by_country": {
+  "USA": 4,
+  "Australia": 2,
+  "UK": 2
+ },
+ "first_twin_year": 2022,
+ "per_year": {
+  "2022": 1,
+  "2026": 1
+ },
+ "copied_rank": 93,
+ "more_copied": 92,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 86577,
+  "name": "Spellbind",
+  "brand": "The Dua Brand",
+  "country": "USA",
+  "year": 2022,
+  "votes": 3,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 86577,
+   "name": "Spellbind",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2022,
+   "votes": 3,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alt-fragrances-spell-breaker",
+   "name": "Spell Breaker",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-perfume-bar-tilsm",
+   "name": "Tilsm",
+   "brand": "Yom & Layl Perfume Bar",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-hex-appeal",
+   "name": "Hex Appeal",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-az-perfumes-lunethea-n07",
+   "name": "Lunethea N°07",
+   "brand": "AZ Perfumes",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-spells-on-yourself",
+   "name": "Spells on Yourself",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-the-dupe-spot-209",
+   "name": "#209",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-scentuk-wizard",
+   "name": "Wizard",
+   "brand": "ScentUK",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-perfume-parlour-iris-enchantment-for-women",
+   "name": "Iris Enchantment",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-oil-perfumery-impression-of-louis-vuitton-spell-on-you",
+   "name": "Spell On You impression",
+   "brand": "Oil Perfumery",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  "x-alt-fragrances-spell-breaker",
+  86577,
+  "x-yom-layl-perfume-bar-tilsm"
+ ]
+}

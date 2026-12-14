@@ -42,7 +42,7 @@ export const beats = twinsBeats({
       ],
       lines: [
         { segs: [{ t: 'A new name:', cue: 'new' }, { t: 'Tea Storm.', big: true, hl: HL.twist, cue: 'Tea', br: true }], size: 170 },
-        { segs: [{ t: 'Same juice, same bottle,', cue: 'Same' }, { t: 'new label.', big: true, hl: HL.citrus, cue: 'label', br: true }], size: 160 },
+        { segs: [{ t: 'Same juice, same bottle,', cue: 'bottle' }, { t: 'new label.', big: true, hl: HL.citrus, cue: 'label', br: true }], size: 160 },
       ],
       dust: { cue: 'label' },
       sfx: [{ src: 'glass-set-down', when: { at: 8 }, volume: 0.3 }, { src: 'glass-set-down', when: { cue: 'Tea', offset: 6 }, volume: 0.35 }] },

@@ -1,0 +1,242 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 104087,
+  "name": "eLVes",
+  "brand": "Louis Vuitton",
+  "year": 2025,
+  "gender": "women",
+  "votes": 608
+ },
+ "gender_rank": 2996,
+ "twins": 12,
+ "twin_houses": 12,
+ "twin_countries": 3,
+ "by_country": {
+  "USA": 6,
+  "Australia": 1,
+  "UK": 1
+ },
+ "first_twin_year": 2025,
+ "per_year": {
+  "2025": 7,
+  "2026": 4
+ },
+ "copied_rank": 72,
+ "more_copied": 71,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 141924,
+  "name": "Fearless Bloom",
+  "brand": "The Dua Brand",
+  "country": "USA",
+  "year": 2025,
+  "votes": 1,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 141924,
+   "name": "Fearless Bloom",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "votes": 1,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-alt-fragrances-spirits",
+   "name": "Spirits",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-velvet-vice",
+   "name": "Velvet Vice",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-oakcha-ethereal-myth",
+   "name": "Oakcha's version",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-perfume-bar-lucy",
+   "name": "Lucy",
+   "brand": "Yom & Layl Perfume Bar",
+   "country": "USA",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-az-perfumes-lunethea-n17",
+   "name": "Lunethea N°17",
+   "brand": "AZ Perfumes",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-byza-0215-everything-softly-in-focus",
+   "name": "0215 Everything Softly In Focus",
+   "brand": "BYZA",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-parfumour-elves",
+   "name": "Elves",
+   "brand": "Parfumour",
+   "country": null,
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-perfume-parlour-vel-rose-for-women",
+   "name": "Vel Rose For Women",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-yeah",
+   "name": "Yeah",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-goldstar-fragrances-elv",
+   "name": "elV#",
+   "brand": "Goldstar Fragrances",
+   "country": null,
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-oil-perfumery-impression-of-louis-vuitton-elves",
+   "name": "eLVes impression",
+   "brand": "Oil Perfumery",
+   "country": null,
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  "x-alt-fragrances-spirits",
+  "x-bujairami-velvet-vice",
+  "x-yom-layl-perfume-bar-lucy"
+ ]
+}

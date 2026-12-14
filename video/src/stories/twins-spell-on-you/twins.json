@@ -1,0 +1,110 @@
+{
+ "from": "spell-on-you-use.json",
+ "twins": [
+  {
+   "id": "x-alt-fragrances-spell-breaker",
+   "name": "Spell Breaker",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://altfragrances.com/cdn/shop/files/SpellBreaker_824.png",
+   "source": "https://altfragrances.com/products/spell-breaker"
+  },
+  {
+   "id": 86577,
+   "name": "Spellbind",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://theduabrand.com/cdn/shop/files/spellbind-revamp-front-2026_ea68c177-cafb-4abe-9114-87f13090f7ad.webp",
+   "source": "https://theduabrand.com/products/spellbind"
+  },
+  {
+   "id": "x-yom-layl-perfume-bar-tilsm",
+   "name": "Tilsm",
+   "brand": "Yom & Layl Perfume Bar",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-03-100ml-front_d5ef5053-a7c3-43e6-907e-5bb0a36925e5.jpg",
+   "source": "https://yomlayl.com/products/tilsm"
+  },
+  {
+   "id": "x-bujairami-hex-appeal",
+   "name": "Hex Appeal",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-22_20161d2c-9714-4015-bb0f-3750ebac8cce.jpg",
+   "source": "https://bujairami.com.au/products/hex-appeal-inspired-by-spell-on-you-louis-vuitton"
+  },
+  {
+   "id": "x-az-perfumes-lunethea-n07",
+   "name": "Lunethea N°07",
+   "brand": "AZ Perfumes",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0716/8770/0705/files/lunethea-007_final_5a6a4b57-a0a3-4892-8efc-25d0dedba686.webp",
+   "source": "https://azperfumes.co/products/lunethea-n-07"
+  },
+  {
+   "id": "x-ca-perfume-spells-on-yourself",
+   "name": "Spells on Yourself",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://caperfume.com/cdn/shop/files/CA-PS-50ML-AMZ-653-SPELL-ON-YOURSELF_9f7bb131-a82c-4fa7-9bac-effbe85db920.jpg",
+   "source": "https://caperfume.com/products/spells-on-yourself-perfume-for-women"
+  },
+  {
+   "id": "x-the-dupe-spot-209",
+   "name": "#209",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.thedupespot.com.au/cdn/shop/files/100ml_perfume_19f0a5d0-f407-4e98-98cf-b66f94efa220.jpg",
+   "source": "https://www.thedupespot.com.au/products/our-duplication-of-spell-on-you-by-louis-vuitton-210"
+  },
+  {
+   "id": "x-scentuk-wizard",
+   "name": "Wizard",
+   "brand": "ScentUK",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://scentuk.com/cdn/shop/files/F685AD3F-E520-4EB9-BE4A-1A654608310C.jpg",
+   "source": "https://scentuk.com/products/inspired-by-lv-spell-on-you"
+  },
+  {
+   "id": "x-perfume-parlour-iris-enchantment-for-women",
+   "name": "Iris Enchantment",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://perfume-parlour.co.uk/cdn/shop/files/Iris-Enchantment-For-Women.webp",
+   "source": "https://perfume-parlour.co.uk/products/iris-enchantment-for-women-2122"
+  },
+  {
+   "id": "x-oil-perfumery-impression-of-louis-vuitton-spell-on-you",
+   "name": "Spell On You impression",
+   "brand": "Oil Perfumery",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://us.oilperfumery.com/cdn/shop/files/louis-vuitton-spell-on-you_grande.jpg",
+   "source": "https://us.oilperfumery.com/products/oil-perfumery-impression-of-louis-vuitton-spell-on-you"
+  }
+ ],
+ "top3": [
+  "x-alt-fragrances-spell-breaker",
+  86577,
+  "x-yom-layl-perfume-bar-tilsm"
+ ]
+}

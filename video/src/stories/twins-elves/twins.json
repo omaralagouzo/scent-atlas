@@ -1,0 +1,130 @@
+{
+ "from": "elves-use.json",
+ "twins": [
+  {
+   "id": "x-alt-fragrances-spirits",
+   "name": "Spirits",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/Spirits_925_1.png",
+   "source": "https://altfragrances.com/products/spirits"
+  },
+  {
+   "id": "x-bujairami-velvet-vice",
+   "name": "Velvet Vice",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-28_07a45d25-4537-4c6b-82b6-0990d8fc3376.jpg",
+   "source": "https://bujairami.com.au/products/velvet-vice-inspired-by-elves-louis-vuitton"
+  },
+  {
+   "id": "x-oakcha-ethereal-myth",
+   "name": "Oakcha's version",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_ETHEREAL-MYTH_PDP_MAIN_WHITE_1x1_v1.jpg",
+   "source": "https://www.oakcha.com/products/ethereal-myth"
+  },
+  {
+   "id": 141924,
+   "name": "Fearless Bloom",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/fearless-bloom-revamp-front-2026_f9645714-5d42-4888-8b09-98c6033efd9b.webp",
+   "source": "https://theduabrand.com/products/fearless-bloom"
+  },
+  {
+   "id": "x-yom-layl-perfume-bar-lucy",
+   "name": "Lucy",
+   "brand": "Yom & Layl Perfume Bar",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-02-100ml-front_9f005307-58a3-497b-9aa4-4416a17c7a0f.jpg",
+   "source": "https://yomlayl.com/products/lucy"
+  },
+  {
+   "id": "x-az-perfumes-lunethea-n17",
+   "name": "Lunethea N°17",
+   "brand": "AZ Perfumes",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://azperfumes.co/cdn/shop/files/lunethea-017_final_c4500251-2f4d-4d36-9437-466853dbf2d2.webp",
+   "source": "https://azperfumes.co/products/lunethea-n-17"
+  },
+  {
+   "id": "x-byza-0215-everything-softly-in-focus",
+   "name": "0215 Everything Softly In Focus",
+   "brand": "BYZA",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://byza.com/cdn/shop/files/everything_softly_in_focus_perfume_byza_parfum.png",
+   "source": "https://byza.com/collections/lv-dupe-perfume-inspired-fragrances"
+  },
+  {
+   "id": "x-parfumour-elves",
+   "name": "Elves",
+   "brand": "Parfumour",
+   "country": null,
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://parfumour.com/wp-content/uploads/2026/09/parfumour-floral-women-100ml.webp",
+   "source": "https://parfumour.com/fragrances/niche-perfumes/elves/"
+  },
+  {
+   "id": "x-perfume-parlour-vel-rose-for-women",
+   "name": "Vel Rose For Women",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0769/1737/5254/files/WhatsApp_Image_2025-07-29_at_8.41.28_PM.jpg",
+   "source": "https://perfume-parlour.co.uk/products/vel-rose-for-women"
+  },
+  {
+   "id": "x-hk-perfumes-yeah",
+   "name": "Yeah",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Yeah-Inspired-by-eLVes-Perfume-Louis_s-Vuitton_s-Inspired-by-Louis-Vuitton-1364747787.jpg",
+   "source": "https://www.hkperfumes.com/products/inspired-by-louis-vuitton-elves-perfume"
+  },
+  {
+   "id": "x-goldstar-fragrances-elv",
+   "name": "elV#",
+   "brand": "Goldstar Fragrances",
+   "country": null,
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0949/4662/3807/files/1oz_elV_InspiredbyeLVesbyLouisVuitton_FE.webp",
+   "source": "https://www.goldstarfragrances.com/products/elv-inspired-by-elves-by-louis-vuitton-fe"
+  },
+  {
+   "id": "x-oil-perfumery-impression-of-louis-vuitton-elves",
+   "name": "eLVes impression",
+   "brand": "Oil Perfumery",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/2541/7462/files/hf_20260831_001037_b8124dc0-89f7-4975-b07d-7b634a55f593.png",
+   "source": "https://us.oilperfumery.com/products/oil-perfumery-impression-of-louis-vuitton-elves"
+  }
+ ],
+ "top3": [
+  "x-alt-fragrances-spirits",
+  "x-bujairami-velvet-vice",
+  "x-yom-layl-perfume-bar-lucy"
+ ]
+}

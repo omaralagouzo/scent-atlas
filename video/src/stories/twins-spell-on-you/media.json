@@ -1,0 +1,12 @@
+{
+ "_doc": "Media for this episode (LV line, 2026-12-14): Louis Vuitton's own 2023 Spell On You TikToks with no people (the vinyl film and the trunk/glass-dome film). Never the Lea Seydoux film cut (7277497121337511201 before 8.2 s).",
+ "clips": [
+  {"id": "vinyl", "url": "https://www.tiktok.com/@louisvuitton/video/7277914998599322913", "start": 0.0, "dur": 2.0, "stretch": 1.6, "credit": "@louisvuitton"},
+  {"id": "label", "url": "https://www.tiktok.com/@louisvuitton/video/7277914998599322913", "start": 13.7, "dur": 1.0, "stretch": 1.8, "credit": "@louisvuitton"},
+  {"id": "hero", "url": "https://www.tiktok.com/@louisvuitton/video/7277914998599322913", "start": 16.9, "dur": 3.1, "credit": "@louisvuitton"},
+  {"id": "iris", "url": "https://www.tiktok.com/@louisvuitton/video/7277914998599322913", "start": 8.85, "dur": 1.0, "stretch": 2.0, "credit": "@louisvuitton"},
+  {"id": "bouquet", "url": "https://www.tiktok.com/@louisvuitton/video/7277914998599322913", "start": 15.7, "dur": 1.15, "stretch": 1.8, "credit": "@louisvuitton"},
+  {"id": "dome", "url": "https://www.tiktok.com/@louisvuitton/video/7278315278285409568", "start": 8.2, "dur": 1.8, "stretch": 1.5, "credit": "@louisvuitton"}
+ ],
+ "images": []
+}
