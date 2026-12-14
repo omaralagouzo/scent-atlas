@@ -1,0 +1,100 @@
+{
+ "from": "rose-des-vents-use.json",
+ "twins": [
+  {
+   "id": 110767,
+   "name": "Rose of Dreams",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.110767.jpg",
+   "source": "https://www.tiktok.com/@jerlyntheexplorer/video/7623887152077671687"
+  },
+  {
+   "id": 113717,
+   "name": "Champ De Rose",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.113717.jpg",
+   "source": "https://www.youtube.com/watch?v=MtoBkxq1MSk"
+  },
+  {
+   "id": 117628,
+   "name": "Compass Rose",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/compass-rose-front-revamp-2026_f90afe7d-85b7-4259-8cde-09ff6ef37878.webp?v=1772202546",
+   "source": "https://theduabrand.com/products/compass-rose"
+  },
+  {
+   "id": "x-bujairami-la-vie-en-rose",
+   "name": "La Vie en Rose",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-14_d4b18f91-a22f-49bd-b7ba-cf6f9ebe07f3.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/la-vie-en-rose-inspired-by-rose-des-vents-lv"
+  },
+  {
+   "id": "x-ca-perfume-rose-ventus",
+   "name": "Rose Ventus",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/rose_ventus_perfume_spray_1_0e5d0311-e65b-45fe-b444-0a25d84cd205.jpg?v=1774899550",
+   "source": "https://caperfume.com/products/rose-ventus-perfume-for-women"
+  },
+  {
+   "id": "x-perfume-parlour-flower-free-for-women-1560",
+   "name": "Flower Free",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0769/1737/5254/files/batch_WhatsApp_Image_2025-05-10_at_3.26-Photoroom_7fe76196-5824-4995-aaeb-3f5a7ceec850.jpg?v=1748579959",
+   "source": "https://perfume-parlour.co.uk/products/flower-free-for-women-1560"
+  },
+  {
+   "id": "x-palermo-perfumes-inspired-by-rose-des-vents",
+   "name": "Rose des Vents impression",
+   "brand": "Palermo Perfumes",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0580/2498/4782/files/Womens_Shade_2_7f38635c-84ef-41c0-8815-989367aef532.png?v=1769751782",
+   "source": "https://palermoperfumes.com.au/products/inspired-by-rose-des-vents-luis-vuitton-womens-705"
+  },
+  {
+   "id": "x-maison-des-parfums-mythique-for-her",
+   "name": "Maison des Parfums' version",
+   "brand": "Maison des Parfums",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/maison-des-parfums-mythique-for-her-8b41a0ff-primary.webp?v=1771073927",
+   "source": "https://arabicparfums.com/products/mythique-for-her-maison-des-parfums-80ml"
+  },
+  {
+   "id": "x-drip-scents-cedar-roses",
+   "name": "Cedar Roses",
+   "brand": "Drip Scents",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1004/1779/8527/files/CEDARROSES.png?v=1785693023",
+   "source": "https://dripscents.co.uk/products/drip-cedar-roses-inspired-by-louis-vuitton-rose-des-vents"
+  }
+ ],
+ "top3": [
+  110767,
+  113717,
+  117628
+ ]
+}

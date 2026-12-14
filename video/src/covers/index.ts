@@ -38,6 +38,7 @@ import moonTale from '../data/twins-moon-tale.json'
 import rainTea from '../data/twins-rain-tea.json'
 import spellOnYou from '../data/twins-spell-on-you.json'
 import elves from '../data/twins-elves.json'
+import roseDesVents from '../data/twins-rose-des-vents.json'
 import vicel from '../data/twins-victory-elixir.json'
 import mostCopied from '../data/most-copied.json'
 
@@ -140,6 +141,7 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-rain-tea': twins(rainTea as unknown as TwinsData, 35),
   'twins-spell-on-you': twins(spellOnYou as unknown as TwinsData, 36),
   'twins-elves': twins(elves as unknown as TwinsData, 37),
+  'twins-rose-des-vents': twins(roseDesVents as unknown as TwinsData, 38),
   'twins-victory-elixir': twins(vicel as TwinsData, 24, `${vicel.twins} perfumes\ncopy *this trophy*`),
 
   // ---------------------------------------------------------------------------------------- standalones
