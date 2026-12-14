@@ -1,0 +1,25 @@
+{
+ "id": "frag-etoile-filante",
+ "title": "Étoile Filante",
+ "series": "frag-story",
+ "episode": 26,
+ "made": "2026-12-14",
+ "story": "frag-etoile-filante",
+ "version": "v1",
+ "video": "out/frag-etoile-filante-v1.mp4",
+ "cover": "out/covers/frag-etoile-filante.jpg",
+ "hook": "Étoile Filante. Its perfumer first smelled its heart at eleven, in his father's lab. Years later, he found it again, far from home. Where?",
+ "caption": "Étoile Filante. Its perfumer first smelled its heart at eleven, in his father's lab. Years later, he found it again, far from home. Where?\n\nThat heart is osmanthus, and it isn't picked: workers hit the branches with long sticks, and the tiny flowers rain down. About three thousand kilos make one kilo of absolute. Louis Vuitton says it smells of apricot and cassis, soft as peach skin. With a sun-ripened strawberry on top.\n\nStrawberry on top, osmanthus and magnolia at the heart, and white musk at the base. Three houses have copied it, and all named theirs after a star: Dua, Alexandria, and Bujairami.\n\nAt a flower market in China, at nightfall: osmanthus and magnolia, drifting between the stalls. He said pairing them felt self-evident. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment a smell that takes you straight back to childhood.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What smell takes you straight back to childhood?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). Jacques Cavallier Belletrud (LV press via Dossier, Wallpaper, Wonderland): osmanthus absolute was his 'first revelation among raw materials' at 11 in his father's Grasse laboratory; at nightfall at a flower market in China, osmanthus and magnolia filled the air, and pairing them 'seemed self-evident'. Osmanthus is harvested by beating the branches with sticks; roughly 3,000 kg of flowers make 1 kg of absolute (industry sources). LV: osmanthus's 'fruity nuances of apricot and cassis... as delicate as peach skin', a sun-ripened strawberry on top. Twins: Dua Wish on a Star, Alexandria Shooting Star, Bujairami Falling Star."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}
