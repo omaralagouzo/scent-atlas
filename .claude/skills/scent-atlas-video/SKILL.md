@@ -559,7 +559,10 @@ in the video"). Every post gets a designed cover, never a frame of the video:
   - Cover kicker pattern: a lead-in line + a twist headline with the hook's question ("Louis Vuitton took over the
     Louvre" / "and turned it *into what?*").
   - Covers renders (`covers.mjs`) leave a webpack bundle in `/tmp` each run; with renders in parallel the disk filled
-    once (EPIPE). Clear `/tmp/remotion-webpack-bundle-*` between batches.
+    once (EPIPE). Clear `/tmp/remotion-webpack-bundle-*` only when `pgrep -f scripts/render.mjs` finds nothing: clearing
+    it mid-render killed Cœur Battant (404 on its own voice clip) and cost a re-render.
+  - Dark, low-contrast stills (black ink sticks, luma ~160) read murky and YouTube thumbnails carry player arrows at the
+    edge: prefer the brand's own bright shot for the line (Ink Mark's purple ink swirl).
   - A clip with a hot true peak (-0.2 dBTP) is re-mastered audio-only (`loudnorm TP=-1.5`, video copied).
 
 - **2026-12-14. Fragrance Story #2-4: Myriad, Cactus Garden, Dans la Peau** (the format pilot wasn't enough to judge, so three
