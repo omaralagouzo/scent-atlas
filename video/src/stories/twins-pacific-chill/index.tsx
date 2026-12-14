@@ -18,7 +18,7 @@ export const beats = twinsBeats({
   // beat: hook
   hook: { num: { cue: 'Twenty' }, thisOne: { cue: 'this' }, lines: hookLines(22, 'Twenty', 'blue-green bottle', HL.blue) },
   // beat: reveal
-  reveal: { name: { cue: 'Pacific' }, twins: { cue: 'Twenty' }, houses: { cue: 'twenty', nth: 1 }, countries: { cue: 'four' },
+  reveal: { name: { cue: 'Pacific' }, twins: { cue: 'Twenty' }, houses: { cue: 'twenty', nth: 2 }, countries: { cue: 'four' },
     lines: revealLines('Pacific Chill', 'Pacific', 22, 'Twenty', 'from 21 houses, in 4 countries.', HL.blue) },
   peaks: [
     // beat: juice

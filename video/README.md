@@ -38,6 +38,12 @@ video/
                        Twins come from research: twins-<id>/twins.json (scripts/twins_curate.py), not the dupe table
                        (a twin's optional `house` merges two brand names of one house in the house count); the hook
                        wall (TwinWall) balances its rows: up to 8 in one row, else even rows of at most 7.
+                       `favs.rest` takes `h` and `gap` (19 tiny bottles fit at h 58, gap 12); a peak's pills that share a spot
+                       hand over (the earlier one fades as the next appears).
+  src/stories/frag/    the Fragrance Story template (fragBeats, 2026-12-13): for a perfume with fewer than 5 twins. Beats
+                       name (plinth + dust) -> peaks (the shared twins peak kit) -> notes (tiers of note photos) -> twins (its
+                       few twins on plinths) -> payoff -> app -> cta; `loop` keeps an open-loop card (a photo + a teaser
+                       question) beside the bottle from its cue to the payoff. Pilot: frag-heures-dabsence.
   src/stories/nose/kit.tsx  the Behind the Nose kit (Flan layout): reelBeat (clips/stills in a safe-zone FramedReel, cue-cut,
                        pills, stamp, dust), seriesBeat, montageBeat (catchphrase hits in their own voice), profileBeat
                        (a cropped profile-stats capture with rings), tasteBeat (yes/no note chips), shelfBeat (their

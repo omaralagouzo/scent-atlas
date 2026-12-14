@@ -1,0 +1,25 @@
+{
+ "id": "twins-pacific-chill",
+ "title": "Pacific Chill",
+ "series": "most-copied",
+ "episode": 26,
+ "made": "2026-12-14",
+ "story": "twins-pacific-chill",
+ "version": "v1",
+ "video": "out/twins-pacific-chill-v1.mp4",
+ "cover": "out/covers/twins-pacific-chill.jpg",
+ "hook": "22 perfumes, all trying to smell like this one blue-green bottle.",
+ "caption": "22 perfumes, all trying to smell like this one blue-green bottle. It's Louis Vuitton's Pacific Chill: 22 twins, from 21 houses, in 4 countries.\n\nIt was born at breakfast. Its perfumer, Jacques Cavallier, tasted a detox juice at the Beverly Hills Hotel, drank it for days, and decided to bottle it. He made it in 2023: blackcurrant, mint and orange, over carrot seed and basil. In his own words, it's the fragrance equivalent of an Erewhon smoothie. And that blue-to-green glass comes from Alex Israel's painting of his favourite hike, where the green hills meet the sea.\n\nSo which twins get closest? Number three: Rayhaan's Pacific Aura. Number two: Afnan's Rare Reef. And number one, with a review past a million views: Maison Alhambra's Jean Lowe Vibe. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and every clip)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which twin do you think smells closest?",
+ "extra": {
+  "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 22 confirmed twins from 21 houses (Bujairami twice); UAE 14, USA 5, Australia 2, UK 1. Not counted: 21 'likely's and Lorinna's numbered name-copy. Velixir has no Pacific Chill twin. 2023, $300 / 100 ml at launch. Breakfast story: Cultured, LA Magazine; 'Erewhon smoothie': W Magazine / NST. Clips: Louis Vuitton's own TikToks (no people in the windows used; some slowed down)."
+ },
+ "notes": "v1 (2026-12-14). Peaks: born from a detox juice, Cavallier's notes, 'an Erewhon smoothie', Alex Israel's painting in the glass. Podium = the research's top 3 (Jean Lowe Vibe, Rare Reef, Pacific Aura); the other 19 tiny above it."
+}

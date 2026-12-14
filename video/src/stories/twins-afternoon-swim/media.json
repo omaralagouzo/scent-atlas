@@ -1,0 +1,11 @@
+{
+ "_doc": "Media for this episode (LV line, 2026-12-14): Louis Vuitton's own TikToks for Afternoon Swim, windows with no people and no text (the 2026 Alex Israel road trip: the bottle on a car hood, by the pool, the surf wagon; the 2024 Ocean BLVD animation: the bottle surfing a wave). Avoid 1.92-3.96 s of the Ocean BLVD clip (a lifeguard). Files are not committed.",
+ "clips": [
+  {"id": "hood", "url": "https://www.tiktok.com/@louisvuitton/video/7673173017475763489", "start": 2.25, "dur": 1.0, "stretch": 2.4, "credit": "@louisvuitton"},
+  {"id": "pool", "url": "https://www.tiktok.com/@louisvuitton/video/7673173017475763489", "start": 4.36, "dur": 1.7, "stretch": 3.0, "credit": "@louisvuitton"},
+  {"id": "wave", "url": "https://www.tiktok.com/@louisvuitton/video/7398435392002821409", "start": 4.0, "dur": 3.4, "credit": "@louisvuitton"},
+  {"id": "wagon", "url": "https://www.tiktok.com/@louisvuitton/video/7673173017475763489", "start": 7.4, "dur": 2.6, "stretch": 3.4, "credit": "@louisvuitton"},
+  {"id": "sand", "url": "https://www.tiktok.com/@louisvuitton/video/7398435392002821409", "start": 7.6, "dur": 3.6, "credit": "@louisvuitton"}
+ ],
+ "images": []
+}
