@@ -33,7 +33,7 @@ export const beats = fragBeats({
       ] },
     // beat: scented
     { id: 'scented', framed: true,
-      shots: [{ src: I('yt-hui-inksticks-I6KYsiZLyL4'), when: { at: 0 }, focus: ['80% 50%', '84% 50%'], zoom: [1.1, 1.25] }],
+      shots: [{ src: I('lv-inkmark-purple-ink-swirl'), when: { at: 0 }, focus: ['45% 50%', '50% 50%'], zoom: [1.05, 1.18] }],
       pills: [{ text: 'musk + herbs, inside the stick', when: { cue: 'herbs' } }],
       lines: [
         { segs: [{ t: 'Ink already had', cue: 'already' }, { t: 'a perfume.', big: true, hl: HL.twist, cue: 'perfume', br: true }], size: 150 },
