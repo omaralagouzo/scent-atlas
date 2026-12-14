@@ -249,6 +249,26 @@ export const COVERS: Record<string, CoverProps> = {
     kicker: 'Rhapsody belongs to a family', headline: 'named after\n*an island*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 68359, h: 820, floor: 1630 },
   },
+  'frag-fantasmagory': {
+    kicker: 'Fantasmagory is named after an old show', headline: 'so why does it\n*smell of vanilla?*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 116625, h: 820, floor: 1630 },
+  },
+  'frag-sun-song': {
+    kicker: 'Louis Vuitton brought it back', headline: 'in a bottle tinted\n*like sunglasses*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 107116, h: 820, floor: 1630 },
+  },
+  'frag-ink-mark': {
+    kicker: 'A perfume made from writing', headline: 'that disappears\n*on its own*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 115407, h: 820, floor: 1630 },
+  },
+  'frag-coeur-battant': {
+    kicker: 'Louis Vuitton took over the Louvre', headline: 'and turned it\n*into what?*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 57129, h: 820, floor: 1630 },
+  },
+  'frag-etoile-filante': {
+    kicker: 'He first smelled it at eleven', headline: 'then found it again\n*far from home*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 64314, h: 820, floor: 1630 },
+  },
   'frag-dans-la-peau': {
     kicker: 'Real Louis Vuitton leather inside', headline: 'how do you put\n*a bag in a bottle?*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 40500, h: 820, floor: 1630 },

@@ -1,0 +1,25 @@
+{
+ "id": "frag-rhapsody",
+ "title": "Rhapsody",
+ "series": "frag-story",
+ "episode": 23,
+ "made": "2026-12-14",
+ "story": "frag-rhapsody",
+ "version": "v1",
+ "video": "out/frag-rhapsody-v1.mp4",
+ "cover": "out/covers/frag-rhapsody.jpg",
+ "hook": "Rhapsody. It belongs to a perfume family named after an island. Which island? And why?",
+ "caption": "Rhapsody. It belongs to a perfume family named after an island. Which island? And why?\n\nLouis Vuitton calls it a chypre. Its perfumer says that is the first sophisticated form in modern perfume. He rebuilt it for today: the old wooden frame became carbon, to make it transparent. At its heart, jasmine from Grasse, and yerba mate, a tea leaf from South America, for a fresh, green light.\n\nRose and ylang ylang on top, jasmine and mate at the heart, and patchouli and oakmoss at the base. Only one house has copied it: Dua.\n\nThe island is Cyprus: chypre is its French name. In nineteen seventeen, François Coty named a perfume of bergamot and oakmoss after it. And a whole family was born. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite chypre perfume.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's your favourite chypre perfume?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). Quotes are Jacques Cavallier Belletrud's (A&E): 'the heart of chypre, the first sophisticated olfactive form in modern perfumery', the carbon frames, mate's 'fresh, transparent tonality'. LV key notes: jasmine (Grasse), patchouli, ylang ylang, mate. Chypre is French for Cyprus; the family is named after Coty's Chypre (1917). Twin: Dua Serenade. Photo credit: Sea caves, Cape Greco, Cyprus. Wikimedia Commons, 'Sea caves Cape Greco 1.jpg', CC BY-SA 4.0."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}

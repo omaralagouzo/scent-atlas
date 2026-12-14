@@ -1,0 +1,25 @@
+{
+ "id": "frag-cosmic-cloud",
+ "title": "Cosmic Cloud",
+ "series": "frag-story",
+ "episode": 22,
+ "made": "2026-12-14",
+ "story": "frag-cosmic-cloud",
+ "version": "v1",
+ "video": "out/frag-cosmic-cloud-v1.mp4",
+ "cover": "out/covers/frag-cosmic-cloud.jpg",
+ "hook": "Cosmic Cloud. It smells sweet. But Louis Vuitton's notes list no sugar, and no vanilla. So where does the sweetness come from?",
+ "caption": "Cosmic Cloud. It smells sweet. But Louis Vuitton's notes list no sugar, and no vanilla. So where does the sweetness come from?\n\nOf Louis Vuitton's five extraits, this is the musky one. They call it a monochrome of musks, radiating through space. And part of that musk grows on a plant: ambrette, a seed that smells of musk. Its cap was designed by the architect Frank Gehry. One magazine called it a cloud in the wind.\n\nBergamot and blackcurrant on top, musks at the heart, and tonka bean at the base.\n\nThe sweetness is the tonka bean, from Venezuela. Louis Vuitton says it coats the musks in notes of chocolate and almond. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the softest musk perfume you own.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's the softest musk perfume you own?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). No sugar, candy or vanilla among LV's key notes; the sweetness is LV's own wording: musks sweetened by 'the chocolate-coated almond notes of tonka bean' (LV US via NST). 'A monochrome of musks' (LV, Numero, Vogue SG). Ambrette absolute is in the press kit (A&E, Vogue Singapore). Caps by Frank Gehry ('between a crumpled flower and a cloud in the wind', Numero). No named spray house sells a current twin (census 2026-12-14)."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}

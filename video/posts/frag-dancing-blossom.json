@@ -1,0 +1,25 @@
+{
+ "id": "frag-dancing-blossom",
+ "title": "Dancing Blossom",
+ "series": "frag-story",
+ "episode": 21,
+ "made": "2026-12-14",
+ "story": "frag-dancing-blossom",
+ "version": "v1",
+ "video": "out/frag-dancing-blossom-v1.mp4",
+ "cover": "out/covers/frag-dancing-blossom.jpg",
+ "hook": "Dancing Blossom. Four flowers. And one of them smells like a fruit. Which one?",
+ "caption": "Dancing Blossom. Four flowers. And one of them smells like a fruit. Which one?\n\nLouis Vuitton made five extraits at once, each one thirty percent perfume. This is the flower. Four flowers, from three countries: rose from Grasse, jasmine from China, tuberose from India, and one more. The rose is picked only in May, by hand, early in the morning. He calls it the most multi-faceted flower: lemon, tea, and spice.\n\nOsmanthus on top, jasmine and tuberose at the heart, and May rose at the base. Only one house has copied it: Dua.\n\nThe fruit is the osmanthus: tiny golden flowers from China. Louis Vuitton says they give the bouquet a note of apricot. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite rose perfume.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and the press images)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's your favourite rose perfume?",
+ "extra": {
+  "notes": "Fragrance Story (LV run). The five 2021 Les Extraits launched at once at 30% concentration (press 2021). LV key notes: May rose (Grasse), sambac jasmine (China), tuberose (India), osmanthus (China); 'its fruity apricot inflection' is LV's wording. The rose quote is Jacques Cavallier Belletrud's. Rose de mai is picked only in May, by hand, early in the morning. Twin: Dua A Rose Dance."
+ },
+ "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+}
