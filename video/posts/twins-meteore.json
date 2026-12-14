@@ -1,0 +1,25 @@
+{
+ "id": "twins-meteore",
+ "title": "Météore",
+ "series": "most-copied",
+ "episode": 32,
+ "made": "2026-12-14",
+ "story": "twins-meteore",
+ "version": "v1",
+ "video": "out/twins-meteore-v1.mp4",
+ "cover": "out/covers/twins-meteore.jpg",
+ "hook": "13 perfumes, all trying to smell like this one ice blue bottle.",
+ "caption": "13 perfumes, all trying to smell like this one ice blue bottle. It's Louis Vuitton's Météore: 13 twins, from 12 houses, in at least 4 countries.\n\nThe name is French for meteor; Louis Vuitton calls it a name of power and light. It came out in 2020, as bottle number six of Louis Vuitton's men's line. Jacques Cavallier built it on mandarin, set against three peppers: black, pink and Sichuan. Its ingredients come from four continents, and they say even its vetiver is distilled to take the smoke out.\n\nFive years later, TikTok found its twins. Number three: Velixir's own version. Number two: Mirabilia, by Maison des Parfums. And number one, with a video near 2 million views: Khadlaj's Shiyaaka Snow. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume and every photo)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which twin do you think smells closest?",
+ "extra": {
+  "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 13 confirmed twins from 12 houses (Bujairami twice); known countries USA 5, UAE 2, Australia 2, Indonesia 1 (Maison des Parfums, Môd and Jo Milano not settled, so 'at least four'). Velixir's twin (a myth name) is shown as 'Velixir's version' with its plaque blurred. Not counted: 8 likely (numbered impression shops, a hybrid, Azzaro Chrome); rejected: Jean Lowe Vibe (a Pacific Chill twin), Turathi Blue. 28 August 2020, the sixth LV men's perfume after the five of 2018 (LV / press); 'a magnetic name that evokes power and light' (LV); mandarin with black, pink and Sichuan pepper; ingredients from Italy, Tunisia, Guatemala and Indonesia; the Java vetiver distilled to remove its smokiest notes (house claim). Noel Thomas's 'basically LV Météore for $45' (Shiyaaka Snow), 1.9M views. Louis Vuitton has no Météore clip we could use, so the video is built on LV's campaign stills and the six real bottles of the men's line. Pronunciation: 'Météore' got an IPA entry (Whisper heard 'Meteors' without a prompt)."
+ },
+ "notes": "v1 (2026-12-14). Peaks: French for meteor, 'a name of power and light', bottle number six (the five 2018 men's bottles drop in, then Météore), mandarin against three peppers, four continents and smoke-free vetiver. Podium = the research's top 3 (Shiyaaka Snow, Mirabilia, Velixir's version); the other 10 tiny above it."
+}

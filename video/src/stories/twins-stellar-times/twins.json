@@ -1,0 +1,140 @@
+{
+ "from": "stellar-times-use.json",
+ "twins": [
+  {
+   "id": 104042,
+   "name": "Noble",
+   "brand": "Orientica",
+   "country": null,
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.104042.jpg",
+   "source": "https://www.youtube.com/watch?v=QJYtK_my-bw"
+  },
+  {
+   "id": 85087,
+   "name": "Musamam White Intense",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Musamam-White-Instense-Perfume-100ml-EDP-Lattafa-131908427.jpg?v=1718061966",
+   "source": "https://pickmyclone.com/fragrance/louis-vuitton-stellar-times"
+  },
+  {
+   "id": 127580,
+   "name": "Prestige Ruby",
+   "brand": "Al Majed Oud",
+   "country": null,
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.127580.jpg",
+   "source": "https://www.fragrantica.com/perfume/Al-Majed-Oud/Prestige-Ruby-127580.html"
+  },
+  {
+   "id": 106387,
+   "name": "Ma Belle",
+   "brand": "Anfar 1950",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.106387.jpg",
+   "source": "https://www.youtube.com/watch?v=4GxsQDvhzv0"
+  },
+  {
+   "id": "x-french-avenue-lumiere-elle",
+   "name": "Lumiere Elle",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Lumiere-Elle-Perfume-100ml-EDP-FA-Paris-by-Fragrance-World-133026368.jpg?v=1718672594",
+   "source": "https://pickmyclone.com/fragrance/louis-vuitton-stellar-times"
+  },
+  {
+   "id": 92593,
+   "name": "Hayam",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.92593.jpg",
+   "source": "https://pickmyclone.com/fragrance/louis-vuitton-stellar-times"
+  },
+  {
+   "id": 122281,
+   "name": "That's London, Love",
+   "brand": "Street Origins",
+   "country": null,
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.122281.jpg",
+   "source": "https://www.tiktok.com/@itsonlyhayleyx/video/7641572056286432534"
+  },
+  {
+   "id": "x-bujairami-epic-moments",
+   "name": "Epic Moments",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Blue.jpg?v=1778731838",
+   "source": "https://bujairami.com.au/products/epic-moments-inspired-by-stellar-times-louis-vuitton"
+  },
+  {
+   "id": 102047,
+   "name": "Abyat Galaxy",
+   "brand": "Aquarabia",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.102047.jpg",
+   "source": "https://www.tiktok.com/@lrluxury/video/7541050786797686047"
+  },
+  {
+   "id": 141169,
+   "name": "Constellation Of Flowers",
+   "brand": "Dua Fragrances",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/Front_Mock_Up_Constellation_Of_Flowers_1.webp?v=1773401307",
+   "source": "https://theduabrand.com/products/constellation-of-flowers"
+  },
+  {
+   "id": 92847,
+   "name": "Stellar Moments",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0161/0301/4448/files/stellar-moments-inspired-by-stellar-times-louis-vuitton419459398-7962146.png?v=1784435743",
+   "source": "https://alexandria-fragrances.com/products/stellar-moments"
+  },
+  {
+   "id": "x-ca-perfume-amber-hush",
+   "name": "Amber Hush",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/amber-hush-eau-de-parfum-100ml-lv-stellar-times-inspired.jpg?v=1792393009",
+   "source": "https://caperfume.com/products/amber-hush-fragrance"
+  },
+  {
+   "id": "x-hkperfumes-pleased",
+   "name": "Pleased",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Pleased-Inspired-by-Stellar-Times-Inspired-by-Stellar-Times-1364729946.jpg?v=1755158720",
+   "source": "https://www.hkperfumes.com/products/pleased-inspired-by-stellar-times"
+  }
+ ],
+ "top3": [
+  104042,
+  85087,
+  127580
+ ]
+}

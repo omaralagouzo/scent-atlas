@@ -1,0 +1,254 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 68356,
+  "name": "Stellar Times",
+  "brand": "Louis Vuitton",
+  "year": 2021,
+  "gender": "unisex",
+  "votes": 1481
+ },
+ "gender_rank": 903,
+ "twins": 13,
+ "twin_houses": 13,
+ "twin_countries": 3,
+ "by_country": {
+  "UAE": 6,
+  "USA": 4,
+  "Australia": 1
+ },
+ "first_twin_year": 2023,
+ "per_year": {
+  "2023": 3,
+  "2024": 3,
+  "2025": 2,
+  "2026": 3
+ },
+ "copied_rank": 63,
+ "more_copied": 62,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 85087,
+  "name": "Musamam White Intense",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2023,
+  "votes": 2544,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": true,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 85087,
+   "name": "Musamam White Intense",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 2544,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 127580,
+   "name": "Prestige Ruby",
+   "brand": "Al Majed Oud",
+   "country": null,
+   "year": 2024,
+   "votes": 92,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 104042,
+   "name": "Noble",
+   "brand": "Orientica Premium",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 63,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 106387,
+   "name": "Ma Belle",
+   "brand": "Anfar 1950",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 30,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 92593,
+   "name": "Hayam",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 19,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 122281,
+   "name": "That's London, Love",
+   "brand": "Street Origins",
+   "country": null,
+   "year": 2025,
+   "votes": 18,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 92847,
+   "name": "Stellar Moments",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2023,
+   "votes": 13,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 102047,
+   "name": "Abyat Galaxy",
+   "brand": "Aquarabia",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 9,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 141169,
+   "name": "Constellation Of Flowers",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2026,
+   "votes": 2,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-french-avenue-lumiere-elle",
+   "name": "Lumiere Elle",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-epic-moments",
+   "name": "Epic Moments",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-amber-hush",
+   "name": "Amber Hush",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hkperfumes-pleased",
+   "name": "Pleased",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  104042,
+  85087,
+  127580
+ ]
+}
