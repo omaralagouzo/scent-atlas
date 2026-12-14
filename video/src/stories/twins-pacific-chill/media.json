@@ -1,0 +1,51 @@
+{
+ "_doc": "Media for this episode (LV line, 2026-12-14): Louis Vuitton's own TikToks for Pacific Chill, windows with no people and no text (the Malibu hills from the Miranda Kerr film, the bottle on a rock, the juice ingredients split-screen, the bottle with kiwi). Files are not committed.",
+ "clips": [
+  {
+   "id": "hills",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7242640407811591450",
+   "start": 2.2,
+   "dur": 0.5,
+   "credit": "@louisvuitton",
+   "stretch": 2.2
+  },
+  {
+   "id": "rock",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7242640407811591450",
+   "start": 31.3,
+   "dur": 1.7,
+   "stretch": 2.6,
+   "credit": "@louisvuitton"
+  },
+  {
+   "id": "juice",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7242635144731905306",
+   "start": 11.0,
+   "dur": 2.8,
+   "credit": "@louisvuitton"
+  },
+  {
+   "id": "kiwi",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7242635144731905306",
+   "start": 23.5,
+   "dur": 2.5,
+   "credit": "@louisvuitton"
+  },
+  {
+   "id": "trunk",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7242635144731905306",
+   "start": 0.0,
+   "dur": 2.0,
+   "credit": "@louisvuitton"
+  },
+  {
+   "id": "fruit",
+   "url": "https://www.tiktok.com/@louisvuitton/video/7242721731637464347",
+   "start": 4.0,
+   "dur": 0.8,
+   "stretch": 2.2,
+   "credit": "@louisvuitton"
+  }
+ ],
+ "images": []
+}

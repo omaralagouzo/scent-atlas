@@ -20,6 +20,14 @@
     "Animalique": {
       "say": "an-ih-mah-LEEK",
       "ipa": "/ˌænɪməˈliːk/"
+    },
+    "Heures": {
+      "say": "UR",
+      "ipa": "/œʁ/"
+    },
+    "d'Absence": {
+      "say": "dap-SAHNSS",
+      "ipa": "/dapˈsɑ̃s/"
     }
   }
 }

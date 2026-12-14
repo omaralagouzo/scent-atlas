@@ -45,7 +45,8 @@ export interface FragCfg {
 const BADGE = { right: 72, top: 128, d: 104 }
 function LoopCard({ img, teaser, p, open, progress }: { img: string; teaser: string; p: number; open: number; progress: number }) {
   // p: 0 = big teaser card beside the bottle, 1 = the corner badge; open: 0 = frosted, 1 = sharp (the payoff)
-  const big = { x: 540, y: 1010, w: 520, h: 620 }
+  // beside the bottle (which steps left to x 350), never over it
+  const big = { x: 735, y: 1010, w: 440, h: 540 }
   const bx = 1080 - BADGE.right - BADGE.d / 2
   const by = BADGE.top + BADGE.d / 2
   const x = big.x + (bx - big.x) * p

@@ -1,0 +1,25 @@
+{
+ "id": "frag-heures-dabsence",
+ "title": "Heures d'Absence",
+ "series": "frag-story",
+ "episode": 1,
+ "made": "2026-12-14",
+ "story": "frag-heures-dabsence",
+ "version": "v1",
+ "video": "out/frag-heures-dabsence-v1.mp4",
+ "cover": "out/covers/frag-heures-dabsence.jpg",
+ "hook": "Heures d'Absence. Louis Vuitton calls it their first perfume, from 1927. And nobody alive knows what it smelled like.",
+ "caption": "Heures d'Absence. Louis Vuitton calls it their first perfume, from 1927, and nobody alive knows what it smelled like.\n\nIt came in a bottle engraved with a little airplane, in a case shaped like a French roadside marker, for the new age of cars and planes. Then the formula vanished: there's no trace of it in their archives, and Louis Vuitton didn't make perfume again for about seventy years.\n\nIn 2020, Jacques Cavallier kept only the name and wrote a new one from a blank page. It took him three years. He tested it on his wife and daughter, to see if strangers would stop them in the street. They did. Inside: jasmine and May rose from Grasse, then mimosa and raspberry, over sandalwood and musk. In his words, everything is in service of the flowers.\n\nOnly a few houses have copied it: Bujairami's Dreamy Escape, The Dua Brand's Absent in Bloom and Scent Room's version. So what did the very first one smell like? Nobody knows. Only its bottle, and its name, survived. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the oldest perfume on your shelf.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume, the archive photo and the 1920s ad)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "What's the oldest perfume on your shelf?",
+ "extra": {
+  "notes": "THE PROTOTYPE of the new fragrance-focused format (for fragrances with fewer than ~5 twins), made for the owner's approval before any more in this format. Shape: the name in the first words; an open loop (the 1927 bottle, frosted in a corner badge with 'What did it smell like?', its ring filling as the video runs, opened at the payoff); peaks (the 1927 design, the lost formula, the 2020 blank page, the street test); the notes as three tiers threaded to the bottle; the few twins on a plinth; the payoff; the app; the comment ask. Twins counted: Bujairami Dreamy Escape, Dua Absent In Bloom, Scent Room (maker pages say 'inspired by'); not counted: Equival'Anse (notes drift), numbered shops (Palermo W814, Perfume Parlour 0010), divain.831 (page gone). 'First perfume' is said as LV's claim (a 2012 blog names an earlier one). Images: LV's archive photo and a 1920s LV ad (via RBC Style, LV press service), a photo of a filled 1927 bottle (Fragrantica). No LV video of this perfume exists on TikTok (the research checked all 1,590 posts) and YouTube blocks downloads here, so this one is stills only."
+ },
+ "notes": "v1 (2026-12-14). The name is pronounced the French way (IPA entries for Heures / d'Absence)."
+}

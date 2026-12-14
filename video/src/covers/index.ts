@@ -129,6 +129,10 @@ export const COVERS: Record<string, CoverProps> = {
     hero: { kind: 'bottle', id: 33519, h: 830, floor: 1630 },
     extras: [{ kind: 'bottle', id: 29224, h: 380, x: 880, floor: 1640, tilt: 6, blur: 1 }],
   },
+  'frag-heures-dabsence': {
+    kicker: "Louis Vuitton's first perfume", headline: 'nobody knows\nwhat it *smelled like*', disc: { y: 1220, r: 420 },
+    hero: { kind: 'bottle', id: 59485, h: 820, floor: 1630 },
+  },
   'chanel-no5': {
     kicker: 'The most famous perfume on earth', headline: 'started as\n*sample No. 5*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 28711, h: 820, floor: 1630 },
