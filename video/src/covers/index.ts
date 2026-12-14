@@ -29,6 +29,7 @@ import lvLovers from '../data/twins-lv-lovers.json'
 import pacificChill from '../data/twins-pacific-chill.json'
 import afternoonSwim from '../data/twins-afternoon-swim.json'
 import attrapeReves from '../data/twins-attrape-reves.json'
+import limmensite from '../data/twins-limmensite.json'
 import vicel from '../data/twins-victory-elixir.json'
 import mostCopied from '../data/most-copied.json'
 
@@ -122,6 +123,7 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-pacific-chill': twins(pacificChill as TwinsData, 26),
   'twins-afternoon-swim': twins(afternoonSwim as TwinsData, 27),
   'twins-attrape-reves': twins(attrapeReves as TwinsData, 28),
+  'twins-limmensite': twins(limmensite as TwinsData, 29),
   'twins-victory-elixir': twins(vicel as TwinsData, 24, `${vicel.twins} perfumes\ncopy *this trophy*`),
 
   // ---------------------------------------------------------------------------------------- standalones

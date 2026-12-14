@@ -49,7 +49,7 @@ def main() -> None:
     for t in r["twins"]:
         if t.get("verdict") not in {"confirmed", "likely"}:
             continue
-        pid = find(db, t.get("catalogue_name") or t["name"], t["brand"])
+        pid = find(db, (t.get("catalogue_name") or t["name"]).split(" | ")[0], t["brand"]) or find(db, t["name"], t["brand"])
         row = {"id": pid if pid else f"x-{slug(t['brand'])}-{slug(t['name'])}"[:60], "name": t["name"], "brand": t["brand"],
                "country": t.get("country") or None, "year": t.get("year") or None, "verdict": t["verdict"],
                "image_url": t.get("image_url") or None, "source": (t.get("evidence") or [{}])[0].get("url")}

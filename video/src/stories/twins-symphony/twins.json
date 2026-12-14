@@ -1,0 +1,170 @@
+{
+ "from": "symphony-use.json",
+ "twins": [
+  {
+   "id": 113593,
+   "name": "Island Dreams",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@fragranceknowledge/video/7535180634596150559"
+  },
+  {
+   "id": 121124,
+   "name": "Reflection",
+   "brand": "Mykonos",
+   "country": "Indonesia",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.tiktok.com/@thecologneboy/video/7598025646958185759"
+  },
+  {
+   "id": 123003,
+   "name": "Psycho",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Grey.jpg?v=1778732977",
+   "source": "https://bujairami.com.au/products/psycho-inspired-by-symphony-louis-vuitton-extrait"
+  },
+  {
+   "id": "x-velixir-sy",
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://www.fragrancehub.co.uk/cdn/shop/files/concordia-100ml-eau-de-parfum-velixir.jpg?v=1780349153&width=1946",
+   "source": "https://www.fragrancehub.co.uk/products/velixir-concordia-eau-de-parfum-100ml"
+  },
+  {
+   "id": "x-montagne-parfums-harmony",
+   "name": "Harmony",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5b947453e749403412d5025a/1719604033868-E8CQJUK1YFTNQ4O6QCI4/HARMONY.jpg",
+   "source": "https://www.montagneparfums.com/fragrance/harmony-inspired-by-louis-vuitton-symphony"
+  },
+  {
+   "id": 121556,
+   "name": "Game of Spades Emerald",
+   "brand": "Jo Milano",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn11.bigcommerce.com/s-ldjp3gsdj3/products/51184/images/394012/5e176e42-dfc3-478e-bd90-5a3dbbac7dbc__04071.1776715969.386.513.jpg?c=1",
+   "source": "https://www.tiktok.com/@thenoelthomas/video/7542525797345594654"
+  },
+  {
+   "id": 117355,
+   "name": "Mazaaj Rhythm",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Mazaaj-Rhythm-Perfume-100ml-EDP-Zimaya-by-Afnan-179806450.jpg?v=1762094317",
+   "source": "https://www.tiktok.com/@fragranceknowledge/video/7631012507628637470"
+  },
+  {
+   "id": 86385,
+   "name": "Melody",
+   "brand": "Dua Fragrances",
+   "country": "USA",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/melody-revamp-front-2026_2be100dc-dba1-4694-9ca4-e788b6637058.webp?v=1772205130",
+   "source": "https://theduabrand.com/products/melody"
+  },
+  {
+   "id": "x-alt-fragrances-crescendo",
+   "name": "Crescendo",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0042/7160/3782/files/Crescendo_326_1.png?v=1773839828",
+   "source": "https://altfragrances.com/products/crescendo"
+  },
+  {
+   "id": "x-alexandria-fragrances-orchestra",
+   "name": "Orchestra",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0161/0301/4448/files/orchestra-inspired-by-symphony-lv291571595-8076141.png?v=1784435742",
+   "source": "https://alexandria-fragrances.com/products/orchestra-inspired-by-symphony-by-louis-vuitton"
+  },
+  {
+   "id": 142194,
+   "name": "Unforgettable",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-28_07a45d25-4537-4c6b-82b6-0990d8fc3376.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/unforgettable-inspired-by-symphony-louis-vuitton"
+  },
+  {
+   "id": 111166,
+   "name": "Lueur d'Espoir Memories of Summer",
+   "brand": "Paris Corner",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/en/products/lueur-despoir-memories-of-summer-emir-100ml-muestra-5-ml"
+  },
+  {
+   "id": "x-the-gild-eclare",
+   "name": "Éclare",
+   "brand": "THE GILD",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0708/6945/0976/files/Eclare50ml_672ba990-8836-4a66-a769-f3af6eee1f01.png?v=1790805353",
+   "source": "https://thegildmen.com/products/eclare-inspired-by-louis-vuitton-symphony"
+  },
+  {
+   "id": "x-ca-perfume-grapefruit-glass",
+   "name": "Grapefruit Glass",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/large-100ml-grapefruit-glass-perfume-lv-symphony-inspired.jpg?v=1795080715",
+   "source": "https://caperfume.com/products/grapefruit-glass-fragrance"
+  },
+  {
+   "id": "x-hk-perfumes-want-it",
+   "name": "Want It",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Want-It-Inspired-By-Symphony-EDP-Inspired-By-Symphony-1364441583.jpg?v=1754541266",
+   "source": "https://www.hkperfumes.com/products/want-it-inspired-by-symphony-edp"
+  },
+  {
+   "id": "x-lunar-co-sinfonietta",
+   "name": "Sinfonietta",
+   "brand": "Lunar & Co.",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0565/7572/1642/files/Sinfonietta30-Photoroom.jpg?v=1763586804",
+   "source": "https://lunarnco.com/products/sinfonietta-inspired-by-symphony-for-women-and-men"
+  }
+ ],
+ "top3": [
+  113593,
+  121124,
+  123003
+ ]
+}
