@@ -1,0 +1,340 @@
+{
+ "from": "les-sables-roses-use.json",
+ "twins": [
+  {
+   "id": "x-bujairami-breathless",
+   "name": "Breathless",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Burgundy.png?v=1778740291",
+   "source": "https://bujairami.com.au/products/breathless-inspired-by-les-sables-roses-louis-vuitton-extrait"
+  },
+  {
+   "id": "x-bujairami-pink-oud",
+   "name": "Pink Oud",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-35_7bac8d3c-1f5c-44c2-bdb8-0b22e2c12a0c.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/pink-oud-inspired-by-les-sables-roses-louis-vuitton"
+  },
+  {
+   "id": "x-emir-lueur-d-espoir-arena-arena-intense",
+   "name": "Lueur d'Espoir Arena",
+   "brand": "Emir",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/4611.jpg?v=1771059561",
+   "source": "https://www.youtube.com/watch?v=2WEYgKz9NUQ"
+  },
+  {
+   "id": "x-zara-n04-fashionably-london",
+   "name": "N°04 Fashionably London",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/e5/e5aca3_n-04-fashionably-london-zara_1200.jpg?width=720&aspect_ratio=1:1",
+   "source": "https://www.tiktok.com/@rosalievdhorst/video/7221606868802686234"
+  },
+  {
+   "id": "x-divain-divain-680",
+   "name": "divain.680",
+   "brand": "divain",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://divainparfums.co.uk/cdn/shop/files/divain-680-notas.webp?v=1789769239",
+   "source": "https://divainparfums.co.uk/collections/unisex/products/divain-680-similar-to-les-sables-roses-by-louis-vuitton-unisex"
+  },
+  {
+   "id": 128834,
+   "name": "Songs of Roses",
+   "brand": "MPF",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://media.parfumo.com/perfumes/a5/a5a744_songs-of-roses-my-perfumes_1200.jpg",
+   "source": "https://arabicscents.bg/uniseks-arabski-parfyumi/my-perfumes-songs-of-roses-edp-100-ml-uniseks"
+  },
+  {
+   "id": 141946,
+   "name": "Oasis of Roses",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/oasis-of-roses-revamp-front-2026_78774271-6acc-49fe-8339-b3ff42b1db0c.webp?v=1772202826",
+   "source": "https://theduabrand.com/products/oasis-of-roses"
+  },
+  {
+   "id": "x-ca-perfume-les-roses-de-sable",
+   "name": "Les Roses de Sable",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/CA-PS-50ML-1041-LES_ROSES_DE_SABLE_974db92a-af0d-4981-b5a0-c6086f2ed88f.jpg?v=1774908294",
+   "source": "https://caperfume.com/products/les-roses-de-sable-fragrance"
+  },
+  {
+   "id": "x-alexandria-fragrances-ombre-rose",
+   "name": "Ombre Rose",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/OmbreRose.jpg?v=1688247998",
+   "source": "https://alexandriafragrances.com/products/ombre-rose-inspired-by-louis-vuitton-les-sables-rose"
+  },
+  {
+   "id": "x-fiore-marrakesch",
+   "name": "Marrakesch",
+   "brand": "FIORE",
+   "country": "Germany",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://fioreparfums.de/cdn/shop/files/FIORE_marrakesch_Produktbild.jpg?v=1793689345&width=1200",
+   "source": "https://fioreparfums.de/products/marrakesch"
+  },
+  {
+   "id": "x-kiage-118",
+   "name": "118",
+   "brand": "Kiage",
+   "country": "Germany",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.kiage.de/cdn/shop/files/50c4cf23-93ab-4144-8d64-011f77f33518.png?v=1792871583",
+   "source": "https://www.kiage.de/products/kiage-118-les-sables-roses-duftzwilling"
+  },
+  {
+   "id": "x-epris-rosa-d-sabla-n212",
+   "name": "Rosa d' Sabla N°212",
+   "brand": "ÉPRIS",
+   "country": "Germany",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://eprisfragrances.com/cdn/shop/files/louis-vuitton-les-sables-roses-dupe-duftzwilling-2026.jpg?v=1790886314&width=2048",
+   "source": "https://eprisfragrances.com/products/epris-n-212"
+  },
+  {
+   "id": "x-misk-store-french-roses",
+   "name": "French Roses",
+   "brand": "Misk Store",
+   "country": "Germany",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://miskstoregermany.de/cdn/shop/files/17_TR_French_Roses_0f50f4bf-95d6-4c8f-a73d-bf91a5bc78e6.png?v=1784232838",
+   "source": "https://miskstoregermany.de/en/products/french-roses"
+  },
+  {
+   "id": "x-eden-perfumes-no-597",
+   "name": "No.597",
+   "brand": "Eden Perfumes",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://edenperfumes.co.uk/wp-content/uploads/2022/07/597.jpg",
+   "source": "https://edenperfumes.co.uk/shop/no-597-les-sables-roses/"
+  },
+  {
+   "id": "x-serene-scents-les-sables-roses-edp",
+   "name": "Les Sables Roses impression",
+   "brand": "Serene Scents",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://serenescents.co.uk/cdn/shop/files/LesSableRoses_be3f85a9-1c81-4662-a6eb-1ed7f7b60b82.png?v=1784549475",
+   "source": "https://serenescents.co.uk/products/les-sables-roses-edp-spray"
+  },
+  {
+   "id": "x-opux-696",
+   "name": "696",
+   "brand": "OPUX",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://opux.co.uk/cdn/shop/files/les_sables_roses_dupe.webp?v=1783076975",
+   "source": "https://opux.co.uk/products/les-sables-roses-inspired"
+  },
+  {
+   "id": "x-london-perfume-factory-no-103-sable-rose",
+   "name": "No. 103 Sable Rose",
+   "brand": "London Perfume Factory",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://londonperfumefactory.co.uk/cdn/shop/files/lpf-no-103-sable-rose-champagne.jpg?v=1795139157",
+   "source": "https://londonperfumefactory.co.uk/shop/notes/floriental/inspired-by-les-sables-roses-no-103-sable-rose/"
+  },
+  {
+   "id": "x-the-parfum-hub-desert-rose-09",
+   "name": "Desert Rose 09",
+   "brand": "The Parfum Hub",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://theparfumhub.co.uk/cdn/shop/files/DESERT_ROSE_09_1200x1200.jpg?v=1776895272",
+   "source": "https://theparfumhub.co.uk/products/desert-rose-09"
+  },
+  {
+   "id": "x-maison-embleme-roses-sablees",
+   "name": "Roses Sablées",
+   "brand": "Maison Emblème",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://emblemeparfums.com/cdn/shop/files/Roses-Sablees-Embleme-549232819.png?v=1792354421",
+   "source": "https://emblemeparfums.com/en/products/roses-sablees"
+  },
+  {
+   "id": "x-elexirium-roses",
+   "name": "Roses",
+   "brand": "Elexirium",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://elexirium.com/cdn/shop/files/ROSES2.png?v=1774278778",
+   "source": "https://elexirium.com/en-nl/products/roses-inspirado-en-les-sables-roses-louis-vuitton"
+  },
+  {
+   "id": "x-perfumes10-853p",
+   "name": "853P",
+   "brand": "Perfumes10",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://perfumes10.com/img/ia/853p-recuerda-a-les-sables-roses-de-louis-vuitton-unisex.webp",
+   "source": "https://perfumes10.com/products/853p-recuerda-a-les-sables-roses-de-louis-vuitton-unisex"
+  },
+  {
+   "id": "x-amerray-co-les-sables-roses-style",
+   "name": "Les Sables Roses impression",
+   "brand": "Amerray & Co.",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://amerray.com/cdn/shop/files/les-sables-roses-louis-vuitton-amerray-parfum-maroc.webp?v=1788294536",
+   "source": "https://amerray.com/products/style-les-sables-roses-u"
+  },
+  {
+   "id": "x-lumea-escents-sahara",
+   "name": "Sahara",
+   "brand": "Lumea Escents",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://lumeaescents.com/cdn/shop/files/71D1D6DF-19F2-42AA-B488-38A36D14EAC9.png?v=1791092943",
+   "source": "https://lumeaescents.com/products/sunset-inspirado-en-california-dream-de-louis-vuitton-copia"
+  },
+  {
+   "id": "x-parfum-equivalent-dupe-parfum-les-sables-roses",
+   "name": "Les Sables Roses impression",
+   "brand": "Parfum Equivalent",
+   "country": "France",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://parfumequivalent.fr/cdn/shop/files/Dupe_les_sables_Roses_50_ml.webp",
+   "source": "https://parfumequivalent.fr/products/dupe-parfum-les-sables-roses"
+  },
+  {
+   "id": "x-jalu-fragrances-1001-nights",
+   "name": "1001 Nights",
+   "brand": "Jalù Fragrances",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://jalufragrances.com/cdn/shop/files/IMG-4227.png?v=1777175220",
+   "source": "https://jalufragrances.com/products/1001-nights"
+  },
+  {
+   "id": "x-palermo-perfumes-593",
+   "name": "593",
+   "brand": "Palermo Perfumes",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://palermoperfumes.com.au/cdn/shop/files/Mens_Shade_2_a450cd16-c3b8-4c73-b599-c6cd38001217.png?v=1769751863&width=2048",
+   "source": "https://palermoperfumes.com.au/products/inspired-by-les-sables-roses-louis-vuitton-mens-593"
+  },
+  {
+   "id": "x-the-dupe-spot-312",
+   "name": "#312",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0574/1841/6333/files/50ml_female_8b75e16e-f031-4e70-865c-353fc178b1b1.jpg?v=1787130143",
+   "source": "https://www.thedupespot.com.au/products/our-duplication-of-les-sables-roses-by-louis-vuitton-312"
+  },
+  {
+   "id": "x-parfums-nox-853",
+   "name": "853",
+   "brand": "Parfums Nox",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://parfumsnox.com/cdn/shop/files/853_068e49c5-57eb-4526-ac5d-d4a519d35c56.jpg?v=1792510210&width=1024",
+   "source": "https://parfumsnox.com/es/products/parfums-nox-853"
+  },
+  {
+   "id": "x-mythic-essence-niche-22",
+   "name": "NICHE 22",
+   "brand": "Mythic Essence",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://mythicessence.com/cdn/shop/files/NICHO_V4_22_d872e8d5-6233-475d-b2e0-036c6595c69c.png?crop=center&height=1200&v=1785835890&width=1200",
+   "source": "https://www.mythicessence.com/products/niche_22"
+  },
+  {
+   "id": "x-acqua-di-gabia-nicho141",
+   "name": "NICHO141",
+   "brand": "Acqua di Gabia",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://acquadigabia.es/cdn/shop/files/Sin_titulo_1122_x_1122_px.png?v=1779137875",
+   "source": "https://acquadigabia.es/products/nicho-141-recuerda-a-les-sables-roses"
+  },
+  {
+   "id": "x-mystical-luxe-n373",
+   "name": "N373",
+   "brand": "Mystical Luxe",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.mysticalluxe.com/cdn/shop/files/1000302903.png?v=1777112884",
+   "source": "https://mysticalluxe.com/products/n373-inspirado-en-les-sables-roses"
+  },
+  {
+   "id": "x-similar-parfum-lisboa-11",
+   "name": "Lisboa 11",
+   "brand": "Similar Parfum",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://similarparfum.com/9900-large_default/perfume-louis-vuitton-les-sables-roses.jpg",
+   "source": "https://similarparfum.com/658-perfume-louis-vuitton-les-sables-roses.html"
+  },
+  {
+   "id": "x-louixury-parfum-les-sables-roses",
+   "name": "Les Sables Roses impression",
+   "brand": "Louixury Parfum",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://louixuryparfum.com/cdn/shop/files/LESSABLESROSES.jpg?v=1696207558",
+   "source": "https://louixuryparfum.com/products/les-sables-roses"
+  }
+ ],
+ "top3": [
+  "x-bujairami-breathless",
+  "x-emir-lueur-d-espoir-arena-arena-intense",
+  "x-zara-n04-fashionably-london"
+ ]
+}

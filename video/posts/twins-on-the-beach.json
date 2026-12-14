@@ -1,0 +1,25 @@
+{
+ "id": "twins-on-the-beach",
+ "title": "On The Beach",
+ "series": "most-copied",
+ "episode": 39,
+ "made": "2026-12-14",
+ "story": "twins-on-the-beach",
+ "version": "v1",
+ "video": "out/twins-on-the-beach-v1.mp4",
+ "cover": "out/covers/twins-on-the-beach.jpg",
+ "hook": "9 perfumes, all trying to smell like this one sunset bottle.",
+ "caption": "9 perfumes, all trying to smell like this one sunset bottle. It's Louis Vuitton's On The Beach: 9 twins, from 9 houses, in at least 4 countries.\n\nIn Louis Vuitton's own film, a hand grabs the setting sun, and it turns into this bottle. Jacques Cavallier built it on yuzu from Japan, with neroli, rosemary and thyme: a sunny day on the sand. And the sunset on the glass was painted by Los Angeles artist Alex Israel.\n\nNumber three: ASTEN's By The Seashore, from a line called Luxe Vision. Yes: L, V. Number two: Dua's Beach Vibes, out just three months after the original. And number one: Volaré's Santorini Beaches, from a TikTok with one and a half million views. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+ "tags": [
+  {
+   "handle": "@louisvuitton",
+   "who": "Louis Vuitton (the perfume, the sun film and the beach trunk photo)",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which twin do you think smells closest?",
+ "extra": {
+  "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 9 confirmed twins from 9 houses; known countries USA 3, Australia 2, UAE 1, UK 1 (ASTEN and Gold Star not settled, so 'at least four'). April 2021, the fifth of LV's California Cologne Perfumes, unisex, Jacques Cavallier Belletrud. LV's 2024 animation (@louisvuitton TikTok): a hand grabs the setting sun, which becomes the bottle. Yuzu from Japan, neroli, rosemary, thyme (LV copy). The sunset gradient is by Los Angeles artist Alex Israel (Whitewall). Podium = research top 3: Volaré Santorini Beaches (a 1.5M-view TikTok on one brand making seven LV twins), Dua #BeachVibes (out 1 July 2021, three months after the original), ASTEN By The Seashore (its line is called Luxe Vision). Eiza González's campaign is not shown."
+ },
+ "notes": "v1 (2026-12-14). Peaks: LV's own sun-to-bottle film, yuzu from Japan with neroli (a sunny day on the sand), the sunset painted by Alex Israel (the gradient, then the trunk on the beach). Podium Santorini Beaches, Beach Vibes, By The Seashore; the other 6 tiny above it."
+}

@@ -1,0 +1,429 @@
+{
+ "generated": "2026-12-14",
+ "catalog_count": 140297,
+ "original": {
+  "id": 60388,
+  "name": "California Dream",
+  "brand": "Louis Vuitton",
+  "year": 2020,
+  "gender": "unisex",
+  "votes": 1823
+ },
+ "gender_rank": 665,
+ "twins": 30,
+ "twin_houses": 30,
+ "twin_countries": 8,
+ "by_country": {
+  "USA": 7,
+  "Spain": 7,
+  "Australia": 2,
+  "UAE": 2,
+  "UK": 2,
+  "Mexico": 2,
+  "Indonesia": 1,
+  "Germany": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 1,
+  "2022": 1,
+  "2024": 1,
+  "2026": 1
+ },
+ "copied_rank": 8,
+ "more_copied": 7,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 85882,
+  "name": "Cali Life",
+  "brand": "The Dua Brand",
+  "country": "USA",
+  "year": 2020,
+  "votes": 7,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 85882,
+   "name": "Cali Life",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "votes": 7,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 108686,
+   "name": "Cali Love",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2022,
+   "votes": 2,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 127601,
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-ocean-eyes",
+   "name": "Ocean Eyes",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-volare-moroccan-dream",
+   "name": "Moroccan Dream",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-chez-pierre-american-dream",
+   "name": "American Dream",
+   "brand": "Chez Pierre",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-lucianno-california-vibe",
+   "name": "California Vibe",
+   "brand": "Lucianno",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-divain-divain-1041",
+   "name": "divain.1041",
+   "brand": "divain",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-sunset-pacific",
+   "name": "Sunset Pacific",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-cali-mood",
+   "name": "Cali Mood",
+   "brand": "Yom & Layl",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-mod-fragrances-glimmer",
+   "name": "Glimmer",
+   "brand": "Mod Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-the-dupe-spot-60",
+   "name": "#60",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hkperfumes-cali-light",
+   "name": "Cali Light",
+   "brand": "hkPERFUMES",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-oil-perfumery-impression-of-california-dream",
+   "name": "Impression of California Dream",
+   "brand": "Oil Perfumery",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-goldstar-fragrances-ca-2328",
+   "name": "CA# 2328",
+   "brand": "GoldStar Fragrances",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-banadir-fragrance-banadir-92",
+   "name": "Banadir 92",
+   "brand": "Banadir Fragrance",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-epris-californian-nights-n676",
+   "name": "Californian Nights N°676",
+   "brand": "ÉPRIS",
+   "country": "Germany",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-arum-noir-pacific-dream",
+   "name": "Pacific Dream",
+   "brand": "Arum Noir",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-varnevoo-cali-dreamer",
+   "name": "Cali Dreamer",
+   "brand": "Varnevoo",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-amaari-parfum-california-nights",
+   "name": "California Nights",
+   "brand": "Amaari Parfum",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-perfumeme-625",
+   "name": "625",
+   "brand": "PerfumeME",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-nicholas-charles-fragrances-inspired-by-california-dream",
+   "name": "Inspired by California Dream",
+   "brand": "Nicholas Charles Fragrances",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-perfumare-no852",
+   "name": "Nº852",
+   "brand": "Perfumare",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-parfums-nox-852",
+   "name": "852",
+   "brand": "Parfums Nox",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-mythic-essence-niche-25",
+   "name": "NICHE 25",
+   "brand": "Mythic Essence",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-acqua-di-gabia-nicho320",
+   "name": "NICHO320",
+   "brand": "Acqua di Gabia",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-mystical-luxe-n95",
+   "name": "N95",
+   "brand": "Mystical Luxe",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-louixury-parfum-california-dreams",
+   "name": "California Dreams",
+   "brand": "Louixury Parfum",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-roze-roze",
+   "name": "Roze",
+   "brand": "Roze",
+   "country": "Mexico",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-the-cleany-12",
+   "name": "#12",
+   "brand": "The Cleany",
+   "country": "Mexico",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  127601,
+  "x-volare-moroccan-dream",
+  "x-bujairami-ocean-eyes"
+ ]
+}

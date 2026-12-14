@@ -1,0 +1,310 @@
+{
+ "from": "california-dream-use.json",
+ "twins": [
+  {
+   "id": 127601,
+   "name": "Velixir's version",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0775/1063/9854/files/01persp.png?v=1782495530",
+   "source": "https://www.tiktok.com/@perfumesiren/video/7661392496185953549"
+  },
+  {
+   "id": "x-bujairami-ocean-eyes",
+   "name": "Ocean Eyes",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Pink.jpg?v=1778734080",
+   "source": "https://bujairami.com.au/products/ocean-eyes-inspired-by-california-dream-louis-vuitton-extrait"
+  },
+  {
+   "id": "x-volare-moroccan-dream",
+   "name": "Moroccan Dream",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/15812.jpg?v=1771065550",
+   "source": "https://www.tiktok.com/@noseyourscent/video/7403093509361650990"
+  },
+  {
+   "id": 85882,
+   "name": "Cali Life",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/cali-life-front-revamp-2026_386ec7ee-01c4-40d9-9a33-13d5c36236d6.webp?v=1772206131",
+   "source": "https://theduabrand.com/products/cali-life"
+  },
+  {
+   "id": "x-chez-pierre-american-dream",
+   "name": "American Dream",
+   "brand": "Chez Pierre",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.chezpierre.us/cdn/shop/files/AmericanDream1.webp?v=1771998760&width=1200",
+   "source": "https://www.chezpierre.us/products/american-dream"
+  },
+  {
+   "id": "x-lucianno-california-vibe",
+   "name": "California Vibe",
+   "brand": "Lucianno",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0215/6845/4756/files/luciannocaliforniavibe-man.jpg?v=1775844251",
+   "source": "https://discoverydecants.com/products/lucianno-california-vibe"
+  },
+  {
+   "id": "x-divain-divain-1041",
+   "name": "divain.1041",
+   "brand": "divain",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0663/9832/2938/files/divain-1041-notas-r.webp?v=1789642287",
+   "source": "https://divainparfums.co/products/divain-1041"
+  },
+  {
+   "id": "x-ca-perfume-sunset-pacific",
+   "name": "Sunset Pacific",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/lv-california-dream-alternative-sunset-pacific-100ml-edp.jpg?v=1795080715",
+   "source": "https://caperfume.com/products/sunset-pacific-fragrance"
+  },
+  {
+   "id": 108686,
+   "name": "Cali Love",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/CaliLove.jpg?v=1688246646",
+   "source": "https://alexandriafragrances.com/products/cali"
+  },
+  {
+   "id": "x-yom-layl-cali-mood",
+   "name": "Cali Mood",
+   "brand": "Yom & Layl",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://yomlayl.com/cdn/shop/files/YomLayl-14-100ml-front_2d8b67e1-dbd0-44f9-8931-5505d518ef24.jpg?v=1710479189",
+   "source": "https://yomlayl.com/products/cali-mood"
+  },
+  {
+   "id": "x-mod-fragrances-glimmer",
+   "name": "Glimmer",
+   "brand": "Mod Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://modfragrances.com/cdn/shop/files/Glimmer_Perfume_Bottle_MainImage.jpg?v=1783322305",
+   "source": "https://modfragrances.com/products/glimmer"
+  },
+  {
+   "id": "x-the-dupe-spot-60",
+   "name": "#60",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.thedupespot.com.au/cdn/shop/files/100ml_perfume_19f0a5d0-f407-4e98-98cf-b66f94efa220.jpg?v=1786686338",
+   "source": "https://www.thedupespot.com.au/products/our-duplication-of-california-dream-by-louis-vuitton-60"
+  },
+  {
+   "id": "x-hkperfumes-cali-light",
+   "name": "Cali Light",
+   "brand": "hkPERFUMES",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.hkperfumes.com/cdn/shop/files/Cali-Light-Inspired-By-LV_s-California-Dream-Perfume-Inspired-By-Louis-Vuitton-California-Dream-1364447326.jpg?v=1754546288&width=1024",
+   "source": "https://www.hkperfumes.com/products/cali-light-inspired-by-lvs-california-dream-perfume"
+  },
+  {
+   "id": "x-oil-perfumery-impression-of-california-dream",
+   "name": "Impression of California Dream",
+   "brand": "Oil Perfumery",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/2541/7462/files/lv-california-dream.jpg?v=1705431926",
+   "source": "https://us.oilperfumery.com/products/oil-perfumery-impression-of-louis-vuitton-california-dream"
+  },
+  {
+   "id": "x-goldstar-fragrances-ca-2328",
+   "name": "CA# 2328",
+   "brand": "GoldStar Fragrances",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0949/4662/3807/files/1oz_spray_CA_2328InspiredbyCaliforniaDreambyLouisVuitton_UN.webp?v=1794390617",
+   "source": "https://www.goldstarfragrances.com/products/ca-2328-inspired-by-california-dream-by-louis-vuitton-un"
+  },
+  {
+   "id": "x-banadir-fragrance-banadir-92",
+   "name": "Banadir 92",
+   "brand": "Banadir Fragrance",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0775/1063/9854/files/57_92e20107-eeeb-4428-bb7d-f64e2192d4c3.jpg?v=1792521291",
+   "source": "https://decantified.com/products/banadir-92-by-banadir-fragrance-sample-decant"
+  },
+  {
+   "id": "x-epris-californian-nights-n676",
+   "name": "Californian Nights N°676",
+   "brand": "ÉPRIS",
+   "country": "Germany",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://eprisfragrances.com/cdn/shop/files/louis-vuitton-california-dream-dupe-duftzwilling-2026.jpg?v=1790886308&width=2048",
+   "source": "https://eprisfragrances.com/products/epris-n-676"
+  },
+  {
+   "id": "x-arum-noir-pacific-dream",
+   "name": "Pacific Dream",
+   "brand": "Arum Noir",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://arumnoir.com/cdn/shop/files/IMG_5301_0fb32633-9089-456f-9334-f3ea850ea957.jpg?v=1736872875",
+   "source": "https://arumnoir.com/blogs/news/louis-vuitton-california-dream-dupe-pacific-dream"
+  },
+  {
+   "id": "x-varnevoo-cali-dreamer",
+   "name": "Cali Dreamer",
+   "brand": "Varnevoo",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.varnevoo.com/cdn/shop/files/CALIFORNIADREAM_1.png?v=1751137069",
+   "source": "https://www.varnevoo.com/products/california-dream-by-louis-vuitton-inspired-perfume-cali-dreamer"
+  },
+  {
+   "id": "x-amaari-parfum-california-nights",
+   "name": "California Nights",
+   "brand": "Amaari Parfum",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.amaariparfum.com/cdn/shop/files/22_grande.jpg?v=1754663249",
+   "source": "https://www.amaariparfum.com/products/california-nights-inspired-by-california-dream"
+  },
+  {
+   "id": "x-perfumeme-625",
+   "name": "625",
+   "brand": "PerfumeME",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.perfume-me.com/wp-content/uploads/2025/06/PerfumeME-625_-Inspired-by-California-Dream-by-Louis-Vuitton.webp",
+   "source": "https://www.perfume-me.com/shop/unisex/perfumeme-625-inspired-by-california-dream-by-louis-vuitton/"
+  },
+  {
+   "id": "x-nicholas-charles-fragrances-inspired-by-california-dream",
+   "name": "Inspired by California Dream",
+   "brand": "Nicholas Charles Fragrances",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://nicholascharles-fragrances.co.uk/cdn/shop/files/08CC1395-A200-4875-BF82-3DC6FD7AF156.png?v=1782059395",
+   "source": "https://nicholas-charles-fragrances.myshopify.com/products/inspired-by-california-dream-louis-vuitton"
+  },
+  {
+   "id": "x-perfumare-no852",
+   "name": "Nº852",
+   "brand": "Perfumare",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://i0.wp.com/www.perfumare.es/wp-content/uploads/2026/03/perfumes-de-equivalencia-clean.png?fit=1024%2C1024&ssl=1",
+   "source": "https://www.perfumare.es/producto/no852-caldr-unisex-inspirado-en-california-dream-louis-vuitton/"
+  },
+  {
+   "id": "x-parfums-nox-852",
+   "name": "852",
+   "brand": "Parfums Nox",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://parfumsnox.com/cdn/shop/files/852_a8ffa361-a540-4a62-9711-ec84475f3676.jpg?v=1792510181&width=1024",
+   "source": "https://parfumsnox.com/es/products/parfumsnox-852"
+  },
+  {
+   "id": "x-mythic-essence-niche-25",
+   "name": "NICHE 25",
+   "brand": "Mythic Essence",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://mythicessence.com/cdn/shop/files/NICHO_V4_25_eb24c3c4-96fb-4e6d-a479-3243dd2609bf.png?crop=center&height=1200&v=1785836004&width=1200",
+   "source": "https://www.mythicessence.com/products/niche_25"
+  },
+  {
+   "id": "x-acqua-di-gabia-nicho320",
+   "name": "NICHO320",
+   "brand": "Acqua di Gabia",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://acquadigabia.es/cdn/shop/files/Sin_titulo_1122_x_1122_px.png?v=1779137875",
+   "source": "https://acquadigabia.es/products/nicho-320-recuerda-a-california-dream"
+  },
+  {
+   "id": "x-mystical-luxe-n95",
+   "name": "N95",
+   "brand": "Mystical Luxe",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://www.mysticalluxe.com/cdn/shop/files/1000302903.png?v=1777112884",
+   "source": "https://mysticalluxe.com/products/n95-similar-a-california-dream-lv"
+  },
+  {
+   "id": "x-louixury-parfum-california-dreams",
+   "name": "California Dreams",
+   "brand": "Louixury Parfum",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://louixuryparfum.com/cdn/shop/files/Californiadreams1.png?v=1706620612",
+   "source": "https://louixuryparfum.com/products/california-dream"
+  },
+  {
+   "id": "x-roze-roze",
+   "name": "Roze",
+   "brand": "Roze",
+   "country": "Mexico",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://rozeparfum.com/cdn/shop/files/WhatsApp_Image_2026-03-20_at_7.42.30_PM.jpg?v=1774317270",
+   "source": "https://rozeparfum.com/products/roze-inspirado-en-california-dream-de-louis-vuitton"
+  },
+  {
+   "id": "x-the-cleany-12",
+   "name": "#12",
+   "brand": "The Cleany",
+   "country": "Mexico",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cleany.mx/cdn/shop/files/IMG_1497_1_a701f7b0-15f6-49c4-843a-6ac77ab9f084.jpg?v=1761952504",
+   "source": "https://cleany.mx/products/12-inspirado-en-california-dream"
+  }
+ ],
+ "top3": [
+  127601,
+  "x-volare-moroccan-dream",
+  "x-bujairami-ocean-eyes"
+ ]
+}
