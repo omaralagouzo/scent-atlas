@@ -92,6 +92,16 @@
    "source": "https://fragrenza.com/products/selva-africana"
   },
   {
+   "id": "x-aromara-mirage",
+   "name": "Mirage",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0936/8659/5959/files/hf_20261004_012753_486a6281-083c-4b62-8dd0-3f88253e3df7.png?v=1791077423",
+   "source": "https://www.scento.com/blog/best-bal-dafrique-dupes-alternatives.md"
+  },
+  {
    "id": "x-wicked-good-africa",
    "name": "Africa",
    "brand": "Wicked Good",
@@ -160,6 +170,116 @@
    "verdict": "confirmed",
    "image_url": "https://cdn.shopify.com/s/files/1/0781/7858/2585/files/Bal-D_afrique-Byredo-Dupe-_-African-Day-3-29.webp?v=1772115530",
    "source": "https://perfumenez.com/?p=2879"
+  },
+  {
+   "id": "x-divain-divain-340",
+   "name": "divain.340",
+   "brand": "divain.",
+   "country": "Spain",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0037/1556/3635/files/1_340.webp?v=1780392171",
+   "source": "https://www.scento.com/blog/best-bal-dafrique-dupes-alternatives.md"
+  },
+  {
+   "id": 63088,
+   "name": "Amber Linen",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/375x500.63088.jpg",
+   "source": "https://www.scento.com/es/blog/best-bal-dafrique-dupes-alternatives"
+  },
+  {
+   "id": 137097,
+   "name": "Karus Gold Absolu",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0626/6119/8023/files/Karus_Gold_Absolu.png?v=1786349760",
+   "source": "https://www.tiktok.com/@itsonlyhayleyx/video/7664217279650958614"
+  },
+  {
+   "id": 138705,
+   "name": "Belgravia",
+   "brand": "Maison Asrar",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0703/6000/6968/files/Belgravia_Maison_Asrar_Perfume_White_Background_Bottle.webp?v=1787990852",
+   "source": "https://www.tiktok.com/@scenttakes/video/7671403744143101197"
+  },
+  {
+   "id": 135313,
+   "name": "Too Damn Good (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Orange_ce3c888f-6874-4ab1-a4d5-c63a8c030026.jpg?v=1792987482",
+   "source": "https://bujairami.com.au/products/too-damn-good-inspired-by-bal-dafrique-absolu-byredo-extrait"
+  },
+  {
+   "id": 125816,
+   "name": "Paris 1920 Absolu",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/paris-1920-absolu-front-revamp_ca360822-5a6f-4164-bfa8-401b5129d149.webp?v=1772202093",
+   "source": "https://theduabrand.com/products/paris-1920-absolu"
+  },
+  {
+   "id": "x-sona-parfums-bois-tropique",
+   "name": "Bois Tropique",
+   "brand": "Sona Parfums",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0919/1541/9986/files/sona-bois-tropique-uniform.png?v=1794417597",
+   "source": "https://sonaparfums.com/products/bois-tropique"
+  },
+  {
+   "id": "x-aromara-mirage-absolu",
+   "name": "Mirage Absolu",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0936/8659/5959/files/hf_20261004_012753_486a6281-083c-4b62-8dd0-3f88253e3df7.png?v=1791077423",
+   "source": "https://aromara.co.uk/products/mirage-absolu"
+  },
+  {
+   "id": "x-fragrenza-afrivo",
+   "name": "Afrivo",
+   "brand": "Fragrenza",
+   "country": "UK",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0027/8708/2353/files/afrivo-notes-composition.jpg?v=1795133269",
+   "source": "https://fragrenza.com/products/afrivo"
+  },
+  {
+   "id": "x-yom-layl-ballin",
+   "name": "Ballin",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-02-100ml-front_8f5d2545-2327-49d6-a28c-67777b3c1591.jpg?v=1760521233",
+   "source": "https://yomlayl.com/products/ballin"
+  },
+  {
+   "id": 139666,
+   "name": "Echelon Soleil",
+   "brand": "Aroma Concepts",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0552/4167/0713/files/echelon_soleil_perfume.png?v=1782908080",
+   "source": "https://whatscent.app/perfume/echelon-soleil-1787361972343"
   }
  ],
  "top3": [

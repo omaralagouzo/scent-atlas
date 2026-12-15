@@ -1,3 +1,4 @@
+// v2 (owner, 2026-12-15): all 30 twins (EDP + likely + the Absolu's); the podium is the Absolu twins by ratings.
 // The most-copied series: Byredo Bal d'Afrique (the Byredo pair, 2026-12-14). Built from the founder's father's diaries
 // (fifteen years in Africa, by freight ship), Jérôme Epinette's bergamot and African marigold over vetiver (2009), the
 // marigold as its sunny signature (Byredo's words), then the podium.
@@ -8,19 +9,22 @@ import { script } from './script'
 
 const I = (f: string) => `img/twins-bal-dafrique/${f}.jpg`
 const N = (f: string) => `img/notes/${f}.jpg`
-const PODIUM: (number | string)[] = [79836, 111002, 98985]
-const TWINS = (data as unknown as TwinsData).twin_list.map((t) => t.id)
+const PODIUM: (number | string)[] = [135313, 138705, 137097]
+// v2: counted but not on any wall (no photo of their own bottle)
+const HIDDEN: (number | string)[] = ['x-aromara-mirage', 'x-cocomora-no-104', 'x-eclat-965-vip']
+const D = { ...(data as unknown as TwinsData), twin_list: (data as unknown as TwinsData).twin_list.filter((t) => !HIDDEN.includes(t.id)) }
+const TWINS = D.twin_list.map((t) => t.id)
 
 export const beats = twinsBeats({
-  data: data as unknown as TwinsData,
+  data: D,
   script,
   home: [59.33, 18.07],
   originAfter: 1,
   // beat: hook
-  hook: { num: { cue: 'Sixteen' }, thisOne: { cue: 'this' }, lines: hookLines(16, 'Sixteen', 'marigold & vetiver bottle', HL.citrus) },
+  hook: { num: { cue: 'Thirty' }, thisOne: { cue: 'this' }, lines: hookLines(30, 'Thirty', 'marigold & vetiver bottle', HL.citrus) },
   // beat: reveal
-  reveal: { name: { cue: 'Bal' }, twins: { cue: 'Sixteen' }, houses: { cue: 'sixteen', nth: 2 }, countries: { cue: 'six', nth: 3 },
-    lines: revealLines("Bal d'Afrique", 'Bal', 16, 'Sixteen', 'from 16 houses, in 6 countries.', HL.citrus) },
+  reveal: { name: { cue: 'Bal' }, twins: { cue: 'thirty' }, houses: { cue: 'twenty' }, countries: { cue: 'seven' },
+    lines: revealLines("Bal d'Afrique", 'Bal', 30, 'thirty', 'with its Absolu, from 26 houses, in 7 countries.', HL.citrus) },
   peaks: [
     // beat: diaries
     { id: 'diaries', framed: true,
@@ -58,14 +62,15 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 79836, name: 'White Tulip & Barley', house: 'Massimo Dutti', place: 3, when: { cue: 'Massimo' } },
-      { id: 111002, name: 'Ambery Vetiver', house: 'Dossier', place: 2, when: { cue: 'Dossier' } },
-      { id: 98985, name: 'Emir Vetiver Delight', house: 'Paris Corner', place: 1, when: { cue: 'Paris' } },
+      { id: 135313, name: 'Too Damn Good', house: 'Bujairami', place: 3, when: { cue: 'Bujairami' } },
+      { id: 138705, name: 'Belgravia', house: 'Maison Asrar', place: 2, when: { cue: 'Maison' } },
+      { id: 137097, name: 'Karus Gold', house: 'Khadlaj', place: 1, when: { cue: 'Khadlaj' } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number three:', cue: 'Massimo' }, { t: 'Massimo Dutti.', big: true, hl: HL.twist, cue: 'Massimo', br: true }], size: 150 },
-      { segs: [{ t: 'Number one:', cue: 'Paris' }, { t: '£25 vs $235.', big: true, hl: HL.num, cue: 'against', br: true }], size: 150 },
+      { segs: [{ t: 'Its Absolu', cue: 'stronger' }, { t: 'has twins too.', big: true, hl: HL.citrus, cue: 'twins', br: true }], size: 150 },
+      { segs: [{ t: 'Absolu twins, most reached for,', cue: 'reach' }, { t: 'by ratings.', big: true, hl: HL.num, cue: 'ratings', br: true }], size: 160 },
+      { segs: [{ t: 'Number one:', cue: 'Khadlaj' }, { t: 'Karus Gold.', big: true, hl: HL.twist, cue: 'Karus', br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-bal-like.jpg', dupes: 'screens/tw-bal-ui-like.png', scrollTo: 1459, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -74,5 +79,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: 'Vetiver Delight, easily.', lines: ctaLines() },
+  cta: { ...ctaCues, text: 'Karus Gold, easily.', lines: ctaLines() },
 })

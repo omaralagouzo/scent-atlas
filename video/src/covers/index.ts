@@ -167,7 +167,7 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-decision': twins(twDecision as unknown as TwinsData, 46),
   'twins-jubilation-xxv': twins(twJubilationXxv as unknown as TwinsData, 47),
   'twins-mojave-ghost': twins(twMojaveGhost as unknown as TwinsData, 48),
-  'twins-bal-dafrique': twins(twBalDafrique as unknown as TwinsData, 49),
+  'twins-bal-dafrique': twins({ ...twBalDafrique, twin_list: twBalDafrique.twin_list.filter((t) => !['x-aromara-mirage', 'x-cocomora-no-104', 'x-eclat-965-vip'].includes(String(t.id))) } as unknown as TwinsData, 49), // v2: no-photo twins off the wall
   'twins-bois-imperial': twins(twBoisImperial as unknown as TwinsData, 50),
   'twins-halfeti': twins(twHalfeti as unknown as TwinsData, 51),
   'twins-naxos': twins({ ...twNaxos, twin_list: twNaxos.twin_list.filter((t) => t.id !== 71569) } as unknown as TwinsData, 52), // Mead: no bottle photo

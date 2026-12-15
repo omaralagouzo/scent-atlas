@@ -547,6 +547,19 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-15. Most Copied #49 v2: Bal d'Afrique with every twin (owner).**
+  - Owner: put the Absolu twins we'd set aside (Too Damn Good, Karus Gold, Belgravia) on the podium and include every twin
+    found (EDP confirmed + likely, all the Absolu's). Keep flanker twins and likely twins in the research file with their
+    line and verdict, so a redo can include them without new research.
+  - When the owner names the podium, the measure must still be true: by ratings two EDP twins beat all three, so the
+    countdown says what it really ranks ("the Absolu… has twins of its own. So which of those do people reach for most?").
+  - Twins without a usable photo stay in the counts and the caption but off every wall (`HIDDEN` filter in the story and
+    in `covers/index.ts`); add photo-less ones to the data's `twin_list` by hand, since `twins_curate` drops them.
+  - A prop overlapping a bottle (Wicked Good's loose cap) can be removed by mirroring the clean half of a symmetric bottle
+    below the label.
+  - "Byredo's" blended twice in a new line ("Barredos"); "Bal d'Afrique, by Byredo" read right (Whisper hears it with a
+    name prompt). Prefer "<name>, by <house>" over a possessive house name.
+
 - **2026-12-14. Most Copied #51-53: Halfeti, Naxos, Blonde Amber (three research agents in parallel, one per perfume).**
   - All three passed 5+ confirmed twins; Halfeti's catalogue had only 3 links, research found 8 (makers' own "inspired by"
     pages). Count after research, never from the catalogue alone.

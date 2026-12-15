@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "catalog_count": 140297,
  "original": {
   "id": 6458,
@@ -10,29 +10,31 @@
   "votes": 18810
  },
  "gender_rank": 9,
- "twins": 16,
- "twin_houses": 16,
- "twin_countries": 6,
+ "twins": 30,
+ "twin_houses": 26,
+ "twin_countries": 7,
  "by_country": {
-  "USA": 8,
-  "UAE": 3,
-  "UK": 2,
-  "Spain": 1,
-  "Australia": 1,
-  "Netherlands": 1
+  "UAE": 6,
+  "USA": 11,
+  "Spain": 3,
+  "Australia": 2,
+  "UK": 5,
+  "Netherlands": 2,
+  "Latvia": 1
  },
  "first_twin_year": 2018,
  "per_year": {
   "2018": 2,
   "2019": 1,
-  "2021": 3,
+  "2020": 1,
+  "2021": 4,
   "2022": 2,
   "2023": 3,
   "2025": 1,
-  "2026": 2
+  "2026": 11
  },
- "copied_rank": 43,
- "more_copied": 42,
+ "copied_rank": 11,
+ "more_copied": 10,
  "ranking": [
   {
    "id": 9828,
@@ -148,12 +150,52 @@
    "house": null
   },
   {
+   "id": 137097,
+   "name": "Karus Gold Absolu",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 278,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 138705,
+   "name": "Belgravia",
+   "brand": "MAISON ASRAR",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 231,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
    "id": 79836,
    "name": "White Tulip & Barley",
    "brand": "Massimo Dutti",
    "country": "Spain",
    "year": 2021,
    "votes": 196,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 135313,
+   "name": "Too Damn Good (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 170,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 63088,
+   "name": "Amber Linen",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2020,
+   "votes": 103,
    "confidence": "confirmed",
    "house": null
   },
@@ -174,6 +216,16 @@
    "country": "UAE",
    "year": 2023,
    "votes": 71,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 139666,
+   "name": "Echelon Soleil",
+   "brand": "Aroma Concepts",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 69,
    "confidence": "confirmed",
    "house": null
   },
@@ -208,6 +260,16 @@
    "house": null
   },
   {
+   "id": 125816,
+   "name": "Paris 1920 Absolu",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2026,
+   "votes": 10,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
    "id": 142188,
    "name": "Confessions",
    "brand": "Bujairami",
@@ -233,6 +295,16 @@
    "brand": "Fragrenza",
    "country": "UK",
    "year": 2019,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-aromara-mirage",
+   "name": "Mirage",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": null,
    "votes": 0,
    "confidence": "confirmed",
    "house": null
@@ -286,12 +358,80 @@
    "votes": 0,
    "confidence": "confirmed",
    "house": null
+  },
+  {
+   "id": "x-divain-divain-340",
+   "name": "divain.340",
+   "brand": "divain.",
+   "country": "Spain",
+   "year": 2021,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-sona-parfums-bois-tropique",
+   "name": "Bois Tropique",
+   "brand": "Sona Parfums",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-aromara-mirage-absolu",
+   "name": "Mirage Absolu",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-fragrenza-afrivo",
+   "name": "Afrivo",
+   "brand": "Fragrenza",
+   "country": "UK",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-ballin",
+   "name": "Ballin",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-cocomora-no-104",
+   "name": "Nº 104",
+   "brand": "Cocomora",
+   "country": "Netherlands",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-eclat-965-vip",
+   "name": "965 VIP Vetiver & Tagetes",
+   "brand": "Eclat",
+   "country": "Latvia",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
   }
  ],
  "curated": true,
  "top3": [
-  98985,
-  111002,
-  79836
+  137097,
+  138705,
+  135313
  ]
 }
