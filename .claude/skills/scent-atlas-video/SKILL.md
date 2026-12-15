@@ -560,6 +560,9 @@ in the video"). Every post gets a designed cover, never a frame of the video:
   - Decision v3 (owner, the same day): an owner-ranked podium ("closest to the original") is said as a closeness ranking
     ("So which twins get closest to the original?") and noted in the post as the owner's ranking, not a measured score.
     A twin the owner adds is still checked (Iven Peace: two retailers sell it as a Decision alternative, same notes).
+  - Decision v4: "likely" twins from research are worth one more look at the makers' own shops (Shopify `products.json` /
+    `/products/<handle>.json`): Yom & Layl and Banadir both call theirs a Decision dupe outright. A twin whose name holds a
+    religious word is said and shown by the rest of its name, with its label masked on the cutout.
   - "Byredo's" blended twice in a new line ("Barredos"); "Bal d'Afrique, by Byredo" read right (Whisper hears it with a
     name prompt). Prefer "<name>, by <house>" over a possessive house name.
 

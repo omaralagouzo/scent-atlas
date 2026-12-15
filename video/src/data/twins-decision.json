@@ -10,22 +10,23 @@
   "votes": 2558
  },
  "gender_rank": 418,
- "twins": 7,
- "twin_houses": 7,
- "twin_countries": 4,
+ "twins": 11,
+ "twin_houses": 11,
+ "twin_countries": 5,
  "by_country": {
-  "USA": 2,
-  "UAE": 2,
+  "UAE": 4,
+  "USA": 3,
   "Saudi Arabia": 1,
-  "Australia": 1
+  "Australia": 1,
+  "India": 1
  },
  "first_twin_year": 2025,
  "per_year": {
   "2025": 1,
-  "2026": 5
+  "2026": 6
  },
- "copied_rank": 150,
- "more_copied": 149,
+ "copied_rank": 82,
+ "more_copied": 81,
  "ranking": [
   {
    "id": 9828,
@@ -181,6 +182,46 @@
    "year": null,
    "votes": 0,
    "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-french-avenue-smoke",
+   "name": "Smoke",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "likely",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-verdict",
+   "name": "Verdict",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely",
+   "house": null
+  },
+  {
+   "id": "x-banadir-62",
+   "name": "62",
+   "brand": "Banadir",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely",
+   "house": null
+  },
+  {
+   "id": "x-orck-edict",
+   "name": "Edict",
+   "brand": "ORCK",
+   "country": "India",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely",
    "house": null
   }
  ],

@@ -17,13 +17,13 @@ export const beats = twinsBeats({
   home: [23.59, 58.41],
   originAfter: 1,
   // beat: hook
-  hook: { num: { cue: 'Seven' }, thisOne: { cue: 'this' }, lines: [
-    ...hookLines(7, 'Seven', 'juniper bottle', HL.green),
+  hook: { num: { cue: 'Eleven' }, thisOne: { cue: 'this' }, lines: [
+    ...hookLines(11, 'Eleven', 'juniper bottle', HL.green),
     { segs: [{ t: 'Out only', cue: 'came' }, { t: 'last year.', big: true, hl: HL.num, cue: 'last', br: true }], size: 160 },
   ] },
   // beat: reveal
-  reveal: { name: { cue: 'Decision' }, twins: { cue: 'Seven' }, houses: { cue: 'seven', nth: 2 }, countries: { cue: 'houses' },
-    lines: revealLines('Decision', 'Decision', 7, 'Seven', 'from 7 houses.', HL.green) },
+  reveal: { name: { cue: 'Decision' }, twins: { cue: 'Eleven' }, houses: { cue: 'eleven', nth: 2 }, countries: { cue: 'houses' },
+    lines: revealLines('Decision', 'Decision', 11, 'Eleven', 'from 11 houses.', HL.green) },
   peaks: [
     // beat: summit
     { id: 'summit', framed: true,

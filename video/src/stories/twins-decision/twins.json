@@ -70,6 +70,47 @@
    "verdict": "confirmed",
    "image_url": null,
    "source": "https://essenzap.ae/en/products/%D8%A7%D9%8A%D9%81%D9%86-%D8%A8%D9%8A%D8%B3-100%D9%85%D9%84"
+  },
+  {
+   "id": "x-french-avenue-smoke",
+   "name": "Smoke",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://emiratesoud.co.uk/products/sacred-smoke-perfume-french-avenue",
+   "note": "real name has a religious word: shown and said as 'Smoke', the word masked on the label"
+  },
+  {
+   "id": "x-yom-layl-verdict",
+   "name": "Verdict",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://yomlayl.com/products/verdict"
+  },
+  {
+   "id": "x-banadir-62",
+   "name": "62",
+   "brand": "Banadir",
+   "country": "UAE",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://banadirfragrance.com/products/banadirfragrance-62-extrait-de-parfum-100-ml-niche-decision"
+  },
+  {
+   "id": "x-orck-edict",
+   "name": "Edict",
+   "brand": "ORCK",
+   "country": "India",
+   "year": null,
+   "verdict": "likely",
+   "image_url": null,
+   "source": "https://theorck.com/products/edict-eau-de-parfum-50-ml"
   }
  ],
  "top3": [
