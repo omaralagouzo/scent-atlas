@@ -1,4 +1,4 @@
-import { Combine, FlaskConical, Layers, ListOrdered, Sparkles, Store, Triangle, UserSearch, Users } from 'lucide-react'
+import { Combine, House, FlaskConical, Layers, ListOrdered, Sparkles, Store, Triangle, UserSearch, Users } from 'lucide-react'
 
 export interface NavItem {
   href: string
@@ -28,4 +28,4 @@ export const MAIN: NavItem[] = [
 ]
 
 /** Every page (the command palette lists these). */
-export const NAV: NavItem[] = [...DISCOVER, ...MAIN]
+export const NAV: NavItem[] = [{ href: '/home', label: 'Home', icon: House, match: (p) => p === '/home' }, ...DISCOVER, ...MAIN]

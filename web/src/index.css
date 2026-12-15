@@ -521,3 +521,22 @@ img.lazy.loaded {
   background: linear-gradient(180deg, #b49253, #8a6d35);
   clip-path: polygon(0 0, 100% 0, 0 100%);
 }
+
+/* ---- the home page: a sky band that follows the time of day and the weather (directional gradients only) ------- */
+@utility sky {
+  --sky-a: #fde3c4;
+  --sky-b: #f6dbe2;
+  --sky-c: #f3ecf6;
+  background-image: linear-gradient(160deg, var(--sky-a) 0%, var(--sky-b) 55%, var(--sky-c) 100%);
+  &[data-sky="day"] { --sky-a: #d4e8fa; --sky-b: #e6eef6; --sky-c: #f6f0e6; }
+  &[data-sky="evening"] { --sky-a: #f8c9a2; --sky-b: #e8b0c0; --sky-c: #cdb4dd; }
+  &[data-sky="night"] { --sky-a: #1c2342; --sky-b: #2b2a52; --sky-c: #3d2c4f; color: #f3eefa; }
+  &[data-sky="rain"] { --sky-a: #c9d3df; --sky-b: #dbe1e9; --sky-c: #ece9e4; }
+  &[data-sky="snow"] { --sky-a: #eef3fa; --sky-b: #dfe7f2; --sky-c: #f4f1ec; }
+  &:where(.dark *) { --sky-a: #3a2a20; --sky-b: #3a2430; --sky-c: #2a2535; }
+  &:where(.dark *)[data-sky="day"] { --sky-a: #1f3043; --sky-b: #23303b; --sky-c: #2a2620; }
+  &:where(.dark *)[data-sky="evening"] { --sky-a: #47281d; --sky-b: #3e2233; --sky-c: #2e2440; }
+  &:where(.dark *)[data-sky="night"] { --sky-a: #121730; --sky-b: #1b1a38; --sky-c: #261c33; }
+  &:where(.dark *)[data-sky="rain"] { --sky-a: #252c36; --sky-b: #22272e; --sky-c: #24211e; }
+  &:where(.dark *)[data-sky="snow"] { --sky-a: #2b323d; --sky-b: #262c35; --sky-c: #25221f; }
+}
