@@ -8,7 +8,7 @@ import { script } from './script'
 
 const I = (f: string) => `img/twins-decision/${f}.jpg`
 const N = (f: string) => `img/notes/${f}.jpg`
-const PODIUM: (number | string)[] = [117781, 'x-maison-asrar-ameer', 'x-rayhaan-vantage']
+const PODIUM: (number | string)[] = ['x-iven-peace', 'x-maison-asrar-ameer', 'x-rayhaan-vantage']
 const TWINS = (data as unknown as TwinsData).twin_list.map((t) => t.id)
 
 export const beats = twinsBeats({
@@ -17,13 +17,13 @@ export const beats = twinsBeats({
   home: [23.59, 58.41],
   originAfter: 1,
   // beat: hook
-  hook: { num: { cue: 'Six' }, thisOne: { cue: 'this' }, lines: [
-    ...hookLines(6, 'Six', 'juniper bottle', HL.green),
+  hook: { num: { cue: 'Seven' }, thisOne: { cue: 'this' }, lines: [
+    ...hookLines(7, 'Seven', 'juniper bottle', HL.green),
     { segs: [{ t: 'Out only', cue: 'came' }, { t: 'last year.', big: true, hl: HL.num, cue: 'last', br: true }], size: 160 },
   ] },
   // beat: reveal
-  reveal: { name: { cue: 'Decision' }, twins: { cue: 'Six' }, houses: { cue: 'six', nth: 2 }, countries: { cue: 'four' },
-    lines: revealLines('Decision', 'Decision', 6, 'Six', 'from 6 houses, in 4 countries.', HL.green) },
+  reveal: { name: { cue: 'Decision' }, twins: { cue: 'Seven' }, houses: { cue: 'seven', nth: 2 }, countries: { cue: 'houses' },
+    lines: revealLines('Decision', 'Decision', 7, 'Seven', 'from 7 houses.', HL.green) },
   peaks: [
     // beat: summit
     { id: 'summit', framed: true,
@@ -61,13 +61,13 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 117781, name: 'Final Verdict', house: 'Dua', place: 3, when: { cue: 'Dua' } },
+      { id: 'x-iven-peace', name: 'Peace', house: 'Iven', place: 3, when: { cue: 'Iven' } },
       { id: 'x-maison-asrar-ameer', name: 'Ameer', house: 'Maison Asrar', place: 2, when: { cue: 'Maison' } },
       { id: 'x-rayhaan-vantage', name: 'Vantage', house: 'Rayhaan', place: 1, when: { cue: 'Rayhaan' } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number three:', cue: 'Dua' }, { t: 'Dua.', big: true, hl: HL.twist, cue: 'Dua', br: true }], size: 170 },
+      { segs: [{ t: 'Closest to', cue: 'closest' }, { t: 'the original.', big: true, hl: HL.twist, cue: 'original', br: true }], size: 160 },
       { segs: [{ t: 'Number one:', cue: 'Rayhaan' }, { t: '$40 vs ~$400.', big: true, hl: HL.num, cue: 'against', br: true }], size: 150 },
     ] },
   // beat: app

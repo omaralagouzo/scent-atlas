@@ -557,6 +557,9 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     in `covers/index.ts`); add photo-less ones to the data's `twin_list` by hand, since `twins_curate` drops them.
   - A prop overlapping a bottle (Wicked Good's loose cap) can be removed by mirroring the clean half of a symmetric bottle
     below the label.
+  - Decision v3 (owner, the same day): an owner-ranked podium ("closest to the original") is said as a closeness ranking
+    ("So which twins get closest to the original?") and noted in the post as the owner's ranking, not a measured score.
+    A twin the owner adds is still checked (Iven Peace: two retailers sell it as a Decision alternative, same notes).
   - "Byredo's" blended twice in a new line ("Barredos"); "Bal d'Afrique, by Byredo" read right (Whisper hears it with a
     name prompt). Prefer "<name>, by <house>" over a possessive house name.
 
