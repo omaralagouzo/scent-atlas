@@ -113,6 +113,24 @@ Use shadcn primitives first (`Button`, `Badge`, `Dialog`, `Sheet`, `DropdownMenu
 - `Page`, `PageHeader`, `SectionTitle`, `EmptyState`, `ListStatus` (`components/page.tsx`)
 - `Logo`, `Glyph`, `Wordmark` (`components/brand.tsx`)
 
+## Home
+
+Members land on `#/home` (`views/home.tsx`, API `app/home_api.py` + `app/home.py`); the logo leads there. A greeting
+and one big search box (perfumes, brands, notes), then **What to wear now**: a pick from the member's own shelf for the
+time of day and the local weather, with "Or reach for" alternates, a spray count and a one-line reason naming two of its
+notes. Its card is the page's one colour moment: a `sky` band (directional gradient) that follows the daypart and the
+weather (`data-sky` = morning, day, evening, night, rain, snow). Beside it: a layering idea from the shelf, the shelf's
+archetype and family bar, and the note of the day. Below: **Round out your shelf** (well-loved perfumes in the families
+the collection lacks, chosen to share notes with it), **Because you love** (more like one of the top 3), the wishlist,
+what your circle loves and the Explore tools.
+
+* Weather: Open-Meteo, fetched by the server (no key, cached 15 min per ~10 km cell), so the page CSP stays
+  `connect-src 'self'`. The location (browser geolocation or a city search) and the "worn" log live in localStorage;
+  bottles worn in the last days step back so the pick rotates. Without a location the pick uses the hour and month.
+* Scoring: each perfume's accords become collection families; a single "weight" from airy (citrus, aquatic) to dense
+  (amber, gourmand, smoke) is matched to an ideal set by the feels-like temperature and the hour, plus families that
+  suit the daypart and the weather (rain: green, woods, musk; snow: amber, gourmand, spice).
+
 ## Welcome page
 
 Signed-out visitors who open the bare site address land on `#/welcome` (`views/welcome.tsx`); members are sent on to

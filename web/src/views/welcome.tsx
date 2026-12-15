@@ -204,7 +204,7 @@ export default function Welcome({ params }: ViewProps) {
   // the bare site address (no #/...) is the front door: members go straight into the app, everyone else lands here
   const [bare] = useState(() => !location.hash || location.hash === '#' || location.hash === '#/')
   useEffect(() => {
-    if (bare && loaded && user) location.replace('#/notes')
+    if (bare && loaded && user) location.replace('#/home')
   }, [bare, loaded, user])
 
   useEffect(() => {
@@ -304,7 +304,7 @@ function Story() {
   const signIn = async () => {
     setUserPaused(true)
     const ok = await authDialog.open({ mode: 'login' })
-    if (ok) go('/notes')
+    if (ok) go('/home')
     else setUserPaused(false)
   }
 

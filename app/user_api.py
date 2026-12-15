@@ -18,6 +18,7 @@ import google_auth
 import mail
 import market_api
 import collection
+import home_api
 import layer_api
 import social_api
 import query
@@ -785,6 +786,7 @@ def make_router(ctx: Ctx) -> APIRouter:
                 pass  # a malformed legacy file must never block sign-up
 
     router.include_router(layer_api.make_router(ctx, current_user, require_user))
+    router.include_router(home_api.make_router(ctx, current_user, require_user))
     router.include_router(social_api.make_router(ctx, current_user, require_user, collection_out))
     router.include_router(analytics.make_router(ctx, current_user))
     router.include_router(market_api.make_router(ctx, current_user, require_user))

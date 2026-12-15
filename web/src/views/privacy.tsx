@@ -4,7 +4,7 @@
 import type { ViewProps } from '@/App'
 import { Page, PageHeader } from '@/components/page'
 
-const UPDATED = '28 November 2026'
+const UPDATED = '15 December 2026'
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -101,7 +101,7 @@ export default function PrivacyView(_: ViewProps) {
             removed when it finishes.
           </li>
           <li>
-            <b>Your browser's local storage</b> keeps your theme choice, your marketplace currency and the random visitor ID used for visit statistics.
+            <b>Your browser's local storage</b> keeps your theme choice, your marketplace currency, the random visitor ID used for visit statistics and, if you set one, the location the home page uses for the weather and the bottles you marked as worn (these two never leave your browser except as described under Other services).
           </li>
         </ul>
         <p>There are no advertising or cross-site tracking cookies.</p>
@@ -115,6 +115,10 @@ export default function PrivacyView(_: ViewProps) {
           </li>
           <li>
             <b>Google</b>, only when you choose to sign in with Google, and Google Maps when an address search uses it.
+          </li>
+          <li>
+            <b>Weather</b>: when you give the home page a location, our server asks Open-Meteo for the weather there, sending only the position rounded to
+            about 10 km (never your account or IP address), and may look up the town's name on OpenStreetMap's Photon service the same way.
           </li>
           <li>
             <b>Image servers</b>: some bottle and note images load from third-party image servers, which, like any website, receive your browser's standard

@@ -40,9 +40,11 @@ const MarketEdit = lazy(() => import('@/views/market-edit'))
 const MarketMine = lazy(() => import('@/views/market-mine'))
 const Messages = lazy(() => import('@/views/messages'))
 const Welcome = lazy(() => import('@/views/welcome'))
+const Home = lazy(() => import('@/views/home'))
 
 const ROUTES: [string, React.ComponentType<ViewProps>][] = [
   ['/welcome', Welcome],
+  ['/home', Home],
   ['/notes', Notes],
   ['/note/:slug', NoteView],
   ['/combine', Combine],
@@ -85,7 +87,7 @@ function Router() {
   useEffect(() => {
     if (loc.drawer) location.replace(perfumeHref(loc.drawer)) // old links opened a drawer: ?p=<id>
     else if (loc.path === '/favorites') location.replace('#/atlas')
-    else if (!found) go('/notes')
+    else if (!found) go('/home')
   }, [found, loc.path, loc.drawer])
   if (!found) return null
   const [View, args] = found
