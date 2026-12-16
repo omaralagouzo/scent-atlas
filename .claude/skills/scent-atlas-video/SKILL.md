@@ -23,6 +23,10 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
 2. **Never religious or mythological framing.**
    - No gods, deities or myths, and no concept built on them, even when products carry such names.
    - Where a product's name is a deity or myth name, call it "their bestseller", "this one". Don't say or caption the name.
+   - **Exception (owner, 2026-12-16): Velixir's twins are said and shown by their product name** (Asteria, Ether…), as
+     a name only: never say, caption or suggest that the name belongs to a god or a myth.
+   - Religious words inside a product's name ("Sacred Smoke") are still never said or shown: use the rest of the name
+     and mask the word on the label.
 3. **Facts are true or attributed.**
    - Every number comes from our catalogue/API (`scripts/fetch_assets.py`) or a researched source.
    - A brand's or retailer's own figure is said as a claim ("they say").

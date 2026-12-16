@@ -77,7 +77,7 @@ export interface TwinsCfg {
   /** how many peaks play before the origin beat (default 0: origin right after the reveal) */
   originAfter?: number
   /** the favourite twins on a podium (owner 2026-12-08: the original's story, then the twins people love most) */
-  favs?: { id?: string; picks: { id: number | string; name: string; house: string; when: At; place: 1 | 2 | 3; tag?: string }[]; lines: Card[]
+  favs?: { id?: string; picks: { id: number | string; name: string; house: string; when: At; place: 1 | 2 | 3 | 4; tag?: string }[]; lines: Card[]
     /** the rest of the twins as tiny real bottles in a row at the top middle, between the caption and the podium (owner 2026-12-12);
      *  the podium drops are shortened so no falling bottle crosses the row */
     rest?: { ids: (number | string)[]; when: At; floor?: number; h?: number; gap?: number } }
@@ -401,7 +401,13 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     const ats = F.picks.map((pk) => pk.when)
     // eslint-disable-next-line react-hooks/rules-of-hooks
     const times = ats.map((a) => useAt(a, 20))
-    const POS: Record<number, { x: number; top: number }> = { 1: { x: 540, top: 1080 }, 2: { x: 225, top: 1170 }, 3: { x: 855, top: 1220 } }
+    // four places (owner's top 4, 2026-12-16): a staircase rising left to right, #4 to #1, so the countdown climbs
+    const FOUR = F.picks.some((pk) => pk.place === 4)
+    const POS: Record<number, { x: number; top: number }> = FOUR
+      ? { 4: { x: 190, top: 1250 }, 3: { x: 420, top: 1200 }, 2: { x: 650, top: 1140 }, 1: { x: 880, top: 1070 } }
+      : { 1: { x: 540, top: 1080 }, 2: { x: 225, top: 1170 }, 3: { x: 855, top: 1220 } }
+    const PW = FOUR ? 210 : 270 // plinth width (#1 gets 30 more)
+    const LW = FOUR ? 220 : 340 // label width
     const votes = (id: number | string) => D.twin_list.find((t) => t.id === id)?.votes ?? 0
     const R = F.rest
     const cRest = useAt(R?.when ?? { at: 0 }, 6)
@@ -423,12 +429,12 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         {/* the plinths stand from the first frame; the twins land on their names */}
         {F.picks.map((pk, i) => {
           const { x, top } = POS[pk.place]
-          return <Plinth key={'pl' + i} x={x} top={top} w={pk.place === 1 ? 300 : 270} h={1700 - top} name={`${pk.place}`} nameSize={46} at={(3 - pk.place) * 4} />
+          return <Plinth key={'pl' + i} x={x} top={top} w={pk.place === 1 ? PW + 30 : PW} h={1700 - top} name={`${pk.place}`} nameSize={46} at={Math.max(0, (3 - pk.place) * 4)} />
         })}
         {F.picks.map((pk, i) => {
           const at = times[i]
           const { x, top } = POS[pk.place]
-          const h = pk.place === 1 ? 330 : 270
+          const h = FOUR ? (pk.place === 1 ? 290 : 240) : pk.place === 1 ? 330 : 270
           // eslint-disable-next-line react-hooks/rules-of-hooks
           const d = useDrop(at + 2, R ? Math.max(30, Math.min(300, top + 2 - h - rFloor - 6)) : 300, 12)
           const p = ramp(frame, at, at + 10, out3)
@@ -436,8 +442,8 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
           return (
             <div key={'b' + i}>
               {d.visible && <Bottle id={pk.id} x={x} floor={top + 2} h={h} lift={d.lift} scaleY={d.scaleY} reflection={0} />}
-              <div style={{ position: 'absolute', left: x - 170, width: 340, top: top + 110, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>
-                <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: pk.name.length > 12 ? 34 : 40, letterSpacing: '-0.02em', color: sand[900], lineHeight: 1.05 }}>{pk.name}</div>
+              <div style={{ position: 'absolute', left: x - LW / 2, width: LW, top: top + 110, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>
+                <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: FOUR ? (pk.name.length > 12 ? 28 : 34) : pk.name.length > 12 ? 34 : 40, letterSpacing: '-0.02em', color: sand[900], lineHeight: 1.05 }}>{pk.name}</div>
                 <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 26, color: sand[600], marginTop: 6 }}>{pk.house}</div>
                 <div style={{ display: 'inline-block', marginTop: 14, padding: '8px 18px', borderRadius: 999, background: pk.place === 1 ? ember[500] : '#fff', color: pk.place === 1 ? '#fff' : sand[900],
                   boxShadow: '0 16px 28px -18px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 28, fontVariantNumeric: 'tabular-nums',
