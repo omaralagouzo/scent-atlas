@@ -1,25 +1,25 @@
 {
- "id": "frag-ink-mark",
- "title": "Ink Mark",
- "series": "frag-story",
- "episode": 28,
- "made": "2026-12-14",
- "story": "frag-ink-mark",
- "version": "v1",
- "video": "out/frag-ink-mark-v1.mp4",
- "cover": "out/covers/frag-ink-mark.jpg",
- "hook": "Ink Mark. Louis Vuitton made a perfume out of writing that disappears. So what kind of writing vanishes on its own?",
- "caption": "Ink Mark. Louis Vuitton made a perfume out of writing that disappears. So what kind of writing vanishes on its own?\n\nReal Chinese ink is solid: wood burned to soot, mixed with glue, and pressed into sticks. Louis Vuitton says that soot inspired this woody perfume. And ink already had a perfume: old ink makers mixed musk and herbs into their sticks. He made it with his daughter, the perfumer Camille Cavallier Belletrud.\n\nIncense on top, sandalwood at the heart, and amber at the base. Five houses copied it before it even left China: Dua, Alexandria, Mod, Volare, and Velixir's version.\n\nWater. In Shanghai, people write poems on the pavement with a brush dipped in plain water, and they vanish as it dries. He made the ink mark that stays. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the strangest thing you'd want a perfume to smell like.",
- "tags": [
-  {
-   "handle": "@louisvuitton",
-   "who": "Louis Vuitton (the perfume and the press images)",
-   "required": true
-  }
- ],
- "comment_prompt": "What's the strangest thing you'd want a perfume to smell like?",
- "extra": {
-  "notes": "Fragrance Story (LV run). LV: Chinese ink, 'born of a wood slowly reduced to soot', inspired this woody fragrance; in Shanghai Jacques Cavallier Belletrud was struck by 'ephemeral calligraphy, a pavement art comprised of poems traced out in water' (LV page; NST). Ink sticks: soot and animal glue; ink makers added musk and herb extracts (ink histories). Made with his daughter, perfumer Camille Cavallier Belletrud (the Journey to China trio). Twins named before it sold outside China: Dua Marked by Ink, Alexandria Inkredible, Mod INKognito, Volare Manifest Ink, and Velixir's version (said, not shown). Water-calligraphy photos: NZ China Society."
- },
- "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+  "id": "frag-ink-mark",
+  "title": "Ink Mark",
+  "series": "frag-story",
+  "episode": 28,
+  "made": "2026-12-14",
+  "story": "frag-ink-mark",
+  "version": "v2",
+  "video": "out/frag-ink-mark-v2.mp4",
+  "cover": "out/covers/frag-ink-mark.jpg",
+  "hook": "Ink Mark. Louis Vuitton made a perfume out of writing that disappears. So what kind of writing vanishes on its own?",
+  "caption": "Ink Mark. Louis Vuitton made a perfume out of writing that disappears. So what kind of writing vanishes on its own?\n\nReal Chinese ink is solid: wood burned to soot, mixed with glue, and pressed into sticks. Louis Vuitton says that soot inspired this woody perfume. And ink already had a perfume: old ink makers mixed musk and herbs into their sticks. He made it with his daughter, the perfumer Camille Cavallier Belletrud.\n\nIncense on top, sandalwood at the heart, and amber at the base. Five houses copied it before it even left China: Dua, Alexandria, Mod, Volare, and Velixir's version.\n\nWater. In Shanghai, people write poems on the pavement with a brush dipped in plain water, and they vanish as it dries. He made the ink mark that stays. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the strangest thing you'd want a perfume to smell like.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume and the press images)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "What's the strangest thing you'd want a perfume to smell like?",
+  "extra": {
+    "notes": "Fragrance Story (LV run). LV: Chinese ink, 'born of a wood slowly reduced to soot', inspired this woody fragrance; in Shanghai Jacques Cavallier Belletrud was struck by 'ephemeral calligraphy, a pavement art comprised of poems traced out in water' (LV page; NST). Ink sticks: soot and animal glue; ink makers added musk and herb extracts (ink histories). Made with his daughter, perfumer Camille Cavallier Belletrud (the Journey to China trio). Twins named before it sold outside China: Dua Marked by Ink, Alexandria Inkredible, Mod INKognito, Volare Manifest Ink, and Velixir's version (said, not shown). Water-calligraphy photos: NZ China Society. v2 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked."
+  },
+  "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
 }

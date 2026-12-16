@@ -1,25 +1,25 @@
 {
- "id": "frag-coeur-battant",
- "title": "Cœur Battant",
- "series": "frag-story",
- "episode": 27,
- "made": "2026-12-14",
- "story": "frag-coeur-battant",
- "version": "v1",
- "video": "out/frag-coeur-battant-v1.mp4",
- "cover": "out/covers/frag-coeur-battant.jpg",
- "hook": "Cœur Battant. To film it, Louis Vuitton took over the courtyard of the Louvre, and turned it into something nobody expected. Into what?",
- "caption": "Cœur Battant. To film it, Louis Vuitton took over the courtyard of the Louvre, and turned it into something nobody expected. Into what?\n\nIts name means beating heart. In twenty nineteen, it became Louis Vuitton's tenth perfume for women: the one that completed the row. He drew it from the wild flower fields around his workshop in Grasse. Its soul is Egyptian jasmine, opened by a crisp pear. And there's a sea note hidden next to the pear: a modern molecule that smells of water.\n\nPear on top, jasmine and narcissus at the heart, and moss and patchouli at the base. Four houses have copied it: Bujairami, Riffs, Nu Scent, and Velixir's version. Bujairami even called theirs Heart Beat.\n\nInto a field of flowers. For one film, the Louvre's oldest courtyard became a meadow of white blossoms, like the jasmine at the heart of the perfume. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the perfume that makes your heart beat faster.",
- "tags": [
-  {
-   "handle": "@louisvuitton",
-   "who": "Louis Vuitton (the perfume and the press images)",
-   "required": true
-  }
- ],
- "comment_prompt": "Which perfume makes your heart beat faster?",
- "extra": {
-  "notes": "Fragrance Story (LV run). 'Beating heart'; on sale 5 September 2019 as LV's tenth women's perfume (press). Drawn from the wild flower fields around Jacques Cavallier Belletrud's Grasse workshop; Egyptian jasmine opened by a crisp pear, narcissus, mossy patchouli; a marine molecule beside the pear (press, Olfastory). The Romain Gavras film turned the Louvre's Cour Carrée into a flower field (Olfastory; the set designer's portfolio); only crops without a person are shown. Twins: Bujairami Heart Beat, Riiffs Celesto Intense, Nü Scent Nabd, and Velixir's version (said, not shown)."
- },
- "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+  "id": "frag-coeur-battant",
+  "title": "Cœur Battant",
+  "series": "frag-story",
+  "episode": 27,
+  "made": "2026-12-14",
+  "story": "frag-coeur-battant",
+  "version": "v2",
+  "video": "out/frag-coeur-battant-v2.mp4",
+  "cover": "out/covers/frag-coeur-battant.jpg",
+  "hook": "Cœur Battant. To film it, Louis Vuitton took over the courtyard of the Louvre, and turned it into something nobody expected. Into what?",
+  "caption": "Cœur Battant. To film it, Louis Vuitton took over the courtyard of the Louvre, and turned it into something nobody expected. Into what?\n\nIts name means beating heart. In twenty nineteen, it became Louis Vuitton's tenth perfume for women: the one that completed the row. He drew it from the wild flower fields around his workshop in Grasse. Its soul is Egyptian jasmine, opened by a crisp pear. And there's a sea note hidden next to the pear: a modern molecule that smells of water.\n\nPear on top, jasmine and narcissus at the heart, and moss and patchouli at the base. Four houses have copied it: Bujairami, Riffs, Nu Scent, and Velixir's version. Bujairami even called theirs Heart Beat.\n\nInto a field of flowers. For one film, the Louvre's oldest courtyard became a meadow of white blossoms, like the jasmine at the heart of the perfume. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the perfume that makes your heart beat faster.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume and the press images)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which perfume makes your heart beat faster?",
+  "extra": {
+    "notes": "Fragrance Story (LV run). 'Beating heart'; on sale 5 September 2019 as LV's tenth women's perfume (press). Drawn from the wild flower fields around Jacques Cavallier Belletrud's Grasse workshop; Egyptian jasmine opened by a crisp pear, narcissus, mossy patchouli; a marine molecule beside the pear (press, Olfastory). The Romain Gavras film turned the Louvre's Cour Carrée into a flower field (Olfastory; the set designer's portfolio); only crops without a person are shown. Twins: Bujairami Heart Beat, Riiffs Celesto Intense, Nü Scent Nabd, and Velixir's version (said, not shown). v2 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked."
+  },
+  "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
 }
