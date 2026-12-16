@@ -65,10 +65,10 @@ or its row: either starts a new stacking context and the photo's white backgroun
 
 ## Navigation
 
-Top bar: **Discover fragrances** (a menu of the exploring tools, each with a one-line explanation: Smells like,
+Top bar: **Home** (first), **Discover fragrances** (a menu of the exploring tools, each with a one-line explanation: Smells like,
 Layering, Notes library, Combination search, Scent pyramid builder), **Discover people**, **Friends** and **My
-Collection**; then search, the notifications bell, the theme switch and the account menu. Below `lg` the same links
-scroll sideways under the header. The footer only names the site and links to About (who we are, what we do, our members) and Privacy (the privacy policy, `views/privacy.tsx`; keep it in step with what the code does).
+Collection**; then search, the notifications bell, the theme switch and the account menu. From `md` to `lg` the same links
+scroll sideways under the header; on phones they move to the bottom tab bar (see Phone navigation). The footer only names the site and links to About (who we are, what we do, our members) and Privacy (the privacy policy, `views/privacy.tsx`; keep it in step with what the code does).
 
 ## Pages for things
 
@@ -115,28 +115,57 @@ Use shadcn primitives first (`Button`, `Badge`, `Dialog`, `Sheet`, `DropdownMenu
 
 ## Home
 
-Members land on `#/home` (`views/home.tsx`, API `app/home_api.py` + `app/home.py`); the logo leads there. A greeting
-and one big search box (perfumes, brands, notes), then **What to wear now**: a pick from the member's own shelf for the
-time of day and the local weather, with "Or reach for" alternates, a spray count and a one-line reason naming two of its
-notes. Its card is the page's one colour moment: a `sky` band (directional gradient) that follows the daypart and the
-weather (`data-sky` = morning, day, evening, night, rain, snow). Beside it: a layering idea from the shelf, the shelf's
-archetype and family bar, and the note of the day. Below: **Round out your shelf** (well-loved perfumes in the families
-the collection lacks, chosen to share notes with it), **Because you love** (more like one of the top 3), the wishlist,
-what your circle loves and the Explore tools.
+Members land on `#/home` (`views/home.tsx`, `components/home/`, API `app/home_api.py` + `app/home.py`); the logo and
+the first nav item lead there. **Mobile first: the core fits one iPhone screen** (checked on SE 3rd gen 375x667, 15 Pro,
+16 Pro Max) above the tab bar; everything secondary is below the fold.
 
-* Weather: Open-Meteo, fetched by the server (no key, cached 15 min per ~10 km cell), so the page CSP stays
-  `connect-src 'self'`. The location (browser geolocation or a city search) and the "worn" log live in localStorage;
-  bottles worn in the last days step back so the pick rotates. Without a location the pick uses the hour and month.
-* Scoring: each perfume's accords become collection families; a single "weight" from airy (citrus, aquatic) to dense
-  (amber, gourmand, smoke) is matched to an ideal set by the feels-like temperature and the hour, plus families that
-  suit the daypart and the weather (rain: green, woods, musk; snow: amber, gourmand, spice).
+Above the fold, top to bottom:
+
+1. **One row**: greeting and date, small and stacked beside the search box (perfumes, brands, notes as you type). Never
+   a line of their own.
+2. **The pick card** (the focus): a `sky` band (directional gradient following the daypart and the weather, `data-sky`
+   = morning, day, evening, night, rain, snow); a compact conditions line (temperature, sky, "cool for here", H/L,
+   location chip); the bottle (84-116 px on phones), name, house, a match chip and the spray count; a two-line reason
+   (tap for all of it); "Wear it · N sprays", up to three alternates and shuffle. Signed out or an empty shelf: a pick
+   from the catalogue with a way in.
+3. **Two square tiles**: *Worn today* (opens the wear log) and *Layer tonight* (a pair from the shelf), else the note of
+   the day, else (signed out) a join tile. On wide screens a 2x2 grid beside the card adds the shelf and the last 7 days.
+
+Below: Round out your shelf, Because you love, the wishlist, what your circle loves, Explore.
+
+* **Weather is relative to the place.** Open-Meteo is fetched by the server (no key, cached 15 min per ~10 km cell,
+  `past_days=5`), so the page CSP stays `connect-src 'self'`. `home.warmth()` blends the absolute temperature with where
+  it sits between the place's recent lows and highs (22 at 2 AM in a Dubai December reads *cool*, 22 on a London July
+  afternoon *warm*); at frost or 40-degree heat the absolute reading wins. Warmth sets the ideal weight of the scent,
+  the spray count (2 hot to 5 cold) and the reason text ("cool for here, where it has been 19-27"). Without a location,
+  or when the weather service is down, the pick uses the hour and the season and says so.
+* **Scoring**: accords become collection families; a single "weight" from airy (citrus, aquatic) to dense (amber,
+  gourmand, smoke) is matched to the ideal, plus families that suit the daypart and the weather. Bottles worn in the
+  last three days step back so the pick rotates.
+
+### Wear log
+
+`wears` table (v12): one row per bottle worn, the member's local `day`, `sprays` (1-20) and `layer_group` for two worn
+together. `GET/POST /api/me/wears`, `DELETE /api/me/wears/{id}` (undo; undoing half of a pair leaves the other as a
+single wear). The sheet (`components/home/wear.tsx`) opens on the search box with the shelf listed first (today's pick
+on top); each row has a spray stepper, a **layer plus** (tap it on two rows, then "Log layered") and a **check** that
+logs it and keeps the sheet open for more. Today's wears sit at the top with undo; every log toasts with Undo.
+
+## Phone navigation
+
+Below `md` the header keeps the logo, search, messages, notifications and account; the sections move to a floating
+**Liquid Glass tab bar** at the bottom (`components/shell/bottom-nav.tsx`): Home, Discover (a sheet of the exploring
+tools and Discover people), Friends, Shelf, Market. `glass` = translucent card colour with a 22 px saturated blur, a
+hairline rim and a thin top-edge highlight (the one sanctioned highlight in the system); the current tab sits on a
+`glass-lens` that slides between tabs. It respects the safe area (`viewport-fit=cover`); pages and toasts keep clear
+of it. From `md` to `lg` the sideways row under the header returns; from `lg` the full top nav, Home first.
 
 ## Welcome page
 
-Signed-out visitors who open the bare site address land on `#/welcome` (`views/welcome.tsx`); members are sent on to
-the Notes library, and the header logo leads signed-out visitors back here. It is a story-style carousel of seven
-chapters (what Scent Atlas is, the shelf, rankings, friends, smells like, layering, join) with its own full-screen
-chrome (no site header or footer): it plays by itself, can be swiped or tapped through (left third goes back), pauses
+Signed-out visitors who open the bare site address get `#/welcome` (`views/welcome.tsx`) as a **full-screen pop-up
+over the home page** with an X top right (Escape and the logo close it too). Closing lands on `#/home` and is
+remembered in the browser, so the bare address then opens home directly; members are sent on to home, and the header logo leads signed-out visitors back here. It is a story-style carousel of seven
+chapters (what Scent Atlas is, the shelf, rankings, friends, smells like, layering, join) covering the site: it plays by itself, can be swiped or tapped through (left third goes back), pauses
 while held or with the pause button, and ends on the sign-up card. Phones get a full-screen story with segment bars;
 from `lg` a split layout with the chapter list. Scenes live in `components/welcome/` and size themselves in container
 units (`cqmin`) so one choreography scales from a phone to a desktop stage; the perfumes, notes and match score they

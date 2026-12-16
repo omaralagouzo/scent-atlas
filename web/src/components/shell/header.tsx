@@ -10,7 +10,7 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 import { Logo, Wordmark } from '@/components/brand'
 import { AccountMenu } from './account-menu'
 import { openSearch } from './command-palette'
-import { DISCOVER, MAIN } from './nav'
+import { DISCOVER, HOME, MAIN } from './nav'
 import { NotificationBell } from './notifications'
 
 /** "Discover fragrances" menu: the exploring tools, each with a one-line explanation. */
@@ -83,6 +83,13 @@ export function Header() {
           <Wordmark className="hidden text-[17px] sm:inline" />
         </a>
         <nav aria-label="Main" className="hidden min-w-0 items-center gap-0.5 lg:flex">
+          <a
+            href="#/home"
+            aria-current={HOME.match(path) ? 'page' : undefined}
+            className={cn('rounded-md px-2.5 py-1.5 text-sm whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground', HOME.match(path) && 'bg-muted font-medium text-foreground')}
+          >
+            Home
+          </a>
           <DiscoverMenu path={path} />
           {MAIN.map((n) => {
             const on = n.match(path)
@@ -122,7 +129,11 @@ export function Header() {
         </div>
       </div>
       {/* below lg the nav scrolls sideways under the header */}
-      <nav aria-label="Main" className="flex gap-1 overflow-x-auto overflow-y-hidden overscroll-x-contain border-t px-3 py-1.5 scrollbar-none lg:hidden">
+      <nav aria-label="Main" className="hidden gap-1 overflow-x-auto overflow-y-hidden overscroll-x-contain border-t px-3 py-1.5 scrollbar-none md:flex lg:hidden">
+        <a href="#/home" aria-current={HOME.match(path) ? 'page' : undefined} className={cn('flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] text-muted-foreground', HOME.match(path) && 'bg-foreground font-medium text-background')}>
+          <HOME.icon className="size-3.5" />
+          Home
+        </a>
         <DiscoverMenu path={path} compact />
         {MAIN.map((n) => {
           const on = n.match(path)

@@ -384,6 +384,20 @@ note_photo_reviews = sa.Table(
     sa.Column("decided_at", sa.BigInteger, nullable=False),
 )
 
+# Wear log: one row per perfume worn. `day` is the member's local date (YYYY-MM-DD) when they logged it; perfumes
+# worn layered together share `layer_group` (the id of the pair's first row).
+wears = sa.Table(
+    "wears", metadata,
+    sa.Column("id", BigInt, primary_key=True, autoincrement=True),
+    sa.Column("user_id", BigInt, sa.ForeignKey("users.id", ondelete="CASCADE"), nullable=False),
+    sa.Column("perfume_id", sa.Integer, nullable=False),
+    sa.Column("sprays", sa.SmallInteger, nullable=False),
+    sa.Column("day", sa.String(10), nullable=False),
+    sa.Column("layer_group", sa.BigInteger),
+    sa.Column("created_at", sa.BigInteger, nullable=False),
+    sa.Index("ix_wears_user_day", "user_id", "day"),
+)
+
 schema_migrations = sa.Table(
     "schema_migrations", metadata,
     sa.Column("version", sa.Integer, primary_key=True),
@@ -503,8 +517,14 @@ def _migrate_v11(conn):
     metadata.create_all(conn, tables=[password_resets])
 
 
+def _migrate_v12(conn):
+    """Wear log (new table only)."""
+    metadata.create_all(conn, tables=[wears])
+
+
 _MIGRATIONS = {1: _migrate_v1, 2: _migrate_v2, 3: _migrate_v3, 4: _migrate_v4, 5: _migrate_v5, 6: _migrate_v6,
-               7: _migrate_v7, 8: _migrate_v8, 9: _migrate_v9, 10: _migrate_v10, 11: _migrate_v11}
+               7: _migrate_v7, 8: _migrate_v8, 9: _migrate_v9, 10: _migrate_v10, 11: _migrate_v11,
+               12: _migrate_v12}
 
 
 def init_schema(eng: sa.Engine) -> None:
@@ -906,7 +926,7 @@ class UserStore:
             self._recount(c, voted)
             c.execute(layer_combos.update().where(layer_combos.c.created_by == uid).values(created_by=None))
             for t in (sessions, password_resets, favorites, perfume_status, saved_searches, history, avatars, reviews,
-                      notifications, addresses, wanted):
+                      notifications, addresses, wanted, wears):
                 c.execute(t.delete().where(t.c.user_id == uid))
             conv = sa.select(conversations.c.id).where(sa.or_(conversations.c.buyer_id == uid, conversations.c.seller_id == uid))
             c.execute(messages.delete().where(messages.c.conversation_id.in_(conv)))
@@ -1056,6 +1076,47 @@ class UserStore:
                 c.execute(stmt.on_conflict_do_nothing(index_elements=["user_id", "kind", "ref"]))
             else:
                 c.execute(favorites.delete().where(where))
+
+    # ------------------------------------------------------------------ wear log
+    WEARS_PER_DAY = 20
+
+    def add_wears(self, uid: int, items: list[tuple[int, int]], day: str, layered: bool = False) -> list[dict]:
+        """items: [(perfume_id, sprays)]. layered=True links them as worn together. Returns the new rows."""
+        now = _now()
+        with self.eng.begin() as c:
+            n = c.execute(sa.select(sa.func.count()).select_from(wears).where(
+                wears.c.user_id == uid, wears.c.day == day)).scalar() or 0
+            if n + len(items) > self.WEARS_PER_DAY:
+                raise ValueError("too many wears for one day")
+            ids = []
+            for pid, sprays in items:
+                r = c.execute(wears.insert().values(user_id=uid, perfume_id=int(pid), sprays=int(sprays), day=day,
+                                                    created_at=now))
+                ids.append(int(r.inserted_primary_key[0]))
+            if layered and len(ids) > 1:
+                c.execute(wears.update().where(wears.c.id.in_(ids)).values(layer_group=ids[0]))
+            rows = c.execute(sa.select(wears).where(wears.c.id.in_(ids)).order_by(wears.c.id)).mappings()
+            return [dict(r) for r in rows]
+
+    def list_wears(self, uid: int, since_day: str | None = None, limit: int = 500) -> list[dict]:
+        q = sa.select(wears).where(wears.c.user_id == uid)
+        if since_day:
+            q = q.where(wears.c.day >= since_day)
+        with self.eng.connect() as c:
+            return [dict(r) for r in c.execute(q.order_by(wears.c.day.desc(), wears.c.id.desc()).limit(limit)).mappings()]
+
+    def delete_wear(self, uid: int, wid: int) -> bool:
+        """Undo one wear. Its layered partner stays logged on its own."""
+        with self.eng.begin() as c:
+            r = c.execute(sa.select(wears.c.layer_group).where(wears.c.id == wid, wears.c.user_id == uid)).first()
+            if not r:
+                return False
+            c.execute(wears.delete().where(wears.c.id == wid, wears.c.user_id == uid))
+            if r[0] is not None:
+                left = c.execute(sa.select(wears.c.id).where(wears.c.layer_group == r[0], wears.c.user_id == uid)).all()
+                if len(left) < 2:
+                    c.execute(wears.update().where(wears.c.layer_group == r[0], wears.c.user_id == uid).values(layer_group=None))
+            return True
 
     # ------------------------------------------------------------------ perfume status / rating / note
     def get_status(self, uid: int, pid: int):

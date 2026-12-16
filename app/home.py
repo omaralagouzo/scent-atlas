@@ -27,6 +27,7 @@ import collection as coll
 
 OPEN_METEO = "https://api.open-meteo.com/v1/forecast"
 WEATHER_TTL = 900
+PAST_DAYS = 5          # recent highs and lows: what "warm" means in this place right now
 _wcache: dict[str, tuple[float, dict | None]] = {}
 _wlock = threading.Lock()
 
@@ -104,23 +105,32 @@ def parse_weather(d: dict) -> dict | None:
     code = int(cur.get("weather_code") or 0)
     label, kind = WMO.get(code, ("clear", "clear"))
     daily = d.get("daily") or {}
-
-    def first(key):
-        v = daily.get(key) or []
-        return v[0] if v else None
-
     off = int(d.get("utc_offset_seconds") or 0)
     local = dt.datetime.now(dt.timezone.utc) + dt.timedelta(seconds=off)
+    today = local.date().isoformat()
+    days = daily.get("time") or []
+    t_idx = days.index(today) if today in days else (len(days) - 1 if days else 0)
+
+    def at(key, k=None):
+        v = daily.get(key) or []
+        k = t_idx if k is None else k
+        return v[k] if 0 <= k < len(v) and v[k] is not None else None
+
+    # the local normal: mean high and low of the past days and today (what people there are used to right now)
+    highs = [float(x) for x in (daily.get("temperature_2m_max") or [])[: t_idx + 1] if x is not None]
+    lows = [float(x) for x in (daily.get("temperature_2m_min") or [])[: t_idx + 1] if x is not None]
     return {
         "temp": round(float(cur["temperature_2m"])),
         "feels": round(float(cur.get("apparent_temperature", cur["temperature_2m"]))),
         "humidity": int(cur.get("relative_humidity_2m") or 0),
         "wind": round(float(cur.get("wind_speed_10m") or 0)),
         "code": code, "label": label, "kind": kind, "is_day": bool(cur.get("is_day", 1)),
-        "high": round(first("temperature_2m_max")) if first("temperature_2m_max") is not None else None,
-        "low": round(first("temperature_2m_min")) if first("temperature_2m_min") is not None else None,
-        "sunrise": first("sunrise"), "sunset": first("sunset"),
-        "timezone": d.get("timezone"), "local_hour": local.hour, "local_month": local.month,
+        "high": round(at("temperature_2m_max")) if at("temperature_2m_max") is not None else None,
+        "low": round(at("temperature_2m_min")) if at("temperature_2m_min") is not None else None,
+        "recent_high": round(sum(highs) / len(highs), 1) if highs else None,
+        "recent_low": round(sum(lows) / len(lows), 1) if lows else None,
+        "sunrise": at("sunrise"), "sunset": at("sunset"),
+        "timezone": d.get("timezone"), "local_hour": local.hour, "local_month": local.month, "local_day": today,
     }
 
 
@@ -133,7 +143,8 @@ def weather(lat: float, lng: float, fetch=None) -> dict | None:
         hit = _wcache.get(key)
         if hit and now - hit[0] < (WEATHER_TTL if hit[1] else 120):
             return hit[1]
-    params = {"latitude": lat, "longitude": lng, "timezone": "auto", "forecast_days": 1, "wind_speed_unit": "kmh",
+    params = {"latitude": lat, "longitude": lng, "timezone": "auto", "forecast_days": 1, "past_days": PAST_DAYS,
+              "wind_speed_unit": "kmh",
               "current": "temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,is_day,wind_speed_10m",
               "daily": "temperature_2m_max,temperature_2m_min,sunrise,sunset"}
     try:
@@ -169,25 +180,54 @@ def season_of(month: int, lat: float | None) -> str:
 SEASON_TEMP = {"winter": 6, "spring": 16, "summer": 28, "autumn": 15, "dry": 27, "wet": 29, "warm": 30}
 
 
+def warmth(t: float, wx: dict | None) -> tuple[float, float | None]:
+    """How warm it reads on skin, 0 (freezing) .. 1 (hot), and the position within the local recent range (or None).
+
+    Absolute temperature alone misleads: 22 degrees at 2 AM in a Dubai December is the cool end of the local range
+    (recent lows ~19, highs ~27), while 22 on a London July afternoon is warm. So the absolute reading is blended with
+    where the temperature sits between the place's recent lows and highs; at the extremes (frost, 40-degree heat) the
+    absolute reading wins, because no amount of getting used to it changes how scent behaves."""
+    absolute = min(max((t - 2.0) / 32.0, 0.0), 1.0)
+    lo, hi = (wx or {}).get("recent_low"), (wx or {}).get("recent_high")
+    if lo is None or hi is None:
+        return absolute, None
+    span = max(float(hi) - float(lo), 6.0)
+    mid = (float(hi) + float(lo)) / 2
+    rel = min(max((t - (mid - span / 2)) / span, 0.0), 1.0)
+    w_rel = 0.5 * max(0.0, 1.0 - abs(absolute - 0.5) * 1.2)
+    return (1 - w_rel) * absolute + w_rel * rel, rel
+
+
+FEELS = ((0.8, "hot"), (0.66, "warm"), (0.55, "mild"), (0.36, "cool"), (0.1, "cold"), (-1.0, "freezing"))
+
+
 def moment(hour: int, month: int, wx: dict | None, lat: float | None = None) -> dict:
     """The conditions a pick is made for: ideal weight (0 airy .. 1 dense), the families that suit it, and labels."""
     key, label, _start, fams, shift = daypart(hour)
     season = season_of(month, lat)
     t = float(wx["feels"]) if wx else float(SEASON_TEMP[season])
-    ideal = min(max((32.0 - t) / 30.0, 0.0), 0.9) + shift
+    w, rel = warmth(t, wx)
+    ideal = min(max(0.95 - w, 0.0), 0.9) + shift
     affinity = dict(fams)
     if wx:
-        if wx["humidity"] >= 70 and t >= 24:
+        if wx["humidity"] >= 70 and w >= 0.66:
             ideal -= 0.08      # heavy sweetness turns sticky in humid heat
         for f, v in WEATHER_FAM.get(wx["kind"], {}).items():
             affinity[f] = max(affinity.get(f, 0.0), v)
     ideal = min(max(ideal, 0.0), 1.0)
     # sprays: heat amplifies projection, cold mutes it
-    sprays = 2 if t >= 30 else 3 if t >= 22 else 4 if t >= 12 else 5
-    feel = ("scorching" if t >= 36 else "hot" if t >= 29 else "warm" if t >= 22 else "mild" if t >= 15
-            else "cool" if t >= 8 else "cold" if t >= 0 else "freezing")
-    return {"daypart": key, "daypart_label": label, "season": season, "temp": round(t), "feel": feel,
+    sprays = 2 if w >= 0.8 else 3 if w >= 0.6 else 4 if w >= 0.4 else 5
+    feel = next(lab for th, lab in FEELS if w >= th)
+    if w >= 0.9:
+        feel = "scorching"
+    return {"daypart": key, "daypart_label": label, "season": season, "temp": round(t), "feel": feel, "hour": int(hour) % 24,
+            "warmth": round(w, 3), "relative": None if rel is None else round(rel, 3),
             "ideal_weight": round(ideal, 3), "affinity": affinity, "sprays": sprays, "estimated": wx is None}
+
+
+def clock(hour: int) -> str:
+    h = int(hour) % 24
+    return "midnight" if h == 0 else "noon" if h == 12 else f"{h % 12} {'AM' if h < 12 else 'PM'}"
 
 
 # --------------------------------------------------------------------------- perfume character
@@ -273,11 +313,14 @@ def signature_notes(cat, i: int, n: int = 2) -> list[str]:
 def reason(cat, tr: Traits, i: int, m: dict, wx: dict | None, place: str | None) -> str:
     lead = tr.lead(i) or "woody"
     where = f" in {place}" if place else ""
-    if wx:
+    if wx and m.get("relative") is not None:
+        lo, hi = round(wx["recent_low"]), round(wx["recent_high"])
+        head = f"{wx['temp']}° and {wx['label']}{where} at {clock(m.get('hour', 12))}: {m['feel']} for here, where it has been {lo}–{hi}°"
+    elif wx:
         head = f"{wx['temp']}° and {wx['label']}{where} this {m['daypart_label']}"
     else:
         head = f"A {m['feel']} {m['season']} {m['daypart_label']}"
-    phrase = WHY[lead][0 if m["temp"] >= 18 else 1]
+    phrase = WHY[lead][0 if m.get("warmth", 0.5) >= 0.55 else 1]
     notes = signature_notes(cat, i)
     if notes:
         subject = coll._join([notes[0]] + [x.lower() for x in notes[1:]])

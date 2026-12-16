@@ -3,7 +3,10 @@ from __future__ import annotations
 
 import datetime as dt
 
-from fastapi import APIRouter, Depends, Query, Response
+import re
+
+from fastapi import APIRouter, Depends, HTTPException, Query, Response
+from pydantic import BaseModel, Field
 
 import collection
 import geo
@@ -12,9 +15,95 @@ import layering as L
 import similarity as sim
 
 
+DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+class WearItem(BaseModel):
+    perfume_id: int
+    sprays: int = Field(3, ge=1, le=20)
+
+
+class WearBody(BaseModel):
+    items: list[WearItem] = Field(min_length=1, max_length=2)
+    layered: bool = False
+    day: str | None = Field(None, max_length=10)
+
+
+def valid_day(day: str | None) -> str:
+    """The member's local date: accepted within a day of the server's UTC date (time zones), else today in UTC."""
+    today = dt.datetime.now(dt.timezone.utc).date()
+    if day and DAY_RE.match(day):
+        try:
+            d = dt.date.fromisoformat(day)
+        except ValueError:
+            d = None
+        if d and abs((d - today).days) <= 1:
+            return d.isoformat()
+    return today.isoformat()
+
+
 def make_router(ctx, current_user, require_user) -> APIRouter:
     store, cat = ctx.store, ctx.cat
     router = APIRouter()
+
+    # ---- wear log ---------------------------------------------------------------------------------------------
+    def wear_out(r):
+        i = cat.idx_of(r["perfume_id"])
+        if i is None:
+            return None
+        s = cat.summary(i)
+        return {"id": int(r["id"]), "day": r["day"], "sprays": int(r["sprays"]), "layer_group": r["layer_group"],
+                "perfume": {k: s[k] for k in ("id", "name", "brand", "image", "accords") if k in s}}
+
+    def wears_summary(uid: int, day: str) -> dict:
+        since = (dt.date.fromisoformat(day) - dt.timedelta(days=29)).isoformat()
+        rows = [w for w in (wear_out(r) for r in store.list_wears(uid, since)) if w]
+        week_start = (dt.date.fromisoformat(day) - dt.timedelta(days=6)).isoformat()
+        week = [w for w in rows if w["day"] >= week_start]
+        counts: dict[int, int] = {}
+        for w in rows:
+            counts[w["perfume"]["id"]] = counts.get(w["perfume"]["id"], 0) + 1
+        top = max(counts, key=counts.get) if counts else None
+        days = sorted({w["day"] for w in rows}, reverse=True)
+        streak, cur = 0, dt.date.fromisoformat(day)
+        if days and days[0] != day:          # a streak still counts until the end of today
+            cur -= dt.timedelta(days=1)
+        for d in days:
+            if d == cur.isoformat():
+                streak += 1
+                cur -= dt.timedelta(days=1)
+            elif d < cur.isoformat():
+                break
+        return {"today": [w for w in rows if w["day"] == day], "week": len(week), "streak": streak,
+                "days_worn_week": len({w["day"] for w in week}),
+                "top": next((w["perfume"] for w in rows if w["perfume"]["id"] == top), None) if top else None,
+                "top_count": counts.get(top, 0) if top else 0}
+
+    @router.get("/me/wears")
+    def list_wears(response: Response, day: str | None = Query(None, max_length=10), user=Depends(require_user)):
+        response.headers["Cache-Control"] = "no-store"
+        return wears_summary(user["id"], valid_day(day))
+
+    @router.post("/me/wears", status_code=201)
+    def add_wears(body: WearBody, user=Depends(require_user)):
+        day = valid_day(body.day)
+        ids = [it.perfume_id for it in body.items]
+        if any(cat.idx_of(pid) is None for pid in ids):
+            raise HTTPException(404, "perfume not found")
+        if len(set(ids)) != len(ids):
+            raise HTTPException(400, "a layered pair needs two different perfumes")
+        try:
+            rows = store.add_wears(user["id"], [(it.perfume_id, it.sprays) for it in body.items], day,
+                                   layered=body.layered and len(ids) == 2)
+        except ValueError:
+            raise HTTPException(429, "That is a lot of perfume for one day. Undo one first.")
+        return {"created": [w for w in (wear_out(r) for r in rows) if w], **wears_summary(user["id"], day)}
+
+    @router.delete("/me/wears/{wid}")
+    def delete_wear(wid: int, day: str | None = Query(None, max_length=10), user=Depends(require_user)):
+        if not store.delete_wear(user["id"], wid):
+            raise HTTPException(404, "wear not found")
+        return wears_summary(user["id"], valid_day(day))
 
     def place_of(lat, lng) -> str | None:
         try:
@@ -50,7 +139,8 @@ def make_router(ctx, current_user, require_user) -> APIRouter:
             hour, month = wx["local_hour"], wx["local_month"]
         hour = now.hour if hour is None else hour
         month = now.month if month is None else month
-        day = day or now.date().isoformat()
+        # the member's own date (their wear log follows their clock); the weather place's date only without one
+        day = valid_day(day) if day else (wx["local_day"] if wx and wx.get("local_day") else valid_day(None))
         m = home.moment(hour, month, wx, lat)
         recent_ids = {int(x) for x in recent.split(",") if x.strip().isdigit()}
         ctx_out = {"weather": wx, "place": place, "hour": hour, "month": month, "day": day,
@@ -61,6 +151,10 @@ def make_router(ctx, current_user, require_user) -> APIRouter:
             return out
 
         uid = user["id"]
+        # bottles worn in the last three days (not today) step back so the pick rotates through the shelf
+        three = (dt.date.fromisoformat(day) - dt.timedelta(days=3)).isoformat()
+        recent_ids |= {int(r["perfume_id"]) for r in store.list_wears(uid, three, 100) if r["day"] != day}
+        out["wears"] = wears_summary(uid, day)
         rows = [r for r in store.list_status(uid, "owned") if cat.idx_of(r["perfume_id"]) is not None]
         statuses = store.list_status(uid)
         known = {int(r["perfume_id"]) for r in statuses}

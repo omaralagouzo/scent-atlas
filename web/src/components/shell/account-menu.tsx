@@ -39,7 +39,7 @@ async function signOut() {
   }
   await session.refresh()
   toast('Signed out.')
-  if (['/atlas', '/collection'].includes(parseHash().path)) go('/notes')
+  if (['/atlas', '/collection'].includes(parseHash().path)) go('/home')
 }
 
 export function AccountMenu() {

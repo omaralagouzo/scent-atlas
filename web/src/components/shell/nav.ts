@@ -28,4 +28,7 @@ export const MAIN: NavItem[] = [
 ]
 
 /** Every page (the command palette lists these). */
-export const NAV: NavItem[] = [{ href: '/home', label: 'Home', icon: House, match: (p) => p === '/home' }, ...DISCOVER, ...MAIN]
+/** Home: first in every nav. */
+export const HOME: NavItem = { href: '/home', label: 'Home', icon: House, match: (p) => p === '/home' || p === '/welcome' }
+
+export const NAV: NavItem[] = [HOME, ...DISCOVER, ...MAIN]

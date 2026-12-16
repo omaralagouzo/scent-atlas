@@ -6,7 +6,7 @@
 import '@fontsource/instrument-serif/latin-400-italic.css'
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
 import { AnimatePresence, MotionConfig, animate, motion, useMotionValue, useReducedMotion, type AnimationPlaybackControls, type MotionValue } from 'motion/react'
-import { ChevronLeft, ChevronRight, Mail, Pause, Play } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Mail, Pause, Play, X } from 'lucide-react'
 import { toast } from 'sonner'
 import type { ViewProps } from '@/App'
 import { cn } from '@/lib/utils'
@@ -191,6 +191,33 @@ function Segment({ state, progress, onClick, label }: { state: 'done' | 'active'
   )
 }
 
+export const WELCOME_CLOSED = 'sa-welcome-closed'
+
+/** Close the welcome pop-up: remembered in this browser, and the visitor lands on the home page. */
+export function closeWelcome() {
+  try {
+    localStorage.setItem(WELCOME_CLOSED, '1')
+  } catch {
+    /* storage blocked */
+  }
+  location.replace('#/home')
+}
+
+/** The X in the top-right corner of the pop-up. */
+function CloseButton({ className }: { className?: string }) {
+  return (
+    <button
+      type="button"
+      onClick={closeWelcome}
+      aria-label="Close and go to the home page"
+      title="Close"
+      className={cn('grid size-9 shrink-0 place-items-center rounded-full bg-foreground/[0.06] text-foreground outline-none transition-colors hover:bg-foreground/10 focus-visible:ring-[3px] focus-visible:ring-ring/50', className)}
+    >
+      <X className="size-[18px]" />
+    </button>
+  )
+}
+
 export default function Welcome({ params }: ViewProps) {
   const { user, loaded } = useSession()
   // back from Google without an account: say why (and for an existing email, offer the password sign-in)
@@ -206,6 +233,27 @@ export default function Welcome({ params }: ViewProps) {
   useEffect(() => {
     if (bare && loaded && user) location.replace('#/home')
   }, [bare, loaded, user])
+  // a visitor who closed the pop-up before goes straight to the home page from the bare address
+  useEffect(() => {
+    let closed = false
+    try {
+      closed = !!localStorage.getItem(WELCOME_CLOSED)
+    } catch {
+      /* ignore */
+    }
+    if (bare && closed && !params.get('auth')) location.replace('#/home')
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
+  // a pop-up: the page behind it does not scroll, Escape closes it
+  useEffect(() => {
+    const prev = document.documentElement.style.overflow
+    document.documentElement.style.overflow = 'hidden'
+    const onEsc = (e: KeyboardEvent) => e.key === 'Escape' && !document.querySelector('[role="dialog"]') && closeWelcome()
+    document.addEventListener('keydown', onEsc)
+    return () => {
+      document.documentElement.style.overflow = prev
+      document.removeEventListener('keydown', onEsc)
+    }
+  }, [])
 
   useEffect(() => {
     for (const src of ALL_IMAGES) {
@@ -298,13 +346,20 @@ function Story() {
   const signUp = async () => {
     setUserPaused(true)
     const ok = await authDialog.open({ mode: 'signup', reason: 'Build your shelf, rank your favourites and add friends.' })
-    if (ok) go('/collection')
+    if (ok) {
+      try {
+        localStorage.setItem(WELCOME_CLOSED, '1')
+      } catch {
+        /* ignore */
+      }
+      go('/collection')
+    }
     else setUserPaused(false)
   }
   const signIn = async () => {
     setUserPaused(true)
     const ok = await authDialog.open({ mode: 'login' })
-    if (ok) go('/home')
+    if (ok) closeWelcome()
     else setUserPaused(false)
   }
 
@@ -420,8 +475,9 @@ function Story() {
 
   return (
     <div
-      className="relative isolate min-h-svh overflow-hidden transition-[background-color] duration-[1200ms] ease-out"
+      className="fixed inset-0 z-[60] isolate overflow-hidden overscroll-contain transition-[background-color] duration-[1200ms] ease-out animate-in fade-in zoom-in-[0.98] duration-300"
       style={{ backgroundColor: `color-mix(in oklab, ${ch.tint} 9%, var(--background))` }}
+      aria-modal="true"
       role="region"
       aria-roledescription="carousel"
       aria-label="What you can do on Scent Atlas"
@@ -435,18 +491,16 @@ function Story() {
           ))}
         </div>
         <div className="flex h-12 items-center gap-2">
-          <a href="#/notes" className="flex items-center gap-2 rounded-lg outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50" aria-label="Scent Atlas: explore">
+          <a href="#/home" onClick={(e) => (e.preventDefault(), closeWelcome())} className="flex items-center gap-2 rounded-lg outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50" aria-label="Scent Atlas home">
             <Logo size={26} />
             <Wordmark className="text-[16px]" />
           </a>
           <div className="ml-auto flex items-center">
             {pauseButton}
-            <a href="#/notes" className="grid h-9 place-items-center rounded-full px-3 text-[14px] text-muted-foreground outline-none hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50">
-              Explore
-            </a>
             <button type="button" onClick={signIn} className="h-9 rounded-full px-3 text-[14px] font-medium outline-none hover:bg-foreground/5 focus-visible:ring-[3px] focus-visible:ring-ring/50">
               Sign in
             </button>
+            <CloseButton className="ml-1" />
           </div>
         </div>
         <div className="relative min-h-0 flex-1 pt-1">{stage}</div>
@@ -462,20 +516,18 @@ function Story() {
       {wide && (
       <div className="mx-auto flex h-svh min-h-[680px] max-w-[1360px] flex-col px-10 xl:px-14">
         <header className="flex h-20 shrink-0 items-center gap-6">
-          <a href="#/notes" className="flex items-center gap-2.5 rounded-lg outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50" aria-label="Scent Atlas: explore">
+          <a href="#/home" onClick={(e) => (e.preventDefault(), closeWelcome())} className="flex items-center gap-2.5 rounded-lg outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50" aria-label="Scent Atlas home">
             <Logo size={32} />
             <Wordmark className="text-[18px]" />
           </a>
           <nav className="ml-auto flex items-center gap-1 text-[14px]" aria-label="Welcome">
-            <a href="#/notes" className="rounded-full px-4 py-2 text-muted-foreground transition-colors hover:text-foreground">
-              Explore
-            </a>
             <a href="#/about" className="rounded-full px-4 py-2 text-muted-foreground transition-colors hover:text-foreground">
               About
             </a>
             <button type="button" onClick={signIn} className="rounded-full px-4 py-2 font-medium transition-colors hover:bg-foreground/5">
               Sign in
             </button>
+            <CloseButton className="ml-2" />
           </nav>
         </header>
         <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)_minmax(0,1.02fr)] items-center gap-14 pb-10 xl:gap-20">

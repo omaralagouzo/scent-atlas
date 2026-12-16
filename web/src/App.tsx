@@ -7,6 +7,7 @@ import { AuthDialog, ResetPasswordDialog } from '@/components/shell/auth-dialog'
 import { CommandPalette, openSearch } from '@/components/shell/command-palette'
 import { Footer, Ribbon, useStatus } from '@/components/shell/footer'
 import { Header } from '@/components/shell/header'
+import { BottomNav } from '@/components/shell/bottom-nav'
 import { toast } from 'sonner'
 import { ProfileEditor, openProfileEditor } from '@/components/profile-editor'
 import { AddressDialog, openAddressDialog } from '@/components/address-dialog'
@@ -42,8 +43,18 @@ const Messages = lazy(() => import('@/views/messages'))
 const Welcome = lazy(() => import('@/views/welcome'))
 const Home = lazy(() => import('@/views/home'))
 
+/** The welcome is a full-screen pop-up over the home page: closing it (X, Escape, the logo) reveals home. */
+function WelcomeOverHome(props: ViewProps) {
+  return (
+    <>
+      <Home {...props} />
+      <Welcome {...props} />
+    </>
+  )
+}
+
 const ROUTES: [string, React.ComponentType<ViewProps>][] = [
-  ['/welcome', Welcome],
+  ['/welcome', WelcomeOverHome],
   ['/home', Home],
   ['/notes', Notes],
   ['/note/:slug', NoteView],
@@ -178,8 +189,6 @@ function AddressPrompt() {
 
 export default function App() {
   const { status, down } = useStatus()
-  // the welcome page brings its own full-screen chrome
-  const welcome = useLocation().path === '/welcome'
   useEffect(() => {
     // "/" focuses the page's own search box (or opens global search)
     const onKey = (e: KeyboardEvent) => {
@@ -203,12 +212,13 @@ export default function App() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-card focus:px-3 focus:py-2" onClick={(e) => (e.preventDefault(), document.getElementById('main')?.focus())}>
         Skip to content
       </a>
-      {!welcome && <Header />}
-      {!welcome && <Ribbon status={status} down={down} />}
+      <Header />
+      <Ribbon status={status} down={down} />
       <main id="main" tabIndex={-1} className="min-h-[70vh] outline-none">
         <Router />
       </main>
-      {!welcome && <Footer />}
+      <Footer />
+      <BottomNav />
       <ProfileEditor />
       <AddressDialog />
       <NewMemberHello />
@@ -217,7 +227,7 @@ export default function App() {
       <CommandPalette />
       <AuthDialog />
       <ResetPasswordDialog />
-      <Toaster position="bottom-center" />
+      <Toaster position="bottom-center" mobileOffset={{ bottom: "calc(92px + env(safe-area-inset-bottom))" }} />
     </TooltipProvider>
   )
 }
