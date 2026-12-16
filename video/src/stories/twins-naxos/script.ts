@@ -16,7 +16,7 @@ export const script: Record<string, string> = {
   italy: "[curious, fast-paced] It's from Xerjoff's eighteen sixty one line, made for the hundred and fiftieth birthday of a united Italy.",
   origin: "[warm, fast-paced] It came out in twenty fifteen: golden honey over tobacco leaf, lifted by lavender.",
   sicily: "[intrigued, fast-paced] Xerjoff calls it a tribute to Sicily. And Sicily has its own Naxos: the island's oldest Greek town, today Giardini Naxos.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? By ratings, number three: Paris Corner's Voux Elegante. Number two: Nusuk's Ateeq. And number one, the most rated: Rayhaan's Italia, about forty dollars, against around two hundred and twenty.",
+  favs: "[excited, fast-paced] So which twins do people reach for most, by ratings? Number three: Paris Corner's Voux Elegante. Number two: Nusuk's Ateeq. And number one: Rayhaan's Italia.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

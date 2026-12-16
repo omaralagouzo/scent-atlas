@@ -15,7 +15,7 @@ export const script: Record<string, string> = {
   crown: "[curious, fast-paced] Look at the cap: every Clive Christian bottle wears a crown. The house says Queen Victoria granted it, in eighteen seventy two.",
   origin: "[warm, fast-paced] Vincent Ricord made it in twenty twenty two: smoky blonde tobacco, melting into sweet tonka.",
   recipe: "[intrigued, fast-paced] And they say it packs two hundred and nineteen ingredients, at twenty five percent perfume oil.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? By ratings, number three: Maison Asrar's Faris Al Arab. Number two: Lattafa's Art of Arabia Three. And number one, the most rated: French Avenue's Amber Empire. About forty dollars for a hundred millilitres, against six hundred and ten for fifty.",
+  favs: "[excited, fast-paced] So which twins do people reach for most, by ratings? Number three: Maison Asrar's Faris Al Arab. Number two: Lattafa's Art of Arabia Three. And number one: French Avenue's Amber Empire.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

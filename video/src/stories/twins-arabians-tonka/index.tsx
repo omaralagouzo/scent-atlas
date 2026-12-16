@@ -59,13 +59,12 @@ export const beats = twinsBeats({
   favs: { picks: [
       { id: 102407, name: "Karus Secret Musk", house: "Khadlaj", place: 3, when: { cue: "Khadlaj" } },
       { id: 120559, name: "Hikaya", house: "Maison Asrar", place: 2, when: { cue: "Maison" } },
-      { id: 103346, name: "Momento", house: "Riiffs", place: 1, when: { cue: "Riiffs" } },
+      { id: 103346, name: "Momento", house: "Riiffs", place: 1, when: { cue: "Riiff" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
       { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Riiffs" }, { t: "Momento.", big: true, hl: HL.twist, cue: "Momento", br: true }], size: 160 },
-      { segs: [{ t: "~$40 vs ~$150.", big: true, hl: HL.num, cue: "against" }], size: 150 },
+      { segs: [{ t: "Number one:", cue: "Riiff" }, { t: "Momento.", big: true, hl: HL.twist, cue: "Momento", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-art-like.jpg', dupes: 'screens/tw-art-ui-like.png', scrollTo: 1543, all: { cue: 'see' }, card: { cue: 'ranked' },

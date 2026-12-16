@@ -60,15 +60,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 115637, name: 'Faris Al Arab', house: 'Maison Asrar', place: 3, when: { cue: 'Maison' } },
-      { id: 92425, name: 'Art of Arabia III', house: 'Lattafa', place: 2, when: { cue: 'Lattafa' } },
-      { id: 116876, name: 'Amber Empire', house: 'French Avenue', place: 1, when: { cue: 'French' } },
+      { id: 115637, name: "Faris Al Arab", house: 'Maison Asrar', place: 3, when: { cue: "Maison" } },
+      { id: 92425, name: "Art of Arabia III", house: 'Lattafa', place: 2, when: { cue: "Lattafa" } },
+      { id: 116876, name: "Amber Empire", house: 'French Avenue', place: 1, when: { cue: "French" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Most reached for,', cue: 'reach' }, { t: 'by ratings.', big: true, hl: HL.num, cue: 'ratings', br: true }], size: 160 },
-      { segs: [{ t: 'Number one:', cue: 'French' }, { t: 'Amber Empire.', big: true, hl: HL.twist, cue: 'Amber', br: true }], size: 150 },
-      { segs: [{ t: '$40 / 100 ml vs $610 / 50 ml.', big: true, hl: HL.num, cue: 'against' }], size: 110 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most, by ratings.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 150 },
+      { segs: [{ t: "Number one:", cue: "French" }, { t: "Amber Empire.", big: true, hl: HL.twist, cue: "Amber", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-bla-like.jpg', dupes: 'screens/tw-bla-ui-like.png', scrollTo: 1701, all: { cue: 'see' }, card: { cue: 'ranked' },

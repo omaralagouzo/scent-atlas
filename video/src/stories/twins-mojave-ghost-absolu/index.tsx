@@ -63,7 +63,7 @@ export const beats = twinsBeats({
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
       { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Velixir" }, { t: "Orpheus.", big: true, hl: HL.twist, cue: "Orpheus", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Velixir" }, { t: "Orpheus.", big: true, hl: HL.twist, cue: "Orpheus", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-mga-like.jpg', dupes: 'screens/tw-mga-ui-like.png', scrollTo: 1449, all: { cue: 'see' }, card: { cue: 'ranked' },

@@ -62,15 +62,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 98759, name: 'Voux Elegante', house: 'Paris Corner', place: 3, when: { cue: 'Paris' } },
-      { id: 115754, name: 'Ateeq', house: 'Nusuk', place: 2, when: { cue: 'Nusuk' } },
-      { id: 120606, name: 'Italia', house: 'Rayhaan', place: 1, when: { cue: 'Rayhaan' } },
+      { id: 98759, name: "Voux Elegante", house: 'Paris Corner', place: 3, when: { cue: "Pari" } },
+      { id: 115754, name: "Ateeq", house: 'Nusuk', place: 2, when: { cue: "Nusuk" } },
+      { id: 120606, name: "Italia", house: 'Rayhaan', place: 1, when: { cue: "Rayhaan" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Most reached for,', cue: 'reach' }, { t: 'by ratings.', big: true, hl: HL.num, cue: 'ratings', br: true }], size: 160 },
-      { segs: [{ t: 'Number one:', cue: 'Rayhaan' }, { t: 'Italia.', big: true, hl: HL.twist, cue: 'Italia', br: true }], size: 170 },
-      { segs: [{ t: '~$40 vs ~$220.', big: true, hl: HL.num, cue: 'against' }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most, by ratings.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 150 },
+      { segs: [{ t: "Number one:", cue: "Rayhaan" }, { t: "Italia.", big: true, hl: HL.twist, cue: "Italia", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-nax-like.jpg', dupes: 'screens/tw-nax-ui-like.png', scrollTo: 1464, all: { cue: 'see' }, card: { cue: 'ranked' },

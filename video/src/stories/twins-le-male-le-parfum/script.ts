@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   rated: "[curious, fast-paced] Nearly twenty nine thousand ratings: no perfume launched in twenty twenty has more, in our catalogue.",
   origin: "[warm, fast-paced] Quentin Bisch and Nathalie Gracia-Cetto made it in twenty twenty: hot cardamom, over powdery iris.",
   torso: "[intrigued, fast-paced] That torso and its tin can go back to the very first Le Male, in nineteen ninety five. Le Parfum dressed it in black.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Fragrance World's Essencia. Number two: Fragrance World's John Gustav. And number one, the most reached for: Maison Alhambra's Glacier Le Noir, about twenty five dollars, against around a hundred and thirty.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Fragrance World's Essencia. Number two: Fragrance World's John Gustav. And number one: Maison Alhambra's Glacier Le Noir.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

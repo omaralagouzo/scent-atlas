@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   overpaint: "[curious, fast-paced] Amouage calls it an overpainting: eight years on, the same perfumer painted iris over his own Interlude.",
   origin: "[warm, fast-paced] Pierre Negrin made it in twenty twenty: powdery iris, laid over smoky frankincense.",
   valley: "[intrigued, fast-paced] Its smoke is frankincense, the resin Oman has traded for centuries. And Amouage looks after a whole valley of the trees.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Alexandria's Aromatic Conflict Black. Number two: Maison Asrar's Fresh Iris. And number one, the most reached for: Fragrance World's Valour Night Iris.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Alexandria's Aromatic Conflict Black. Number two: Maison Asrar's Fresh Iris. And number one: Fragrance World's Valour Night Iris.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

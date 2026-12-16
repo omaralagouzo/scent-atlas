@@ -54,14 +54,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 114244, name: 'Posh Sirius', house: 'Fragrance World', place: 3, when: { cue: 'Fragrance' } },
-      { id: 132262, name: 'Valer', house: 'Armaf', place: 2, when: { cue: 'Armaf' } },
-      { id: 82727, name: 'Maahir Legacy', house: 'Lattafa', place: 1, when: { cue: 'Lattafa' }, tag: 'about $30' },
+      { id: 114244, name: "Posh Sirius", house: 'Fragrance World', place: 3, when: { cue: "Fragrance" } },
+      { id: 132262, name: "Valer", house: 'Armaf', place: 2, when: { cue: "Armaf" } },
+      { id: 82727, name: "Maahir Legacy", house: 'Lattafa', place: 1, when: { cue: "Lattafa" }, tag: 'about $30' },
     ],
     rest: { ids: REST, when: { cue: 'which', offset: 6 } },
     lines: [
-      { segs: [{ t: 'The twins that', cue: 'which' }, { t: 'get the fizz.', big: true, hl: HL.twist, cue: 'get', br: true }], size: 150 },
-      { segs: [{ t: 'Number one:', cue: 'Lattafa' }, { t: 'about $30.', big: true, hl: HL.num, cue: 'thirty', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Lattafa" }, { t: "Maahir Legacy.", big: true, hl: HL.twist, cue: "Maahir", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-sedley-like.jpg', dupes: 'screens/tw-sedley-ui-like.png', scrollTo: 1625, all: { cue: 'see' }, card: { cue: 'ranked' },

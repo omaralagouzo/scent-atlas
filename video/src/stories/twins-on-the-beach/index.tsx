@@ -56,14 +56,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-asten-luxe-vision-by-the-seashore', name: 'By The Seashore', house: 'ASTEN', place: 3, when: { cue: 'ASTEN' } },
-      { id: 85658, name: 'Beach Vibes', house: 'Dua', place: 2, when: { cue: 'Dua' } },
-      { id: 114440, name: 'Santorini Beaches', house: 'Volaré', place: 1, when: { cue: 'Volare' } },
+      { id: 'x-asten-luxe-vision-by-the-seashore', name: "By The Seashore", house: 'ASTEN', place: 3, when: { cue: "ASTEN" } },
+      { id: 85658, name: "Beach Vibes", house: 'Dua', place: 2, when: { cue: "Dua" } },
+      { id: 114440, name: "Santorini Beaches", house: 'Volaré', place: 1, when: { cue: "Volare" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 74, gap: 20 },
     lines: [
-      { segs: [{ t: 'Its line:', cue: 'Luxe' }, { t: 'Luxe Vision. L, V.', big: true, hl: HL.twist, cue: 'Yes', br: true }], size: 130 },
-      { segs: [{ t: 'Number one:', cue: 'Volare' }, { t: '1.5M views.', big: true, hl: HL.num, cue: 'million', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Volare" }, { t: "Santorini Beaches.", big: true, hl: HL.twist, cue: "Santorini", br: true }], size: 140 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-otb-like.jpg', dupes: 'screens/tw-otb-ui-like.png', scrollTo: 1487, all: { cue: 'see' }, card: { cue: 'ranked' },

@@ -18,7 +18,7 @@ export const script: Record<string, string> = {
   dubai: '[curious, fast-paced] The name means the pink sands. And it launched in Dubai first, at The Dubai Mall, in April twenty nineteen.',
   origin: '[warm, fast-paced] Jacques Cavallier set rose over oud. And the rose is a memory: his mother put rose water on his face every morning.',
   oud: "[intrigued, fast-paced] The oud? Louis Vuitton says it's the world's biggest buyer of oud for perfume.",
-  favs: "[excited, fast-paced] Number three: Zara's Fashionably London, from a TikTok with a hundred and fifty thousand views. Number two: Emir's Arena, about twenty six dollars. And number one: Bujairami's Breathless, about forty dollars, against nearly four hundred.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Zara's Fashionably London. Number two: Emir's Arena. And number one: Bujairami's Breathless.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

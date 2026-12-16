@@ -20,7 +20,7 @@ export const script: Record<string, string> = {
   origin: '[curious, fast-paced] Jacques Cavallier built it on three notes: ginger, grapefruit and amber.',
   ambroxan: '[intrigued, fast-paced] And under them, an overdose of one molecule: Ambroxan. The same one behind Sauvage.',
   kusama: "[curious, fast-paced] In twenty twenty three, it was one of just three Louis Vuitton perfumes covered in Yayoi Kusama's dots.",
-  favs: "[excited, fast-paced] So which twins get closest? Number three: ALT's Immense. Number two: Bujairami's Next Level. And number one, with a review near half a million views: Maison Alhambra's Jean Lowe Immortal.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: ALT's Immense. Number two: Bujairami's Next Level. And number one: Maison Alhambra's Jean Lowe Immortal.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

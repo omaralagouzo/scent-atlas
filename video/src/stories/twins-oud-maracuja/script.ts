@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   twist: "[curious, fast-paced] Its founder wanted an oud with a twist, then remembered eating passion fruit. Maracuja is Portuguese for passion fruit.",
   origin: "[warm, fast-paced] Jordi Fernandez made it in twenty twenty three: juicy passion fruit, set against dark, smoky oud.",
   award: "[intrigued, fast-paced] And Maison Crivelli says Fragrantica readers voted it the best niche fragrance of twenty twenty four.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: French Avenue's Azzure Aoud. Number two: Khadlaj's Fursan Brown. And number one, the closest: Gulf Orchid's Exotic Oud.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: French Avenue's Azzure Aoud. Number two: Khadlaj's Fursan Brown. And number one: Gulf Orchid's Exotic Oud.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

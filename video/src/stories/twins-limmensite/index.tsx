@@ -68,14 +68,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 87044, name: 'Immense', house: 'ALT.', place: 3, when: { cue: 'ALT' } },
-      { id: 139834, name: 'Next Level', house: 'Bujairami', place: 2, when: { cue: 'Bujairami' } },
-      { id: 83666, name: 'Jean Lowe Immortal', house: 'Maison Alhambra', place: 1, when: { cue: 'Maison' } },
+      { id: 87044, name: "Immense", house: 'ALT.', place: 3, when: { cue: "ALT" } },
+      { id: 139834, name: "Next Level", house: 'Bujairami', place: 2, when: { cue: "Bujairami" } },
+      { id: 83666, name: "Jean Lowe Immortal", house: 'Maison Alhambra', place: 1, when: { cue: "Maison" } },
     ],
     rest: { ids: (data as TwinsData).twin_list.map((t) => t.id).filter((id) => !PODIUM.includes(id)), when: { cue: 'which', offset: 6 }, h: 66, gap: 18 },
     lines: [
-      { segs: [{ t: 'The twins that', cue: 'which' }, { t: 'get closest.', big: true, hl: HL.twist, cue: 'closest', br: true }], size: 150 },
-      { segs: [{ t: 'Number one: a review near', cue: 'review' }, { t: '500K views.', big: true, hl: HL.num, cue: 'half', br: true }], size: 130 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Maison" }, { t: "Jean Lowe Immortal.", big: true, hl: HL.twist, cue: "Jean", br: true }], size: 140 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-im-like.jpg', dupes: 'screens/tw-im-ui-like.png', scrollTo: 1438, all: { cue: 'see' }, card: { cue: 'ranked' },

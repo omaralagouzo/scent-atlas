@@ -19,7 +19,7 @@ export const script: Record<string, string> = {
   first: '[curious, fast-paced] It was one of seven perfumes Louis Vuitton launched in twenty sixteen: its first in about seventy years.',
   origin: "[intrigued, fast-paced] Jacques Cavallier caught Grasse's May rose with cold CO2. Heating the petals, he said, would be like putting Petrus in a microwave.",
   compass: '[curious, fast-paced] Its name means compass rose. And one twin took that literally: Dua called theirs Compass Rose.',
-  favs: "[excited, fast-paced] Number three: Fragrance World's Champ de Rose. Number two: Dua's Compass Rose. And number one, the twin TikTok shares most: Zimaya's Rose of Dreams. Twenty eight dollars, against three hundred and fifty.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Fragrance World's Champ de Rose. Number two: Dua's Compass Rose. And number one: Zimaya's Rose of Dreams.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

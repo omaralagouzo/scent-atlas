@@ -13,7 +13,7 @@ export const script: Record<string, string> = {
   mirror: "[curious, fast-paced] Same tall Saint Laurent bottle, but this one's glass wears a dark silver mirror finish.",
   origin: "[warm, fast-paced] The same three perfumers made it in twenty twenty five: sparkling ginger, over orange blossom.",
   light: "[intrigued, fast-paced] And its perfumers wanted to infuse it with light: a sparkling ginger accord, over the orange blossom.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Dumont's Nitro Elixir. Number two: Zimaya's Modhesh Noble. And number one, the closest: Mykonos' Conquer.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Dumont's Nitro Elixir. Number two: Zimaya's Modhesh Noble. And number one: Mykonos' Conquer.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

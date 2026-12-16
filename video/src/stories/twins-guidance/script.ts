@@ -14,7 +14,7 @@ export const script: Record<string, string> = {
   blind: "[curious, fast-paced] In Paris, judges smelled it blind, and in twenty twenty four named it the best niche perfume from an independent house.",
   origin: "[warm, fast-paced] Quentin Bisch set pear and hazelnut over Amouage's rose, frankincense and ambergris.",
   quarter: "[intrigued, fast-paced] And Amouage says Guidance and its stronger version now make up a quarter of every bottle the house sells.",
-  favs: "[excited, fast-paced] Number three: Zara's Stellar Amber, about twenty five euros. Number two: Maison Alhambra's Decadent Dream, about thirty dollars. And number one: Paris Corner's Bayn Al Asrar, about thirty dollars, against nearly four hundred.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Zara's Stellar Amber. Number two: Maison Alhambra's Decadent Dream. And number one: Paris Corner's Bayn Al Asrar.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

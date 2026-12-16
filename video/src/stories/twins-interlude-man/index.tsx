@@ -59,14 +59,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 54282, name: 'Shaghaf Oud Abyad', house: 'Swiss Arabian', place: 3, when: { cue: 'Swiss' } },
-      { id: 64372, name: 'Supremacy Incense', house: 'Afnan', place: 2, when: { cue: 'Afnan' } },
-      { id: 66534, name: 'Midnight Oud', house: 'Ard Al Zaafaran', place: 1, when: { cue: 'Ard' } },
+      { id: 54282, name: "Shaghaf Oud Abyad", house: 'Swiss Arabian', place: 3, when: { cue: "Swi" } },
+      { id: 64372, name: "Supremacy Incense", house: 'Afnan', place: 2, when: { cue: "Afnan" } },
+      { id: 66534, name: "Midnight Oud", house: 'Ard Al Zaafaran', place: 1, when: { cue: "Ard" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number three:', cue: 'Swiss' }, { t: 'Swiss Arabian.', big: true, hl: HL.twist, cue: 'Swiss', br: true }], size: 150 },
-      { segs: [{ t: 'Number one:', cue: 'Ard' }, { t: '£14 vs ~$400.', big: true, hl: HL.num, cue: 'against', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Ard" }, { t: "Midnight Oud.", big: true, hl: HL.twist, cue: "Midnight", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-int-like.jpg', dupes: 'screens/tw-int-ui-like.png', scrollTo: 1459, all: { cue: 'see' }, card: { cue: 'ranked' },

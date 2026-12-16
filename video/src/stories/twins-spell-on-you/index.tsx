@@ -55,14 +55,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-yom-layl-perfume-bar-tilsm', name: 'Tilsm', house: 'Yom & Layl', place: 3, when: { cue: 'Tilsm' } },
-      { id: 86577, name: 'Spellbind', house: 'Dua', place: 2, when: { cue: 'Dua' } },
-      { id: 'x-alt-fragrances-spell-breaker', name: 'Spell Breaker', house: 'ALT. Fragrances', place: 1, when: { cue: 'Breaker' } },
+      { id: 'x-yom-layl-perfume-bar-tilsm', name: "Tilsm", house: 'Yom & Layl', place: 3, when: { cue: "Tilsm" } },
+      { id: 86577, name: "Spellbind", house: 'Dua', place: 2, when: { cue: "Dua" } },
+      { id: 'x-alt-fragrances-spell-breaker', name: "Spell Breaker", house: 'ALT. Fragrances', place: 1, when: { cue: "Spell", nth: 2 } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 70, gap: 18 },
     lines: [
-      { segs: [{ t: 'Number two', cue: 'two' }, { t: 'head to head.', big: true, hl: HL.twist, cue: 'head', br: true }], size: 150 },
-      { segs: [{ t: 'Number one', cue: 'Breaker' }, { t: '$49 vs $360.', big: true, hl: HL.num, cue: 'Forty', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Spell", nth: 2 }, { t: "Spell Breaker.", big: true, hl: HL.twist, cue: "Spell", nth: 2, br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-soy-like.jpg', dupes: 'screens/tw-soy-ui-like.png', scrollTo: 1423, all: { cue: 'see' }, card: { cue: 'ranked' },

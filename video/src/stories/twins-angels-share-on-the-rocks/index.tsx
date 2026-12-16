@@ -57,12 +57,12 @@ export const beats = twinsBeats({
   favs: { picks: [
       { id: 140284, name: "On the Rocks", house: "Bidaya", place: 3, when: { cue: "Bidaya" } },
       { id: 120872, name: "Obsidian", house: "French Avenue", place: 2, when: { cue: "French" } },
-      { id: "x-riiffs-veloce", name: "Veloce", house: "Riiffs", place: 1, when: { cue: "Riiffs" } },
+      { id: "x-riiffs-veloce", name: "Veloce", house: "Riiffs", place: 1, when: { cue: "Riiff" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
       { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Riiffs" }, { t: "Veloce.", big: true, hl: HL.twist, cue: "Veloce", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Riiff" }, { t: "Veloce.", big: true, hl: HL.twist, cue: "Veloce", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-asr-like.jpg', dupes: 'screens/tw-asr-ui-like.png', scrollTo: 1654, all: { cue: 'see' }, card: { cue: 'ranked' },

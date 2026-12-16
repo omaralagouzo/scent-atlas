@@ -11,7 +11,7 @@ export const script: Record<string, string> = {
   white: "[curious, fast-paced] Byredo's founder built Blanche around the colour white, and made it with one person in mind.",
   origin: "[warm, fast-paced] In twenty twenty five, Byredo turned Blanche up: sparkling aldehydes, over warm musk.",
   cap: "[intrigued, fast-paced] And for the Absolu, the glossy black cap became one inspired by charred Japanese wood.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Maison Alhambra's Afterglow Snowlight. Number two: Bujairami's Too Damn Clean. And number one, the closest: Velixir's Ether.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Maison Alhambra's Afterglow Snowlight. Number two: Bujairami's Too Damn Clean. And number one: Velixir's Ether.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

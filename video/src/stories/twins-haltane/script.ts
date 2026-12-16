@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   horses: "[curious, fast-paced] Those rearing horses and the seventeen forty three on the bottle? A tribute to the Marly horses, carved for King Louis the Fifteenth.",
   origin: "[warm, fast-paced] Parfums de Marly made it in twenty twenty one: bergamot and lavender, a sweet praline heart, then dark oud.",
   trade: "[intrigued, fast-paced] And the house says oud once reached Europe's royal courts along the trade routes. Haltane hides it under praline.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Armaf's Feroce. Number two: French Avenue's Haydan. And number one, the most reached for: Al Haramain's Detour Eco, about twenty dollars, against around three hundred.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Armaf's Feroce. Number two: French Avenue's Haydan. And number one: Al Haramain's Detour Eco.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

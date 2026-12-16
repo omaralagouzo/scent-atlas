@@ -23,7 +23,7 @@ export const script: Record<string, string> = {
   origin: '[curious, fast-paced] Jacques Cavallier made it in twenty twenty four, with his daughter Camille: green galbanum, and ginger, like a sun inside it.',
   sun: "[intrigued, fast-paced] The idea came from the sunlight over Pharrell's first show in Paris. Louis Vuitton calls it a spray of sunlight in a bottle.",
   copper: '[intrigued, fast-paced] A year later came a copper bottle. Only thirty were made, five thousand euros each, and every mould was destroyed.',
-  favs: "[excited, fast-paced] So which twins get closest? Number three: Bujairami's Very Demure. Number two: Dua's Sunlight Lovers. And number one, with the name to match: Montagne's Lovers.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Bujairami's Very Demure. Number two: Dua's Sunlight Lovers. And number one: Montagne's Lovers.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

@@ -65,14 +65,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-yom-layl-perfume-bar-lucy', name: 'Lucy', house: 'Yom & Layl', place: 3, when: { cue: 'Lucy' } },
-      { id: 'x-bujairami-velvet-vice', name: 'Velvet Vice', house: 'Bujairami', place: 2, when: { cue: 'Velvet' } },
-      { id: 'x-alt-fragrances-spirits', name: 'Spirits', house: 'ALT. Fragrances', place: 1, when: { cue: 'Spirits' } },
+      { id: 'x-yom-layl-perfume-bar-lucy', name: "Lucy", house: 'Yom & Layl', place: 3, when: { cue: "Lucy" } },
+      { id: 'x-bujairami-velvet-vice', name: "Velvet Vice", house: 'Bujairami', place: 2, when: { cue: "Bujairami" } },
+      { id: 'x-alt-fragrances-spirits', name: "Spirits", house: 'ALT. Fragrances', place: 1, when: { cue: "Spirits" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 66, gap: 16 },
     lines: [
-      { segs: [{ t: 'Number two', cue: 'two' }, { t: 'purple, too.', big: true, hl: HL.twist, cue: 'purple', br: true }], size: 160 },
-      { segs: [{ t: 'Number one', cue: 'UK' }, { t: 'the UK press pick.', big: true, hl: HL.gold, cue: 'press', br: true }], size: 130 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Spirits" }, { t: "Spirits.", big: true, hl: HL.twist, cue: "Spirits", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-el-like.jpg', dupes: 'screens/tw-el-ui-like.png', scrollTo: 1517, all: { cue: 'see' }, card: { cue: 'ranked' },

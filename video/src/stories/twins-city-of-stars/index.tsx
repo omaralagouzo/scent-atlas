@@ -69,14 +69,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 124584, name: 'Houdini', house: 'Bujairami', place: 3, when: { cue: 'Bujairami' } },
-      { id: 'x-khadlaj-perfumes-onyx-galaxy', name: 'Onyx Galaxy', house: 'Khadlaj', place: 2, when: { cue: 'Khadlaj' } },
-      { id: 127608, name: 'Asteria', house: 'Velixir', place: 1, when: { cue: 'Velixir' } },
+      { id: 124584, name: "Houdini", house: 'Bujairami', place: 3, when: { cue: "Bujairami" } },
+      { id: 'x-khadlaj-perfumes-onyx-galaxy', name: "Onyx Galaxy", house: 'Khadlaj', place: 2, when: { cue: "Khadlaj" } },
+      { id: 127608, name: "Asteria", house: 'Velixir', place: 1, when: { cue: "Velixir" } },
     ],
     rest: { ids: (data as unknown as TwinsData).twin_list.map((t) => t.id).filter((id) => !PODIUM.includes(id) && !HIDDEN.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Closest to', cue: 'closest' }, { t: 'the original.', big: true, hl: HL.twist, cue: 'original', br: true }], size: 160 },
-      { segs: [{ t: 'Number one:', cue: 'Velixir' }, { t: 'Asteria.', big: true, hl: HL.twist, cue: 'Asteria', br: true }], size: 170 },
+      { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Velixir" }, { t: "Asteria.", big: true, hl: HL.twist, cue: "Asteria", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-cos-like.jpg', dupes: 'screens/tw-cos-ui-like.png', scrollTo: 1517, all: { cue: 'see' }, card: { cue: 'ranked' },

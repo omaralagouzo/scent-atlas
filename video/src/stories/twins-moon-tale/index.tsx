@@ -66,14 +66,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-bujairami-moon-splash', name: 'Moon Splash', house: 'Bujairami', place: 3, when: { cue: 'Bujairami' } },
-      { id: 'x-alt-fragrances-lunar-story', name: 'Lunar Story', house: 'ALT. Fragrances', place: 2, when: { cue: 'Lunar' } },
-      { id: 'x-velixir-mt', name: "Velixir's version", house: 'Velixir', place: 1, when: { cue: 'Velixir' } },
+      { id: 'x-bujairami-moon-splash', name: "Moon Splash", house: 'Bujairami', place: 3, when: { cue: "Bujairami" } },
+      { id: 'x-alt-fragrances-lunar-story', name: "Lunar Story", house: 'ALT. Fragrances', place: 2, when: { cue: "Lunar" } },
+      { id: 'x-velixir-mt', name: "Selene", house: 'Velixir', place: 1, when: { cue: "Velixir" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 64, gap: 16 },
     lines: [
-      { segs: [{ t: 'The twins that', cue: 'Number' }, { t: 'get closest.', big: true, hl: HL.twist, cue: 'three', br: true }], size: 150 },
-      { segs: [{ t: 'Number one: a side by side near', cue: 'side' }, { t: '400K views.', big: true, hl: HL.num, cue: 'thousand', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Velixir" }, { t: "Selene.", big: true, hl: HL.twist, cue: "Selene", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-mt-like.jpg', dupes: 'screens/tw-mt-ui-like.png', scrollTo: 1264, all: { cue: 'see' }, card: { cue: 'ranked' },

@@ -66,15 +66,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 127580, name: 'Prestige Ruby', house: 'Al Majed Oud', place: 3, when: { cue: 'Al' } },
-      { id: 85087, name: 'Musamam White Intense', house: 'Lattafa', place: 2, when: { cue: 'Lattafa' } },
-      { id: 104042, name: 'Noble', house: 'Orientica', place: 1, when: { cue: 'Orientica' } },
+      { id: 127580, name: "Prestige Ruby", house: 'Al Majed Oud', place: 3, when: { cue: "Al" } },
+      { id: 85087, name: "Musamam White Intense", house: 'Lattafa', place: 2, when: { cue: "Lattafa" } },
+      { id: 104042, name: "Noble", house: 'Orientica', place: 1, when: { cue: "Orientica" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 66, gap: 18 },
     lines: [
-      { segs: [{ t: 'So loved, it got', cue: 'loved' }, { t: 'its own twin.', big: true, hl: HL.twist, cue: 'twin', br: true }], size: 150 },
-      { segs: [{ t: 'More ratings than', cue: 'ratings' }, { t: 'the original.', big: true, hl: HL.num, cue: 'original', br: true }], size: 150 },
-      { segs: [{ t: "TikTok's", cue: 'TikTok' }, { t: 'best dupe so far.', big: true, hl: HL.twist, cue: 'best', br: true }], size: 140 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Orientica" }, { t: "Noble.", big: true, hl: HL.twist, cue: "Noble", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-st-like.jpg', dupes: 'screens/tw-st-ui-like.png', scrollTo: 1170, all: { cue: 'see' }, card: { cue: 'ranked' },

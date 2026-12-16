@@ -17,7 +17,7 @@ export const script: Record<string, string> = {
   diaries: "[curious, fast-paced] Byredo's founder built it from his father's diaries: fifteen years in Africa, crossing the continent by freight ship.",
   origin: "[warm, fast-paced] Jérôme Epinette made it in two thousand nine: bergamot and African marigold, over smooth vetiver.",
   marigold: "[intrigued, fast-paced] That marigold is its sunny signature. Byredo calls it a bloom of warmth and joy.",
-  favs: "[excited, fast-paced] And its stronger version, the Absolu, has twins of its own. So which of those do people reach for most? By ratings, number three: Bujairami's Too Damn Good. Number two: Maison Asrar's Belgravia. And number one, the most rated: Khadlaj's Karus Gold.",
+  favs: "[excited, fast-paced] And its stronger version, the Absolu, has twins of its own. So which of those do people reach for most, by ratings? Number three: Bujairami's Too Damn Good. Number two: Maison Asrar's Belgravia. And number one: Khadlaj's Karus Gold.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

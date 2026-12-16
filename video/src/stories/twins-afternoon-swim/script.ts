@@ -20,7 +20,7 @@ export const script: Record<string, string> = {
   origin: '[curious, fast-paced] Jacques Cavallier made it in twenty nineteen: orange, mandarin and bergamot, over ginger and ambergris.',
   colognes: "[intrigued, fast-paced] And he gave it a new name: a Cologne Perfume. Fresh like a cologne, but made to last.",
   wave: "[curious, fast-paced] Its box is a painting of waves by Alex Israel. And this year, it rode in a tiny surf wagon: only sixty six made, at eleven thousand seven hundred dollars.",
-  favs: "[excited, fast-paced] So which twins get closest? Number three: Rayhaan's Adonis Icarus. Number two: Velixir's own version. And number one, with a video past a million views: Maison Alhambra's Jean Lowe Azure.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Rayhaan's Adonis Icarus. Number two: Velixir's Poseidon. And number one: Maison Alhambra's Jean Lowe Azure.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

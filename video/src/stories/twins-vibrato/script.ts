@@ -11,7 +11,7 @@ export const script: Record<string, string> = {
   sigh: "[curious, fast-paced] Sospiro is Italian for a sigh, and every bottle is named in the language of music.",
   origin: "[warm, fast-paced] Christian Provenzano made it in twenty twenty two: sparkling grapefruit, over spicy ginger.",
   hit: "[intrigued, fast-paced] Its perfumer has more than fifty years at the bench. And Sospiro calls Vibrato its viral hit.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bujairami's Vibration. Number two: Rasasi's Hawas Highness. And number one, the closest: Maison Asrar's Regent, about forty five dollars, against around three hundred and twenty five.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bujairami's Vibration. Number two: Rasasi's Hawas Highness. And number one: Maison Asrar's Regent.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

@@ -67,14 +67,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 114211, name: 'Adonis Icarus', house: 'Rayhaan', place: 3, when: { cue: 'Rayhaan' } },
-      { id: VELIXIR, name: "Velixir's version", house: 'Velixir', place: 2, when: { cue: 'Velixir' } },
-      { id: 100480, name: 'Jean Lowe Azure', house: 'Maison Alhambra', place: 1, when: { cue: 'Maison' } },
+      { id: 114211, name: "Adonis Icarus", house: 'Rayhaan', place: 3, when: { cue: "Rayhaan" } },
+      { id: VELIXIR, name: "Poseidon", house: 'Velixir', place: 2, when: { cue: "Velixir" } },
+      { id: 100480, name: "Jean Lowe Azure", house: 'Maison Alhambra', place: 1, when: { cue: "Maison" } },
     ],
     rest: { ids: (data as TwinsData).twin_list.map((t) => t.id).filter((id) => !PODIUM.includes(id)), when: { cue: 'which', offset: 6 }, h: 60, gap: 14 },
     lines: [
-      { segs: [{ t: 'The twins that', cue: 'which' }, { t: 'get closest.', big: true, hl: HL.twist, cue: 'closest', br: true }], size: 150 },
-      { segs: [{ t: 'Number one: a video past', cue: 'video' }, { t: 'a million views.', big: true, hl: HL.num, cue: 'million', br: true }], size: 120 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Maison" }, { t: "Jean Lowe Azure.", big: true, hl: HL.twist, cue: "Jean", br: true }], size: 140 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-aswim-like.jpg', dupes: 'screens/tw-aswim-ui-like.png', scrollTo: 1279, all: { cue: 'see' }, card: { cue: 'ranked' },

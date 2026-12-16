@@ -58,14 +58,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 92860, name: 'Violet Sandalwood', house: 'Sand + Fog', place: 3, when: { cue: 'Sand' } },
-      { id: 83875, name: 'Wednesday', house: 'Zara', place: 2, when: { cue: 'Zara' } },
-      { id: 92983, name: 'Desert Glass', house: 'Oakcha', place: 1, when: { cue: 'Oakcha' } },
+      { id: 92860, name: "Violet Sandalwood", house: 'Sand + Fog', place: 3, when: { cue: "Sand" } },
+      { id: 83875, name: "Wednesday", house: 'Zara', place: 2, when: { cue: "Zara" } },
+      { id: 92983, name: "Desert Glass", house: 'Oakcha', place: 1, when: { cue: "Oakcha" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number three:', cue: 'Sand' }, { t: 'Sand + Fog.', big: true, hl: HL.twist, cue: 'Sand', br: true }], size: 160 },
-      { segs: [{ t: 'Number one:', cue: 'Oakcha' }, { t: '$45 vs $235.', big: true, hl: HL.num, cue: 'against', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Oakcha" }, { t: "Desert Glass.", big: true, hl: HL.twist, cue: "Desert", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-moj-like.jpg', dupes: 'screens/tw-moj-ui-like.png', scrollTo: 1459, all: { cue: 'see' }, card: { cue: 'ranked' },

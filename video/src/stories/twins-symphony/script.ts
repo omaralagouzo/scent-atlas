@@ -22,7 +22,7 @@ export const script: Record<string, string> = {
   oh: "[intrigued, fast-paced] His brief: when you look at it, you say, Oh! And when you smell it, you say, Ah!",
   origin: '[curious, fast-paced] Jacques Cavallier threw out the usual pyramid, and kept three notes: grapefruit, ginger and bergamot.',
   murano: '[intrigued, fast-paced] Then in twenty twenty two, the flower came in hand blown Murano glass. Fifty bottles, five thousand euros each.',
-  favs: "[excited, fast-paced] So which twins get closest? Number three: Bujairami's Psycho. Number two: Reflection, by the Indonesian brand Mykonos. And number one, with a video past a million views: Khadlaj's Island Dreams.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Bujairami's Psycho. Number two: Reflection, by Mykonos. And number one: Khadlaj's Island Dreams.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

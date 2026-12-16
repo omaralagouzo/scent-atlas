@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   puppet: "[curious, fast-paced] It's named after Hacivat, the polished gentleman of Turkish shadow theatre: a painted puppet, lit behind a screen.",
   origin: "[warm, fast-paced] Jorge Lee made it in twenty seventeen: juicy pineapple, over dry, mossy oakmoss.",
   mark: "[intrigued, fast-paced] Nishane means a mark. Two friends met at a birthday party in twenty ten, and dreamed up Istanbul's first niche perfume house.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Afnan's Supremacy Not Only Intense. Number two: Ibraheem Al Qurashi's Cullinan Diamond Iris. And number one, the closest: Mykonos' Inferno.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Afnan's Supremacy Not Only Intense. Number two: Ibraheem Al Qurashi's Cullinan Diamond Iris. And number one: Mykonos' Inferno.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

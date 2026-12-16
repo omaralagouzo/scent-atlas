@@ -59,14 +59,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 86018, name: 'Desert Reflection', house: 'Dua', place: 3, when: { cue: 'Dua' } },
-      { id: 'x-paris-corner-killer-oud-killer-oud-revolution', name: 'Killer Oud Revolution', house: 'Paris Corner', place: 2, when: { cue: 'Paris' } },
-      { id: 86143, name: 'Shiyaaka Silver', house: 'Khadlaj', place: 1, when: { cue: 'Khadlaj' } },
+      { id: 86018, name: "Desert Reflection", house: 'Dua', place: 3, when: { cue: "Dua" } },
+      { id: 'x-paris-corner-killer-oud-killer-oud-revolution', name: "Killer Oud Revolution", house: 'Paris Corner', place: 2, when: { cue: "Pari" } },
+      { id: 86143, name: "Shiyaaka Silver", house: 'Khadlaj', place: 1, when: { cue: "Khadlaj" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number three:', cue: 'Dua' }, { t: 'Dua.', big: true, hl: HL.twist, cue: 'Dua', br: true }], size: 170 },
-      { segs: [{ t: 'Number one:', cue: 'Khadlaj' }, { t: '£15 vs ~$400.', big: true, hl: HL.num, cue: 'against', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Khadlaj" }, { t: "Shiyaaka Silver.", big: true, hl: HL.twist, cue: "Shiyaaka", br: true }], size: 140 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-ref-like.jpg', dupes: 'screens/tw-ref-ui-like.png', scrollTo: 1444, all: { cue: 'see' }, card: { cue: 'ranked' },

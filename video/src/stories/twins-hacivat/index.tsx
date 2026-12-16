@@ -58,12 +58,12 @@ export const beats = twinsBeats({
   favs: { picks: [
       { id: 68271, name: "Supremacy Not Only Intense", house: "Afnan", place: 3, when: { cue: "Afnan" } },
       { id: 100547, name: "Cullinan Diamond Iris", house: "Ibraheem Al Qurashi", place: 2, when: { cue: "Ibraheem" } },
-      { id: 139841, name: "Inferno", house: "Mykonos", place: 1, when: { cue: "Mykonos" } },
+      { id: 139841, name: "Inferno", house: "Mykonos", place: 1, when: { cue: "Mykono" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
       { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Mykonos" }, { t: "Inferno.", big: true, hl: HL.twist, cue: "Inferno", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Mykono" }, { t: "Inferno.", big: true, hl: HL.twist, cue: "Inferno", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-hac-like.jpg', dupes: 'screens/tw-hac-ui-like.png', scrollTo: 1449, all: { cue: 'see' }, card: { cue: 'ranked' },

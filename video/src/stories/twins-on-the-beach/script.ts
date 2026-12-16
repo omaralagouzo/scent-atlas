@@ -18,7 +18,7 @@ export const script: Record<string, string> = {
   sun: "[curious, fast-paced] In Louis Vuitton's own film, a hand grabs the setting sun, and it turns into this bottle.",
   origin: '[intrigued, fast-paced] Jacques Cavallier built it on yuzu from Japan, with neroli, rosemary and thyme: a sunny day on the sand.',
   sunset: '[curious, fast-paced] And that sunset on the glass? It was painted by Los Angeles artist Alex Israel.',
-  favs: "[excited, fast-paced] Number three: ASTEN's By The Seashore, from a line called Luxe Vision. Yes: L, V. Number two: Dua's Beach Vibes, out just three months after the original. And number one: Volare's Santorini Beaches, from a TikTok with one and a half million views.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: ASTEN's By The Seashore. Number two: Dua's Beach Vibes. And number one: Volare's Santorini Beaches.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

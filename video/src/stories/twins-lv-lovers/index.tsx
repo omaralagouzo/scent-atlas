@@ -65,14 +65,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-bujairami-very-demure', name: 'Very Demure', house: 'Bujairami', place: 3, when: { cue: 'Bujairami' } },
-      { id: 141816, name: 'Sunlight Lovers', house: 'The Dua Brand', place: 2, when: { cue: 'Dua' } },
-      { id: 'x-montagne-parfums-luvrs', name: 'LUVRS', house: 'Montagne Parfums', place: 1, when: { cue: 'Montagne' } },
+      { id: 'x-bujairami-very-demure', name: "Very Demure", house: 'Bujairami', place: 3, when: { cue: "Bujairami" } },
+      { id: 141816, name: "Sunlight Lovers", house: 'The Dua Brand', place: 2, when: { cue: "Dua" } },
+      { id: 'x-montagne-parfums-luvrs', name: "Lovers", house: 'Montagne Parfums', place: 1, when: { cue: "Montagne" } },
     ],
     rest: { ids: [107101, 'x-ca-perfume-polished-grove', 'x-alexandria-fragrances-mi-amor', 'x-alt-fragrances-haters', 'x-velixir-velixir'], when: { cue: 'which', offset: 6 } },
     lines: [
-      { segs: [{ t: 'The twins that', cue: 'which' }, { t: 'get closest.', big: true, hl: HL.twist, cue: 'closest', br: true }], size: 150 },
-      { segs: [{ t: 'Number one:', cue: 'name' }, { t: 'LUVRS.', big: true, hl: HL.citrus, cue: 'Montagne', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Montagne" }, { t: "Lovers.", big: true, hl: HL.twist, cue: "Lovers", nth: 2, br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/lv-lovers-like.jpg', dupes: 'screens/lv-lovers-ui-like.png', scrollTo: 1452, all: { cue: 'see' }, card: { cue: 'ranked' },

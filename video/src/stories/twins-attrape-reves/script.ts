@@ -20,7 +20,7 @@ export const script: Record<string, string> = {
   origin: '[curious, fast-paced] Jacques Cavallier made it in twenty eighteen: lychee and peony, over a surprise.',
   cocoa: "[intrigued, fast-paced] Raw cocoa. Chocolate, in a luxury floral. In his words, ingredients with no reason to live together.",
   film: "[curious, fast-paced] And its campaign was Louis Vuitton's first ever perfume film, directed by Sam Mendes, the man behind Skyfall.",
-  favs: "[excited, fast-paced] So which twins get closest? Number three: Dossier's Woody Lychee. Number two: Qawafi's Voyage Nova, the TikTok Shop hit. And number one, with a side-by-side near four hundred thousand views: Rayhaan's Divine.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Dossier's Woody Lychee. Number two: Qawafi's Voyage Nova. And number one: Rayhaan's Divine.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

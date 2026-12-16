@@ -58,13 +58,12 @@ export const beats = twinsBeats({
   favs: { picks: [
       { id: 95174, name: "Fierte", house: "French Avenue", place: 3, when: { cue: "French" } },
       { id: "x-bujairami-loose-ends-extrait", name: "Loose Ends", house: "Bujairami", place: 2, when: { cue: "Bujairami" } },
-      { id: 99060, name: "Rifaaqat", house: "Paris Corner", place: 1, when: { cue: "Paris" } },
+      { id: 99060, name: "Rifaaqat", house: "Paris Corner", place: 1, when: { cue: "Pari" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
       { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Paris" }, { t: "Rifaaqat.", big: true, hl: HL.twist, cue: "Rifaaqat", br: true }], size: 160 },
-      { segs: [{ t: "~$25 vs ~$240.", big: true, hl: HL.num, cue: "against" }], size: 150 },
+      { segs: [{ t: "Number one:", cue: "Pari" }, { t: "Rifaaqat.", big: true, hl: HL.twist, cue: "Rifaaqat", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-bcat-like.jpg', dupes: 'screens/tw-bcat-ui-like.png', scrollTo: 1479, all: { cue: 'see' }, card: { cue: 'ranked' },

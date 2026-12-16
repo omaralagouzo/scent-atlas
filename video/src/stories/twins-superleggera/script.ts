@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   light: "[curious, fast-paced] Superleggera is Italian for super light, a name borrowed from featherweight race cars.",
   origin: "[warm, fast-paced] Olivier Polge made it in twenty twenty four: bright grapefruit, over bold musk.",
   son: "[intrigued, fast-paced] His father Jacques made Allure Homme Sport in two thousand four. Twenty years later, the son made it lighter.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Dua's His Aspiration. Number two: Montagne's Alcantara Supreme. And number one, the most reached for: Velixir's Ares.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Dua's His Aspiration. Number two: Montagne's Alcantara Supreme. And number one: Velixir's Ares.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

@@ -23,7 +23,7 @@ export const script: Record<string, string> = {
   origin: '[intrigued, fast-paced] Jacques Cavallier says it took him five years, and over a hundred tries. His final judge? His wife.',
   roses: '[intrigued, fast-paced] Inside: two roses, and lily of the valley, a flower that gives no oil, captured with a new process from Grasse.',
   fast: '[intrigued, fast-paced] Five years to make it. The twins took months.',
-  favs: "[excited, fast-paced] Number three: Lucy, by Yom and Layl. Number two: Bujairami's Velvet Vice, with a purple bottle of its own. And number one, the UK press pick: Spirits, by ALT. Fragrances.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Lucy, by Yom and Layl. Number two: Bujairami's Velvet Vice. And number one: Spirits, by ALT. Fragrances.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

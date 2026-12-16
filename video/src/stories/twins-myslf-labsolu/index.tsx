@@ -57,12 +57,12 @@ export const beats = twinsBeats({
   favs: { picks: [
       { id: 112207, name: "Nitro Elixir", house: "Dumont", place: 3, when: { cue: "Dumont" } },
       { id: 132362, name: "Modhesh Noble", house: "Zimaya", place: 2, when: { cue: "Zimaya" } },
-      { id: 139182, name: "Conquer", house: "Mykonos", place: 1, when: { cue: "Mykonos" } },
+      { id: 139182, name: "Conquer", house: "Mykonos", place: 1, when: { cue: "Mykono" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
       { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Mykonos" }, { t: "Conquer.", big: true, hl: HL.twist, cue: "Conquer", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Mykono" }, { t: "Conquer.", big: true, hl: HL.twist, cue: "Conquer", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-msa-like.jpg', dupes: 'screens/tw-msa-ui-like.png', scrollTo: 1464, all: { cue: 'see' }, card: { cue: 'ranked' },

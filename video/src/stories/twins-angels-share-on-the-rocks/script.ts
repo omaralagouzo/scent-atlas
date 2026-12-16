@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   ice: "[curious, fast-paced] Kilian Hennessy's father and grandfather drank their cognac neat. He drinks his on ice, so he bottled that.",
   origin: "[warm, fast-paced] Benoist Lapouza made it in twenty twenty five: cognac, poured over ice-cold bitter orange.",
   frost: "[intrigued, fast-paced] And the bottle is frosted, like a glass of cognac on the rocks.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bidaya's On the Rocks. Number two: French Avenue's Obsidian. And number one, the closest: Riiffs' Veloce.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bidaya's On the Rocks. Number two: French Avenue's Obsidian. And number one: Riiffs' Veloce.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

@@ -15,7 +15,7 @@ export const script: Record<string, string> = {
   pear: '[warm, fast-paced] He drew it from the wild flower fields around his workshop in Grasse. Its soul is Egyptian jasmine, opened by a crisp pear.',
   sea: "[intrigued, fast-paced] And there's a sea note hidden next to the pear: a modern molecule that smells of water.",
   notes: '[warm, fast-paced] Pear on top, jasmine and narcissus at the heart, and moss and patchouli at the base.',
-  twins: "[curious, fast-paced] Four houses have copied it: Bujairami, Riffs, Nu Scent, and Velixir's version. Bujairami even called theirs Heart Beat.",
+  twins: "[curious, fast-paced] Four houses have copied it: Bujairami, Riffs, Nu Scent, and Velixir's Artemis. Bujairami even called theirs Heart Beat.",
   payoff: "[intrigued, fast-paced] Into a field of flowers. For one film, the Louvre's oldest courtyard became a meadow of white blossoms, like the jasmine at the heart of the perfume.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see its notes, and what smells closest.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the perfume that makes your heart beat faster.',

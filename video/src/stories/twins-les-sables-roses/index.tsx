@@ -60,14 +60,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-zara-n04-fashionably-london', name: 'Fashionably London', house: 'Zara', place: 3, when: { cue: 'Zara' } },
-      { id: 'x-emir-lueur-d-espoir-arena-arena-intense', name: "Lueur d'Espoir Arena", house: 'Emir', place: 2, when: { cue: 'Emir' } },
-      { id: 'x-bujairami-breathless', name: 'Breathless', house: 'Bujairami', place: 1, when: { cue: 'Bujairami' } },
+      { id: 'x-zara-n04-fashionably-london', name: "Fashionably London", house: 'Zara', place: 3, when: { cue: "Zara" } },
+      { id: 'x-emir-lueur-d-espoir-arena-arena-intense', name: "Arena", house: 'Emir', place: 2, when: { cue: "Emir" } },
+      { id: 'x-bujairami-breathless', name: "Breathless", house: 'Bujairami', place: 1, when: { cue: "Bujairami" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number three:', cue: 'Zara' }, { t: 'Zara.', big: true, hl: HL.twist, cue: 'Zara', br: true }], size: 170 },
-      { segs: [{ t: 'Number one:', cue: 'Bujairami' }, { t: '$40 vs ~$400.', big: true, hl: HL.num, cue: 'forty', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Bujairami" }, { t: "Breathless.", big: true, hl: HL.twist, cue: "Breathless", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-lsr-like.jpg', dupes: 'screens/tw-lsr-ui-like.png', scrollTo: 1249, all: { cue: 'see' }, card: { cue: 'ranked' },

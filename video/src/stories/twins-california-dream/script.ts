@@ -20,7 +20,7 @@ export const script: Record<string, string> = {
   drive: "[curious, fast-paced] In Louis Vuitton's own film, it rides the hood of a car through Los Angeles, at sunset.",
   origin: '[intrigued, fast-paced] Jacques Cavallier calls LA his second home. So he bottled a Malibu sunset: mandarin, pear and ambrette.',
   box: '[curious, fast-paced] And the box? A sunset by Los Angeles artist Alex Israel: the first time Louis Vuitton brought its artists into perfume.',
-  favs: "[excited, fast-paced] Number three: Bujairami's Ocean Eyes, a regular in TikTok's dupe wars. Number two: Volare's Moroccan Dream, about forty five dollars, against nearly three hundred. And number one: Velixir's version, from a side-by-side with a quarter of a million views.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Bujairami's Ocean Eyes. Number two: Volare's Moroccan Dream. And number one: Velixir's Persephone.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

@@ -14,7 +14,7 @@ export const script: Record<string, string> = {
   flower: "[curious, fast-paced] It's named after the ghost flower, a Mojave desert bloom with pale, almost see-through petals.",
   origin: "[warm, fast-paced] Jérôme Epinette made it in twenty fourteen: sapodilla fruit and violet, over soft sandalwood.",
   bees: "[intrigued, fast-paced] And the flower makes no nectar. Instead, markings that look like a bee lure real bees inside.",
-  favs: "[excited, fast-paced] Number three: Sand and Fog's Violet Sandalwood, about twenty dollars. Number two: Zara's Wednesday, about thirty dollars. And number one: Oakcha's Desert Glass, about forty five dollars, against two hundred and thirty five.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Sand and Fog's Violet Sandalwood. Number two: Zara's Wednesday. And number one: Oakcha's Desert Glass.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

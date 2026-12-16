@@ -17,7 +17,7 @@ export const script: Record<string, string> = {
   scented: '[intrigued, fast-paced] And ink already had a perfume: old ink makers mixed musk and herbs into their sticks.',
   daughter: '[warm, fast-paced] He made it with his daughter, the perfumer Camille Cavallier Belletrud.',
   notes: '[warm, fast-paced] Incense on top, sandalwood at the heart, and amber at the base.',
-  twins: "[curious, fast-paced] Five houses copied it before it even left China: Dua, Alexandria, Mod, Volare, and Velixir's version.",
+  twins: "[curious, fast-paced] Five houses copied it before it even left China: Dua, Alexandria, Mod, Volare, and Velixir's Nyx.",
   payoff: '[intrigued, fast-paced] Water. In Shanghai, people write poems on the pavement with a brush dipped in plain water, and they vanish as it dries. He made the ink mark that stays.',
   app: '[warm, fast-paced] Open it in Scent Atlas, and see its notes, and what smells closest.',
   cta: "[friendly, fast-paced] Follow for the next one. And comment the strangest thing you'd want a perfume to smell like.",

@@ -19,7 +19,7 @@ export const script: Record<string, string> = {
   name: "[curious, fast-paced] In Chinese, its name means tea waterfall. It's Louis Vuitton's tribute to the tea ceremony.",
   origin: '[intrigued, fast-paced] Jacques Cavallier and his daughter built it on lemongrass, magnolia and rose, drying down to tea and honey.',
   storm: '[intrigued, fast-paced] Then it went worldwide, under a new name: Tea Storm. Same juice, same bottle, new label.',
-  favs: "[excited, fast-paced] Number three: Bujairami's Tea Splash. Number two: Volare's Rain Treasure, which even copies the pink cap. And number one, the one a reviewer said saved him a trip to China: Velixir's own version.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Bujairami's Tea Splash. Number two: Volare's Rain Treasure. And number one: Velixir's Harmonia.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

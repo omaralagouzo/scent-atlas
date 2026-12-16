@@ -20,7 +20,7 @@ export const script: Record<string, string> = {
   bottle: '[curious, fast-paced] Its bottle is half Louis Vuitton flask, half Chinese snuff bottle.',
   origin: '[intrigued, fast-paced] Jacques Cavallier made it with his daughter, Camille: raspberry, over peony and jasmine.',
   first: '[intrigued, fast-paced] And the twins went global first. Some were on sale eight months before Louis Vuitton took it worldwide.',
-  favs: "[excited, fast-paced] Number three: Bujairami's Moon Splash. Number two: Lunar Story, by ALT. Fragrances. And number one, with a side by side near four hundred thousand views: Velixir's own version.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Bujairami's Moon Splash. Number two: Lunar Story, by ALT. Fragrances. And number one: Velixir's Selene.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

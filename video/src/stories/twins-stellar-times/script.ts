@@ -22,7 +22,7 @@ export const script: Record<string, string> = {
   origin: '[intrigued, fast-paced] Then Jacques Cavallier gave it just three notes: orange blossom, white amber and Peru balsam.',
   ambers: '[curious, fast-paced] Two ambers in one, he says: the ambergris that floats in the oceans, and a classic amber, all vanilla and resin.',
   price: '[intrigued, fast-paced] At launch, one bottle cost five hundred and thirty dollars. So people went looking for twins.',
-  favs: "[excited, fast-paced] Number three: Al Majed Oud's Prestige Ruby, so loved it got a twin of its own. Number two: Lattafa's Musamam White Intense, with more ratings than the original. And number one, the one TikTok calls the best dupe so far: Orientica's Noble.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Al Majed Oud's Prestige Ruby. Number two: Lattafa's Musamam White Intense. And number one: Orientica's Noble.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

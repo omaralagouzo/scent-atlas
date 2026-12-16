@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   horse: "[curious, fast-paced] See the gold horse on the bottle? They say Arabians Tonka was made as a tribute to the Arabian horse.",
   origin: "[warm, fast-paced] Montale made it in twenty nineteen: sweet tonka and brown sugar, over smoky oud.",
   metal: "[intrigued, fast-paced] And the bottle is aluminium, like the vats perfumers once rested their concentrates in. Montale says it keeps the light out.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Khadlaj's Karus Secret Musk. Number two: Maison Asrar's Hikaya. And number one, the closest: Riiffs' Momento, about forty dollars, against around one hundred and fifty.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Khadlaj's Karus Secret Musk. Number two: Maison Asrar's Hikaya. And number one: Riiffs' Momento.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

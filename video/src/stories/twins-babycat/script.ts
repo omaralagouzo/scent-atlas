@@ -11,7 +11,7 @@ export const script: Record<string, string> = {
   leopard: "[curious, fast-paced] It's named after Saint Laurent's leopard print. The house says it first appeared on a silk dress in nineteen sixty eight.",
   origin: "[warm, fast-paced] Dominique Ropion made it in twenty twenty two: raw Bourbon vanilla, with a leather edge.",
   leather: "[intrigued, fast-paced] And the perfumer went looking for the leather hidden inside vanilla, using a raw vanilla infusion made just for the house.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: French Avenue's Fierte. Number two: Bujairami's Loose Ends. And number one, the closest: Paris Corner's Rifaaqat, about twenty five dollars, against around two hundred and forty.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: French Avenue's Fierte. Number two: Bujairami's Loose Ends. And number one: Paris Corner's Rifaaqat.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

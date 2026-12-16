@@ -68,14 +68,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 142314, name: 'Woody Lychee', house: 'Dossier', place: 3, when: { cue: 'Dossier' } },
-      { id: 'x-qawafi-voyage-nova', name: 'Voyage Nova', house: 'Qawafi', place: 2, when: { cue: 'Qawafi' } },
-      { id: 123640, name: 'Divine', house: 'Rayhaan', place: 1, when: { cue: 'Rayhaan' } },
+      { id: 142314, name: "Woody Lychee", house: 'Dossier', place: 3, when: { cue: "Dossier" } },
+      { id: 'x-qawafi-voyage-nova', name: "Voyage Nova", house: 'Qawafi', place: 2, when: { cue: "Qawafi" } },
+      { id: 123640, name: "Divine", house: 'Rayhaan', place: 1, when: { cue: "Rayhaan" } },
     ],
     rest: { ids: (data as TwinsData).twin_list.map((t) => t.id).filter((id) => !PODIUM.includes(id)), when: { cue: 'which', offset: 6 }, h: 62, gap: 16 },
     lines: [
-      { segs: [{ t: 'The twins that', cue: 'which' }, { t: 'get closest.', big: true, hl: HL.twist, cue: 'closest', br: true }], size: 150 },
-      { segs: [{ t: 'Number one: a side-by-side at', cue: 'side' }, { t: '400K views.', big: true, hl: HL.num, cue: 'four', br: true }], size: 130 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Rayhaan" }, { t: "Divine.", big: true, hl: HL.twist, cue: "Divine", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-ar-like.jpg', dupes: 'screens/tw-ar-ui-like.png', scrollTo: 1438, all: { cue: 'see' }, card: { cue: 'ranked' },

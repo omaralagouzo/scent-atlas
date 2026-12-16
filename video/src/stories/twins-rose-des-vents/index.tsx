@@ -56,14 +56,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 113717, name: 'Champ De Rose', house: 'Fragrance World', place: 3, when: { cue: 'Champ' } },
-      { id: 117628, name: 'Compass Rose', house: 'Dua', place: 2, when: { cue: 'Dua' } },
-      { id: 110767, name: 'Rose of Dreams', house: 'Zimaya', place: 1, when: { cue: 'Zimaya' } },
+      { id: 113717, name: "Champ de Rose", house: 'Fragrance World', place: 3, when: { cue: "Fragrance" } },
+      { id: 117628, name: "Compass Rose", house: 'Dua', place: 2, when: { cue: "Dua" } },
+      { id: 110767, name: "Rose of Dreams", house: 'Zimaya', place: 1, when: { cue: "Zimaya" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 74, gap: 20 },
     lines: [
-      { segs: [{ t: 'Number one', cue: 'TikTok' }, { t: 'TikTok shares most.', big: true, hl: HL.twist, cue: 'shares', br: true }], size: 130 },
-      { segs: [{ t: 'About', cue: 'Twenty' }, { t: '$28 vs $350.', big: true, hl: HL.num, cue: 'Twenty', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Zimaya" }, { t: "Rose of Dreams.", big: true, hl: HL.twist, cue: "Rose", nth: 3, br: true }], size: 140 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-rdv-like.jpg', dupes: 'screens/tw-rdv-ui-like.png', scrollTo: 1502, all: { cue: 'see' }, card: { cue: 'ranked' },

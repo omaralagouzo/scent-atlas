@@ -14,7 +14,7 @@ export const script: Record<string, string> = {
   cap: "[curious, fast-paced] Look at the cap: it's shaped like the hilt of the khanjar, Oman's traditional dagger, and its national symbol.",
   origin: "[warm, fast-paced] Lucas Sieuzac made it in two thousand seven: neroli and iris, clean and bright.",
   rank: "[intrigued, fast-paced] Today, Parfumo's community ranks it the number six men's perfume on the whole site, from nearly seven thousand ratings.",
-  favs: "[excited, fast-paced] Number three: Dua's Desert Reflection, about forty dollars. Number two: Paris Corner's Killer Oud Revolution, about thirty dollars. And number one: Khadlaj's Shiyaaka Silver, about fifteen pounds, against nearly four hundred dollars.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Dua's Desert Reflection. Number two: Paris Corner's Killer Oud Revolution. And number one: Khadlaj's Shiyaaka Silver.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

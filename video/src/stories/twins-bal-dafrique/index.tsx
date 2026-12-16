@@ -62,15 +62,15 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 135313, name: 'Too Damn Good', house: 'Bujairami', place: 3, when: { cue: 'Bujairami' } },
-      { id: 138705, name: 'Belgravia', house: 'Maison Asrar', place: 2, when: { cue: 'Maison' } },
-      { id: 137097, name: 'Karus Gold', house: 'Khadlaj', place: 1, when: { cue: 'Khadlaj' } },
+      { id: 135313, name: "Too Damn Good", house: 'Bujairami', place: 3, when: { cue: "Bujairami" } },
+      { id: 138705, name: "Belgravia", house: 'Maison Asrar', place: 2, when: { cue: "Maison" } },
+      { id: 137097, name: "Karus Gold", house: 'Khadlaj', place: 1, when: { cue: "Khadlaj" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Its Absolu', cue: 'stronger' }, { t: 'has twins too.', big: true, hl: HL.citrus, cue: 'twins', br: true }], size: 150 },
-      { segs: [{ t: 'Absolu twins, most reached for,', cue: 'reach' }, { t: 'by ratings.', big: true, hl: HL.num, cue: 'ratings', br: true }], size: 160 },
-      { segs: [{ t: 'Number one:', cue: 'Khadlaj' }, { t: 'Karus Gold.', big: true, hl: HL.twist, cue: 'Karus', br: true }], size: 170 },
+      { segs: [{ t: "Its Absolu", cue: "stronger" }, { t: "has twins too.", big: true, hl: HL.citrus, cue: "twins", br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most, by ratings.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 150 },
+      { segs: [{ t: "Number one:", cue: "Khadlaj" }, { t: "Karus Gold.", big: true, hl: HL.twist, cue: "Karus", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-bal-like.jpg', dupes: 'screens/tw-bal-ui-like.png', scrollTo: 1459, all: { cue: 'see' }, card: { cue: 'ranked' },

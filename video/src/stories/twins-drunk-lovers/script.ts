@@ -11,7 +11,7 @@ export const script: Record<string, string> = {
   korea: "[curious, fast-paced] It comes from a Korean brand founded in twenty twenty two, and reportedly, Drunk Lovers is its best seller in America.",
   origin: "[warm, fast-paced] Hamid Merati-Kashani made it in twenty twenty three: brandy and red berries, over warm spice and amber.",
   layton: "[intrigued, fast-paced] And its perfumer also made one of the best known men's perfumes of all: Parfums de Marly's Layton.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bidaya's Blind Ecstasy. Number two: Arabiyat Prestige's Mahd Al Dhahab Extrait. And number one, the closest: Steffi's Wing Man.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bidaya's Blind Ecstasy. Number two: Arabiyat Prestige's Mahd Al Dhahab Extrait. And number one: Steffi's Wing Man.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

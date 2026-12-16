@@ -12,7 +12,7 @@ export const script: Record<string, string> = {
   first: "[curious, fast-paced] Mojave Ghost is Byredo's best seller in America. Ten years in, it became the very first Absolu.",
   origin: "[warm, fast-paced] In twenty twenty four, it kept the same sweet fruit, with an overdose of powdery violet.",
   cap: "[intrigued, fast-paced] Its new cap looks like burnt wood, from the founder's childhood in the forests of Canada and Sweden.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bujairami's Dead Serious. Number two: Rayhaan's Nava Sol. And number one, the closest: Velixir's Orpheus.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bujairami's Dead Serious. Number two: Rayhaan's Nava Sol. And number one: Velixir's Orpheus.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

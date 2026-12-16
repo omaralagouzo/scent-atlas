@@ -56,14 +56,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-bujairami-tea-splash', name: 'Tea Splash', house: 'Bujairami', place: 3, when: { cue: 'Bujairami' } },
-      { id: 'x-volare-rain-treasure', name: 'Rain Treasure', house: 'Volare', place: 2, when: { cue: 'Volare' } },
-      { id: 'x-velixir-rt', name: "Velixir's version", house: 'Velixir', place: 1, when: { cue: 'Velixir' } },
+      { id: 'x-bujairami-tea-splash', name: "Tea Splash", house: 'Bujairami', place: 3, when: { cue: "Bujairami" } },
+      { id: 'x-volare-rain-treasure', name: "Rain Treasure", house: 'Volare', place: 2, when: { cue: "Volare" } },
+      { id: 'x-velixir-rt', name: "Harmonia", house: 'Velixir', place: 1, when: { cue: "Velixir" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 60, gap: 14 },
     lines: [
-      { segs: [{ t: 'Number two', cue: 'two' }, { t: 'copies the pink cap.', big: true, hl: HL.rose, cue: 'pink', br: true }], size: 130 },
-      { segs: [{ t: 'Number one', cue: 'reviewer' }, { t: 'saved him a trip to China.', big: true, hl: HL.twist, cue: 'trip', br: true }], size: 110 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Velixir" }, { t: "Harmonia.", big: true, hl: HL.twist, cue: "Harmonia", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-rt-like.jpg', dupes: 'screens/tw-rt-ui-like.png', scrollTo: 1234, all: { cue: 'see' }, card: { cue: 'ranked' },

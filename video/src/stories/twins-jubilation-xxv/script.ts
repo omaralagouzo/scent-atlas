@@ -15,7 +15,7 @@ export const script: Record<string, string> = {
   incense: "[curious, fast-paced] Its heart is silver frankincense, once the most prized resin of southern Oman, with ambergris and myrrh.",
   origin: "[warm, fast-paced] Bertrand Duchaufour made it for Amouage's twenty fifth birthday, in two thousand seven: blackberry and honey over the resin.",
   forty: "[intrigued, fast-paced] Then, for the fortieth birthday, the same perfumer remade it at forty percent oil: Jubilation forty.",
-  favs: "[excited, fast-paced] Number three: Dua's Ecstasy. Number two: Milestone's Mouj Jubilee, about twenty five euros. And number one, the most rated: Alexandria's Golden Rush.",
+  favs: "[excited, fast-paced] So which twins do people reach for most, by ratings? Number three: Dua's Ecstasy. Number two: Milestone's Mouj Jubilee. And number one: Alexandria's Golden Rush.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

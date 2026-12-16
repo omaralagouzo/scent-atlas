@@ -59,14 +59,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 39643, name: 'Ecstasy', house: 'Dua', place: 3, when: { cue: 'Dua' } },
-      { id: 104777, name: 'Mouj Jubilee', house: 'Milestone', place: 2, when: { cue: 'Milestone' } },
-      { id: 47801, name: 'Golden Rush', house: 'Alexandria', place: 1, when: { cue: 'Alexandria' } },
+      { id: 39643, name: "Ecstasy", house: 'Dua', place: 3, when: { cue: "Dua" } },
+      { id: 104777, name: "Mouj Jubilee", house: 'Milestone', place: 2, when: { cue: "Milestone" } },
+      { id: 47801, name: "Golden Rush", house: 'Alexandria', place: 1, when: { cue: "Alexandria" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id) && id !== 'x-ca-perfume-blackberry-cathedral-n1051'), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number three:', cue: 'Dua' }, { t: 'Dua.', big: true, hl: HL.twist, cue: 'Dua', br: true }], size: 170 },
-      { segs: [{ t: 'Number one:', cue: 'Alexandria' }, { t: 'the most rated.', big: true, hl: HL.num, cue: 'most', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most, by ratings.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 150 },
+      { segs: [{ t: "Number one:", cue: "Alexandria" }, { t: "Golden Rush.", big: true, hl: HL.twist, cue: "Golden", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/frag-jub-like.jpg', dupes: 'screens/frag-jub-ui-like.png', scrollTo: 1775, all: { cue: 'see' }, card: { cue: 'ranked' },

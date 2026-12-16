@@ -20,7 +20,7 @@ export const script: Record<string, string> = {
   song: "[curious, fast-paced] It's named after a song: Nina Simone's I Put a Spell on You. And its face is Léa Seydoux, Bond's leading lady.",
   origin: '[intrigued, fast-paced] Jacques Cavallier built it on iris from Florence. He calls iris the ingredient of seduction.',
   west: '[intrigued, fast-paced] And for once, the big Gulf clone houses sat this one out. Its twins come from America, Britain and Australia.',
-  favs: "[excited, fast-paced] Number three: Tilsm, by Yom and Layl. Number two: Dua's Spellbind, the one YouTube put head to head. And number one: Spell Breaker, by ALT. Fragrances. Forty-nine dollars, against three hundred and sixty.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Tilsm, by Yom and Layl. Number two: Dua's Spellbind. And number one: Spell Breaker, by ALT. Fragrances.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

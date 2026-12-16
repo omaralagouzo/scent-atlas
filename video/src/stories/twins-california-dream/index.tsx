@@ -61,14 +61,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-bujairami-ocean-eyes', name: 'Ocean Eyes', house: 'Bujairami', place: 3, when: { cue: 'Bujairami' } },
-      { id: 'x-volare-moroccan-dream', name: 'Moroccan Dream', house: 'Volaré', place: 2, when: { cue: 'Volare' } },
-      { id: 127601, name: "Velixir's version", house: 'Velixir', place: 1, when: { cue: 'Velixir' } },
+      { id: 'x-bujairami-ocean-eyes', name: "Ocean Eyes", house: 'Bujairami', place: 3, when: { cue: "Bujairami" } },
+      { id: 'x-volare-moroccan-dream', name: "Moroccan Dream", house: 'Volaré', place: 2, when: { cue: "Volare" } },
+      { id: 127601, name: "Persephone", house: 'Velixir', place: 1, when: { cue: "Velixir" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number two:', cue: 'two' }, { t: '$45 vs ~$300.', big: true, hl: HL.num, cue: 'forty', br: true }], size: 150 },
-      { segs: [{ t: 'Number one:', cue: 'Velixir' }, { t: '250K views.', big: true, hl: HL.twist, cue: 'quarter', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Velixir" }, { t: "Persephone.", big: true, hl: HL.twist, cue: "Persephone", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-cd-like.jpg', dupes: 'screens/tw-cd-ui-like.png', scrollTo: 1249, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -77,5 +77,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: "Velixir's version, easily.", lines: ctaLines() },
+  cta: { ...ctaCues, text: "Persephone, easily.", lines: ctaLines() },
 })

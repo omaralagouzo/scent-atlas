@@ -13,7 +13,7 @@ export const script: Record<string, string> = {
   beast: "[curious, fast-paced] Fans call it the Blue Beast. On Parfumo, users rate how long it lasts nine point three out of ten.",
   origin: "[warm, fast-paced] Pierre Negrin made it in twenty twelve: smoky frankincense, with a twist of oregano.",
   chaos: "[intrigued, fast-paced] Amouage says it was inspired by chaos and disorder, with one moment of harmony hidden at its heart.",
-  favs: "[excited, fast-paced] Number three: Swiss Arabian's Shaghaf Oud Abyad, about twenty eight pounds. Number two: Afnan's Supremacy Incense, about fifty dollars. And number one: Ard Al Zaafaran's Midnight Oud, about fourteen pounds, against nearly four hundred dollars.",
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Swiss Arabian's Shaghaf Oud Abyad. Number two: Afnan's Supremacy Incense. And number one: Ard Al Zaafaran's Midnight Oud.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }
