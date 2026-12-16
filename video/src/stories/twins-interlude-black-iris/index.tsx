@@ -36,7 +36,7 @@ export const beats = twinsBeats({
     // beat: valley
     { id: 'valley', framed: true,
       shots: [
-        { src: I('peak-wadi-dawkah-frankincense-tree'), when: { at: 0 }, zoom: [1.0, 1.06] },
+        { src: I('peak-wadi-dawkah-frankincense-trees'), when: { at: 0 }, zoom: [1.0, 1.06] },
         { src: I('original-alt'), when: { cue: "valley", offset: -3 }, zoom: [1.0, 1.06] },
       ],
       lines: [
