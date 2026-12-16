@@ -5,7 +5,7 @@ import { ArrowDown, ArrowUp, ArrowUpDown, Check, ChevronDown, GripVertical, Laye
 import { toast } from 'sonner'
 import type { ViewProps } from '@/App'
 import { api, errorText } from '@/lib/api'
-import { go, sync, openPerfume } from '@/lib/router'
+import { buildHash, go, sync, openPerfume } from '@/lib/router'
 import { authDialog, mine, useSession } from '@/lib/store'
 import { plural } from '@/lib/format'
 import { cn } from '@/lib/utils'
@@ -22,6 +22,7 @@ import { Segmented } from '@/components/segmented'
 import { LayeringIdeas } from '@/components/layer'
 import { DuelDialog, type DuelRequest } from '@/components/collection/duel'
 import { MoreMenu, Podium, RankRow, type Item, type ItemActions } from '@/components/collection/podium'
+import { ShareCollectionButton } from '@/components/share-collection'
 
 type Tab = 'board' | 'profile' | 'layering'
 type Show = '3' | '5' | '10' | 'all'
@@ -75,6 +76,10 @@ const reduceMotion = () => typeof window !== 'undefined' && window.matchMedia('(
 
 export default function CollectionView({ params }: ViewProps) {
   const { user, loaded } = useSession()
+  // #/collection is always the viewer's own, so its address carries the owner (?of=<username>): a copied link then
+  // names whose collection it is, and opens that person's profile (their shelf, for friends) for anyone else.
+  const of = params.get('of')
+  const theirs = !!of && loaded && (!user || user.username.toLowerCase() !== of.toLowerCase())
   const [tab, setTab] = useState<Tab>(TABS.some((t) => t.value === params.get('tab')) ? (params.get('tab') as Tab) : 'board')
   const [show, setShow] = useState<Show>(SHOW.some((s) => s.value === params.get('show')) ? (params.get('show') as Show) : 'all')
   const [editing, setEditing] = useState(false)
@@ -94,7 +99,13 @@ export default function CollectionView({ params }: ViewProps) {
       dead.current = true
     }
   }, [])
-  useEffect(() => sync('/collection', { tab: tab === 'board' ? '' : tab, show: show === 'all' ? '' : show }), [tab, show])
+  useEffect(() => {
+    if (theirs) location.replace(buildHash(`/u/${encodeURIComponent(of!)}`, { view: 'all' }))
+  }, [theirs, of])
+  useEffect(() => {
+    if (theirs) return
+    sync('/collection', { of: user?.username || of || '', tab: tab === 'board' ? '' : tab, show: show === 'all' ? '' : show })
+  }, [tab, show, theirs, user?.username]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const setData = (d: Data) => {
     dataRef.current = d
@@ -124,14 +135,14 @@ export default function CollectionView({ params }: ViewProps) {
   }, [apply])
 
   useEffect(() => {
-    if (!loaded) return
+    if (!loaded || theirs) return
     if (user) load()
     else {
       gen.current++
       dataRef.current = null
       setDataState(null)
     }
-  }, [loaded, user?.id, load])
+  }, [loaded, user?.id, load, theirs])
 
   function saveOrder(ids: number[], msg?: string | null) {
     const d = dataRef.current
@@ -248,6 +259,7 @@ export default function CollectionView({ params }: ViewProps) {
   // ---------------------------------------------------------------- frame
   const count = data?.items.length || 0
   const signedOut = loaded && !user
+  if (theirs || (of && !loaded)) return null // on the way to their profile
   return (
     <Page>
       <header className="mb-6">
@@ -256,6 +268,11 @@ export default function CollectionView({ params }: ViewProps) {
           {count > 0 && <span className="ml-2 align-middle font-mono text-lg font-normal text-muted-foreground">· {count}</span>}
         </h1>
         <p className="mt-1 text-[15px] text-muted-foreground">Everything you own, ranked your way, and what it says about your taste.</p>
+        {user && count > 0 && (
+          <div className="mt-3">
+            <ShareCollectionButton username={user.username} size="sm" />
+          </div>
+        )}
       </header>
 
       {signedOut ? (
