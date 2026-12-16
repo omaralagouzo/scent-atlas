@@ -1,25 +1,25 @@
 {
- "id": "frag-apogee",
- "title": "Apogée",
- "series": "frag-story",
- "episode": 18,
- "made": "2026-12-14",
- "story": "frag-apogee",
- "version": "v1",
- "video": "out/frag-apogee-v1.mp4",
- "cover": "out/covers/frag-apogee.jpg",
- "hook": "Apogée. Its star is lily of the valley. But that flower gives perfumers no oil at all. So what's actually inside?",
- "caption": "Apogée. Its star is lily of the valley. But that flower gives perfumers no oil at all. So what's actually inside?\n\nApogée is French for the highest point. And Louis Vuitton says its flower ascends to blissful heights. He made it as a tribute to Japan: an ikebana in a bottle, where every flower is in the right place. Around it, real jasmine and May rose from Grasse, and magnolia from China. And smoky guaiac wood, there to push the flowers up.\n\nLily of the valley, jasmine and magnolia at the heart, and guaiac wood and sandalwood at the base. Two houses have copied it: Bujairami, and CA Perfume.\n\nSo what's inside? Not one drop of lily of the valley. He rebuilt the flower, around real jasmine and rose. In his words: a rose that met jasmine. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the flower you'd want bottled next.",
- "tags": [
-  {
-   "handle": "@louisvuitton",
-   "who": "Louis Vuitton (the perfume and the press images)",
-   "required": true
-  }
- ],
- "comment_prompt": "Which flower would you want bottled next?",
- "extra": {
-  "notes": "Fragrance Story (LV run). Lily of the valley is a 'mute' flower, no oil or absolute exists (Quintessence; FragDNA); LV's own key notes say 'Lily-of-the-valley accord'. Tribute to Japan, ikebana, Grasse jasmine and May rose, guaiac 'to push the floral scents' (Cavallier, Buro 24/7). 'A rose that met jasmine' (Cavallier at LV's 2016 preview, via respirervoirtoucher). Twins: Bujairami Pinnacle, CA Perfume Muguet Silk."
- },
- "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+  "id": "frag-apogee",
+  "title": "Apogée",
+  "series": "frag-story",
+  "episode": 18,
+  "made": "2026-12-14",
+  "story": "frag-apogee",
+  "version": "v2",
+  "video": "out/frag-apogee-v2.mp4",
+  "cover": "out/covers/frag-apogee.jpg",
+  "hook": "Apogée. Its star is lily of the valley. But that flower gives perfumers no oil at all. So what's actually inside?",
+  "caption": "Apogée. Its star is lily of the valley. But that flower gives perfumers no oil at all. So what's actually inside?\n\nApogée is French for the highest point. And Louis Vuitton says its flower ascends to blissful heights. He made it as a tribute to Japan: an ikebana in a bottle, where every flower is in the right place. Around it, real jasmine and May rose from Grasse, and magnolia from China. And smoky guaiac wood, there to push the flowers up.\n\nLily of the valley, jasmine and magnolia at the heart, and guaiac wood and sandalwood at the base. Two houses have copied it: Bujairami, and CA Perfume.\n\nSo what's inside? Not one drop of lily of the valley. He rebuilt the flower, around real jasmine and rose. In his words: a rose that met jasmine. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the flower you'd want bottled next.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume and the press images)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which flower would you want bottled next?",
+  "extra": {
+    "notes": "Fragrance Story (LV run). Lily of the valley is a 'mute' flower, no oil or absolute exists (Quintessence; FragDNA); LV's own key notes say 'Lily-of-the-valley accord'. Tribute to Japan, ikebana, Grasse jasmine and May rose, guaiac 'to push the floral scents' (Cavallier, Buro 24/7). 'A rose that met jasmine' (Cavallier at LV's 2016 preview, via respirervoirtoucher). Twins: Bujairami Pinnacle, CA Perfume Muguet Silk. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
 }

@@ -1,25 +1,25 @@
 {
- "id": "twins-haltane",
- "title": "Parfums de Marly Haltane",
- "series": "most-copied",
- "episode": 64,
- "made": "2026-12-16",
- "story": "twins-haltane",
- "version": "v1",
- "video": "out/twins-haltane-v1.mp4",
- "cover": "out/covers/twins-haltane.jpg",
- "hook": "Fourteen perfumes, all trying to smell like this one praline and oud bottle.",
- "caption": "Fourteen perfumes, all trying to smell like this one praline and oud bottle. It's Haltane, by Parfums de Marly. Fourteen twins, from thirteen houses.\n\nThose rearing horses and the seventeen forty three on the bottle? A tribute to the Marly horses, carved for King Louis the Fifteenth. Parfums de Marly made it in twenty twenty one: bergamot and lavender, a sweet praline heart, then dark oud. And the house says oud once reached Europe's royal courts along the trade routes. Haltane hides it under praline.\n\nSo which twins do people reach for most? Number three: Armaf's Feroce. Number two: French Avenue's Haydan. And number one, the most reached for: Al Haramain's Detour Eco, about twenty dollars, against around three hundred. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@parfumsdemarly_paris",
-   "who": "Parfums (the perfume and the press images); handle to check on their site",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 14 twins, 13 houses: Afnan Supremacy in Oud (UAE); Al Haramain Perfumes Haramain Detour Eco (UAE); French Avenue Sultry Woods (UAE); French Avenue An Equestrian Series Haydan (UAE); Armaf The Lion's Club Feroce (UAE); The Dua Brand Sweet Exclusivity (USA); Fragrance World Hartnell (UAE); Montagne Parfums Noble Oud (USA); Alexandria Fragrances Sultane (USA); Bujairami Gentle Oud (Australia); HK Perfumes 1743 (USA); Lucianno Legacy (UAE) [likely] [counted, not shown]; Mamlakat Al Oud Rio Tobacco [likely] [counted, not shown]; Zoha Aroma Zoha Aroma Haltane impression [likely] [counted, not shown]. Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes): #1 Al Haramain Detour Eco, #2 French Avenue Haydan, #3 Armaf Feroce. Sources: Twins = research (haltane.json; confirmed + likely; owner: every big dupe house in). Lucianno Legacy, Mamlakat Al Oud Rio Tobacco, Zoha Aroma counted, not shown. | The horses and 1743 honour the Marly horses carved for Louis XV (Parfums de Marly; Louvre). | The house says oud reached Europe's royal courts along the trade routes (Parfums de Marly copy). | Haltane, 2021, no perfumer credited; bergamot, lavender, praline, oud. | Countdown = the dupes people reach for most (catalogue ratings + clone-video views): Al Haramain Detour Eco (474 ratings, 97.6K views), French Avenue Haydan (118), Armaf Lion's Club Feroce (71; Armaf: 'inspired by Haltane'). Haltane EUR 275 / 75 ml."
- },
- "notes": "v1 (2026-12-16). Countdown: #3 Feroce, #2 Haydan, #1 Detour Eco; the other twins tiny above it."
+  "id": "twins-haltane",
+  "title": "Parfums de Marly Haltane",
+  "series": "most-copied",
+  "episode": 64,
+  "made": "2026-12-16",
+  "story": "twins-haltane",
+  "version": "v2",
+  "video": "out/twins-haltane-v2.mp4",
+  "cover": "out/covers/twins-haltane.jpg",
+  "hook": "Fourteen perfumes, all trying to smell like this one praline and oud bottle.",
+  "caption": "Fourteen perfumes, all trying to smell like this one praline and oud bottle. It's Haltane, by Parfums de Marly. Fourteen twins, from thirteen houses.\n\nThose rearing horses and the seventeen forty three on the bottle? A tribute to the Marly horses, carved for King Louis the Fifteenth. Parfums de Marly made it in twenty twenty one: bergamot and lavender, a sweet praline heart, then dark oud. And the house says oud once reached Europe's royal courts along the trade routes. Haltane hides it under praline.\n\nSo which twins do people reach for most? Number three: Armaf's Feroce. Number two: French Avenue's Haydan. And number one, the most reached for: Al Haramain's Detour Eco, about twenty dollars, against around three hundred. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@parfumsdemarly_paris",
+      "who": "Parfums (the perfume and the press images); handle to check on their site",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 14 twins, 13 houses: Afnan Supremacy in Oud (UAE); Al Haramain Perfumes Haramain Detour Eco (UAE); French Avenue Sultry Woods (UAE); French Avenue An Equestrian Series Haydan (UAE); Armaf The Lion's Club Feroce (UAE); The Dua Brand Sweet Exclusivity (USA); Fragrance World Hartnell (UAE); Montagne Parfums Noble Oud (USA); Alexandria Fragrances Sultane (USA); Bujairami Gentle Oud (Australia); HK Perfumes 1743 (USA); Lucianno Legacy (UAE) [likely] [counted, not shown]; Mamlakat Al Oud Rio Tobacco [likely] [counted, not shown]; Zoha Aroma Zoha Aroma Haltane impression [likely] [counted, not shown]. Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes): #1 Al Haramain Detour Eco, #2 French Avenue Haydan, #3 Armaf Feroce. Sources: Twins = research (haltane.json; confirmed + likely; owner: every big dupe house in). Lucianno Legacy, Mamlakat Al Oud Rio Tobacco, Zoha Aroma counted, not shown. | The horses and 1743 honour the Marly horses carved for Louis XV (Parfums de Marly; Louvre). | The house says oud reached Europe's royal courts along the trade routes (Parfums de Marly copy). | Haltane, 2021, no perfumer credited; bergamot, lavender, praline, oud. | Countdown = the dupes people reach for most (catalogue ratings + clone-video views): Al Haramain Detour Eco (474 ratings, 97.6K views), French Avenue Haydan (118), Armaf Lion's Club Feroce (71; Armaf: 'inspired by Haltane'). Haltane EUR 275 / 75 ml. v2 (2026-12-16): re-rendered after the bottle audit; 2 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-16). Countdown: #3 Feroce, #2 Haydan, #1 Detour Eco; the other twins tiny above it."
 }

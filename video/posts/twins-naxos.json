@@ -1,25 +1,25 @@
 {
- "id": "twins-naxos",
- "title": "Naxos",
- "series": "most-copied",
- "episode": 52,
- "made": "2026-12-14",
- "story": "twins-naxos",
- "version": "v2",
- "video": "out/twins-naxos-v2.mp4",
- "cover": "out/covers/twins-naxos.jpg",
- "hook": "15 perfumes, all trying to smell like this one honey and tobacco bottle.",
- "caption": "15 perfumes, all trying to smell like this one honey and tobacco bottle. It's Naxos, by Xerjoff: 15 twins, from 15 houses, in 5 countries.\n\nIt's from Xerjoff's 1861 line, made for the 150th birthday of a united Italy. It came out in 2015: golden honey over tobacco leaf, lifted by lavender. Xerjoff calls it a tribute to Sicily. And Sicily has its own Naxos: the island's oldest Greek town, today Giardini Naxos.\n\nSo which twins do people reach for most? By ratings, number three: Paris Corner's Voux Elegante. Number two: Nusuk's Ateeq. And number one, the most rated: Rayhaan's Italia, about $40, against around $220. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@xerjoff",
-   "who": "Xerjoff (the perfume and the press images); handle to check on their site",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "Owner's request (2026-12-14). 15 confirmed twins, 15 houses, 5 countries: Rayhaan Italia, Nusuk Ateeq, Paris Corner Voux Elegante, French Avenue Fierte Luna, Maison Asrar Muharib, Arabiyat Prestige Ramad, Atralia Magma Ember Dusk, Volare Mexican Bronco, Nabeel Fulad Azm (UAE); Alexandria Fragrances 1981X (maker: inspired by Naxos), The Dua Brand Fortune (maker: Naxos dupe), Echo Perfumes Tobacco and Honey (USA); Laverne King Tobacco (Saudi Arabia); Nuancielo Mead (Brazil; counted, not shown: no bottle photo); Caline Mystic White (Germany). Likely, not counted: Reyane Tradition Insurrection II Wild, Maison Alhambra The Aurum Luxura, Mad Parfumeur Treasure, ~20 single-source small houses. Rejected: Lattafa Khamrah Qahwa (loose overlap), King of Kings Chapter II, 'Maison Alhambra Naxos' / 'Lattafa Naxos' (mislabels). Countdown = the twins people reach for most, by rating count in our catalogue (1,229 / 809 / 510). 1861 line: xerjoff.com. Sicily tribute: Xerjoff; Naxos in Sicily: Wikipedia (the name link isn't claimed). Perfumer undisclosed. Naxos $221 (US). Avoided: the box's Trinacria emblem and the two 'hands' campaign shots."
- },
- "notes": "v2 (2026-12-14). Peaks: the 1861 line (Italy united, 150 years), honey over tobacco leaf, Sicily's own Naxos. Countdown by ratings: Voux Elegante, Ateeq, Italia; the other 11 tiny above it (Mead counted, not shown). v2: Mead off the opening wall (label photo, no bottle)."
+  "id": "twins-naxos",
+  "title": "Naxos",
+  "series": "most-copied",
+  "episode": 52,
+  "made": "2026-12-14",
+  "story": "twins-naxos",
+  "version": "v3",
+  "video": "out/twins-naxos-v3.mp4",
+  "cover": "out/covers/twins-naxos.jpg",
+  "hook": "15 perfumes, all trying to smell like this one honey and tobacco bottle.",
+  "caption": "15 perfumes, all trying to smell like this one honey and tobacco bottle. It's Naxos, by Xerjoff: 15 twins, from 15 houses, in 5 countries.\n\nIt's from Xerjoff's 1861 line, made for the 150th birthday of a united Italy. It came out in 2015: golden honey over tobacco leaf, lifted by lavender. Xerjoff calls it a tribute to Sicily. And Sicily has its own Naxos: the island's oldest Greek town, today Giardini Naxos.\n\nSo which twins do people reach for most? By ratings, number three: Paris Corner's Voux Elegante. Number two: Nusuk's Ateeq. And number one, the most rated: Rayhaan's Italia, about $40, against around $220. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@xerjoff",
+      "who": "Xerjoff (the perfume and the press images); handle to check on their site",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "Owner's request (2026-12-14). 15 confirmed twins, 15 houses, 5 countries: Rayhaan Italia, Nusuk Ateeq, Paris Corner Voux Elegante, French Avenue Fierte Luna, Maison Asrar Muharib, Arabiyat Prestige Ramad, Atralia Magma Ember Dusk, Volare Mexican Bronco, Nabeel Fulad Azm (UAE); Alexandria Fragrances 1981X (maker: inspired by Naxos), The Dua Brand Fortune (maker: Naxos dupe), Echo Perfumes Tobacco and Honey (USA); Laverne King Tobacco (Saudi Arabia); Nuancielo Mead (Brazil; counted, not shown: no bottle photo); Caline Mystic White (Germany). Likely, not counted: Reyane Tradition Insurrection II Wild, Maison Alhambra The Aurum Luxura, Mad Parfumeur Treasure, ~20 single-source small houses. Rejected: Lattafa Khamrah Qahwa (loose overlap), King of Kings Chapter II, 'Maison Alhambra Naxos' / 'Lattafa Naxos' (mislabels). Countdown = the twins people reach for most, by rating count in our catalogue (1,229 / 809 / 510). 1861 line: xerjoff.com. Sicily tribute: Xerjoff; Naxos in Sicily: Wikipedia (the name link isn't claimed). Perfumer undisclosed. Naxos $221 (US). Avoided: the box's Trinacria emblem and the two 'hands' campaign shots. v3 (2026-12-16): re-rendered after the bottle audit; 2 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v2 (2026-12-14). Peaks: the 1861 line (Italy united, 150 years), honey over tobacco leaf, Sicily's own Naxos. Countdown by ratings: Voux Elegante, Ateeq, Italia; the other 11 tiny above it (Mead counted, not shown). v2: Mead off the opening wall (label photo, no bottle)."
 }
