@@ -1,25 +1,25 @@
 {
- "id": "twins-superleggera",
- "title": "Chanel Allure Homme Sport Superleggera",
- "series": "most-copied",
- "episode": 67,
- "made": "2026-12-16",
- "story": "twins-superleggera",
- "version": "v1",
- "video": "out/twins-superleggera-v1.mp4",
- "cover": "out/covers/twins-superleggera.jpg",
- "hook": "Five perfumes, all trying to smell like this one grapefruit and musk bottle.",
- "caption": "Five perfumes, all trying to smell like this one grapefruit and musk bottle. It's Allure Homme Sport Superleggera, by Chanel. Five twins, from five houses, in four countries.\n\nSuperleggera is Italian for super light, a name borrowed from featherweight race cars. Olivier Polge made it in twenty twenty four: bright grapefruit, over bold musk. His father Jacques made Allure Homme Sport in two thousand four. Twenty years later, the son made it lighter.\n\nSo which twins do people reach for most? Number three: Dua's His Aspiration. Number two: Montagne's Alcantara Supreme. And number one, the most reached for: Velixir's Ares. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@chanel.beauty",
-   "who": "Chanel (the perfume and the press images); handle to check on their site",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 5 twins, 5 houses: Nuancielo Alpha Leggera (Brazil); Velixir Ares (Indonesia); Montagne Parfums Alcantara Supreme (USA); The Dua Brand His Aspiration (Super-Light Sport) (USA); Bujairami Superstar (Australia). Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes): #1 Velixir Ares, #2 Montagne Alcantara Supreme, #3 The Dua Brand His Aspiration. Sources: Twins = research (superleggera.json; confirmed + likely; the 2004 Allure Homme Sport's twins not counted). Velixir Ares said by its product name (owner). | Superleggera: Italian for 'super light', from featherweight race cars. | Jacques Polge made Allure Homme Sport (2004); his son Olivier made Superleggera (2024). | Olivier Polge, 2024; grapefruit over musk (Chanel). | Countdown = the dupes people reach for most (clone-video views): Velixir Ares (27K-view video), Montagne Alcantara Supreme (23.3K), Dua His Aspiration (maker-confirmed; no popularity numbers). Superleggera $173 / 100 ml."
- },
- "notes": "v1 (2026-12-16). Countdown: #3 His Aspiration, #2 Alcantara Supreme, #1 Ares; the other twins tiny above it."
+  "id": "twins-superleggera",
+  "title": "Chanel Allure Homme Sport Superleggera",
+  "series": "most-copied",
+  "episode": 67,
+  "made": "2026-12-16",
+  "story": "twins-superleggera",
+  "version": "v2",
+  "video": "out/twins-superleggera-v2.mp4",
+  "cover": "out/covers/twins-superleggera.jpg",
+  "hook": "Five perfumes, all trying to smell like this one grapefruit and musk bottle.",
+  "caption": "Five perfumes, all trying to smell like this one grapefruit and musk bottle. It's Allure Homme Sport Superleggera, by Chanel. Five twins, from five houses, in four countries.\n\nSuperleggera is Italian for super light, a name borrowed from featherweight race cars. Olivier Polge made it in twenty twenty four: bright grapefruit, over bold musk. His father Jacques made Allure Homme Sport in two thousand four. Twenty years later, the son made it lighter.\n\nSo which twins do people reach for most? Number three: Dua's His Aspiration. Number two: Montagne's Alcantara Supreme. And number one, the most reached for: Velixir's Ares. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@chanel.beauty",
+      "who": "Chanel (the perfume and the press images); handle to check on their site",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 5 twins, 5 houses: Nuancielo Alpha Leggera (Brazil); Velixir Ares (Indonesia); Montagne Parfums Alcantara Supreme (USA); The Dua Brand His Aspiration (Super-Light Sport) (USA); Bujairami Superstar (Australia). Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes): #1 Velixir Ares, #2 Montagne Alcantara Supreme, #3 The Dua Brand His Aspiration. Sources: Twins = research (superleggera.json; confirmed + likely; the 2004 Allure Homme Sport's twins not counted). Velixir Ares said by its product name (owner). | Superleggera: Italian for 'super light', from featherweight race cars. | Jacques Polge made Allure Homme Sport (2004); his son Olivier made Superleggera (2024). | Olivier Polge, 2024; grapefruit over musk (Chanel). | Countdown = the dupes people reach for most (clone-video views): Velixir Ares (27K-view video), Montagne Alcantara Supreme (23.3K), Dua His Aspiration (maker-confirmed; no popularity numbers). Superleggera $173 / 100 ml. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-16). Countdown: #3 His Aspiration, #2 Alcantara Supreme, #1 Ares; the other twins tiny above it."
 }

@@ -1,25 +1,25 @@
 {
- "id": "twins-rose-des-vents",
- "title": "Rose des Vents",
- "series": "most-copied",
- "episode": 38,
- "made": "2026-12-14",
- "story": "twins-rose-des-vents",
- "version": "v1",
- "video": "out/twins-rose-des-vents-v1.mp4",
- "cover": "out/covers/twins-rose-des-vents.jpg",
- "hook": "9 perfumes, all trying to smell like this one pale pink bottle.",
- "caption": "9 perfumes, all trying to smell like this one pale pink bottle. It's Louis Vuitton's Rose des Vents: 9 twins, from 9 houses, in at least 4 countries.\n\nIt was one of seven perfumes Louis Vuitton launched in 2016: its first in about seventy years. Jacques Cavallier caught Grasse's May rose with cold CO2. Heating the petals, he said, would be like putting Petrus in a microwave. Its name means compass rose, and one twin took that literally: Dua called theirs Compass Rose.\n\nNumber three: Fragrance World's Champ de Rose. Number two: Dua's Compass Rose. And number one, the twin TikTok shares most: Zimaya's Rose of Dreams. $28, against $350. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@louisvuitton",
-   "who": "Louis Vuitton (the perfume and the 2016 lineup photo)",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 10 confirmed twins, 9 shown (Master Cologne's has no photo); 9 houses; known countries UAE 2, USA 2, Australia 2, UK 1 (Maison des Parfums and Drip Scents not settled, so 'at least four'). Maison des Parfums' twin has a myth word in its name: 'Maison des Parfums' version', label blurred, off the podium. September 2016: one of seven women's perfumes, LV's first perfumes in about 70 years (launch press; the seven-bottle lineup via nss magazine). May rose from Grasse with cold CO2; Cavallier: heating petals is like 'putting Petrus in a microwave' (launch interviews). The name means compass rose; Dua's twin is literally 'Compass Rose'. Podium = research top 3: Zimaya Rose of Dreams (the most-shared twin on TikTok, ~$28 vs $350), Dua Compass Rose (maker: 'inspired by Rose des Vents'), Fragrance World Champ De Rose (two YouTube comparisons). No LV TikTok for it; Léa Seydoux's campaign photos are not shown."
- },
- "notes": "v1 (2026-12-14). Peaks: one of LV's seven first perfumes in 70 years (the lineup, then a zoom to Rose des Vents), cold CO2 ('Petrus in a microwave'), the twin that translated the name (Rose des Vents and Compass Rose side by side). Podium Rose of Dreams, Compass Rose, Champ De Rose; the other 6 tiny above it."
+  "id": "twins-rose-des-vents",
+  "title": "Rose des Vents",
+  "series": "most-copied",
+  "episode": 38,
+  "made": "2026-12-14",
+  "story": "twins-rose-des-vents",
+  "version": "v2",
+  "video": "out/twins-rose-des-vents-v2.mp4",
+  "cover": "out/covers/twins-rose-des-vents.jpg",
+  "hook": "9 perfumes, all trying to smell like this one pale pink bottle.",
+  "caption": "9 perfumes, all trying to smell like this one pale pink bottle. It's Louis Vuitton's Rose des Vents: 9 twins, from 9 houses, in at least 4 countries.\n\nIt was one of seven perfumes Louis Vuitton launched in 2016: its first in about seventy years. Jacques Cavallier caught Grasse's May rose with cold CO2. Heating the petals, he said, would be like putting Petrus in a microwave. Its name means compass rose, and one twin took that literally: Dua called theirs Compass Rose.\n\nNumber three: Fragrance World's Champ de Rose. Number two: Dua's Compass Rose. And number one, the twin TikTok shares most: Zimaya's Rose of Dreams. $28, against $350. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume and the 2016 lineup photo)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 10 confirmed twins, 9 shown (Master Cologne's has no photo); 9 houses; known countries UAE 2, USA 2, Australia 2, UK 1 (Maison des Parfums and Drip Scents not settled, so 'at least four'). Maison des Parfums' twin has a myth word in its name: 'Maison des Parfums' version', label blurred, off the podium. September 2016: one of seven women's perfumes, LV's first perfumes in about 70 years (launch press; the seven-bottle lineup via nss magazine). May rose from Grasse with cold CO2; Cavallier: heating petals is like 'putting Petrus in a microwave' (launch interviews). The name means compass rose; Dua's twin is literally 'Compass Rose'. Podium = research top 3: Zimaya Rose of Dreams (the most-shared twin on TikTok, ~$28 vs $350), Dua Compass Rose (maker: 'inspired by Rose des Vents'), Fragrance World Champ De Rose (two YouTube comparisons). No LV TikTok for it; Léa Seydoux's campaign photos are not shown. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-14). Peaks: one of LV's seven first perfumes in 70 years (the lineup, then a zoom to Rose des Vents), cold CO2 ('Petrus in a microwave'), the twin that translated the name (Rose des Vents and Compass Rose side by side). Podium Rose of Dreams, Compass Rose, Champ De Rose; the other 6 tiny above it."
 }

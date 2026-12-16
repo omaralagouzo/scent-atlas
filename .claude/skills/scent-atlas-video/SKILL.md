@@ -154,8 +154,10 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
      number or word comes out wrong.
    - Rephrase around words the voice keeps blending (section 7).
 5. **Assets.**
-   - Bottles: fimgs `o.<fragrantica_id>.jpg`, then `scripts/cutout.py <ids>`. Check the cutouts on a contact sheet;
-     use a white flood-fill for gold/white bottles that rembg clips.
+   - Bottles: fimgs `o.<fragrantica_id>.jpg`, then `scripts/cutout.py <ids>` (BiRefNet, one process per image).
+     Check every new cut-out beside its source photo on a coloured background (blue shows holes): missing caps,
+     white or clear bodies cut away, glare holes, props or backdrop panels left on. A plain white backdrop can be
+     flood-filled instead; a bottle the photo hides (a flower over its corner) is cropped flat or mirrored.
    - Note photos: fimgs `sastojci/o.<id>.jpg`.
    - Clips: `src/stories/<id>/media.json`, then `scripts/fetch_media.py <id>`.
    - App captures: a `scripts/capture_*.cjs` against a local server with a scratch users DB
@@ -555,6 +557,23 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-16. Bottle cut-out audit (owner: "some of the bottles, if not sometimes the main bottle even, is fucked up
+  … the cap maybe sometimes is removed, like Veloce by Riiffs").**
+  - Audited all 712 cut-outs used by the 72 unposted videos: source photo beside cut-out on blue, an automatic diff
+    (flood-filled bottle vs cut-out, enclosed holes), then close-ups. 64 were damaged by the isnet background
+    remover: white or clear bodies cut away (Haydan, Caribbean, Bade'e Al Oud, Ishq Al Shuyukh: only the label or
+    emblem left), clear or silver caps removed (Veloce's crystals, Alpha Leggera, Alexandria, Dossier, HK), glare
+    holes (Blanche Absolu's own label, the clear bases of the Yom & Layl bottles), backdrop panels and shadows kept
+    (ALT, Chez Pierre), props kept (Sahil, Aromara).
+  - BiRefNet (`birefnet-general`) fixes nearly all of them; it peaks near 14 GB, so one image per process (the lite
+    model is worse). `scripts/cutout.py` now uses it, fills enclosed holes and drops blobs under 15% of the bottle.
+    The rest needed hand fixes: crop the photo to the bottle (notes panels, scenery), flood-fill a plain white
+    backdrop, trim a backdrop panel to the cap's width, cut a bottle flat where a prop hides its base.
+  - Keep the old cut-out when it was right: BiRefNet sometimes keeps the box next to the bottle (Karus, The Fire).
+  - A wall bottle at 62 px hides small damage but not a missing cap or body; the audit found those on podiums too.
+  - Re-rendered 32 videos and covers as new Studio versions; posted videos were left alone.
+  - Renders that outlive the 2-hour background limit run detached (`setsid nohup`), with a log watched instead.
 
 - **2026-12-16. The owner's top-3 batch: Most Copied #54-69, City of Stars v2, Layton v2 (18 videos).**
   - Owner: top 3 only ("never a top 4"), in the owner's order; every big dupe house in; the five originals the owner

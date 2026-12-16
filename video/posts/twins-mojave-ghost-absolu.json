@@ -1,25 +1,25 @@
 {
- "id": "twins-mojave-ghost-absolu",
- "title": "Mojave Ghost Absolu",
- "series": "most-copied",
- "episode": 68,
- "made": "2026-12-16",
- "story": "twins-mojave-ghost-absolu",
- "version": "v1",
- "video": "out/twins-mojave-ghost-absolu-v1.mp4",
- "cover": "out/covers/twins-mojave-ghost-absolu.jpg",
- "hook": "Nine perfumes, all trying to smell like this one violet and fruit bottle.",
- "caption": "Nine perfumes, all trying to smell like this one violet and fruit bottle. It's Byredo's Mojave Ghost Absolu. Nine twins, from nine houses.\n\nMojave Ghost is Byredo's best seller in America. Ten years in, it became the very first Absolu. In twenty twenty four, it kept the same sweet fruit, with an overdose of powdery violet. Its new cap looks like burnt wood, from the founder's childhood in the forests of Canada and Sweden.\n\nSo which twins get closest to the original? Number three: Bujairami's Dead Serious. Number two: Rayhaan's Nava Sol. And number one, the closest: Velixir's Orpheus. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@byredo",
-   "who": "Byredo (the perfume and the press images); handle to check on their site",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 9 twins, 9 houses: Rayhaan Nava Sol (UAE); Lattafa Perfumes Petra Viola (UAE); Bujairami Dead Serious (Extrait) (Australia); The Dua Brand Mojave Sand Absolu (Extrait) (USA); Velixir Orpheus (Extrait de Parfum) (Indonesia); Jo Milano Paris Terracotta Beige; HK Perfumes Essence Theory (Extrait) (USA); Montagne Parfums Mojave Spirit Absolu (Parfum Extrait) (USA); Perfume Parlour Mojave Phantom Absolu (No. 2583) (UK). Countdown: the owner top 3, closest to the original: #1 Velixir Orpheus, #2 Rayhaan Nava Sol, #3 Bujairami Dead Serious. Sources: Twins = research (mojave-ghost-absolu.json; confirmed + likely; the regular Mojave Ghost's twins not counted). Velixir Orpheus said by its product name (owner). | Mojave Ghost is Byredo's best seller in America; ten years in, it became the first Absolu (Glossy). | Its cap looks like burnt wood, from Ben Gorham's childhood in the forests of Canada and Sweden (Cake the Mag). | Mojave Ghost Absolu, 2024: sapodilla fruit with an overdose of violet; Byredo names no perfumer. | Countdown = the owner's top 3, closest to the original: Velixir Orpheus, Rayhaan Nava Sol, Bujairami Dead Serious. Absolu $290 / 50 ml."
- },
- "notes": "v1 (2026-12-16). Countdown: #3 Dead Serious, #2 Nava Sol, #1 Orpheus; the other twins tiny above it."
+  "id": "twins-mojave-ghost-absolu",
+  "title": "Mojave Ghost Absolu",
+  "series": "most-copied",
+  "episode": 68,
+  "made": "2026-12-16",
+  "story": "twins-mojave-ghost-absolu",
+  "version": "v2",
+  "video": "out/twins-mojave-ghost-absolu-v2.mp4",
+  "cover": "out/covers/twins-mojave-ghost-absolu.jpg",
+  "hook": "Nine perfumes, all trying to smell like this one violet and fruit bottle.",
+  "caption": "Nine perfumes, all trying to smell like this one violet and fruit bottle. It's Byredo's Mojave Ghost Absolu. Nine twins, from nine houses.\n\nMojave Ghost is Byredo's best seller in America. Ten years in, it became the very first Absolu. In twenty twenty four, it kept the same sweet fruit, with an overdose of powdery violet. Its new cap looks like burnt wood, from the founder's childhood in the forests of Canada and Sweden.\n\nSo which twins get closest to the original? Number three: Bujairami's Dead Serious. Number two: Rayhaan's Nava Sol. And number one, the closest: Velixir's Orpheus. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@byredo",
+      "who": "Byredo (the perfume and the press images); handle to check on their site",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 9 twins, 9 houses: Rayhaan Nava Sol (UAE); Lattafa Perfumes Petra Viola (UAE); Bujairami Dead Serious (Extrait) (Australia); The Dua Brand Mojave Sand Absolu (Extrait) (USA); Velixir Orpheus (Extrait de Parfum) (Indonesia); Jo Milano Paris Terracotta Beige; HK Perfumes Essence Theory (Extrait) (USA); Montagne Parfums Mojave Spirit Absolu (Parfum Extrait) (USA); Perfume Parlour Mojave Phantom Absolu (No. 2583) (UK). Countdown: the owner top 3, closest to the original: #1 Velixir Orpheus, #2 Rayhaan Nava Sol, #3 Bujairami Dead Serious. Sources: Twins = research (mojave-ghost-absolu.json; confirmed + likely; the regular Mojave Ghost's twins not counted). Velixir Orpheus said by its product name (owner). | Mojave Ghost is Byredo's best seller in America; ten years in, it became the first Absolu (Glossy). | Its cap looks like burnt wood, from Ben Gorham's childhood in the forests of Canada and Sweden (Cake the Mag). | Mojave Ghost Absolu, 2024: sapodilla fruit with an overdose of violet; Byredo names no perfumer. | Countdown = the owner's top 3, closest to the original: Velixir Orpheus, Rayhaan Nava Sol, Bujairami Dead Serious. Absolu $290 / 50 ml. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-16). Countdown: #3 Dead Serious, #2 Nava Sol, #1 Orpheus; the other twins tiny above it."
 }

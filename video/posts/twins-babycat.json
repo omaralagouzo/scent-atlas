@@ -1,25 +1,25 @@
 {
- "id": "twins-babycat",
- "title": "Babycat",
- "series": "most-copied",
- "episode": 55,
- "made": "2026-12-16",
- "story": "twins-babycat",
- "version": "v1",
- "video": "out/twins-babycat-v1.mp4",
- "cover": "out/covers/twins-babycat.jpg",
- "hook": "Nineteen perfumes, all trying to smell like this one vanilla and leather bottle.",
- "caption": "Nineteen perfumes, all trying to smell like this one vanilla and leather bottle. It's Babycat, by Yves Saint Laurent. Nineteen twins, from sixteen houses.\n\nIt's named after Saint Laurent's leopard print. The house says it first appeared on a silk dress in nineteen sixty eight. Dominique Ropion made it in twenty twenty two: raw Bourbon vanilla, with a leather edge. And the perfumer went looking for the leather hidden inside vanilla, using a raw vanilla infusion made just for the house.\n\nSo which twins get closest to the original? Number three: French Avenue's Fierte. Number two: Bujairami's Loose Ends. And number one, the closest: Paris Corner's Rifaaqat, about twenty five dollars, against around two hundred and forty. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@yslbeauty",
-   "who": "YSL (the perfume and the press images); handle to check on their site",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 19 twins, 16 houses: PARIS CORNER Rifaaqat (UAE); Lattafa Perfumes Ishq Al Shuyukh Gold (UAE); Zara Sensual Vanilla (Spain); French Avenue Fierte (UAE); Maison Alhambra Ebene (Ébène) (UAE); Arabiyat Prestige Nayel Queen (UAE); The Dua Brand Vanilla Baby (USA); Fragrance World Bubbly (UAE); Fragrance World Abraaj Valour (UAE); Alexandria Fragrances Tomcat (USA); Oakcha Street Art (USA); Bujairami Loose Ends (Extrait) (Australia); Bujairami Pounce (Australia); HK Perfumes Vibe (USA); Wicked Good Velvet Purr (USA) [counted, not shown]; Fragrenza Felbour (UK); Cranford Onyxa; HK Perfumes Star Code (USA) [counted, not shown]; Parfumat Tiny Tiger 759 (Spain) [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Paris Corner Rifaaqat, #2 Bujairami Loose Ends, #3 French Avenue Fierte. Sources: Twins = research (babycat.json; confirmed + likely; owner: every big dupe house in). Star Code, Tiny Tiger 759, Velvet Purr counted, not shown (no clean photo). | Named after Saint Laurent's leopard print; the house dates it to a 1968 silk dress (YSL copy; said as 'the house says'). The V&A dress shown is 1986: not captioned with a year. | Dominique Ropion, 2022; raw Bourbon vanilla and leather (YSL). Since 2025 the bottle reads 'Babycat Raw Bourbon' (same scent). | Countdown = the owner's top 3, closest to the original: Paris Corner Rifaaqat (~$25), Bujairami Loose Ends, French Avenue Fierte. Babycat ~$240 / 75 ml."
- },
- "notes": "v1 (2026-12-16). Countdown: #3 Fierte, #2 Loose Ends, #1 Rifaaqat; the other twins tiny above it."
+  "id": "twins-babycat",
+  "title": "Babycat",
+  "series": "most-copied",
+  "episode": 55,
+  "made": "2026-12-16",
+  "story": "twins-babycat",
+  "version": "v2",
+  "video": "out/twins-babycat-v2.mp4",
+  "cover": "out/covers/twins-babycat.jpg",
+  "hook": "Nineteen perfumes, all trying to smell like this one vanilla and leather bottle.",
+  "caption": "Nineteen perfumes, all trying to smell like this one vanilla and leather bottle. It's Babycat, by Yves Saint Laurent. Nineteen twins, from sixteen houses.\n\nIt's named after Saint Laurent's leopard print. The house says it first appeared on a silk dress in nineteen sixty eight. Dominique Ropion made it in twenty twenty two: raw Bourbon vanilla, with a leather edge. And the perfumer went looking for the leather hidden inside vanilla, using a raw vanilla infusion made just for the house.\n\nSo which twins get closest to the original? Number three: French Avenue's Fierte. Number two: Bujairami's Loose Ends. And number one, the closest: Paris Corner's Rifaaqat, about twenty five dollars, against around two hundred and forty. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@yslbeauty",
+      "who": "YSL (the perfume and the press images); handle to check on their site",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 19 twins, 16 houses: PARIS CORNER Rifaaqat (UAE); Lattafa Perfumes Ishq Al Shuyukh Gold (UAE); Zara Sensual Vanilla (Spain); French Avenue Fierte (UAE); Maison Alhambra Ebene (Ébène) (UAE); Arabiyat Prestige Nayel Queen (UAE); The Dua Brand Vanilla Baby (USA); Fragrance World Bubbly (UAE); Fragrance World Abraaj Valour (UAE); Alexandria Fragrances Tomcat (USA); Oakcha Street Art (USA); Bujairami Loose Ends (Extrait) (Australia); Bujairami Pounce (Australia); HK Perfumes Vibe (USA); Wicked Good Velvet Purr (USA) [counted, not shown]; Fragrenza Felbour (UK); Cranford Onyxa; HK Perfumes Star Code (USA) [counted, not shown]; Parfumat Tiny Tiger 759 (Spain) [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Paris Corner Rifaaqat, #2 Bujairami Loose Ends, #3 French Avenue Fierte. Sources: Twins = research (babycat.json; confirmed + likely; owner: every big dupe house in). Star Code, Tiny Tiger 759, Velvet Purr counted, not shown (no clean photo). | Named after Saint Laurent's leopard print; the house dates it to a 1968 silk dress (YSL copy; said as 'the house says'). The V&A dress shown is 1986: not captioned with a year. | Dominique Ropion, 2022; raw Bourbon vanilla and leather (YSL). Since 2025 the bottle reads 'Babycat Raw Bourbon' (same scent). | Countdown = the owner's top 3, closest to the original: Paris Corner Rifaaqat (~$25), Bujairami Loose Ends, French Avenue Fierte. Babycat ~$240 / 75 ml. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-16). Countdown: #3 Fierte, #2 Loose Ends, #1 Rifaaqat; the other twins tiny above it."
 }
