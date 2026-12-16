@@ -1,0 +1,25 @@
+{
+ "id": "twins-vibrato",
+ "title": "Vibrato",
+ "series": "most-copied",
+ "episode": 61,
+ "made": "2026-12-16",
+ "story": "twins-vibrato",
+ "version": "v1",
+ "video": "out/twins-vibrato-v1.mp4",
+ "cover": "out/covers/twins-vibrato.jpg",
+ "hook": "Twenty five perfumes, all trying to smell like this one grapefruit and ginger bottle.",
+ "caption": "Twenty five perfumes, all trying to smell like this one grapefruit and ginger bottle. It's Vibrato, by Sospiro. Twenty five twins, from twenty one houses.\n\nSospiro is Italian for a sigh, and every bottle is named in the language of music. Christian Provenzano made it in twenty twenty two: sparkling grapefruit, over spicy ginger. Its perfumer has more than fifty years at the bench. And Sospiro calls Vibrato its viral hit.\n\nSo which twins get closest to the original? Number three: Bujairami's Vibration. Number two: Rasasi's Hawas Highness. And number one, the closest: Maison Asrar's Regent, about forty five dollars, against around three hundred and twenty five. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+ "tags": [
+  {
+   "handle": "@sospiroperfumes",
+   "who": "Sospiro (the perfume and the press images); handle to check on their site",
+   "required": true
+  }
+ ],
+ "comment_prompt": "Which twin do you think smells closest?",
+ "extra": {
+  "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 25 twins, 21 houses: French Avenue Ravine Ginger (UAE); Arabiyat Prestige Aristo (UAE); MAISON ASRAR Majesty (UAE); In The Box Essenza Nobile (Brazil); MAISON ASRAR Regent (UAE); Rasasi Hawas Highness (UAE); Mykonos Sorrento (Indonesia); Maison Alhambra Philos Messenger (UAE); Bharara Viking Dubai (USA); Arabiyat Prestige Aariz (UAE); Mawwal Arabia Najma; Khadlaj Perfumes Lé Prestige Empress (UAE); Bujairami Vibration (Australia); Amaran Funoon Amaze; Al Wataniah Attar Al Wesal Gold (UAE); Rasasi Hawas Private Luceo (UAE); PARIS CORNER Voux Alma Verde (UAE); Rasasi Murade (UAE); L'Orientale Fragrances Night De Paris Ouranos; The Dua Brand Vibrant Dreams (Extrait) (USA); Rayhaan Amazonica (UAE); HK Perfumes (hkPERFUMES) Adventure (Extrait) (USA); Yom & Layl Pitch Perfect (USA); Bravanzo Vestige [likely] [counted, not shown]; Aromara Vibra (Extrait, 35%) (UK) [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Maison Asrar Regent, #2 Rasasi Hawas Highness, #3 Bujairami Vibration. Sources: Twins = research (vibrato.json; confirmed + likely; owner: every big dupe house in). Bravanzo Vestige, Aromara Vibra counted, not shown (no photo). | Sospiro is Italian for a sigh; its bottles are named in the language of music (sospirointernational.com). | Christian Provenzano, 2022; grapefruit and ginger. More than fifty years at the bench; Sospiro calls Vibrato its viral hit (brand copy: 'Sospiro calls'). | Countdown = the owner's top 3, closest to the original: Maison Asrar Regent (~EUR 41), Rasasi Hawas Highness, Bujairami Vibration (weakest evidence of the three). Vibrato $326 / 100 ml."
+ },
+ "notes": "v1 (2026-12-16). Countdown: #3 Vibration, #2 Hawas Highness, #1 Regent; the other twins tiny above it."
+}

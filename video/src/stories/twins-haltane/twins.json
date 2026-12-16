@@ -1,0 +1,116 @@
+{
+ "from": "haltane.confirmed.json",
+ "twins": [
+  {
+   "id": 92657,
+   "name": "Haramain Detour Eco",
+   "brand": "Al Haramain",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/15734.jpg?v=1775663936",
+   "source": "https://arabicparfums.com/products/detour-eco-al-haramain"
+  },
+  {
+   "id": 101173,
+   "name": "An Equestrian Series Haydan",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1_92f9826b-64cb-4673-8439-04fe945418c8.jpg?v=1751985217",
+   "source": "https://emiratesoud.co.uk/products/haydan-equestrian-series-perfume-french-avenue"
+  },
+  {
+   "id": 98712,
+   "name": "The Lion's Club Feroce",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0875/1513/6299/files/70.png?v=1758572312",
+   "source": "https://armaf.com/products/the-lions-club-feroce"
+  },
+  {
+   "id": 94705,
+   "name": "Sultry Woods",
+   "brand": "French Avenue (Fragrance World)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://emiratesoud.co.uk/products/sultry-woods-perfume-80ml-edp-fa-paris-by-fragrance-world"
+  },
+  {
+   "id": "x-fragrance-world-hartnell",
+   "name": "Hartnell",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/5553.jpg?v=1770894966",
+   "source": "https://arabicparfums.com/products/hartnell-fragrance-world-100ml"
+  },
+  {
+   "id": "x-montagne-parfums-noble-oud",
+   "name": "Noble Oud",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5b947453e749403412d5025a/bb8d1710-2d9f-4688-b934-a371b3816087/NOBLE+OUD.jpg",
+   "source": "https://www.montagneparfums.com/fragrance/noble-oud-inspired-by-parfums-de-marly-haltane"
+  },
+  {
+   "id": "x-alexandria-fragrances-sultane",
+   "name": "Sultane",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/100ML_f1d95c35-65f0-4174-bb11-5abc94e6d901.jpg?v=1709076618",
+   "source": "https://alexandriafragrances.com/products/sultane"
+  },
+  {
+   "id": "x-bujairami-gentle-oud",
+   "name": "Gentle Oud",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-10_456a4e3d-8046-4203-9a33-39edd5871278.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/gentle-oud-inspired-by-haltane-parfums-de-marly"
+  },
+  {
+   "id": "x-hk-perfumes-1743",
+   "name": "1743",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/1743-Inspired-By-Parfums-De-Marly-Haltane-Inspired-By-Parfums-De-Marly_s-Haltane-1364728844.jpg?v=1754816202",
+   "source": "https://hkperfumes.com/products/1743-inspired-by-parfums-de-marly-haltane"
+  },
+  {
+   "id": 86832,
+   "name": "Sweet Exclusivity",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://theduabrand.com/products/sweet-exclusivity"
+  },
+  {
+   "id": 68283,
+   "name": "Supremacy in Oud",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.scento.com/blog/best-marly-haltane-dupes-cheaper-picks.md"
+  }
+ ],
+ "top3": []
+}

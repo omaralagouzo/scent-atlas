@@ -1,0 +1,265 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 61856,
+  "name": "Le Male Le Parfum",
+  "brand": "Jean Paul Gaultier",
+  "year": 2020,
+  "gender": "men",
+  "votes": 28689
+ },
+ "gender_rank": 6,
+ "twins": 14,
+ "twin_houses": 12,
+ "twin_countries": 5,
+ "by_country": {
+  "UAE": 8,
+  "Brazil": 1,
+  "USA": 3,
+  "Australia": 1,
+  "Spain": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 1,
+  "2021": 1,
+  "2022": 2,
+  "2023": 2,
+  "2024": 3
+ },
+ "copied_rank": 63,
+ "more_copied": 62,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 93646,
+  "name": "Glacier Le Noir",
+  "brand": "Maison Alhambra",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 600,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 93646,
+   "name": "Glacier Le Noir",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 600,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 83685,
+   "name": "Homine Optimum",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2023,
+   "votes": 68,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 78109,
+   "name": "Vibe",
+   "brand": "Ajmal",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 63,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 101044,
+   "name": "25 Experience",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 48,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 99316,
+   "name": "Inspiro Men",
+   "brand": "Riiffs Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 46,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 118835,
+   "name": "John Gustav Homme Le Parfum",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 39,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 127889,
+   "name": "Urban Man Le Parfum",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 31,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 110388,
+   "name": "Grandeur Le Nuit",
+   "brand": "Milestone Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 7,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86110,
+   "name": "Error 404 Attar",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "votes": 6,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-fragrance-world-essencia-la-homme-le-parfum",
+   "name": "Essencia La Homme Le Parfum",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-rush-hour",
+   "name": "Rush Hour",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-oakcha-kalahari",
+   "name": "Kalahari",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-sand-fog-dark-woods",
+   "name": "Dark Woods",
+   "brand": "Sand + Fog",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ok-perfumes-lmp",
+   "name": "LMP",
+   "brand": "OK Perfumes",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [],
+ "hidden": [
+  "x-ok-perfumes-lmp"
+ ]
+}

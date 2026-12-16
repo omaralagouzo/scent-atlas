@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-16",
  "catalog_count": 140297,
  "original": {
   "id": 39314,
@@ -10,26 +10,34 @@
   "votes": 19086
  },
  "gender_rank": 8,
- "twins": 18,
- "twin_houses": 16,
- "twin_countries": 3,
+ "twins": 37,
+ "twin_houses": 34,
+ "twin_countries": 10,
  "by_country": {
-  "UAE": 9,
+  "UAE": 14,
+  "France": 2,
   "Brazil": 2,
-  "USA": 2
+  "USA": 9,
+  "Saudi Arabia": 1,
+  "Australia": 1,
+  "Turkey": 1,
+  "Italy": 1,
+  "Spain": 1,
+  "UK": 1
  },
- "first_twin_year": 2019,
+ "first_twin_year": 2018,
  "per_year": {
-  "2019": 1,
-  "2020": 1,
-  "2021": 2,
-  "2022": 4,
-  "2023": 4,
-  "2024": 2,
-  "2025": 2
+  "2018": 1,
+  "2019": 2,
+  "2020": 3,
+  "2021": 3,
+  "2022": 3,
+  "2023": 5,
+  "2024": 3,
+  "2025": 3
  },
- "copied_rank": 33,
- "more_copied": 32,
+ "copied_rank": 20,
+ "more_copied": 19,
  "ranking": [
   {
    "id": 9828,
@@ -106,12 +114,13 @@
  ],
  "top_twin": {
   "id": 70748,
-  "name": "Détour Noir",
+  "name": "Detour Noir",
   "brand": "Al Haramain Perfumes",
   "country": "UAE",
   "year": 2021,
   "votes": 5247,
-  "confidence": "high"
+  "confidence": "confirmed",
+  "house": null
  },
  "top_twin_beats_original": false,
  "flankers": [
@@ -125,12 +134,33 @@
  "twin_list": [
   {
    "id": 70748,
-   "name": "Détour Noir",
+   "name": "Detour Noir",
    "brand": "Al Haramain Perfumes",
    "country": "UAE",
    "year": 2021,
    "votes": 5247,
-   "confidence": "high"
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 66242,
+   "name": "White in Black",
+   "brand": "Lalique",
+   "country": "France",
+   "year": 2021,
+   "votes": 1148,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 63711,
+   "name": "Dusk",
+   "brand": "The Woods Collection",
+   "country": "France",
+   "year": 2020,
+   "votes": 887,
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 78001,
@@ -139,7 +169,8 @@
    "country": "UAE",
    "year": 2022,
    "votes": 489,
-   "confidence": "high"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 62723,
@@ -148,7 +179,18 @@
    "country": "Brazil",
    "year": 2019,
    "votes": 340,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 49264,
+   "name": "Royal Equestrian",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2018,
+   "votes": 293,
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 78036,
@@ -157,16 +199,18 @@
    "country": "UAE",
    "year": 2022,
    "votes": 268,
-   "confidence": "high"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 119178,
-   "name": "Azure Velvet",
+   "name": "Azure Velvet (Extrait)",
    "brand": "Khadlaj Perfumes",
-   "country": null,
+   "country": "UAE",
    "year": 2025,
    "votes": 233,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 95630,
@@ -175,7 +219,8 @@
    "country": "UAE",
    "year": 2023,
    "votes": 213,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 61291,
@@ -184,16 +229,8 @@
    "country": "UAE",
    "year": 2020,
    "votes": 186,
-   "confidence": "medium"
-  },
-  {
-   "id": 78107,
-   "name": "Détour Rouge",
-   "brand": "Al Haramain Perfumes",
-   "country": "UAE",
-   "year": 2022,
-   "votes": 174,
-   "confidence": "low"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 113924,
@@ -202,7 +239,8 @@
    "country": "UAE",
    "year": 2023,
    "votes": 166,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 79500,
@@ -211,16 +249,18 @@
    "country": "USA",
    "year": 2021,
    "votes": 149,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 98711,
-   "name": "Rugir",
+   "name": "The Lion's Club Rugir",
    "brand": "Armaf",
    "country": "UAE",
    "year": 2024,
    "votes": 139,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 73115,
@@ -229,7 +269,8 @@
    "country": "Brazil",
    "year": 2022,
    "votes": 117,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 98265,
@@ -238,34 +279,38 @@
    "country": "UAE",
    "year": 2023,
    "votes": 70,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 121374,
-   "name": "King",
+   "name": "King Enable",
    "brand": "Assaf",
-   "country": null,
+   "country": "Saudi Arabia",
    "year": 2023,
    "votes": 56,
-   "confidence": "medium"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 86976,
    "name": "Stallion",
    "brand": "ALT. Fragrances",
    "country": "USA",
-   "year": null,
+   "year": 2020,
    "votes": 45,
-   "confidence": "low"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 136420,
    "name": "Date Night",
    "brand": "Bujairami",
-   "country": null,
+   "country": "Australia",
    "year": 2025,
    "votes": 41,
-   "confidence": "low"
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 106592,
@@ -274,16 +319,196 @@
    "country": null,
    "year": 2024,
    "votes": 24,
-   "confidence": "low"
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 92971,
+   "name": "Blue Smoke (Extrait)",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2023,
+   "votes": 16,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 132524,
+   "name": "Bluish Moon (Extrait)",
+   "brand": "Auraa Desire by Rasasi",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 11,
+   "confidence": "confirmed",
+   "house": null
   },
   {
    "id": 119721,
    "name": "Trono",
    "brand": "Mad Parfumeur",
-   "country": null,
+   "country": "Turkey",
    "year": null,
    "votes": 11,
-   "confidence": "low"
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 60705,
+   "name": "Erba Speziata",
+   "brand": "Fragrenza",
+   "country": "Italy",
+   "year": 2019,
+   "votes": 2,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 138984,
+   "name": "Royal Chariot Attar",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-al-haramain-amber-oud-exclusif-bleu",
+   "name": "Amber Oud Exclusif Bleu",
+   "brand": "Al Haramain",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-fragrance-world-layton",
+   "name": "Layton",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-divain-divain-695",
+   "name": "divain.695",
+   "brand": "divain",
+   "country": "Spain",
+   "year": 2021,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-ca-perfume-layton-no-347",
+   "name": "Layton (No. 347)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-hk-perfumes-5-carats",
+   "name": "5 Carats",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2022,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-chez-pierre-tuxedo",
+   "name": "Tuxedo",
+   "brand": "Chez Pierre",
+   "country": null,
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-montagne-parfums-vanille-fraiche",
+   "name": "Vanille Fraiche",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": 0,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-aromara-chivarly",
+   "name": "Chivarly",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": 0,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-lorinna-paris-layton-122",
+   "name": "Layton 122",
+   "brand": "Lorinna Paris",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-emper-unicorn",
+   "name": "Unicorn",
+   "brand": "Emper",
+   "country": "UAE",
+   "year": 0,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-fragrance-world-epoque-artistique",
+   "name": "Epoque Artistique",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-mod-fragrance-royal-prestige",
+   "name": "Royal Prestige",
+   "brand": "Mod Fragrance",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-yom-layl-power-play",
+   "name": "Power Play",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
   }
+ ],
+ "curated": true,
+ "top3": [
+  121374,
+  78001,
+  null
+ ],
+ "hidden": [
+  "x-al-haramain-amber-oud-exclusif-bleu",
+  "x-aromara-chivarly",
+  "x-ca-perfume-layton-no-347",
+  "x-chez-pierre-tuxedo",
+  "x-divain-divain-695",
+  "x-emper-unicorn",
+  "x-fragrance-world-epoque-artistique",
+  "x-fragrance-world-layton",
+  "x-hk-perfumes-5-carats",
+  "x-lorinna-paris-layton-122",
+  "x-mod-fragrance-royal-prestige",
+  "x-montagne-parfums-vanille-fraiche",
+  "x-yom-layl-power-play"
  ]
 }

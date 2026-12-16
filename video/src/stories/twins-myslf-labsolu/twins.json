@@ -1,0 +1,130 @@
+{
+ "from": "myslf-labsolu.confirmed.json",
+ "twins": [
+  {
+   "id": 139182,
+   "name": "Conquer (Extrait de Parfum)",
+   "brand": "Mykonos",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Mykonos-Conquer-Extrait-de-Parfum-197033679.jpg?v=1790030965",
+   "source": "https://emiratesoud.co.uk/products/conquer-mykonos"
+  },
+  {
+   "id": 132362,
+   "name": "Modhesh Noble",
+   "brand": "Zimaya (Afnan)",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/32-Photoroom.png?v=1785145610",
+   "source": "https://www.tiktok.com/@fragrances/video/7640926992300379422"
+  },
+  {
+   "id": 112207,
+   "name": "Nitro Elixir (Pour Homme, Extrait)",
+   "brand": "Dumont",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0963/1298/3899/files/dumont-nitro-elixir-100ml-6300103.jpg?v=1793869629",
+   "source": "https://www.tiktok.com/@noseyourscent/video/7536193040986213663"
+  },
+  {
+   "id": 130938,
+   "name": "Hawas Thunder",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/hawas-thunder-est-ndar_256ea99e-38d6-49c7-93d6-82047b85cd6f.png?v=1779546517",
+   "source": "https://arabicparfums.com/products/hawas-thunder-rasasi"
+  },
+  {
+   "id": 138757,
+   "name": "Virtus (Extrait)",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/virtus-fond-alb.png?v=1785392220",
+   "source": "https://arabicparfums.com/products/virtus-riiffs"
+  },
+  {
+   "id": 134860,
+   "name": "Mosaic",
+   "brand": "Gulf Orchid",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=YDG9DSVNbZA"
+  },
+  {
+   "id": 131903,
+   "name": "Me And I Absolu",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=nqGY8G-nr0g"
+  },
+  {
+   "id": "x-bujairami-pulse-fiction",
+   "name": "Pulse Fiction",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-36.jpg?v=1778731155",
+   "source": "https://bujairami.com.au/products/pulse-fiction-inspired-by-myslf-labsolu-yves-saint-laurent"
+  },
+  {
+   "id": 141247,
+   "name": "True Self Absolute",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/true-self-absolute-front-revamp_36e6b2b8-2cad-4dfe-afea-4616a785b899.webp?v=1772202105",
+   "source": "https://theduabrand.com/products/true-self-absolute"
+  },
+  {
+   "id": "x-ca-perfume-ginger-blossom-no-1137",
+   "name": "Ginger Blossom (No. 1137)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/CA-PS-100ML-1137-GINGER_BLOSSOM.jpg?v=1791342778",
+   "source": "https://caperfume.com/products/ginger-blossom-cologne-for-men"
+  },
+  {
+   "id": "x-mpf-my-perfumes-sahil-absolu",
+   "name": "Sahil Absolu",
+   "brand": "MPF (My Perfumes)",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/sahil-absolu-mpf-100-ml-notas.png?v=1797407818",
+   "source": "https://arabicparfums.com/products/sahil-absolu-mpf-100-ml"
+  },
+  {
+   "id": 141418,
+   "name": "Dynamo",
+   "brand": "Cranford",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/dynamo-cranford-fond-alb.png?v=1790331624",
+   "source": "https://arabicparfums.com/products/dynamo-cranford"
+  }
+ ],
+ "top3": [
+  null,
+  132362,
+  null
+ ]
+}

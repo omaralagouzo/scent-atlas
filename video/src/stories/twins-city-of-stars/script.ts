@@ -10,18 +10,21 @@
 //   sensuality of the night." Five citruses from three countries, blood orange leading (Harper's Bazaar Arabia).
 // - Alex Israel: "It's a city made of stars. Its people are stars." His painting is on the box, case and trunk (Harper's
 //   Bazaar Arabia; Whitewall).
-// - Podium (research top 3): #1 Bujairami Houdini (a 162.6K-view review, "the only clone"), #2 Velixir's version (the
-//   2026 TikTok Shop pick), #3 Volare Golden Hour (Lattafa's sister brand; a 102.9K-view TikTok).
+// - v2 (2026-12-16, owner): twins = research city-of-stars-v2.json, confirmed + likely: 29 twins from 27 houses in 7
+//   known countries (Bujairami and Khadlaj twice each); 4 with no photo are counted but kept off the walls (Arabiva Stellar
+//   Reverie, Ether Perfumes Stars City, Milestone Shining City, Perfume Parlour Twilight Town). Velixir's twin is said by
+//   its product name, Asteria (owner, 2026-12-16; no mention of any god).
+// - Podium = the owner's top 3, closest to the original: #1 Velixir Asteria, #2 Khadlaj Onyx Galaxy, #3 Bujairami Houdini.
 export const voice = { model: 'eleven_v4', tempo: 1.25 } // content pace (playbook rule 15)
 
 export const script: Record<string, string> = {
-  hook: '[intrigued, fast-paced] Twelve perfumes, all trying to smell like this one sunset bottle.',
-  reveal: "[intrigued, fast-paced] It's Louis Vuitton's City of Stars. Twelve twins, from eleven houses, in at least five countries.",
+  hook: '[intrigued, fast-paced] Twenty nine perfumes, all trying to smell like this one sunset bottle.',
+  reveal: "[intrigued, fast-paced] It's Louis Vuitton's City of Stars. Twenty nine twins, from twenty seven houses, in seven countries.",
   night: '[curious, fast-paced] It started with one night out in Los Angeles. Its perfumer wanted a cologne with the sensuality of the night.',
   origin: '[curious, fast-paced] Jacques Cavallier packed in five citruses from three countries, led by blood orange.',
   stars: '[intrigued, fast-paced] Then Alex Israel painted its box. In his words: a city made of stars, and its people are stars.',
   launch: "[curious, fast-paced] And it was unveiled on the roof of Hollywood's own movie museum.",
-  favs: "[excited, fast-paced] So which twins get closest? Number three: Volare's Golden Hour. Number two: Velixir's own version. And number one, with a review past a hundred and sixty thousand views: Bujairami's Houdini.",
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bujairami's Houdini. Number two: Khadlaj's Onyx Galaxy. And number one, the closest: Velixir's Asteria.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

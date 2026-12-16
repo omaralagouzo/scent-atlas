@@ -1,0 +1,56 @@
+{
+ "from": "superleggera.confirmed.json",
+ "twins": [
+  {
+   "id": 127591,
+   "name": "Ares",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0802/8405/7829/files/FOTOCATALOGFIRSTCOLLECTION-03_1a4b09ee-83bf-405a-8d0b-d0d02dccb4fe.jpg?v=1773369442",
+   "source": "https://arabicparfums.com/products/ares-velixir"
+  },
+  {
+   "id": "x-montagne-parfums-alcantara-supreme",
+   "name": "Alcantara Supreme",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5b947453e749403412d5025a/82e99e21-827e-4d1c-84b2-31d7aa595b3e/ALCANTARA+SUPREME.jpg",
+   "source": "https://www.montagneparfums.com/fragrance/alcantara-supreme-inspired-by-chanel-allure-homme-sport-superleggera"
+  },
+  {
+   "id": "x-the-dua-brand-his-aspiration-super-light-sport",
+   "name": "His Aspiration (Super-Light Sport)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/his-aspiration-super-light-sport-revamp-front-2026_85a17cb3-9a8e-4413-a50b-7d1dba16dbb7.webp?v=1772202802",
+   "source": "https://theduabrand.com/products/his-aspiration-super-light-sport"
+  },
+  {
+   "id": "x-bujairami-superstar",
+   "name": "Superstar",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-21_f2cd14a5-8d6b-4e10-863a-2a17c6e6128d.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/superstar-inspired-by-chanel-allure-homme-superleggera"
+  },
+  {
+   "id": 113354,
+   "name": "Alpha Leggera",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Nuancielo/Alpha-Leggera-113354.html"
+  }
+ ],
+ "top3": []
+}

@@ -1,0 +1,136 @@
+{
+ "from": "le-male-le-parfum.confirmed.json",
+ "twins": [
+  {
+   "id": 93646,
+   "name": "Glacier Le Noir",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/17070.jpg?v=1770894352",
+   "source": "https://arabicparfums.com/products/glacier-le-noir-maison-alhambra-100ml"
+  },
+  {
+   "id": 118835,
+   "name": "John Gustav Homme Le Parfum",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/12330.jpg?v=1771063511",
+   "source": "https://arabicparfums.com/products/john-gustav-homme-le-parfum-fragrance-world"
+  },
+  {
+   "id": "x-fragrance-world-essencia-la-homme-le-parfum",
+   "name": "Essencia La Homme Le Parfum",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=C-ULkGiWvbc"
+  },
+  {
+   "id": 127889,
+   "name": "Urban Man Le Parfum",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Urban-Man-Le-Parfum-Perfume-90ml-EDP-Fragrance-World-171914749.png?v=1751743290",
+   "source": "https://emiratesoud.co.uk/products/urban-man-le-parfum-fragrance-world"
+  },
+  {
+   "id": 78109,
+   "name": "Vibe",
+   "brand": "Ajmal",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=CZ2y99UvCAk"
+  },
+  {
+   "id": 110388,
+   "name": "Grandeur Le Nuit",
+   "brand": "Milestone Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=CZ2y99UvCAk"
+  },
+  {
+   "id": 99316,
+   "name": "Inspiro Men",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.parfumo.com/Perfumes/riiffs/inspiro-men"
+  },
+  {
+   "id": 86110,
+   "name": "Error 404 Attar",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://theduabrand.com/products/error-404-attar"
+  },
+  {
+   "id": "x-bujairami-rush-hour",
+   "name": "Rush Hour",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-9_802d18d7-22de-4f82-be15-737ffe40f836.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/rush-hour-inspired-by-le-beau-le-parfum-jpg"
+  },
+  {
+   "id": "x-oakcha-kalahari",
+   "name": "Kalahari",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_KALAHARI_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793481886",
+   "source": "https://oakcha.com/products/kalahari"
+  },
+  {
+   "id": "x-sand-fog-dark-woods",
+   "name": "Dark Woods",
+   "brand": "Sand + Fog",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0304/2607/1173/files/dark-woods-338-oz-cologne-2850027.jpg?v=1794518950",
+   "source": "https://sandandfog.com/products/dark-woods-3-38-ml-eau-de-toilette"
+  },
+  {
+   "id": 101044,
+   "name": "25 Experience",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/25-Experience-101044.html"
+  },
+  {
+   "id": 83685,
+   "name": "Homine Optimum",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/In-The-Box/Homine-Optimum-83685.html"
+  }
+ ],
+ "top3": []
+}

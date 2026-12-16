@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-16",
  "catalog_count": 140297,
  "original": {
   "id": 73344,
@@ -10,26 +10,28 @@
   "votes": 2538
  },
  "gender_rank": 424,
- "twins": 12,
- "twin_houses": 11,
- "twin_countries": 5,
+ "twins": 29,
+ "twin_houses": 27,
+ "twin_countries": 7,
  "by_country": {
-  "USA": 4,
-  "UAE": 3,
-  "Australia": 2,
+  "UAE": 6,
+  "Australia": 4,
+  "USA": 6,
   "Indonesia": 1,
+  "Spain": 1,
+  "Ireland": 1,
   "UK": 1
  },
  "first_twin_year": 2022,
  "per_year": {
   "2022": 1,
-  "2023": 1,
-  "2024": 2,
-  "2025": 1,
-  "2026": 4
+  "2023": 2,
+  "2024": 3,
+  "2025": 2,
+  "2026": 7
  },
- "copied_rank": 72,
- "more_copied": 71,
+ "copied_rank": 17,
+ "more_copied": 16,
  "ranking": [
   {
    "id": 9828,
@@ -105,18 +107,38 @@
   }
  ],
  "top_twin": {
-  "id": 124584,
-  "name": "Houdini",
-  "brand": "Bujairami",
-  "country": "Australia",
-  "year": 2026,
-  "votes": 48,
+  "id": 119252,
+  "name": "Shiyaaka Snow",
+  "brand": "Khadlaj Perfumes",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 1240,
   "confidence": "confirmed",
   "house": null
  },
  "top_twin_beats_original": false,
  "flankers": [],
  "twin_list": [
+  {
+   "id": 119252,
+   "name": "Shiyaaka Snow",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 1240,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 137194,
+   "name": "Game of Spades All-In",
+   "brand": "Jo Milano Paris",
+   "country": null,
+   "year": 2026,
+   "votes": 55,
+   "confidence": "confirmed",
+   "house": null
+  },
   {
    "id": 124584,
    "name": "Houdini",
@@ -148,40 +170,10 @@
    "house": null
   },
   {
-   "id": "x-velixir-cos",
-   "name": "Velixir's version",
+   "id": 127608,
+   "name": "Asteria",
    "brand": "Velixir",
    "country": "Indonesia",
-   "year": 2026,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
-   "id": "x-volare-golden-hour",
-   "name": "Golden Hour",
-   "brand": "Volare",
-   "country": "UAE",
-   "year": 2024,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
-   "id": "x-bujairami-stellar",
-   "name": "Stellar",
-   "brand": "Bujairami",
-   "country": "Australia",
-   "year": null,
-   "votes": 0,
-   "confidence": "confirmed",
-   "house": null
-  },
-  {
-   "id": "x-jo-milano-paris-game-of-spades-all-in",
-   "name": "Game of Spades All In",
-   "brand": "Jo Milano",
-   "country": "UK",
    "year": 2026,
    "votes": 0,
    "confidence": "confirmed",
@@ -198,11 +190,21 @@
    "house": null
   },
   {
-   "id": "x-lucianno-star-dust",
-   "name": "Star Dust",
-   "brand": "Lucianno",
-   "country": "UAE",
+   "id": "x-bujairami-stellar",
+   "name": "Stellar",
+   "brand": "Bujairami",
+   "country": "Australia",
    "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-volare-lattafa-s-sister-brand-golden-hour",
+   "name": "Golden Hour",
+   "brand": "Volare (Lattafa's sister brand)",
+   "country": "UAE",
+   "year": 2024,
    "votes": 0,
    "confidence": "confirmed",
    "house": null
@@ -230,18 +232,190 @@
   {
    "id": "x-hkperfumes-canyon",
    "name": "Canyon",
-   "brand": "HK Perfumes",
-   "country": "USA",
+   "brand": "hkPERFUMES",
+   "country": null,
    "year": null,
    "votes": 0,
    "confidence": "confirmed",
    "house": null
+  },
+  {
+   "id": "x-lucianno-star-dust",
+   "name": "Star Dust",
+   "brand": "Lucianno",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-neon-tiare-n1113",
+   "name": "Neon Tiare (N°1113)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-divain-divain-775",
+   "name": "divain.775",
+   "brand": "divain",
+   "country": "Spain",
+   "year": 2023,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-chez-pierre-falling-stars",
+   "name": "Falling Stars",
+   "brand": "Chez Pierre",
+   "country": null,
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-sand-fog-sunset-boulevard-perfume-oil",
+   "name": "Sunset Boulevard (perfume oil)",
+   "brand": "Sand + Fog",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-sit-ara",
+   "name": "Sit'Ara",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-palermo-perfumes-inspired-by-city-of-stars-m649",
+   "name": "Inspired by City of Stars (M649)",
+   "brand": "Palermo Perfumes",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-the-dupe-spot-310-our-duplication-of-city-of-stars",
+   "name": "#310 Our Duplication of City of Stars",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-valley-of-roses-585-inspired-by-city-of-stars",
+   "name": "#585 Inspired by... City of Stars",
+   "brand": "Valley of Roses",
+   "country": "Ireland",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-oil-perfumery-impression-of-louis-vuitton-city-of-stars",
+   "name": "Impression of Louis Vuitton - City of Stars",
+   "brand": "Oil Perfumery",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-gold-star-fragrances-cit-inspired-by-city-of-stars",
+   "name": "CIT# Inspired by City of Stars",
+   "brand": "Gold Star Fragrances",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-master-cologne-master-inspired-city-of-stars",
+   "name": "Master inspired City of Stars",
+   "brand": "Master Cologne",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-grandeur-elite-shooting-stars",
+   "name": "Shooting Stars",
+   "brand": "Grandeur Elite",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-arabiva-stellar-reverie",
+   "name": "Stellar Reverie",
+   "brand": "Arabiva",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-ether-perfumes-stars-city",
+   "name": "Stars City",
+   "brand": "Ether Perfumes",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-milestone-perfumes-shining-city",
+   "name": "Shining City",
+   "brand": "Milestone Perfumes",
+   "country": "UAE",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-perfume-parlour-twilight-town",
+   "name": "Twilight Town",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
   }
  ],
  "curated": true,
- "top3": [
-  124584,
-  "x-velixir-cos",
-  "x-volare-golden-hour"
+ "top3": [],
+ "hidden": [
+  "x-arabiva-stellar-reverie",
+  "x-divain-divain-775",
+  "x-ether-perfumes-stars-city",
+  "x-gold-star-fragrances-cit-inspired-by-city-of-stars",
+  "x-master-cologne-master-inspired-city-of-stars",
+  "x-milestone-perfumes-shining-city",
+  "x-perfume-parlour-twilight-town",
+  "x-yom-layl-sit-ara"
  ]
 }

@@ -1,65 +1,78 @@
-// The most-copied series: Parfums de Marly Layton. Template + captions in ../twins; facts and sources in script.ts.
+// The most-copied series: Parfums de Marly Layton (v2, owner's top 3, 2026-12-16). Countdown: the owner's top 3, closest to the original.
 import data from '../../data/twins-layton.json'
-import { appLines, ctaCues, ctaLines, HL, hookLines, revealLines } from '../twins/lines'
+import { ctaCues, ctaLines, HL, hookLines, revealLines } from '../twins/lines'
 import { twinsBeats, type TwinsData } from '../twins/template'
 import { script } from './script'
 
+const I = (f: string) => `img/twins-layton/${f}.jpg`
+const N = (f: string) => `img/notes/${f}.jpg`
 const C = (f: string) => `clips/twins-layton/${f}.mp4`
-const I = (f: string) => `img/twins-layton/${f}`
+const PODIUM: (number | string)[] = [119178, 78001, 121374]
+const HIDDEN: (number | string)[] = (data as unknown as TwinsData).hidden ?? []
+const TWINS = (data as unknown as TwinsData).twin_list.map((t) => t.id).filter((id) => !HIDDEN.includes(id))
 
 export const beats = twinsBeats({
-  data: data as TwinsData,
+  data: data as unknown as TwinsData,
   script,
   home: [48.86, 2.35],
+  originAfter: 1,
   // beat: hook
-  hook: { num: { cue: 'Eighteen' }, thisOne: { cue: 'this' }, lines: hookLines(18, 'Eighteen', 'bottle', HL.blue) },
+  hook: { num: { cue: "Thirty" }, thisOne: { cue: 'this' }, lines: hookLines(37, "Thirty", "apple & lavender bottle", HL.citrus) },
   // beat: reveal
-  reveal: { name: { cue: 'Parfums' }, twins: { cue: 'Eighteen' }, houses: { cue: 'sixteen' }, countries: { cue: 'three' },
-    lines: revealLines('Parfums de Marly Layton', 'Parfums', 18, 'Eighteen', 'from 16 houses, in 3 countries.', HL.blue) },
-  // beat: origin
-  origin: { year: '2016', when: { cue: 'twenty', offset: 4 }, perfumer: 'Hamid Merati-Kashani', perfumerAt: { cue: 'Hamid' },
-    notes: [{ img: 'img/notes/apple.jpg', label: 'Apple', when: { cue: 'apple' } }, { img: 'img/notes/lavender.jpg', label: 'Lavender', when: { cue: 'lavender' } }],
-    lines: [
-      { segs: [{ t: 'It launched in', cue: 'It' }, { t: '2016.', big: true, hl: HL.num, cue: 'twenty' }], size: 150 },
-      { segs: [{ t: 'Crisp apple,', big: true, hl: HL.citrus, cue: 'Crisp' }, { t: 'then lavender.', big: true, hl: HL.rose, cue: 'then', br: true }], size: 130 },
-    ] },
+  reveal: { name: { cue: "Layton" }, twins: { cue: "Thirty" }, houses: { cue: "thirty", nth: 2 }, countries: { cue: "houses" },
+    lines: revealLines("Layton", "Layton", 37, "Thirty", "from 34 houses.", HL.citrus) },
   peaks: [
     // beat: dandy
-    { id: 'dandy',
+    { id: 'dandy', framed: true,
       shots: [
-        { src: C('ly-film-bottle'), when: { at: 0 }, contain: true, credit: 'Parfums de Marly' },
-        { src: I('ly-img-film-gentleman.jpg'), when: { cue: 'eighteenth', offset: -6 }, contain: true, zoom: [1.0, 1.06] },
-        { src: C('ly-film-dandies'), when: { cue: 'French', offset: -8 }, contain: true, credit: 'Parfums de Marly' },
+        { src: C('ly-film-dandies'), when: { at: 0 }, credit: "Parfums de Marly", zoom: [1.0, 1.06] },
+        { src: C('ly-film-bottle'), when: { cue: "spirit", offset: -3 }, credit: "Parfums de Marly", zoom: [1.0, 1.06] },
       ],
-      pills: [{ text: '18th-century gentlemen of taste', when: { cue: 'gentlemen' } }],
+      pills: [{ text: "the house says", when: { cue: "house" } }],
       lines: [
-        { segs: [{ t: 'Inspired by', cue: 'inspired' }, { t: '18th-century gentlemen.', big: true, hl: HL.gold, cue: 'eighteenth', br: true }], size: 120 },
-        { segs: [{ t: 'The spirit of the', cue: 'spirit' }, { t: 'French dandy.', big: true, hl: HL.blue, cue: 'French', br: true }], size: 140 },
+        { segs: [{ t: "18th-century", cue: "eighteenth" }, { t: "gentlemen of taste.", big: true, hl: HL.gold, cue: "gentlemen", br: true }], size: 150 },
+        { segs: [{ t: "The French", cue: "French" }, { t: "dandy.", big: true, hl: HL.twist, cue: "dandy", br: true }], size: 170 },
       ],
-      sfx: [{ src: 'card-swipe', when: { cue: 'eighteenth', offset: -6 }, volume: 0.25 }] },
+      dust: { cue: "dandy" },
+      sfx: [{ src: 'card-swipe', when: { cue: "spirit", offset: -3 }, volume: 0.2 }] },
     // beat: rank
-    { id: 'rank',
+    { id: 'rank', framed: true,
       shots: [
-        { src: C('ly-pdm-2'), when: { at: 0 }, credit: '@parfumsdemarly_paris' },
-        { src: C('ly-pdm-1'), when: { cue: 'Today', offset: -6 }, credit: '@parfumsdemarly_paris' },
-        { src: I('ly-img-hero.png'), when: { cue: 'unisex', offset: -6 }, contain: true, fill: '#fff', zoom: [0.9, 0.96] },
+        { src: C('ly-pdm-1'), when: { at: 0 }, credit: "@parfumsdemarly_paris", zoom: [1.0, 1.06] },
+        { src: C('ly-pdm-2'), when: { cue: "eighth", offset: -3 }, credit: "@parfumsdemarly_paris", zoom: [1.0, 1.06] },
       ],
-      pills: [{ text: '#8 most-rated unisex perfume', when: { cue: 'unisex' } }],
       lines: [
-        { segs: [{ t: 'A house born in', cue: 'Not' }, { t: '2009.', big: true, hl: HL.num, cue: 'two' }], size: 150 },
-        { segs: [{ t: 'Today:', cue: 'Today' }, { t: '#8 most-rated unisex.', big: true, hl: HL.twist, cue: 'eighth', br: true }], size: 120 },
+        { segs: [{ t: "A house born in", cue: "born" }, { t: "2009.", big: true, hl: HL.num, cue: "two", br: true }], size: 160 },
+        { segs: [{ t: "The 8th most-rated", cue: "eighth" }, { t: "unisex perfume.", big: true, hl: HL.twist, cue: "unisex", br: true }], size: 150 },
       ],
-      dust: { cue: 'eighth' },
-      sfx: [{ src: 'stamp-thud', when: { cue: 'eighth' }, volume: 0.3 }] },
+      sfx: [{ src: 'card-swipe', when: { cue: "eighth", offset: -3 }, volume: 0.2 }] },
   ],
-  // beat: yearly
-  yearly: { start: { cue: 'The' }, label: 'new Layton twins, by year',
+  // beat: origin
+  origin: { year: "2016", when: { at: 6 }, perfumer: "Hamid Merati-Kashani", perfumerAt: { cue: "Hamid" },
+    notes: [
+      { img: N("apple"), label: "Apple", when: { cue: "apple" } },
+      { img: N("lavender"), label: "Lavender", when: { cue: "lavender" } },
+    ],
     lines: [
-      { segs: [{ t: 'Best known:', cue: 'best' }, { t: 'Détour Noir, 2021.', big: true, hl: HL.blue, cue: 'Détour', br: true }], size: 120 },
-      { segs: [{ t: 'Then 4 more.', big: true, hl: HL.num, cue: 'four' }, { t: 'And 4 more.', big: true, hl: HL.twist, cue: 'four', nth: 2, br: true }], size: 130 },
+      { segs: [{ t: "Crisp apple,", big: true, hl: HL.green, cue: "crisp" }, { t: "then lavender.", cue: "lavender", br: true }], size: 150 },
+    ] },
+  // beat: favs
+  favs: { picks: [
+      { id: 119178, name: "Azure Velvet", house: "Khadlaj", place: 3, when: { cue: "Khadlaj" } },
+      { id: 78001, name: "Royal Bleu", house: "Orientica", place: 2, when: { cue: "Orientica" } },
+      { id: 121374, name: "King Enable", house: "Assaf", place: 1, when: { cue: "Assaf" } },
+    ],
+    rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
+    lines: [
+      { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Assaf" }, { t: "King Enable.", big: true, hl: HL.twist, cue: "King", br: true }], size: 160 },
     ] },
   // beat: app
-  app: { screen: 'screens/tw-ly-perfume.jpg', dupes: 'screens/tw-ly-ui-dupes.png', scrollTo: 4276, all: { cue: 'all' }, card: { cue: 'ranked' }, lines: appLines('Layton', 18) },
+  app: { screen: 'screens/tw-ly2-like.jpg', dupes: 'screens/tw-ly2-ui-like.png', scrollTo: 1538, all: { cue: 'see' }, card: { cue: 'ranked' },
+    lines: [
+      { segs: [{ t: 'Open it in', cue: 'Open' }, { t: 'Scent Atlas,', big: true, hl: HL.twist, cue: 'Scent', br: true }], size: 130 },
+      { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
+    ] },
   // beat: cta
-  cta: { ...ctaCues, text: 'Détour Noir, for sure.', lines: ctaLines() },
+  cta: { ...ctaCues, text: "King Enable, easily.", lines: ctaLines() },
 })

@@ -1,0 +1,193 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 60929,
+  "name": "Interlude Black Iris",
+  "brand": "Amouage",
+  "year": 2020,
+  "gender": "unisex",
+  "votes": 3631
+ },
+ "gender_rank": 249,
+ "twins": 7,
+ "twin_houses": 7,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 2,
+  "USA": 2,
+  "Australia": 2,
+  "UK": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 1,
+  "2021": 1,
+  "2023": 1,
+  "2024": 1
+ },
+ "copied_rank": 179,
+ "more_copied": 178,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 91132,
+  "name": "Fresh Iris",
+  "brand": "MAISON ASRAR",
+  "country": "UAE",
+  "year": 2023,
+  "votes": 32,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 91132,
+   "name": "Fresh Iris",
+   "brand": "MAISON ASRAR",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 32,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 67787,
+   "name": "Aromatic Conflict Black",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2021,
+   "votes": 20,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 104803,
+   "name": "Valour Night Iris",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 14,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86324,
+   "name": "King's Precious Iris & Oud",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "votes": 5,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-obsidian-extrait",
+   "name": "Obsidian (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-palermo-perfumes-561-inspired-by-interlude-black-iris",
+   "name": "561 (Inspired By Interlude Black Iris)",
+   "brand": "Palermo Perfumes",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-perfume-parlour-break-liii",
+   "name": "Break LIII",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": null,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [],
+ "hidden": [
+  "x-perfume-parlour-break-liii"
+ ]
+}

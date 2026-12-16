@@ -1,0 +1,146 @@
+{
+ "from": "the-most-wanted.confirmed.json",
+ "twins": [
+  {
+   "id": 101124,
+   "name": "Asad Bourbon",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/16636.jpg?v=1771068539",
+   "source": "https://scentclones.com/lattafa-asad-bourbon-review/"
+  },
+  {
+   "id": 130798,
+   "name": "Wolf",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0127/7840/5947/files/rayhaan-wolf-eau-de-parfum-100ml-image-1.jpg?v=1793810924",
+   "source": "https://arabicparfums.com/products/wolf-rayhaan"
+  },
+  {
+   "id": 82788,
+   "name": "Ansaam Silver",
+   "brand": "Lattafa (Lattafa Pride)",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0754/4936/8799/files/1_219949b2-5408-4498-9a6a-b2e7e3c33e17.png?v=1749363657",
+   "source": "https://emiratesoud.co.uk/products/ansaam-silver-perfume-100ml-edp-lattafa-pride"
+  },
+  {
+   "id": 114160,
+   "name": "Intense Wayfarer",
+   "brand": "Pendora Scents (Paris Corner)",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0600/3163/1613/files/INTENSEWAYFARER02.jpg?v=1726499271",
+   "source": "https://www.youtube.com/watch?v=0H1aqTE1Z78"
+  },
+  {
+   "id": "x-bujairami-the-wanted",
+   "name": "The Wanted",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-3_a619a268-454f-4f21-b210-a0d70a85471e.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/the-wanted-inspired-by-the-most-wanted-parfum-azzaro"
+  },
+  {
+   "id": "x-ca-perfume-most-wanted",
+   "name": "Most Wanted",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/most_wanted_perfume_spray_1_65d4adec-7ffd-45b7-878c-c3d853116c53.jpg?v=1773823304",
+   "source": "https://caperfume.com/products/most-wanted-fragrance"
+  },
+  {
+   "id": "x-volare-the-most-versatile",
+   "name": "The Most Versatile",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/VolareTheMostVersatile1.webp?v=1771081741",
+   "source": "https://arabicparfums.com/products/the-most-versatile-volare"
+  },
+  {
+   "id": "x-bujairami-strikes",
+   "name": "Strikes",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-2.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/strikes-inspired-by-the-most-wanted-parfum-azzaro"
+  },
+  {
+   "id": 100695,
+   "name": "The Desire Man Parfum",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/In-The-Box/The-Desire-Man-Parfum-100695.html"
+  },
+  {
+   "id": 119003,
+   "name": "Lynked Freedom",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://vivir.com/article/afnan-lynked-freedom"
+  },
+  {
+   "id": "x-fragrance-world-azzure-hunted-intense",
+   "name": "Azzure Hunted Intense",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/intense-fragrance-world-100ml.jpg?v=1789752907",
+   "source": "https://arabicparfums.com/products/azzure-hunted-intense-fragrance-world"
+  },
+  {
+   "id": "x-bujairami-loaded",
+   "name": "Loaded",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-34.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/loaded-inspired-by-the-most-wanted-intense-azzaro"
+  },
+  {
+   "id": 102597,
+   "name": "Omega",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Nuancielo/Omega-102597.html"
+  },
+  {
+   "id": 107155,
+   "name": "CEO Man Intense",
+   "brand": "BellaVita",
+   "country": "India",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/BellaVita/CEO-Man-Intense-107155.html"
+  }
+ ],
+ "top3": []
+}

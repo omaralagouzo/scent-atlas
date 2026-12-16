@@ -91,6 +91,17 @@ import { beats as twinsJubilationXxv } from './stories/twins-jubilation-xxv'
 import { beats as twinsMojaveGhost } from './stories/twins-mojave-ghost'
 import { beats as twinsBalDafrique } from './stories/twins-bal-dafrique'
 import { beats as twinsBoisImperial } from './stories/twins-bois-imperial'
+import { beats as twinsMyslfLabsolu } from './stories/twins-myslf-labsolu'
+import { beats as twinsMojaveGhostAbsolu } from './stories/twins-mojave-ghost-absolu'
+import { beats as twinsSuperleggera } from './stories/twins-superleggera'
+import { beats as twinsTheMostWanted } from './stories/twins-the-most-wanted'
+import { beats as twinsInterludeBlackIris } from './stories/twins-interlude-black-iris'
+import { beats as twinsHaltane } from './stories/twins-haltane'
+import { beats as twinsLeMaleLeParfum } from './stories/twins-le-male-le-parfum'
+import { beats as twinsHacivat } from './stories/twins-hacivat'
+import { beats as twinsVibrato } from './stories/twins-vibrato'
+import { beats as twinsAngelsShareOnTheRocks } from './stories/twins-angels-share-on-the-rocks'
+import { beats as twinsDrunkLovers } from './stories/twins-drunk-lovers'
 import { beats as twinsOudMaracuja } from './stories/twins-oud-maracuja'
 import { beats as twinsArabiansTonka } from './stories/twins-arabians-tonka'
 import { beats as twinsBlancheAbsolu } from './stories/twins-blanche-absolu'
@@ -266,6 +277,17 @@ export function Root() {
       {storyComposition('twins-mojave-ghost', twinsMojaveGhost)}
       {storyComposition('twins-bal-dafrique', twinsBalDafrique)}
       {storyComposition('twins-bois-imperial', twinsBoisImperial)}
+      {storyComposition('twins-myslf-labsolu', twinsMyslfLabsolu)}
+      {storyComposition('twins-mojave-ghost-absolu', twinsMojaveGhostAbsolu)}
+      {storyComposition('twins-superleggera', twinsSuperleggera)}
+      {storyComposition('twins-the-most-wanted', twinsTheMostWanted)}
+      {storyComposition('twins-interlude-black-iris', twinsInterludeBlackIris)}
+      {storyComposition('twins-haltane', twinsHaltane)}
+      {storyComposition('twins-le-male-le-parfum', twinsLeMaleLeParfum)}
+      {storyComposition('twins-hacivat', twinsHacivat)}
+      {storyComposition('twins-vibrato', twinsVibrato)}
+      {storyComposition('twins-angels-share-on-the-rocks', twinsAngelsShareOnTheRocks)}
+      {storyComposition('twins-drunk-lovers', twinsDrunkLovers)}
       {storyComposition('twins-oud-maracuja', twinsOudMaracuja)}
       {storyComposition('twins-arabians-tonka', twinsArabiansTonka)}
       {storyComposition('twins-blanche-absolu', twinsBlancheAbsolu)}

@@ -1,0 +1,214 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 97879,
+  "name": "Mojave Ghost Absolu",
+  "brand": "Byredo",
+  "year": 2024,
+  "gender": "unisex",
+  "votes": 1485
+ },
+ "gender_rank": 901,
+ "twins": 9,
+ "twin_houses": 9,
+ "twin_countries": 5,
+ "by_country": {
+  "UAE": 2,
+  "Australia": 1,
+  "USA": 3,
+  "Indonesia": 1,
+  "UK": 1
+ },
+ "first_twin_year": 2026,
+ "per_year": {
+  "2026": 9
+ },
+ "copied_rank": 108,
+ "more_copied": 107,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 138578,
+  "name": "Nava Sol",
+  "brand": "Rayhaan",
+  "country": "UAE",
+  "year": 2026,
+  "votes": 230,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 138578,
+   "name": "Nava Sol",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 230,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 136793,
+   "name": "Petra Viola",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 147,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 137664,
+   "name": "Dead Serious (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 18,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 122657,
+   "name": "Mojave Sand Absolu (Extrait)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2026,
+   "votes": 4,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-velixir-orpheus-extrait-de-parfum",
+   "name": "Orpheus (Extrait de Parfum)",
+   "brand": "Velixir",
+   "country": "Indonesia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-jo-milano-paris-terracotta-beige",
+   "name": "Terracotta Beige",
+   "brand": "Jo Milano Paris",
+   "country": null,
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-essence-theory-extrait",
+   "name": "Essence Theory (Extrait)",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-montagne-parfums-mojave-spirit-absolu-parfum-extrait",
+   "name": "Mojave Spirit Absolu (Parfum Extrait)",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-perfume-parlour-mojave-phantom-absolu-no-2583",
+   "name": "Mojave Phantom Absolu (No. 2583)",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  null,
+  138578,
+  null
+ ],
+ "hidden": []
+}

@@ -1,0 +1,274 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 66826,
+  "name": "The Most Wanted",
+  "brand": "Azzaro",
+  "year": 2021,
+  "gender": "men",
+  "votes": 12053
+ },
+ "gender_rank": 55,
+ "twins": 15,
+ "twin_houses": 12,
+ "twin_countries": 5,
+ "by_country": {
+  "UAE": 7,
+  "Brazil": 2,
+  "India": 2,
+  "Australia": 3,
+  "USA": 1
+ },
+ "first_twin_year": 2022,
+ "per_year": {
+  "2022": 1,
+  "2023": 4,
+  "2025": 2,
+  "2026": 1
+ },
+ "copied_rank": 56,
+ "more_copied": 55,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 101124,
+  "name": "Asad Bourbon",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 6463,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 101124,
+   "name": "Asad Bourbon",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 6463,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 119003,
+   "name": "Lynked Freedom",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 1013,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 82788,
+   "name": "Ansaam Silver",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 842,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 130798,
+   "name": "Wolf",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 340,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 100695,
+   "name": "The Desire Man Parfum",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2023,
+   "votes": 86,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 114160,
+   "name": "Intense Wayfarer",
+   "brand": "Pendora Scents",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 71,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 102597,
+   "name": "Omega",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2023,
+   "votes": 32,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 107155,
+   "name": "CEO Man Intense",
+   "brand": "BellaVita",
+   "country": "India",
+   "year": 2023,
+   "votes": 26,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-the-wanted",
+   "name": "The Wanted",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-most-wanted",
+   "name": "Most Wanted",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-volare-the-most-versatile",
+   "name": "The Most Versatile",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-strikes",
+   "name": "Strikes",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-fragrance-world-azzure-hunted-intense",
+   "name": "Azzure Hunted Intense",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-loaded",
+   "name": "Loaded",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-menworks-bourbon-vanilla",
+   "name": "Bourbon Vanilla",
+   "brand": "Menworks",
+   "country": "India",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  }
+ ],
+ "curated": true,
+ "top3": [],
+ "hidden": [
+  "x-menworks-bourbon-vanilla"
+ ]
+}

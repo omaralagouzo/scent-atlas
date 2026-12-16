@@ -1,0 +1,100 @@
+{
+ "from": "mojave-ghost-absolu.confirmed.json",
+ "twins": [
+  {
+   "id": "x-velixir-orpheus-extrait-de-parfum",
+   "name": "Orpheus (Extrait de Parfum)",
+   "brand": "Velixir",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0981/8288/9799/files/orpheus_100ml_shopify.png?v=1793205020",
+   "source": "https://velixirperfumes.com/products/orpheus"
+  },
+  {
+   "id": 138578,
+   "name": "Nava Sol",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0589/3849/0927/files/1_6e1e4839-fd50-4d79-adaa-37ec2b72ab24.png?v=1785130736",
+   "source": "https://arabicparfums.com/products/nava-sol-rayhaan"
+  },
+  {
+   "id": 137664,
+   "name": "Dead Serious (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Burgundy_7aac1f7b-37d1-4b3e-8307-76e7113cb0f5.png?v=1792987654",
+   "source": "https://bujairami.com.au/products/dead-serious-inspired-by-mojave-ghost-byredo-absolu-extrait"
+  },
+  {
+   "id": 122657,
+   "name": "Mojave Sand Absolu (Extrait)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/mojave-sand-absolu-front-revamp-2026_219fde6d-b450-4e7d-8206-ce728199b262.webp?v=1772202259",
+   "source": "https://theduabrand.com/products/mojave-sand-absolu"
+  },
+  {
+   "id": "x-jo-milano-paris-terracotta-beige",
+   "name": "Terracotta Beige",
+   "brand": "Jo Milano Paris",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0635/1182/2505/files/TerracottaBeigeBottle.jpg?v=1788892987",
+   "source": "https://jomilanoparis.com/products/terracotta-beige-parfum-100ml"
+  },
+  {
+   "id": "x-hk-perfumes-essence-theory-extrait",
+   "name": "Essence Theory (Extrait)",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Essence-Theory-Inspired-Byredo-Mojave-Ghost-Absolu-Inspired-By-YSL-Babycat-1377499235.png?v=1782498520",
+   "source": "https://hkperfumes.com/products/star-code-inspired-ysl-babycat-raw-bourbon-copy"
+  },
+  {
+   "id": "x-montagne-parfums-mojave-spirit-absolu-parfum-extrait",
+   "name": "Mojave Spirit Absolu (Parfum Extrait)",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5b947453e749403412d5025a/7052faa9-cfed-4a2d-9ff2-eabd23cea7c7/MOJAVE+SPIRIT+ABSOLU.jpg?format=2500w",
+   "source": "https://montagneparfums.com/fragrance/mojave-spirit-absolu-inspired-by-byredo-mojave-ghost-absolu"
+  },
+  {
+   "id": "x-perfume-parlour-mojave-phantom-absolu-no-2583",
+   "name": "Mojave Phantom Absolu (No. 2583)",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0769/1737/5254/files/Mojave_Phantom_Absolu.webp?v=1781179008",
+   "source": "https://perfume-parlour.co.uk/products/mojave-phantom-absolu"
+  },
+  {
+   "id": 136793,
+   "name": "Petra Viola",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.parfumo.com/Perfumes/Lattafa/petra-viola/reviews/700334"
+  }
+ ],
+ "top3": [
+  null,
+  138578,
+  null
+ ]
+}

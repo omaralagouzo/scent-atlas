@@ -1,0 +1,66 @@
+{
+ "from": "interlude-black-iris.confirmed.json",
+ "twins": [
+  {
+   "id": 104803,
+   "name": "Valour Night Iris",
+   "brand": "Fragrance World (Abraaj line)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=dEQjuhWoEXg"
+  },
+  {
+   "id": 91132,
+   "name": "Fresh Iris",
+   "brand": "Maison Asrar",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0703/6000/6968/files/Fresh_Iris_Maison_Asrar_Perfume_White_Background_Bottle.webp?v=1787990925",
+   "source": "https://arabicparfums.com/en/products/fresh-iris-maison-asrar-edp-100ml-muestra-10-ml"
+  },
+  {
+   "id": 67787,
+   "name": "Aromatic Conflict Black",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1995/5457/files/AromaticConflictBlack_517f0639-caf0-473f-9305-af1b4a9e5679.jpg?v=1687937812",
+   "source": "https://alexandriafragrances.com/products/aromatic-conflict-black"
+  },
+  {
+   "id": 86324,
+   "name": "King's Precious Iris & Oud",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/king-s-precious-oud-iris-front-revamp-2026_e81beada-71be-4ab9-a7de-d766fdf7dcb4.webp?v=1772207242",
+   "source": "https://theduabrand.com/products/king-s-precious-oud-iris"
+  },
+  {
+   "id": "x-bujairami-obsidian-extrait",
+   "name": "Obsidian (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/Screenshot2026-05-19174859.png?v=1779177044",
+   "source": "https://bujairami.com.au/products/obsidian-inspired-by-interlude-black-iris-amouage-extrait"
+  },
+  {
+   "id": "x-palermo-perfumes-561-inspired-by-interlude-black-iris",
+   "name": "561 (Inspired By Interlude Black Iris)",
+   "brand": "Palermo Perfumes",
+   "country": "Australia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://palermoperfumes.com.au/products/inspired-by-interlude-black-iris-amouage-mens-561"
+  }
+ ],
+ "top3": []
+}

@@ -51,6 +51,17 @@ import twJubilationXxv from '../data/twins-jubilation-xxv.json'
 import twMojaveGhost from '../data/twins-mojave-ghost.json'
 import twBalDafrique from '../data/twins-bal-dafrique.json'
 import twBoisImperial from '../data/twins-bois-imperial.json'
+import twMyslfLabsolu from '../data/twins-myslf-labsolu.json'
+import twMojaveGhostAbsolu from '../data/twins-mojave-ghost-absolu.json'
+import twSuperleggera from '../data/twins-superleggera.json'
+import twTheMostWanted from '../data/twins-the-most-wanted.json'
+import twInterludeBlackIris from '../data/twins-interlude-black-iris.json'
+import twHaltane from '../data/twins-haltane.json'
+import twLeMaleLeParfum from '../data/twins-le-male-le-parfum.json'
+import twHacivat from '../data/twins-hacivat.json'
+import twVibrato from '../data/twins-vibrato.json'
+import twAngelsShareOnTheRocks from '../data/twins-angels-share-on-the-rocks.json'
+import twDrunkLovers from '../data/twins-drunk-lovers.json'
 import twOudMaracuja from '../data/twins-oud-maracuja.json'
 import twArabiansTonka from '../data/twins-arabians-tonka.json'
 import twBlancheAbsolu from '../data/twins-blanche-absolu.json'
@@ -175,6 +186,17 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-mojave-ghost': twins(twMojaveGhost as unknown as TwinsData, 48),
   'twins-bal-dafrique': twins({ ...twBalDafrique, twin_list: twBalDafrique.twin_list.filter((t) => !['x-aromara-mirage', 'x-cocomora-no-104', 'x-eclat-965-vip'].includes(String(t.id))) } as unknown as TwinsData, 49), // v2: no-photo twins off the wall
   'twins-bois-imperial': twins(twBoisImperial as unknown as TwinsData, 50),
+  'twins-myslf-labsolu': twins(twMyslfLabsolu as unknown as TwinsData, 69),
+  'twins-mojave-ghost-absolu': twins(twMojaveGhostAbsolu as unknown as TwinsData, 68),
+  'twins-superleggera': twins(twSuperleggera as unknown as TwinsData, 67),
+  'twins-the-most-wanted': twins(twTheMostWanted as unknown as TwinsData, 66),
+  'twins-interlude-black-iris': twins(twInterludeBlackIris as unknown as TwinsData, 65),
+  'twins-haltane': twins(twHaltane as unknown as TwinsData, 64),
+  'twins-le-male-le-parfum': twins(twLeMaleLeParfum as unknown as TwinsData, 63),
+  'twins-hacivat': twins(twHacivat as unknown as TwinsData, 62),
+  'twins-vibrato': twins(twVibrato as unknown as TwinsData, 61),
+  'twins-angels-share-on-the-rocks': twins(twAngelsShareOnTheRocks as unknown as TwinsData, 60),
+  'twins-drunk-lovers': twins(twDrunkLovers as unknown as TwinsData, 59),
   'twins-oud-maracuja': twins(twOudMaracuja as unknown as TwinsData, 58),
   'twins-arabians-tonka': twins(twArabiansTonka as unknown as TwinsData, 57),
   'twins-blanche-absolu': twins(twBlancheAbsolu as unknown as TwinsData, 56),

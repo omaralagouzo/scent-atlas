@@ -1,0 +1,250 @@
+{
+ "from": "layton.confirmed.json",
+ "twins": [
+  {
+   "id": 121374,
+   "name": "King Enable",
+   "brand": "Assaf",
+   "country": "Saudi Arabia",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0963/1298/3899/files/assaf-king-enable-150ml-9797941.jpg?v=1792757878",
+   "source": "https://arabicparfums.com/products/king-enable-assaf"
+  },
+  {
+   "id": 78001,
+   "name": "Royal Bleu",
+   "brand": "Orientica (Orientica Premium)",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0963/1298/3899/files/orientica-royal-bleu-80ml-6451698.webp?v=1791374171",
+   "source": "https://www.youtube.com/watch?v=YrHY3OuGk_c"
+  },
+  {
+   "id": 119178,
+   "name": "Azure Velvet (Extrait)",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0626/6119/8023/files/Azure_Velvet_03.jpg?v=1783946944",
+   "source": "https://emiratesoud.co.uk/products/azure-velvet-khadlaj"
+  },
+  {
+   "id": 70748,
+   "name": "Detour Noir",
+   "brand": "Al Haramain",
+   "country": "UAE",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/detour-noir-al-haramain"
+  },
+  {
+   "id": 78036,
+   "name": "Xclusif Oud Bleu",
+   "brand": "Orientica (Orientica Premium)",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=WU7epy-nA9U"
+  },
+  {
+   "id": 113924,
+   "name": "North Stag Expressions II Deux",
+   "brand": "Paris Corner",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/north-stag-expressions-deux-ii-paris-corner-100ml"
+  },
+  {
+   "id": 98711,
+   "name": "The Lion's Club Rugir",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://armaf.com/products/the-lions-club-rugir"
+  },
+  {
+   "id": 98265,
+   "name": "Leyden",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.scento.com/blog/best-marly-layton-dupes-cheaper-picks.md"
+  },
+  {
+   "id": 95630,
+   "name": "Royal Paragon",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/royal-paragon-zimaya-100ml-2"
+  },
+  {
+   "id": 136420,
+   "name": "Date Night",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://bujairami.com.au/products/date-night-inspired-by-layton-parfums-de-marly"
+  },
+  {
+   "id": 63711,
+   "name": "Dusk",
+   "brand": "The Woods Collection",
+   "country": null,
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=kbzXGJFlRF0"
+  },
+  {
+   "id": 61291,
+   "name": "Loyal Agar",
+   "brand": "Luxodor",
+   "country": "Switzerland",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=YVzmOVfDmvU"
+  },
+  {
+   "id": 62723,
+   "name": "Lord Town",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2019,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=A_irE94Hv5g"
+  },
+  {
+   "id": 73115,
+   "name": "Lion",
+   "brand": "Thera Cosmeticos",
+   "country": "Brazil",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=L7Ia3hIJhhM"
+  },
+  {
+   "id": 79500,
+   "name": "Bleu",
+   "brand": "Bharara",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=qu0ZPK0rH0k"
+  },
+  {
+   "id": 132524,
+   "name": "Bluish Moon (Extrait)",
+   "brand": "Auraa Desire (Rasasi)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/bluish-moon-extrait-de-parfum-auraa-desire-100ml"
+  },
+  {
+   "id": 119721,
+   "name": "Trono",
+   "brand": "Mad Parfumeur",
+   "country": "Turkey",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=lR8ZONAbkps"
+  },
+  {
+   "id": 86976,
+   "name": "Stallion",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://altfragrances.com/products/inspired-by-layton"
+  },
+  {
+   "id": 49264,
+   "name": "Royal Equestrian",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2018,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://alexandriafragrances.com/products/royal-equestrian"
+  },
+  {
+   "id": 92971,
+   "name": "Blue Smoke (Extrait)",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://oakcha.com/products/blue-smoke"
+  },
+  {
+   "id": 138984,
+   "name": "Royal Chariot Attar",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://theduabrand.com/products/kings-royal-chariot-attar"
+  },
+  {
+   "id": 60705,
+   "name": "Erba Speziata",
+   "brand": "Fragrenza",
+   "country": null,
+   "year": 2019,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrenza.com/blogs/reviews/parfums-de-marly-layton-dupe-erba-speziata-six-week-test"
+  },
+  {
+   "id": 66242,
+   "name": "White in Black",
+   "brand": "Lalique",
+   "country": "France",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=DnWVtKulxjA"
+  },
+  {
+   "id": 106592,
+   "name": "Janah",
+   "brand": "Mawwal Arabia",
+   "country": null,
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=ofpdo3dyEPU"
+  }
+ ],
+ "top3": [
+  121374,
+  78001,
+  null
+ ]
+}
