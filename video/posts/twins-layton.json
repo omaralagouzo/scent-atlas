@@ -5,18 +5,21 @@
   "episode": 9,
   "made": "2026-12-05",
   "story": "twins-layton",
-  "version": "v1",
-  "video": "out/twins-layton-v1.mp4",
+  "version": "v2",
+  "video": "out/twins-layton-v2.mp4",
   "cover": "out/covers/twins-layton.jpg",
-  "hook": "18 perfumes… all trying to smell like this one bottle.",
-  "caption": "18 perfumes, all trying to smell like this one bottle. It's Parfums de Marly Layton: 18 twins, from 16 houses, in 3 countries. It launched in 2016, by Hamid Merati-Kashani, crisp apple, then lavender. The house says it was inspired by 18th-century gentlemen of taste, the spirit that later defined the French dandy. Not bad for a house born in 2009: today Layton is the 8th most-rated unisex perfume in our catalogue. The best-known twin, Al Haramain's Détour Noir, came in 2021, then 4 more in 2022 and 4 in 2023. Open Layton in Scent Atlas to see all 18, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "hook": "Thirty seven perfumes, all trying to smell like this one apple and lavender bottle.",
+  "caption": "Thirty seven perfumes, all trying to smell like this one apple and lavender bottle. It's Layton, by Parfums de Marly. Thirty seven twins, from thirty four houses.\n\nThe house says it was inspired by eighteenth-century gentlemen of taste, the spirit that later defined the French dandy. It launched in twenty sixteen, by Hamid Merati-Kashani: crisp apple, then lavender. Not bad for a house born in two thousand and nine: Layton is now the eighth most rated unisex perfume in our catalogue.\n\nSo which twins get closest to the original? Number three: Khadlaj's Azure Velvet. Number two: Orientica's Royal Blue. And number one, the closest: Assaf's King Enable. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
   "tags": [
     {
       "handle": "@parfumsdemarly_paris",
-      "who": "Parfums de Marly (their clips)",
+      "who": "Parfums (the perfume and the press images); handle to check on their site",
       "required": true
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": []
+  "extra": {
+    "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 37 twins, 34 houses: Al Haramain Perfumes Detour Noir (UAE); Lalique White in Black (France); The Woods Collection Dusk (France); Orientica Premium Royal Bleu (UAE); In The Box Lord Town (Brazil); Alexandria Fragrances Royal Equestrian (USA); Orientica Premium Xclusif Oud Bleu (UAE); Khadlaj Perfumes Azure Velvet (Extrait) (UAE); Zimaya Royal Paragon (UAE); Luxodor Loyal Agar (UAE); PARIS CORNER North Stag Expressions II Deux (UAE); Bharara Bleu (USA); Armaf The Lion's Club Rugir (UAE); Thera Cosméticos Lion (Brazil); Maison Alhambra Leyden (UAE); Assaf King Enable (Saudi Arabia); ALT. Fragrances Stallion (USA); Bujairami Date Night (Australia); Mawwal Arabia Janah; Oakcha Blue Smoke (Extrait) (USA); Auraa Desire by Rasasi Bluish Moon (Extrait) (UAE); Mad Parfumeur Trono (Turkey); Fragrenza Erba Speziata (Italy); The Dua Brand Royal Chariot Attar (USA); Al Haramain Amber Oud Exclusif Bleu (UAE) [counted, not shown]; Fragrance World Layton (UAE) [counted, not shown]; divain divain.695 (Spain) [counted, not shown]; CA Perfume Layton (No. 347) (USA) [counted, not shown]; HK Perfumes 5 Carats (USA) [counted, not shown]; Chez Pierre Tuxedo [counted, not shown]; Montagne Parfums Vanille Fraiche (USA) [counted, not shown]; Aromara Chivarly (UK) [counted, not shown]; Lorinna Paris Layton 122 [counted, not shown]; Emper Unicorn (UAE) [counted, not shown]; Fragrance World Epoque Artistique (UAE) [likely] [counted, not shown]; Mod Fragrance Royal Prestige [likely] [counted, not shown]; Yom & Layl Power Play (USA) [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Assaf King Enable, #2 Orientica Royal Bleu, #3 Khadlaj Azure Velvet. Sources: v2 (2026-12-16, owner): twins = research layton-v2.json, confirmed + likely, Layton (2016) only (Layton Exclusif twins not counted): 37 twins from 34 houses in 10 known countries; 13 with no photo counted, not shown. v1 said 18 catalogue twins from 16 houses. | Launched 2016, perfumer Hamid Merati-Kashani (Parfumo; catalogue); apple, then lavender (us.parfums-de-marly.com/products/layton). | 'Inspired by the spirit that would later define the French dandies, Layton embodies 18th-century gentlemen of taste' (the brand's 'Beyond Layton' film, product page). PDM founded 2009 by Julien Sprecher. | 19,086 ratings: the 8th most-rated unisex perfume in our catalogue (story_twins, 2026-12-05). | Countdown = the owner's top 3, closest to the original: Assaf King Enable (catalogue 'King | Assaf'), Orientica Royal Bleu, Khadlaj Azure Velvet."
+  },
+  "notes": "v2 (2026-12-16): rebuilt on the current twins format with the owner's top 3 (King Enable, Royal Bleu, Azure Velvet) and 37 twins. v2 (2026-12-16). Countdown: #3 Azure Velvet, #2 Royal Bleu, #1 King Enable; the other twins tiny above it. v1 (2026-12-05): the old format, 18 catalogue twins, no podium."
 }
