@@ -15,6 +15,7 @@ import { Skeleton } from '@/components/ui/skeleton'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { UserAvatar } from '@/components/avatar'
 import { FriendButton } from '@/components/friend-button'
+import { ShareCollectionButton } from '@/components/share-collection'
 import { NoteChip } from '@/components/notes'
 import { EmptyState, Page } from '@/components/page'
 import { PerfumeCard, PerfumeGrid } from '@/components/perfume'
@@ -287,6 +288,7 @@ export default function ProfileView({ args, params, path }: ViewProps) {
               <Button variant="outline" asChild>
                 <a href="#/collection">Edit my collection</a>
               </Button>
+              <ShareCollectionButton username={p.username} />
             </div>
           ) : (
             <FriendButton username={p.username} relation={p.relation} onChange={onRelation} size="default" />

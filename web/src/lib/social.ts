@@ -75,3 +75,8 @@ export async function removeFriend(username: string): Promise<Relation> {
 }
 
 export const profileHref = (username: string) => `#/u/${encodeURIComponent(username)}`
+
+/** The link to send someone for my collection: my profile on the full ranking. It names me, so it opens my shelf
+ *  for whoever has it (friends see it, anyone else gets the friend request / sign-in prompt). Plain `#/collection`
+ *  is always the viewer's own collection, so it must never be the shared link. */
+export const collectionShareUrl = (username: string) => `${location.origin}/${profileHref(username)}?view=all`
