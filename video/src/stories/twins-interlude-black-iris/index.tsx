@@ -37,7 +37,7 @@ export const beats = twinsBeats({
     { id: 'valley', framed: true,
       shots: [
         { src: I('peak-wadi-dawkah-frankincense-trees'), when: { at: 0 }, zoom: [1.0, 1.06] },
-        { src: I('original-alt'), when: { cue: "valley", offset: -3 }, zoom: [1.0, 1.06] },
+        { src: I('peak-wadi-dawkah-frankincense-trees'), when: { cue: "valley", offset: -3 }, focus: ['50% 50%', '45% 60%'], zoom: [1.12, 1.25] },
       ],
       lines: [
         { segs: [{ t: "Its smoke:", cue: "smoke" }, { t: "frankincense.", big: true, hl: HL.smoke, cue: "frankincense", br: true }], size: 150 },
