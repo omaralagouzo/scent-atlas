@@ -1,25 +1,25 @@
 {
- "id": "frag-cactus-garden",
- "title": "Cactus Garden",
- "series": "frag-story",
- "episode": 3,
- "made": "2026-12-14",
- "story": "frag-cactus-garden",
- "version": "v1",
- "video": "out/frag-cactus-garden-v1.mp4",
- "cover": "out/covers/frag-cactus-garden.jpg",
- "hook": "Cactus Garden. Louis Vuitton named a perfume after a cactus. But there's no such thing as cactus oil. So what's actually inside?",
- "caption": "Cactus Garden. Louis Vuitton named a perfume after a cactus, but there's no such thing as cactus oil. So what's actually inside?\n\nIt was one of Louis Vuitton's first three Cologne Perfumes, in 2019: a trio inspired by a summer in Los Angeles. Its green box is art by the Los Angeles artist Alex Israel: a single cactus on a desert rock, from his work called Desperado. The idea behind it: the contrast between the dry outside of a cactus and the cool, wet inside.\n\nUp top, Calabrian bergamot, picked because it's more bitter, and lemongrass. And at the heart, maté. Louis Vuitton no longer sells it, so other houses make their own: Maison Alhambra's Jean Lowe Verde Aura, Bujairami's Arizona, Yom & Layl's Cactarium and The Dua Brand's Garden of Thorns.\n\nSo where's the cactus? There isn't one. The heart is maté, a smoky South American tea leaf. In Jacques Cavallier's words, the central element. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the freshest perfume you own.",
- "tags": [
-  {
-   "handle": "@louisvuitton",
-   "who": "Louis Vuitton (the perfume and the press images)",
-   "required": true
-  }
- ],
- "comment_prompt": "What's the freshest perfume you own?",
- "extra": {
-  "notes": "Fragrance Story #3. Chosen for contrast: a 'mystery ingredient' loop (no cactus in it) and a perfume LV no longer sells, so its twins are the only new bottles in its style. It has 6 confirmed twins (Maison Alhambra, Bujairami, Yom & Layl, Alexandria, Dua, Montagne), which would also meet the Most Copied bar; four with photos are shown. Stills only (no LV video of it exists): LV press images via Wallpaper*, designboom, Nose Shop. 'No longer sold by LV' is said without a date (none is official)."
- },
- "notes": "v1 (2026-12-14), in the pilot's style and length, for the owner's review of the format."
+  "id": "frag-cactus-garden",
+  "title": "Cactus Garden",
+  "series": "frag-story",
+  "episode": 3,
+  "made": "2026-12-14",
+  "story": "frag-cactus-garden",
+  "version": "v2",
+  "video": "out/frag-cactus-garden-v2.mp4",
+  "cover": "out/covers/frag-cactus-garden.jpg",
+  "hook": "Cactus Garden. Louis Vuitton named a perfume after a cactus. But there's no such thing as cactus oil. So what's actually inside?",
+  "caption": "Cactus Garden. Louis Vuitton named a perfume after a cactus, but there's no such thing as cactus oil. So what's actually inside?\n\nIt was one of Louis Vuitton's first three Cologne Perfumes, in 2019: a trio inspired by a summer in Los Angeles. Its green box is art by the Los Angeles artist Alex Israel: a single cactus on a desert rock, from his work called Desperado. The idea behind it: the contrast between the dry outside of a cactus and the cool, wet inside.\n\nUp top, Calabrian bergamot, picked because it's more bitter, and lemongrass. And at the heart, maté. Louis Vuitton no longer sells it, so other houses make their own: Maison Alhambra's Jean Lowe Verde Aura, Bujairami's Arizona, Yom & Layl's Cactarium and The Dua Brand's Garden of Thorns.\n\nSo where's the cactus? There isn't one. The heart is maté, a smoky South American tea leaf. In Jacques Cavallier's words, the central element. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment the freshest perfume you own.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume and the press images)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "What's the freshest perfume you own?",
+  "extra": {
+    "notes": "Fragrance Story #3. Chosen for contrast: a 'mystery ingredient' loop (no cactus in it) and a perfume LV no longer sells, so its twins are the only new bottles in its style. It has 6 confirmed twins (Maison Alhambra, Bujairami, Yom & Layl, Alexandria, Dua, Montagne), which would also meet the Most Copied bar; four with photos are shown. Stills only (no LV video of it exists): LV press images via Wallpaper*, designboom, Nose Shop. 'No longer sold by LV' is said without a date (none is official). v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-14), in the pilot's style and length, for the owner's review of the format."
 }

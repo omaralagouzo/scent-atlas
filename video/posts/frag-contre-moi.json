@@ -1,25 +1,25 @@
 {
- "id": "frag-contre-moi",
- "title": "Contre Moi",
- "series": "frag-story",
- "episode": 14,
- "made": "2026-12-14",
- "story": "frag-contre-moi",
- "version": "v1",
- "video": "out/frag-contre-moi-v1.mp4",
- "cover": "out/covers/frag-contre-moi.jpg",
- "hook": "Contre Moi. In French, it means against me. So why would Louis Vuitton give its softest vanilla a name like that?",
- "caption": "Contre Moi. In French, it means against me. So why would Louis Vuitton give its softest vanilla a name like that?\n\nIt uses two vanillas, from two different plants: Madagascar, and Tahitian. And Louis Vuitton lists vanilla in three different forms. One vanilla was extracted cold, with carbon dioxide. He says he wanted it light, and soft. Around it, orange blossom, rose and magnolia. And a pinch of bitter cocoa, which Louis Vuitton calls its rebellious side.\n\nLemon and bergamot on top, orange blossom and magnolia at the heart, and vanilla and cocoa at the base. Three houses have copied it: Bujairami, Dua, and Yom and Layl.\n\nSo why against me? Not as in a fight. In French, it's also how you hold someone close. Louis Vuitton calls it a fusional embrace: two travellers, pressed together. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite vanilla perfume.",
- "tags": [
-  {
-   "handle": "@louisvuitton",
-   "who": "Louis Vuitton (the perfume and the press images)",
-   "required": true
-  }
- ],
- "comment_prompt": "What's your favourite vanilla?",
- "extra": {
-  "notes": "Fragrance Story (LV run). 'Contre' means against and also pressed close (Wiktionary); LV never states why it's named so, the payoff reads LV's own 'fusional embrace' as ours. Two vanillas (Madagascar, Tahitian) in three forms, CO2 extraction, 'light and soft' (Buro 24/7); bitter cocoa 'rebellious' (LV). Twins: Bujairami Adversary, Dua Against The Light, Yom & Layl Ma Joie."
- },
- "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
+  "id": "frag-contre-moi",
+  "title": "Contre Moi",
+  "series": "frag-story",
+  "episode": 14,
+  "made": "2026-12-14",
+  "story": "frag-contre-moi",
+  "version": "v2",
+  "video": "out/frag-contre-moi-v2.mp4",
+  "cover": "out/covers/frag-contre-moi.jpg",
+  "hook": "Contre Moi. In French, it means against me. So why would Louis Vuitton give its softest vanilla a name like that?",
+  "caption": "Contre Moi. In French, it means against me. So why would Louis Vuitton give its softest vanilla a name like that?\n\nIt uses two vanillas, from two different plants: Madagascar, and Tahitian. And Louis Vuitton lists vanilla in three different forms. One vanilla was extracted cold, with carbon dioxide. He says he wanted it light, and soft. Around it, orange blossom, rose and magnolia. And a pinch of bitter cocoa, which Louis Vuitton calls its rebellious side.\n\nLemon and bergamot on top, orange blossom and magnolia at the heart, and vanilla and cocoa at the base. Three houses have copied it: Bujairami, Dua, and Yom and Layl.\n\nSo why against me? Not as in a fight. In French, it's also how you hold someone close. Louis Vuitton calls it a fusional embrace: two travellers, pressed together. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite vanilla perfume.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume and the press images)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "What's your favourite vanilla?",
+  "extra": {
+    "notes": "Fragrance Story (LV run). 'Contre' means against and also pressed close (Wiktionary); LV never states why it's named so, the payoff reads LV's own 'fusional embrace' as ours. Two vanillas (Madagascar, Tahitian) in three forms, CO2 extraction, 'light and soft' (Buro 24/7); bitter cocoa 'rebellious' (LV). Twins: Bujairami Adversary, Dua Against The Light, Yom & Layl Ma Joie. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-14), from the LV run of 24 (owner: the four pilots approved, make the other 24, each under ~55 s)."
 }

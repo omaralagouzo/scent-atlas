@@ -1,25 +1,25 @@
 {
- "id": "frag-dans-la-peau",
- "title": "Dans la Peau",
- "series": "frag-story",
- "episode": 4,
- "made": "2026-12-14",
- "story": "frag-dans-la-peau",
- "version": "v1",
- "video": "out/frag-dans-la-peau-v1.mp4",
- "cover": "out/covers/frag-dans-la-peau.jpg",
- "hook": "Dans la Peau. There is real Louis Vuitton leather inside this perfume. But you can't squeeze a bag into a bottle. So how did they do it?",
- "caption": "Dans la Peau. There is real Louis Vuitton leather inside this perfume, but you can't squeeze a bag into a bottle. So how did they do it?\n\nThe name means 'in the skin'. In France, when you love someone, you say: I have you under my skin. Most leather notes are built from synthetics. Jacques Cavallier wanted the real thing, so he asked Louis Vuitton's leather artisans for their leftover scraps, and had them sent to his brother, who works with raw materials, to keep the project a secret.\n\nThey tried steam distillation, then classic extraction. In his own words: it was a disaster. Around the leather: almost candied apricot, jasmine from Grasse, then narcissus, and a chorus of musk. Only two houses have copied it: Mod Fragrances' Within and Yom & Layl's Tenenbaum.\n\nSo what worked? After weeks of trials, they simply soaked the leather in alcohol. Louis Vuitton calls it a world first. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite leather perfume.",
- "tags": [
-  {
-   "handle": "@louisvuitton",
-   "who": "Louis Vuitton (the perfume and the press images)",
-   "required": true
-  }
- ],
- "comment_prompt": "What's your favourite leather perfume?",
- "extra": {
-  "notes": "Fragrance Story #4. Chosen for contrast: the fewest twins (2: Mod Fragrances Within, Yom & Layl Tenenbaum, sold out) and a 'how did they do it' process story, told in the perfumer's own words (Buro 24/7, 2017). Stills only: LV press images, the Les Parfums film thumbnail (cap), DisneyRollerGirl's raw-materials trunk (2016), LV's leather workshop (Olivier Pilcher / Assouline via Tatler Asia). Not said: which workshop or bag the leather came from (unconfirmed), discontinued status (unconfirmed)."
- },
- "notes": "v1 (2026-12-14), in the pilot's style and length, for the owner's review of the format."
+  "id": "frag-dans-la-peau",
+  "title": "Dans la Peau",
+  "series": "frag-story",
+  "episode": 4,
+  "made": "2026-12-14",
+  "story": "frag-dans-la-peau",
+  "version": "v2",
+  "video": "out/frag-dans-la-peau-v2.mp4",
+  "cover": "out/covers/frag-dans-la-peau.jpg",
+  "hook": "Dans la Peau. There is real Louis Vuitton leather inside this perfume. But you can't squeeze a bag into a bottle. So how did they do it?",
+  "caption": "Dans la Peau. There is real Louis Vuitton leather inside this perfume, but you can't squeeze a bag into a bottle. So how did they do it?\n\nThe name means 'in the skin'. In France, when you love someone, you say: I have you under my skin. Most leather notes are built from synthetics. Jacques Cavallier wanted the real thing, so he asked Louis Vuitton's leather artisans for their leftover scraps, and had them sent to his brother, who works with raw materials, to keep the project a secret.\n\nThey tried steam distillation, then classic extraction. In his own words: it was a disaster. Around the leather: almost candied apricot, jasmine from Grasse, then narcissus, and a chorus of musk. Only two houses have copied it: Mod Fragrances' Within and Yom & Layl's Tenenbaum.\n\nSo what worked? After weeks of trials, they simply soaked the leather in alcohol. Louis Vuitton calls it a world first. Open it in Scent Atlas to see its notes and what smells closest.\n\nFollow for the next one, and comment your favourite leather perfume.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume and the press images)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "What's your favourite leather perfume?",
+  "extra": {
+    "notes": "Fragrance Story #4. Chosen for contrast: the fewest twins (2: Mod Fragrances Within, Yom & Layl Tenenbaum, sold out) and a 'how did they do it' process story, told in the perfumer's own words (Buro 24/7, 2017). Stills only: LV press images, the Les Parfums film thumbnail (cap), DisneyRollerGirl's raw-materials trunk (2016), LV's leather workshop (Olivier Pilcher / Assouline via Tatler Asia). Not said: which workshop or bag the leather came from (unconfirmed), discontinued status (unconfirmed). v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas)."
+  },
+  "notes": "v1 (2026-12-14), in the pilot's style and length, for the owner's review of the format."
 }
