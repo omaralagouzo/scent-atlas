@@ -387,7 +387,7 @@ export function DeleteAccountDialog({ open, onOpenChange }: { open: boolean; onO
       await session.refresh()
       onOpenChange(false)
       toast('Your account has been deleted.')
-      if (['/atlas', '/collection'].includes(parseHash().path)) go('/notes')
+      if (['/atlas', '/collection'].includes(parseHash().path)) go('/home')
     } catch (ex) {
       setErr(errorText(ex, 'Could not delete the account.'))
     }

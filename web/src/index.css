@@ -540,3 +540,33 @@ img.lazy.loaded {
   &:where(.dark *)[data-sky="rain"] { --sky-a: #252c36; --sky-b: #22272e; --sky-c: #24211e; }
   &:where(.dark *)[data-sky="snow"] { --sky-a: #2b323d; --sky-b: #262c35; --sky-c: #25221f; }
 }
+
+/* ---- Liquid Glass (the phone tab bar and its sheets): translucent, saturated blur over the page, a hairline rim
+   that is lighter on top, and a soft drop shadow. The one sanctioned highlight in the system: a thin top edge only. */
+@utility glass {
+  background: color-mix(in oklab, var(--card) 58%, transparent);
+  -webkit-backdrop-filter: blur(22px) saturate(1.9);
+  backdrop-filter: blur(22px) saturate(1.9);
+  border: 1px solid color-mix(in oklab, white 55%, transparent);
+  box-shadow:
+    inset 0 1px 0 0 color-mix(in oklab, white 70%, transparent),
+    inset 0 -1px 0 0 color-mix(in oklab, black 4%, transparent),
+    0 10px 30px -8px rgb(40 24 12 / 0.22),
+    0 2px 6px -2px rgb(40 24 12 / 0.12);
+  &:where(.dark *) {
+    background: color-mix(in oklab, var(--card) 62%, transparent);
+    border-color: color-mix(in oklab, white 12%, transparent);
+    box-shadow:
+      inset 0 1px 0 0 color-mix(in oklab, white 14%, transparent),
+      0 12px 32px -8px rgb(0 0 0 / 0.6);
+  }
+}
+/* the "lens" behind the current tab */
+@utility glass-lens {
+  background: color-mix(in oklab, var(--foreground) 9%, transparent);
+  box-shadow: inset 0 1px 0 0 color-mix(in oklab, white 45%, transparent);
+  &:where(.dark *) {
+    background: color-mix(in oklab, white 12%, transparent);
+    box-shadow: inset 0 1px 0 0 color-mix(in oklab, white 10%, transparent);
+  }
+}

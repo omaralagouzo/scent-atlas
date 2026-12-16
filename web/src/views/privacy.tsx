@@ -4,7 +4,7 @@
 import type { ViewProps } from '@/App'
 import { Page, PageHeader } from '@/components/page'
 
-const UPDATED = '15 December 2026'
+const UPDATED = '16 December 2026'
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -41,7 +41,7 @@ export default function PrivacyView(_: ViewProps) {
             <b>Your password</b>, stored only as a salted, one-way hash (argon2id) that cannot be turned back into the password.
           </li>
           <li>
-            <b>What you add</b>: your collection, wishlist and ratings, rankings, favourites, reviews, private notes, saved searches, the recent history of
+            <b>What you add</b>: your collection, wishlist and ratings, rankings, the log of what you wore (private to you), favourites, reviews, private notes, saved searches, the recent history of
             what you looked at, your friends, and, if you use them, your delivery address, marketplace listings and messages.
           </li>
         </ul>
@@ -101,7 +101,7 @@ export default function PrivacyView(_: ViewProps) {
             removed when it finishes.
           </li>
           <li>
-            <b>Your browser's local storage</b> keeps your theme choice, your marketplace currency, the random visitor ID used for visit statistics and, if you set one, the location the home page uses for the weather and the bottles you marked as worn (these two never leave your browser except as described under Other services).
+            <b>Your browser's local storage</b> keeps your theme choice, your marketplace currency, the random visitor ID used for visit statistics and, if you set one, the location the home page uses for the weather (it never leaves your browser except as described under Other services).
           </li>
         </ul>
         <p>There are no advertising or cross-site tracking cookies.</p>

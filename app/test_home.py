@@ -77,3 +77,98 @@ def test_home_picks_from_the_shelf(c, monkeypatch):
         again = c.get(f"/api/home?lat=25.2&lng=55.3&recent={first}").json()
         assert again["pick"]["items"][0]["id"] != first
     assert c.get("/api/home?lat=999&lng=0").json()["context"]["weather"] is None   # invalid point: no lookup
+
+
+def dubai_december(temp, hour_offset_ok=True):
+    """Open-Meteo shaped answer with five past days of a Dubai December (lows ~19, highs ~27) and today."""
+    import datetime as dt
+    today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).date()
+    days = [(today - dt.timedelta(days=k)).isoformat() for k in range(5, -1, -1)]
+    return lambda url: {"utc_offset_seconds": 14400, "timezone": "Asia/Dubai",
+                        "current": {"temperature_2m": temp, "apparent_temperature": temp, "relative_humidity_2m": 60,
+                                    "weather_code": 0, "is_day": 0, "wind_speed_10m": 8},
+                        "daily": {"time": days, "temperature_2m_max": [27, 26, 28, 27, 26, 27],
+                                  "temperature_2m_min": [19, 18, 20, 19, 19, 19],
+                                  "sunrise": ["06:58"] * 6, "sunset": ["17:32"] * 6}}
+
+
+def test_dubai_22_at_2am_in_december_reads_cool():
+    home._wcache.clear()
+    urls = []
+    fetch = dubai_december(22)
+    w = home.weather(25.2, 55.27, lambda u: (urls.append(u), fetch(u))[1])
+    assert "past_days=5" in urls[0]
+    assert w["recent_low"] == 19 and 26 <= w["recent_high"] <= 27.5 and w["high"] == 27 and w["low"] == 19
+    m = home.moment(2, 12, w, 25.2)
+    assert m["feel"] == "cool", m
+    assert m["sprays"] >= 4 and m["daypart"] == "night"
+    # the same 22 degrees on a London July afternoon (recent 13-23) is warm, and needs fewer sprays
+    london = {"feels": 22, "humidity": 55, "kind": "clear", "recent_low": 13, "recent_high": 23}
+    lm = home.moment(15, 7, london, 51.5)
+    assert lm["feel"] in ("warm", "hot") and lm["sprays"] < m["sprays"] and lm["ideal_weight"] < m["ideal_weight"]
+    # extremes stay absolute: 41 degrees is hot even where 42 is normal; -3 is freezing anywhere
+    assert home.moment(15, 7, {"feels": 41, "humidity": 40, "kind": "clear", "recent_low": 31, "recent_high": 42}, 25)["sprays"] == 2
+    assert home.moment(8, 1, {"feels": -3, "humidity": 40, "kind": "snow", "recent_low": -8, "recent_high": -1}, 60)["feel"] in ("freezing", "cold")
+
+
+def test_reason_names_the_local_range(c, monkeypatch):
+    monkeypatch.setattr(home, "_get", dubai_december(22))
+    monkeypatch.setattr("geo.reverse", lambda lat, lng: {"city": "Dubai"})
+    home._wcache.clear()
+    d = c.get("/api/home?lat=25.2&lng=55.27").json()
+    assert d["context"]["feel"] in ("cool", "mild", "warm", "cold", "hot", "freezing", "scorching")
+    for p in d["catalogue_pick"]:
+        assert "for here, where it has been 19–27°" in p["reason"]
+
+
+def test_wear_log_add_layer_undo(c):
+    import datetime as dt
+    assert c.get("/api/me/wears").status_code == 401
+    signup(c)
+    day = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    r = c.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": 1, "sprays": 4}], "day": day})
+    assert r.status_code == 201
+    d = r.json()
+    assert [w["perfume"]["id"] for w in d["today"]] == [1] and d["today"][0]["sprays"] == 4 and d["streak"] == 1
+    # a layered pair shares a group
+    d = c.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": 2, "sprays": 2}, {"perfume_id": 3, "sprays": 1}],
+                                                  "layered": True, "day": day}).json()
+    pair = [w for w in d["today"] if w["perfume"]["id"] in (2, 3)]
+    assert len(pair) == 2 and pair[0]["layer_group"] and pair[0]["layer_group"] == pair[1]["layer_group"]
+    assert d["week"] == 3 and d["days_worn_week"] == 1
+    # validation
+    assert c.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": 999999}]}).status_code == 404
+    assert c.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": 1, "sprays": 0}]}).status_code == 422
+    assert c.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": 2}, {"perfume_id": 2}], "layered": True}).status_code == 400
+    assert c.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": 1}] * 3}).status_code == 422
+    # undo one of the pair: the other stays, no longer layered
+    d = c.delete(f"/api/me/wears/{pair[0]['id']}?day={day}", headers=H).json()
+    left = [w for w in d["today"] if w["perfume"]["id"] in (2, 3)]
+    assert len(left) == 1 and left[0]["layer_group"] is None
+    assert c.delete(f"/api/me/wears/{pair[0]['id']}", headers=H).status_code == 404
+    # the home payload carries today's wears; a far-off day falls back to today
+    h = c.get(f"/api/home?day={day}").json()
+    assert len(h["wears"]["today"]) == 2
+    far = c.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": 4}], "day": "1999-01-01"}).json()
+    assert any(w["perfume"]["id"] == 4 and w["day"] == far["created"][0]["day"] for w in far["today"])
+
+
+def test_wears_are_private_and_rotate_the_pick(app):
+    from fastapi.testclient import TestClient
+    import datetime as dt
+    a, b = TestClient(app), TestClient(app)
+    signup(a, "alice")
+    signup(b, "bobby")
+    a.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": 1}]})
+    assert b.get("/api/me/wears").json()["today"] == []
+    wid = a.get("/api/me/wears").json()["today"][0]["id"]
+    assert b.delete(f"/api/me/wears/{wid}", headers=H).status_code == 404
+    # yesterday's wear makes that bottle step back today
+    for pid in (1, 2, 3, 4):
+        b.post("/api/me/collection", headers=H, json={"perfume_id": pid})
+    first = b.get("/api/home?hour=20&month=12").json()["pick"]
+    if first and len(first["items"]) > 1:
+        top = first["items"][0]["id"]
+        yesterday = (dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=1)).isoformat()
+        b.post("/api/me/wears", headers=H, json={"items": [{"perfume_id": top}], "day": yesterday})
+        assert b.get("/api/home?hour=20&month=12").json()["pick"]["items"][0]["id"] != top

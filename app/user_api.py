@@ -397,7 +397,7 @@ def make_router(ctx: Ctx) -> APIRouter:
             new = True
         else:
             signed_in(user)
-        r = RedirectResponse("/#/collection?welcome=1" if new else "/#/notes", status_code=303)
+        r = RedirectResponse("/#/collection?welcome=1" if new else "/#/home", status_code=303)
         r.delete_cookie(google_auth.STATE_COOKIE, path="/api/auth/google", secure=cookie_is_secure(request, settings))
         start_session(r, request, user["id"])
         return r
