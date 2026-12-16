@@ -1,0 +1,379 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 75930,
+  "name": "Vibrato",
+  "brand": "Sospiro Perfumes",
+  "year": 2022,
+  "gender": "unisex",
+  "votes": 6424
+ },
+ "gender_rank": 97,
+ "twins": 25,
+ "twin_houses": 21,
+ "twin_countries": 6,
+ "by_country": {
+  "UAE": 13,
+  "Brazil": 1,
+  "Indonesia": 1,
+  "USA": 4,
+  "Australia": 1,
+  "UK": 1
+ },
+ "first_twin_year": 2022,
+ "per_year": {
+  "2022": 1,
+  "2024": 5,
+  "2025": 5,
+  "2026": 7
+ },
+ "copied_rank": 23,
+ "more_copied": 22,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 122274,
+  "name": "Ravine Ginger",
+  "brand": "French Avenue",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 379,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 122274,
+   "name": "Ravine Ginger",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 379,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 125391,
+   "name": "Aristo",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 371,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 108888,
+   "name": "Majesty",
+   "brand": "MAISON ASRAR",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 369,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 105097,
+   "name": "Essenza Nobile",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2024,
+   "votes": 352,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 132431,
+   "name": "Regent",
+   "brand": "MAISON ASRAR",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 258,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 134749,
+   "name": "Hawas Highness",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 206,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 121134,
+   "name": "Sorrento",
+   "brand": "Mykonos",
+   "country": "Indonesia",
+   "year": null,
+   "votes": 193,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 112537,
+   "name": "Philos Messenger",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 192,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 113760,
+   "name": "Viking Dubai",
+   "brand": "Bharara",
+   "country": "USA",
+   "year": 2024,
+   "votes": 176,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 103370,
+   "name": "Aariz",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 163,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 106599,
+   "name": "Najma",
+   "brand": "Mawwal Arabia",
+   "country": null,
+   "year": 2024,
+   "votes": 158,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 101996,
+   "name": "Lé Prestige Empress",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 64,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 132156,
+   "name": "Vibration",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": null,
+   "votes": 58,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 108247,
+   "name": "Funoon Amaze",
+   "brand": "Amaran",
+   "country": null,
+   "year": 2025,
+   "votes": 46,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 138272,
+   "name": "Attar Al Wesal Gold",
+   "brand": "Al Wataniah",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 33,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 140000,
+   "name": "Hawas Private Luceo",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 20,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 139298,
+   "name": "Voux Alma Verde",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 14,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 136865,
+   "name": "Murade",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 12,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 113070,
+   "name": "Night De Paris Ouranos",
+   "brand": "L'Orientale Fragrances",
+   "country": null,
+   "year": null,
+   "votes": 10,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 93398,
+   "name": "Vibrant Dreams (Extrait)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2024,
+   "votes": 8,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-rayhaan-amazonica",
+   "name": "Amazonica",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-hkperfumes-adventure-extrait",
+   "name": "Adventure (Extrait)",
+   "brand": "HK Perfumes (hkPERFUMES)",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-pitch-perfect",
+   "name": "Pitch Perfect",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bravanzo-vestige",
+   "name": "Vestige",
+   "brand": "Bravanzo",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-aromara-vibra-extrait-35",
+   "name": "Vibra (Extrait, 35%)",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  132431,
+  134749,
+  132156
+ ],
+ "hidden": [
+  "x-aromara-vibra-extrait-35",
+  "x-bravanzo-vestige"
+ ]
+}

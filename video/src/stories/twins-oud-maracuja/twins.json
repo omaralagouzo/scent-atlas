@@ -1,0 +1,200 @@
+{
+ "from": "oud-maracuja.confirmed.json",
+ "twins": [
+  {
+   "id": 103447,
+   "name": "Exotic Oud",
+   "brand": "Gulf Orchid",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=Kb7bAoSiciA"
+  },
+  {
+   "id": 122804,
+   "name": "Fursan Brown",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": "https://www.intenseoud.com/cdn/shop/files/1_70352aec-f704-4992-acef-71ebd998bdb4.webp?v=1774812953&width=3840",
+   "source": "https://www.youtube.com/watch?v=eHHh8t6FsKA"
+  },
+  {
+   "id": 94714,
+   "name": "Azzure Aoud",
+   "brand": "French Avenue (Fragrance World)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://www.fragrances-emiraties.com/wp-content/uploads/2024/11/eau-de-parfum-azzure-aoud-1.jpg",
+   "source": "https://www.youtube.com/watch?v=AFAEWCztmqs"
+  },
+  {
+   "id": 107605,
+   "name": "Oud Madness",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/Oud-Madness-Perfume-60ml-EDP-Fragrance-World-163821566.webp?v=1773093146",
+   "source": "https://arabicparfums.com/products/oud-madness-fragrance-world"
+  },
+  {
+   "id": "x-maison-alhambra-lattafa-the-memory-of-oud",
+   "name": "The Memory Of Oud",
+   "brand": "Maison Alhambra (Lattafa)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://www.intenseoud.com/cdn/shop/files/maison-alhambra-the-memory-of-oud-eau-de-parfum-60ml-bottle-front.webp",
+   "source": "https://emiratesoud.co.uk/products/the-memory-of-oud-maison-alhambra"
+  },
+  {
+   "id": 97681,
+   "name": "Itqan Gold",
+   "brand": "Zimaya (Afnan)",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://zaoud.it/products/zimaya-itqan-gold-edp"
+  },
+  {
+   "id": 115538,
+   "name": "Qissat Al Najah Nedawi",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=rYAxcuELKy4"
+  },
+  {
+   "id": 105236,
+   "name": "Hurriya",
+   "brand": "Paris Corner",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://emiratesoud.co.uk/products/hurriya-paris-corner"
+  },
+  {
+   "id": 141468,
+   "name": "Passion Fruit Oudh",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/passion-fruit-oudh-revamp-front-2026_6d88e188-a680-4f0c-94de-b775b351855e.webp?v=1772203817",
+   "source": "https://theduabrand.com/products/passion-fruit-oudh"
+  },
+  {
+   "id": "x-bujairami-mood-swings",
+   "name": "Mood Swings",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-4_a225d287-b556-4ee7-8e47-ce8b3693f8e6.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/mood-swings-inspired-oud-maracuja-maison-crivelli"
+  },
+  {
+   "id": "x-hk-perfumes-positive",
+   "name": "Positive",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Positive-Inspired-by-Oud-Maracuja-Maison-Crivelli-Inspired-by-Oud-Maracuja-Maison-Crivelli-1364726844.jpg?v=1755235690",
+   "source": "https://hkperfumes.com/products/positive-inspired-by-oud-maracuja-maison-crivelli-1"
+  },
+  {
+   "id": "x-yom-layl-oud-of-passion",
+   "name": "Oud Of Passion",
+   "brand": "Yom & Layl",
+   "country": null,
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-04-100ml-front_0456bec2-2bfe-4e0b-84ba-6b841d3e8b50.jpg?v=1746128862",
+   "source": "https://yomlayl.com/products/oud-of-passion"
+  },
+  {
+   "id": 128052,
+   "name": "Velvet Aura",
+   "brand": "Cranford",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/velvet-aura-cranford-frasco-caja.jpg",
+   "source": "https://arabicparfums.com/products/velvet-aura-cranford-100ml"
+  },
+  {
+   "id": 89766,
+   "name": "Ajwad Pink to Pink",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://scentverdict.com/compare/lattafa-ajwad-pink-to-pink-eau-de-parfum/maison-crivelli-oud-maracuja-extrait-de-parfum"
+  },
+  {
+   "id": 112772,
+   "name": "Armaf x Christian Provenzano II",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://scentverdict.com/compare/maison-crivelli-oud-maracuja-extrait-de-parfum/armaf-armaf-x-christian-provenzano-ii-eau-de-parfum"
+  },
+  {
+   "id": 125490,
+   "name": "Blackberry Oud",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.zara.com/us/en/blackberry-oud-parfum-100ml--3-4-fl--oz--p20110882.html"
+  },
+  {
+   "id": 99960,
+   "name": "Ignite Oud",
+   "brand": "Ahmed Al Maghribi",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=0wCVkn_PqGg"
+  },
+  {
+   "id": "x-divain-divain-479",
+   "name": "divain.479",
+   "brand": "divain",
+   "country": "Spain",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://divainparfums.com/cdn/shop/files/divain-479-escenario-frasco-v2.webp",
+   "source": "https://divainparfums.com/products/divain-479"
+  },
+  {
+   "id": 102896,
+   "name": "Passionfroudh",
+   "brand": "Fugazzi",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.parfumo.com/Perfumes/Fugazzi/passionfroudh/reviews/683046"
+  }
+ ],
+ "top3": [
+  103447,
+  122804,
+  94714
+ ]
+}

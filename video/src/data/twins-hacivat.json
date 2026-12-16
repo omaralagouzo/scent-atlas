@@ -1,0 +1,392 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 44174,
+  "name": "Hacivat",
+  "brand": "Nishane",
+  "year": 2017,
+  "gender": "unisex",
+  "votes": 12025
+ },
+ "gender_rank": 25,
+ "twins": 26,
+ "twin_houses": 22,
+ "twin_countries": 5,
+ "by_country": {
+  "UAE": 10,
+  "Brazil": 3,
+  "Saudi Arabia": 2,
+  "USA": 4,
+  "Indonesia": 1
+ },
+ "first_twin_year": 2019,
+ "per_year": {
+  "2019": 1,
+  "2020": 1,
+  "2021": 2,
+  "2022": 4,
+  "2023": 3,
+  "2024": 4,
+  "2025": 2,
+  "2026": 1
+ },
+ "copied_rank": 20,
+ "more_copied": 19,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 84302,
+  "name": "Bade'e Al Oud Honor & Glory",
+  "brand": "Lattafa Perfumes",
+  "country": "UAE",
+  "year": 2023,
+  "votes": 8081,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 84302,
+   "name": "Bade'e Al Oud Honor & Glory",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 8081,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 68271,
+   "name": "Supremacy Not Only Intense",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2021,
+   "votes": 5166,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 96817,
+   "name": "Hawas Black",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 3864,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 81763,
+   "name": "Al Qiam Silver",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 852,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 82815,
+   "name": "Shaheen Silver",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2022,
+   "votes": 499,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 95999,
+   "name": "Makathén",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2022,
+   "votes": 276,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 93903,
+   "name": "Niche Emarati Al Dana",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 268,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 100547,
+   "name": "Cullinan Diamond Iris",
+   "brand": "Ibraheem AlQurashi",
+   "country": "Saudi Arabia",
+   "year": 2023,
+   "votes": 209,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 110343,
+   "name": "Théorème Matrix",
+   "brand": "Rue Broca",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 196,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 121379,
+   "name": "Aura",
+   "brand": "Assaf",
+   "country": "Saudi Arabia",
+   "year": 2025,
+   "votes": 170,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 69120,
+   "name": "Supremacy",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2021,
+   "votes": 93,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 103366,
+   "name": "Hypnotic Amber",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 54,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 77364,
+   "name": "Mubarak",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2022,
+   "votes": 44,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 68543,
+   "name": "Hacivaz (also Hacivaz X, Hacivaz Oud)",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2019,
+   "votes": 30,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 139841,
+   "name": "Inferno (Extrait de Parfum)",
+   "brand": "Mykonos",
+   "country": "Indonesia",
+   "year": 2025,
+   "votes": 23,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 136860,
+   "name": "Emir Noir",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 14,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 131082,
+   "name": "Valor Chivalry",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 8,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86444,
+   "name": "Ottoman Breeze (Extrait; also an Attar)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "votes": 4,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-hkperfumes-afternoon-extrait",
+   "name": "Afternoon (Extrait)",
+   "brand": "HK Perfumes (hkPERFUMES)",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-lorinna-paris-91-hajivat-extrait",
+   "name": "91 Hajivat (Extrait)",
+   "brand": "Lorinna Paris",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-milestone-perfumes-mizan-harvest",
+   "name": "Mizan Harvest",
+   "brand": "Milestone Perfumes",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-volare-nocturne",
+   "name": "Nocturne",
+   "brand": "Volare",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-maison-des-parfums-individuelle-white",
+   "name": "Individuelle White",
+   "brand": "Maison des Parfums",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-heist-citron",
+   "name": "Heist Citron",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bravanzo-imperial",
+   "name": "Imperial",
+   "brand": "Bravanzo",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-menworks-istanbul",
+   "name": "Istanbul",
+   "brand": "Menworks",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  null,
+  100547,
+  68271
+ ],
+ "hidden": [
+  "x-bravanzo-imperial",
+  "x-menworks-istanbul"
+ ]
+}

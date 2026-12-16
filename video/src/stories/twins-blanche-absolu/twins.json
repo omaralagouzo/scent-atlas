@@ -1,0 +1,60 @@
+{
+ "from": "blanche-absolu.confirmed.json",
+ "twins": [
+  {
+   "id": "x-velixir-parfums-ether-extrait-de-parfum",
+   "name": "Ether (Extrait de Parfum)",
+   "brand": "Velixir Parfums",
+   "country": "Indonesia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0802/8405/7829/files/FOTOCATALOGABSOLUSERIES-09.jpg?v=1792738968",
+   "source": "https://velixirperfumes.com/products/ether"
+  },
+  {
+   "id": 137662,
+   "name": "Too Damn Clean (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/bujairami-too-damn-clean-100ml-front.jpg?v=1787862174",
+   "source": "https://bujairami.com.au/products/too-damn-clean-inspired-by-blanche-absolute-extrait"
+  },
+  {
+   "id": "x-maison-alhambra-lattafa-afterglow-snowlight",
+   "name": "Afterglow Snowlight",
+   "brand": "Maison Alhambra (Lattafa)",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/afterglow-snowlight-100ml-edp-maison-alhambra-bottle.jpg?v=1788184162",
+   "source": "https://arabicparfums.com/products/afterglow-snowlight-maison-alhambra-100-ml"
+  },
+  {
+   "id": "x-the-dua-brand-white-beauty-absolu-extrait",
+   "name": "White Beauty Absolu (Extrait)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/Front_Mock_Up_6__White_Beauty_Absolu.webp?v=1777578804",
+   "source": "https://theduabrand.com/products/white-beauty-absolu"
+  },
+  {
+   "id": "x-fragrenza-blanora",
+   "name": "Blanora",
+   "brand": "Fragrenza",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0027/8708/2353/files/blanora-product-clean.jpg?v=1795133304",
+   "source": "https://fragrenza.com/products/blanora"
+  }
+ ],
+ "top3": [
+  null,
+  null,
+  "x-maison-alhambra-lattafa-afterglow-snowlight"
+ ]
+}

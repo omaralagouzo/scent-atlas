@@ -1,0 +1,130 @@
+{
+ "from": "arabians-tonka.confirmed.json",
+ "twins": [
+  {
+   "id": 103346,
+   "name": "Momento",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/17064.jpg?v=1771070183",
+   "source": "https://arabicparfums.com/products/momento-extrait-de-parfum-riiffs-100ml"
+  },
+  {
+   "id": 120559,
+   "name": "Hikaya",
+   "brand": "Maison Asrar",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/Hikaya_Maison_Asrar_Perfume_White_Background_Bottle_1512x_73e1fe20-ef6f-4423-afa3-d48e44799673.webp?v=1771080799",
+   "source": "https://arabicparfums.com/products/hikaya-maison-asrar"
+  },
+  {
+   "id": 102407,
+   "name": "Karus Secret Musk",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=UFU_vyHv9lY"
+  },
+  {
+   "id": 96481,
+   "name": "Amber Oud Dubai Night",
+   "brand": "Al Haramain",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/15917_875db767-30b9-44ad-8e9b-cab88275e76a.jpg?v=1775651943",
+   "source": "https://www.youtube.com/watch?v=diSTt_NJINw"
+  },
+  {
+   "id": 92583,
+   "name": "Taraf Black",
+   "brand": "Zimaya (Afnan)",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/taraf-black-zimaya"
+  },
+  {
+   "id": 106866,
+   "name": "Cosmic Tonka",
+   "brand": "French Avenue (Fragrance World)",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=6I8INSMDnNQ"
+  },
+  {
+   "id": 117833,
+   "name": "The Sheikh",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-8.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/the-sheikh-inspired-by-arabians-tonka-montale"
+  },
+  {
+   "id": "x-hk-perfumes-just-tonka",
+   "name": "Just Tonka",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Just-Tonka-Inspired-By-Montale-Arabians-Tonka-Inspired-By-Arabians-Tonka-Montale-1368726332.jpg?v=1768647429",
+   "source": "https://hkperfumes.com/products/just-tonka-inspired-by-montale-arabians-tonka-1"
+  },
+  {
+   "id": "x-ca-perfume-arabian-tonka",
+   "name": "Arabian Tonka",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/arabian_tonka_perfume_spray_2_a31b7bef-8b9e-4829-a230-72ff68cc5784.jpg?v=1774897697",
+   "source": "https://caperfume.com/products/arabian-tonka-fragrance"
+  },
+  {
+   "id": "x-mawwal-arabia-solaris-falak",
+   "name": "Solaris Falak",
+   "brand": "Mawwal Arabia",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/upload-1793724944387.jpg?v=1793724947",
+   "source": "https://arabicparfums.com/products/solaris-falak-mawwal-arabia-100ml"
+  },
+  {
+   "id": 101580,
+   "name": "Arabian Nights",
+   "brand": "Gulf Orchid",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://scentverdict.com/perfume/gulf-orchid-arabian-nights-eau-de-parfum"
+  },
+  {
+   "id": 135416,
+   "name": "Oud Amiri",
+   "brand": "L'Haya",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/oud-amiri-lhaya-100ml"
+  }
+ ],
+ "top3": [
+  103346,
+  120559,
+  102407
+ ]
+}

@@ -38,6 +38,8 @@ export interface TwinsData {
   gender_rank: number; twins: number; twin_houses: number; twin_countries: number; by_country: Record<string, number>
   first_twin_year: number | null; per_year: Record<string, number>; copied_rank: number; more_copied: number
   top_twin: TwinRow; top_twin_beats_original: boolean; twin_list: TwinRow[]; curated?: boolean; top3?: (number | string | null)[]
+  /** twins counted but kept off every wall (no usable photo of their own bottle) */
+  hidden?: (number | string)[]
 }
 
 /** a time on a beat's line: a cue word (+ offset), or a frame */
@@ -248,7 +250,8 @@ export function makePeak(pk: PeakCfg, O: number | string) {
 
 
 export function twinsBeats(cfg: TwinsCfg): Beat[] {
-  const D = cfg.data
+  // hidden twins stay in the counts (D.twins) but come off every wall
+  const D = { ...cfg.data, twin_list: cfg.data.twin_list.filter((t) => !(cfg.data.hidden ?? []).includes(t.id)) }
   const O = D.original.id
   const twinIds = D.twin_list.map((t) => t.id)
 

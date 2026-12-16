@@ -1,0 +1,121 @@
+{
+ "from": "drunk-lovers.confirmed.json",
+ "twins": [
+  {
+   "id": 139788,
+   "name": "Wing Man",
+   "brand": "Steffi For Men",
+   "country": "Sweden",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.139788.jpg",
+   "source": "https://www.fragrantica.com/perfume/Steffi-For-Men/Wing-Man-139788.html"
+  },
+  {
+   "id": "x-arabiyat-prestige-mahd-al-dhahab-extrait",
+   "name": "Mahd Al Dhahab Extrait",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Mahd-Al-Dhahab-Extrait-De-Parfum-60ml-Arabiyat-Prestige-257143439.jpg",
+   "source": "https://dupes.se/en/products/arabiyat-prestige-mahd-al-dhahab-extrait-60ml"
+  },
+  {
+   "id": 126944,
+   "name": "Blind Ecstasy",
+   "brand": "Bidaya Parfums",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.126944.jpg",
+   "source": "https://beautyadvisor.com.br/perfume/bidaya--blind-ecstasy/"
+  },
+  {
+   "id": 107083,
+   "name": "Mahd Al Dhahab",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.107083.jpg",
+   "source": "https://dupes.se/en/products/arabiyat-prestige-mahd-al-dhahab-edp-100ml"
+  },
+  {
+   "id": 118006,
+   "name": "Pure Crystal",
+   "brand": "Lattafa (Lattafa Pride)",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.118006.jpg",
+   "source": "https://emiratesoud.co.uk/products/pure-crystal-lattafa-pride"
+  },
+  {
+   "id": "x-oakcha-sacred-scandal",
+   "name": "Scandal",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_SACRED-SCANDAL_PDP_MAIN_WHITE_1x1_v1.jpg",
+   "source": "https://www.oakcha.com/products/sacred-scandal",
+   "note": "real name: Sacred Scandal (shown and said as 'Scandal')"
+  },
+  {
+   "id": 141246,
+   "name": "Drunk On Love",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/drunk-on-love-revamp-front-2026_8b793d17-d63a-40b7-93ef-df02acb90417.webp",
+   "source": "https://theduabrand.com/products/drunk-on-love"
+  },
+  {
+   "id": "x-bujairami-drunk-in-love",
+   "name": "Drunk In Love",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-41_42619792-8ec9-498b-aa59-36335a9f64a4.jpg",
+   "source": "https://bujairami.ca/products/drunk-in-love-inspired-by-drunk-lovers-born-to-stand-out"
+  },
+  {
+   "id": "x-volare-drunk-masters",
+   "name": "Drunk Masters",
+   "brand": "Volare",
+   "country": "UAE",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/DrunkMastersVolare.png",
+   "source": "https://arabicparfums.com/products/drunk-masters-volare"
+  },
+  {
+   "id": "x-aromara-drunk-amour",
+   "name": "Drunk Amour",
+   "brand": "Aromara",
+   "country": "UK",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0936/8659/5959/files/hf_20261004_113940_b0a8e48c-c898-40d3-a0fd-bcbe43010d8c.png",
+   "source": "https://aromara.co.uk/products/drunk-amour"
+  },
+  {
+   "id": 120638,
+   "name": "Mira Coco",
+   "brand": "Le Bonheur Perfumes",
+   "country": null,
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/mira-coco-le-bonheur"
+  }
+ ],
+ "top3": [
+  139788,
+  "x-arabiyat-prestige-mahd-al-dhahab-extrait",
+  126944
+ ]
+}

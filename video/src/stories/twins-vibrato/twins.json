@@ -1,0 +1,240 @@
+{
+ "from": "vibrato.confirmed.json",
+ "twins": [
+  {
+   "id": 132431,
+   "name": "Regent",
+   "brand": "Maison Asrar",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/regent-royal-collection-est-ndar.png",
+   "source": "https://www.youtube.com/watch?v=xs2UxCHqyzE"
+  },
+  {
+   "id": 134749,
+   "name": "Hawas Highness",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/rasasi-hawas-highness-est-ndar.png",
+   "source": "https://arabicparfums.com/products/hawas-highness-rasasi"
+  },
+  {
+   "id": 132156,
+   "name": "Vibration",
+   "brand": "Bujairami",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/vibration-fond-alb.png",
+   "source": "https://arabicparfums.com/products/vibration-bujairami"
+  },
+  {
+   "id": 121134,
+   "name": "Sorrento",
+   "brand": "Mykonos",
+   "country": "Indonesia",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/sorrento-mykonos-fond-alb.png",
+   "source": "https://arabicparfums.com/products/sorrento-mykonos-100ml"
+  },
+  {
+   "id": 112537,
+   "name": "Philos Messenger",
+   "brand": "Maison Alhambra",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/0_7b41209c127a36c02162221def55.webp",
+   "source": "https://arabicparfums.com/products/philos-messenger-maison-alhambra-100ml"
+  },
+  {
+   "id": "x-rayhaan-amazonica",
+   "name": "Amazonica",
+   "brand": "Rayhaan",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/amazonica-notas-10pct.png",
+   "source": "https://arabicparfums.com/products/amazonica-rayhaan-100ml"
+  },
+  {
+   "id": 101996,
+   "name": "Lé Prestige Empress",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=gMKdEPF6UkM"
+  },
+  {
+   "id": 136865,
+   "name": "Murade",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=jZeayVJVbmA"
+  },
+  {
+   "id": 113760,
+   "name": "Viking Dubai",
+   "brand": "Bharara",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/viking-dubai-bharara-100ml"
+  },
+  {
+   "id": 93398,
+   "name": "Vibrant Dreams (Extrait)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/vibrant-dreams-front-revamp-2026_37967f6d-3dc4-421a-9268-01e9d93baa20.webp",
+   "source": "https://theduabrand.com/products/vibrant-dreams"
+  },
+  {
+   "id": "x-hk-perfumes-hkperfumes-adventure-extrait",
+   "name": "Adventure (Extrait)",
+   "brand": "HK Perfumes (hkPERFUMES)",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Adventure-Inspired-By-Sospiro-Vibrato-Inspired-by-Vibrato-by-Sospiro-Perfumes-1364526538.jpg",
+   "source": "https://hkperfumes.com/products/adventure-inspired-by-sospiro-vibrato"
+  },
+  {
+   "id": "x-yom-layl-pitch-perfect",
+   "name": "Pitch Perfect",
+   "brand": "Yom & Layl",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-27-100ml-front_263b638d-ab41-4549-9ed0-917f57126202.jpg",
+   "source": "https://yomandlayl.com/products/pitch-perfect"
+  },
+  {
+   "id": 140000,
+   "name": "Hawas Private Luceo",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://vivir.com/article/rasasi-hawas-private-luceo"
+  },
+  {
+   "id": 103370,
+   "name": "Aariz",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/aariz-arabiyat-prestige-myperfumes-100ml"
+  },
+  {
+   "id": 108888,
+   "name": "Majesty",
+   "brand": "Maison Asrar",
+   "country": null,
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Vibrato-75930.html"
+  },
+  {
+   "id": 122274,
+   "name": "Ravine Ginger",
+   "brand": "French Avenue (Fragrance World)",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=VXI-EVh6Q-g"
+  },
+  {
+   "id": 125391,
+   "name": "Aristo",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.scento.com/blog/best-sospiro-vibrato-dupes-woody-alternatives"
+  },
+  {
+   "id": 105097,
+   "name": "Essenza Nobile",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Vibrato-75930.html"
+  },
+  {
+   "id": 108247,
+   "name": "Funoon Amaze",
+   "brand": "Amaran",
+   "country": null,
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Vibrato-75930.html"
+  },
+  {
+   "id": 106599,
+   "name": "Najma",
+   "brand": "Mawwal Arabia",
+   "country": null,
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Vibrato-75930.html"
+  },
+  {
+   "id": 138272,
+   "name": "Attar Al Wesal Gold",
+   "brand": "Al Wataniah",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Vibrato-75930.html"
+  },
+  {
+   "id": 113070,
+   "name": "Night De Paris Ouranos",
+   "brand": "L'Orientale Fragrances",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Vibrato-75930.html"
+  },
+  {
+   "id": 139298,
+   "name": "Voux Alma Verde",
+   "brand": "Paris Corner",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Vibrato-75930.html"
+  }
+ ],
+ "top3": [
+  132431,
+  134749,
+  132156
+ ]
+}

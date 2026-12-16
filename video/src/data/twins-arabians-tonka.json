@@ -1,0 +1,277 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 57384,
+  "name": "Arabians Tonka",
+  "brand": "Montale",
+  "year": 2019,
+  "gender": "unisex",
+  "votes": 8899
+ },
+ "gender_rank": 52,
+ "twins": 15,
+ "twin_houses": 15,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 11,
+  "Australia": 1,
+  "USA": 2,
+  "UK": 1
+ },
+ "first_twin_year": 2023,
+ "per_year": {
+  "2023": 3,
+  "2024": 2,
+  "2025": 4,
+  "2026": 2
+ },
+ "copied_rank": 72,
+ "more_copied": 71,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 103346,
+  "name": "Momento",
+  "brand": "Riiffs Perfumes",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 1504,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 103346,
+   "name": "Momento",
+   "brand": "Riiffs Perfumes",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 1504,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 96481,
+   "name": "Amber Oud Dubai Night",
+   "brand": "Al Haramain Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 913,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 102407,
+   "name": "Karus Secret Musk",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 307,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 92583,
+   "name": "Taraf Black",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 150,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 106866,
+   "name": "Cosmic Tonka",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 62,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 120559,
+   "name": "Hikaya",
+   "brand": "MAISON ASRAR",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 21,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 101580,
+   "name": "Arabian Nights",
+   "brand": "Gulf Orchid",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 20,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 117833,
+   "name": "The Sheikh",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2023,
+   "votes": 10,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 135416,
+   "name": "Oud Amiri",
+   "brand": "L'Haya",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 4,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-just-tonka",
+   "name": "Just Tonka",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-arabian-tonka",
+   "name": "Arabian Tonka",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-mawwal-arabia-solaris-falak",
+   "name": "Solaris Falak",
+   "brand": "Mawwal Arabia",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-paris-corner-pendora-scents-line-noir-d-arabie",
+   "name": "Noir d'Arabie",
+   "brand": "Paris Corner (Pendora Scents line)",
+   "country": "UAE",
+   "year": 2023,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-zakat-great-eagle-of-arabia",
+   "name": "Great Eagle of Arabia",
+   "brand": "Zakat",
+   "country": "UAE",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-perfume-parlour-arabe-tonka-desert-bean",
+   "name": "Arabe Tonka / Desert Bean",
+   "brand": "Perfume Parlour",
+   "country": "UK",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  103346,
+  120559,
+  102407
+ ],
+ "hidden": [
+  "x-paris-corner-pendora-scents-line-noir-d-arabie",
+  "x-perfume-parlour-arabe-tonka-desert-bean",
+  "x-zakat-great-eagle-of-arabia"
+ ]
+}

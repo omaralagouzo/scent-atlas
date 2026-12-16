@@ -51,13 +51,18 @@ import twJubilationXxv from '../data/twins-jubilation-xxv.json'
 import twMojaveGhost from '../data/twins-mojave-ghost.json'
 import twBalDafrique from '../data/twins-bal-dafrique.json'
 import twBoisImperial from '../data/twins-bois-imperial.json'
+import twOudMaracuja from '../data/twins-oud-maracuja.json'
+import twArabiansTonka from '../data/twins-arabians-tonka.json'
+import twBlancheAbsolu from '../data/twins-blanche-absolu.json'
+import twBabycat from '../data/twins-babycat.json'
+import twVirginIslandWater from '../data/twins-virgin-island-water.json'
 import twHalfeti from '../data/twins-halfeti.json'
 import twNaxos from '../data/twins-naxos.json'
 import twBlondeAmber from '../data/twins-blonde-amber.json'
 import vicel from '../data/twins-victory-elixir.json'
 import mostCopied from '../data/most-copied.json'
 
-type TwinsData = { original: { id: number; name: string; votes: number }; twins: number; twin_list: { id: number | string }[]; top_twin: { id: number; name: string; votes: number }; top_twin_beats_original: boolean }
+type TwinsData = { original: { id: number; name: string; votes: number }; twins: number; twin_list: { id: number | string }[]; top_twin: { id: number; name: string; votes: number }; top_twin_beats_original: boolean; hidden?: (number | string)[] }
 
 const NOSE = 'Behind the Nose'
 const TWINS = 'The most-copied'
@@ -65,6 +70,7 @@ const k = (n: number) => (n >= 10000 ? `${(n / 1000).toFixed(1)}K` : n.toLocaleS
 
 /** The most-copied series: the original standing in front of its real twins, or (when a twin has more ratings) the two face to face. */
 function twins(d: TwinsData, ep: number, hl = `${d.twins} perfumes\ncopy *this one*`): CoverProps {
+  d = { ...d, twin_list: d.twin_list.filter((t) => !(d.hidden ?? []).includes(t.id)) }
   if (d.top_twin_beats_original) {
     return {
       series: TWINS, ep, headline: `${d.twins} copies.\nOne has *more fans*`, disc: { y: 1230, r: 430 },
@@ -169,6 +175,11 @@ export const COVERS: Record<string, CoverProps> = {
   'twins-mojave-ghost': twins(twMojaveGhost as unknown as TwinsData, 48),
   'twins-bal-dafrique': twins({ ...twBalDafrique, twin_list: twBalDafrique.twin_list.filter((t) => !['x-aromara-mirage', 'x-cocomora-no-104', 'x-eclat-965-vip'].includes(String(t.id))) } as unknown as TwinsData, 49), // v2: no-photo twins off the wall
   'twins-bois-imperial': twins(twBoisImperial as unknown as TwinsData, 50),
+  'twins-oud-maracuja': twins(twOudMaracuja as unknown as TwinsData, 58),
+  'twins-arabians-tonka': twins(twArabiansTonka as unknown as TwinsData, 57),
+  'twins-blanche-absolu': twins(twBlancheAbsolu as unknown as TwinsData, 56),
+  'twins-babycat': twins(twBabycat as unknown as TwinsData, 55),
+  'twins-virgin-island-water': twins(twVirginIslandWater as unknown as TwinsData, 54),
   'twins-halfeti': twins(twHalfeti as unknown as TwinsData, 51),
   'twins-naxos': twins({ ...twNaxos, twin_list: twNaxos.twin_list.filter((t) => t.id !== 71569) } as unknown as TwinsData, 52), // Mead: no bottle photo
   'twins-blonde-amber': twins(twBlondeAmber as unknown as TwinsData, 53),

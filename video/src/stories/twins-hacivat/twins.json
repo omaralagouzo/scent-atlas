@@ -1,0 +1,250 @@
+{
+ "from": "hacivat.confirmed.json",
+ "twins": [
+  {
+   "id": 139841,
+   "name": "Inferno (Extrait de Parfum)",
+   "brand": "Mykonos",
+   "country": "Indonesia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/inferno-mykonos-100ml-notas.png",
+   "source": "https://www.youtube.com/watch?v=bOTu9NW-Q2k"
+  },
+  {
+   "id": 100547,
+   "name": "Cullinan Diamond Iris",
+   "brand": "Ibraheem Al Qurashi (IBRAQ)",
+   "country": "Saudi Arabia",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/image_fcdf8d39-31ac-44ba-9ded-e5a696cacf1e.png",
+   "source": "https://www.youtube.com/watch?v=CKYp_JHbeSw"
+  },
+  {
+   "id": 68271,
+   "name": "Supremacy Not Only Intense",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/image_92aeaf62-b877-4910-9724-29feab65dcfb.png",
+   "source": "https://www.youtube.com/watch?v=Lz66YFSSLlg"
+  },
+  {
+   "id": 96817,
+   "name": "Hawas Black",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/perfume-con-notas-de-pi-a-bergamota-toronja-cedro-pachul-jazm-n-musgo-de-roble-notas-amaderadas-y-mbar.png",
+   "source": "https://arabicparfums.com/products/hawas-black-rasasi-100ml"
+  },
+  {
+   "id": 86444,
+   "name": "Ottoman Breeze (Extrait; also an Attar)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://theduabrand.com/products/ottoman-breeze"
+  },
+  {
+   "id": 68543,
+   "name": "Hacivaz (also Hacivaz X, Hacivaz Oud)",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2019,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://alexandriafragrances.com/products/hacivaz"
+  },
+  {
+   "id": "x-hk-perfumes-hkperfumes-afternoon-extrait",
+   "name": "Afternoon (Extrait)",
+   "brand": "HK Perfumes (hkPERFUMES)",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Afternoon-Inspired-By-Nishane-Hacivat-Inspired-By-Nishane-Hacivat-1364550351.jpg",
+   "source": "https://hkperfumes.com/products/afternoon-inspired-by-nishane-hacivat-1"
+  },
+  {
+   "id": 93903,
+   "name": "Niche Emarati Al Dana",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.parfumo.com/Perfumes/Lattafa/niche-emarati-al-dana/reviews/348166"
+  },
+  {
+   "id": 103366,
+   "name": "Hypnotic Amber",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://arabicparfums.com/products/hypnotic-amber-arabiyat-prestige-myperfumes"
+  },
+  {
+   "id": "x-lorinna-paris-91-hajivat-extrait",
+   "name": "91 Hajivat (Extrait)",
+   "brand": "Lorinna Paris",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/5485.jpg",
+   "source": "https://arabicparfums.com/products/hajivat-extrait-de-perfume-lorinna-50ml-1"
+  },
+  {
+   "id": 131082,
+   "name": "Valor Chivalry",
+   "brand": "Khadlaj",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/valor-chivalry-by-khadlaj-parfum-arabesc-barbati-edp-100-ml-khadlaj-308545-58273964327244_2000x_5e4b9685-e001-45f6-9fbe-11ba152b6cbc.webp",
+   "source": "https://arabicparfums.com/products/valor-chivarly-khadlaj"
+  },
+  {
+   "id": "x-milestone-perfumes-mizan-harvest",
+   "name": "Mizan Harvest",
+   "brand": "Milestone Perfumes",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/17081.jpg",
+   "source": "https://arabicparfums.com/products/mizan-harvest-milestone-100ml"
+  },
+  {
+   "id": "x-volare-nocturne",
+   "name": "Nocturne",
+   "brand": "Volare",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/VolareNocturne1.webp",
+   "source": "https://arabicparfums.com/products/nocturne-volare"
+  },
+  {
+   "id": "x-maison-des-parfums-individuelle-white",
+   "name": "Individuelle White",
+   "brand": "Maison des Parfums",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/16745.jpg",
+   "source": "https://arabicparfums.com/products/individuelle-white-maison-des-parfums-80ml"
+  },
+  {
+   "id": "x-yom-layl-heist-citron",
+   "name": "Heist Citron",
+   "brand": "Yom & Layl",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/YomLayl-01-100ml-front_0bef3cc1-8fcb-483f-a235-efa43f3b5108.jpg",
+   "source": "https://yomandlayl.com/products/heist-citron"
+  },
+  {
+   "id": 82815,
+   "name": "Shaheen Silver",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=KURc6H4EJfA"
+  },
+  {
+   "id": 84302,
+   "name": "Bade'e Al Oud Honor & Glory",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2023,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.youtube.com/watch?v=sGCuL7_5g4c"
+  },
+  {
+   "id": 81763,
+   "name": "Al Qiam Silver",
+   "brand": "Lattafa",
+   "country": "UAE",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.scento.com/blog/best-nishane-hacivat-dupes-cheaper-clones"
+  },
+  {
+   "id": 95999,
+   "name": "Makathén",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Nishane/Hacivat-44174.html"
+  },
+  {
+   "id": 69120,
+   "name": "Supremacy",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Nishane/Hacivat-44174.html"
+  },
+  {
+   "id": 121379,
+   "name": "Aura",
+   "brand": "Assaf",
+   "country": "Saudi Arabia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Nishane/Hacivat-44174.html"
+  },
+  {
+   "id": 136860,
+   "name": "Emir Noir",
+   "brand": "Rasasi",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Nishane/Hacivat-44174.html"
+  },
+  {
+   "id": 77364,
+   "name": "Mubarak",
+   "brand": "Thera Cosméticos",
+   "country": "Brazil",
+   "year": 2022,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Nishane/Hacivat-44174.html"
+  },
+  {
+   "id": 110343,
+   "name": "Théorème Matrix",
+   "brand": "Rue Broca",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.fragrantica.com/perfume/Nishane/Hacivat-44174.html"
+  }
+ ],
+ "top3": [
+  null,
+  100547,
+  68271
+ ]
+}

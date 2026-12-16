@@ -1,0 +1,258 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 113083,
+  "name": "Angels' Share On The Rocks",
+  "brand": "By Kilian",
+  "year": 2025,
+  "gender": "unisex",
+  "votes": 2378
+ },
+ "gender_rank": 456,
+ "twins": 13,
+ "twin_houses": 13,
+ "twin_countries": 4,
+ "by_country": {
+  "UAE": 5,
+  "USA": 4,
+  "Australia": 1,
+  "UK": 1
+ },
+ "first_twin_year": 2025,
+ "per_year": {
+  "2025": 4,
+  "2026": 6
+ },
+ "copied_rank": 82,
+ "more_copied": 81,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 120872,
+  "name": "Obsidian",
+  "brand": "French Avenue",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 883,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 120872,
+   "name": "Obsidian",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 883,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 140284,
+   "name": "On the Rocks",
+   "brand": "Bidaya Parfums",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 33,
+   "confidence": "confirmed",
+   "house": null,
+   "note": "real name: S*x on the Rocks (shown and said as 'On the Rocks')"
+  },
+  {
+   "id": 133650,
+   "name": "Abinus (Aabinus)",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 15,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-riiffs-veloce",
+   "name": "Veloce",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-afnan-stardust",
+   "name": "Stardust",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-oakcha-frosted-spirit",
+   "name": "Frosted Spirit",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-the-dua-brand-icy-angelic-elixir",
+   "name": "Icy Angelic Elixir",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-fresh-booz",
+   "name": "Fresh Booz",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-fragrenza-roxange",
+   "name": "Roxange",
+   "brand": "Fragrenza",
+   "country": "UK",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-angel-over-ice",
+   "name": "Angel Over Ice",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-lorinna-paris-on-the-rocks-no148",
+   "name": "On The Rocks nº148",
+   "brand": "Lorinna Paris",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-notes-of-gold",
+   "name": "Notes of Gold",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-shaikh-saeed-devil-s-angel-amberox",
+   "name": "Devil's Angel Amberox",
+   "brand": "Shaikh Saeed",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  "x-riiffs-veloce",
+  120872,
+  null
+ ],
+ "hidden": [
+  "x-hk-perfumes-notes-of-gold",
+  "x-lorinna-paris-on-the-rocks-no148",
+  "x-shaikh-saeed-devil-s-angel-amberox",
+  "x-the-dua-brand-icy-angelic-elixir"
+ ]
+}

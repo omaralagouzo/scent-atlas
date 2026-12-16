@@ -91,6 +91,11 @@ import { beats as twinsJubilationXxv } from './stories/twins-jubilation-xxv'
 import { beats as twinsMojaveGhost } from './stories/twins-mojave-ghost'
 import { beats as twinsBalDafrique } from './stories/twins-bal-dafrique'
 import { beats as twinsBoisImperial } from './stories/twins-bois-imperial'
+import { beats as twinsOudMaracuja } from './stories/twins-oud-maracuja'
+import { beats as twinsArabiansTonka } from './stories/twins-arabians-tonka'
+import { beats as twinsBlancheAbsolu } from './stories/twins-blanche-absolu'
+import { beats as twinsBabycat } from './stories/twins-babycat'
+import { beats as twinsVirginIslandWater } from './stories/twins-virgin-island-water'
 import { beats as twinsHalfeti } from './stories/twins-halfeti'
 import { beats as twinsNaxos } from './stories/twins-naxos'
 import { beats as twinsBlondeAmber } from './stories/twins-blonde-amber'
@@ -261,6 +266,11 @@ export function Root() {
       {storyComposition('twins-mojave-ghost', twinsMojaveGhost)}
       {storyComposition('twins-bal-dafrique', twinsBalDafrique)}
       {storyComposition('twins-bois-imperial', twinsBoisImperial)}
+      {storyComposition('twins-oud-maracuja', twinsOudMaracuja)}
+      {storyComposition('twins-arabians-tonka', twinsArabiansTonka)}
+      {storyComposition('twins-blanche-absolu', twinsBlancheAbsolu)}
+      {storyComposition('twins-babycat', twinsBabycat)}
+      {storyComposition('twins-virgin-island-water', twinsVirginIslandWater)}
       {storyComposition('twins-halfeti', twinsHalfeti)}
       {storyComposition('twins-naxos', twinsNaxos)}
       {storyComposition('twins-blonde-amber', twinsBlondeAmber)}

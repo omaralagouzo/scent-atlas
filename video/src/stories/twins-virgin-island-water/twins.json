@@ -1,0 +1,200 @@
+{
+ "from": "virgin-island-water.confirmed.json",
+ "twins": [
+  {
+   "id": 139839,
+   "name": "Imperium",
+   "brand": "Mykonos",
+   "country": "Indonesia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0069/4471/8937/files/mykonos_imperium_2.jpg?v=1790230654",
+   "source": "https://arabicparfums.com/products/imperium-mykonos-100ml"
+  },
+  {
+   "id": 120605,
+   "name": "Aquatica",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/aquatica-rayhaan-sin-hojas-en-fondo.png?v=1771084118",
+   "source": "https://arabicparfums.com/en/collections/inspirados-en-creed-virgin-island-water/products/aquatica-rayhaan"
+  },
+  {
+   "id": 137661,
+   "name": "Ibiza (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/ibiza-bujairami-fond-alb.png?v=1787929122",
+   "source": "https://bujairami.com.au/products/ibiza-inspired-by-virgin-island-water-creed-extrait"
+  },
+  {
+   "id": 139991,
+   "name": "Island Sun",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/Island-Sun-Extrait-de-Parfum-100ml-Khadlaj-196635828.webp?v=1789805301",
+   "source": "https://www.scento.com/perfumes/island-sun-khadlaj.md"
+  },
+  {
+   "id": "x-bujairami-kokomo-paradise-formerly-miami",
+   "name": "Kokomo Paradise (formerly Miami)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-7_882a8dd4-f420-48f8-8d1c-e2c47e22d524.jpg?v=1778731154",
+   "source": "https://bujairami.com.au/products/miami-inspired-by-virgin-island-water-creed"
+  },
+  {
+   "id": 39641,
+   "name": "Caribbean Waters",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2016,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/caribbean-waters-front-revamp-2026_f7a82f5d-30f3-4cb7-be41-ed3f3e433a91.webp?v=1772206636",
+   "source": "https://theduabrand.com/products/caribbean-waters"
+  },
+  {
+   "id": 86965,
+   "name": "Caribbean Water (No. 52)",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2019,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://altfragrances.com/products/inspired-by-virgin-island-water"
+  },
+  {
+   "id": 93058,
+   "name": "Secret Lagoon",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_SECRET-LAGOON_PDP_MAIN_WHITE_1x1_v1.jpg?v=1793481651",
+   "source": "https://oakcha.com/products/secret-lagoon"
+  },
+  {
+   "id": 47808,
+   "name": "Hawaii Volcano",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2017,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://alexandriafragrances.com/products/hawaii-volcano"
+  },
+  {
+   "id": "x-hk-perfumes-light-of-my-life",
+   "name": "Light Of My Life",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0628/2310/4702/files/Light-Of-My-Life-Inspired-by-Virgin-Island-Water-Cologne-Inspired-by-Virgin-Island-Water-1364729873.jpg?v=1754817020",
+   "source": "https://hkperfumes.com/products/light-of-my-life-inspired-by-virgin-island-water-cologne"
+  },
+  {
+   "id": "x-ca-perfume-virgin-island-water-no-509",
+   "name": "Virgin Island Water (No. 509)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0717/6457/4485/files/virgin_island_water_perfume_spray_1_82cb0a64-6b22-4d24-8dba-da1cb95f6bed.jpg?v=1773821584",
+   "source": "https://caperfume.com/products/virgin-island-water-fragrance"
+  },
+  {
+   "id": "x-chez-pierre-feels-like-summer",
+   "name": "Feels Like Summer",
+   "brand": "Chez Pierre",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0781/7858/2585/files/Virgin-Island-Water-Creed-Perfume-Dupe-_-Feels-Like-Summer-3-29-1024x1024_6de187bc-f63d-4ddb-9ce8-9ea49bd290c0.webp?v=1772098109",
+   "source": "https://chez-pierre.com/products/feels-like-summer"
+  },
+  {
+   "id": "x-shobi-perfumery-virgin-island-water",
+   "name": "Virgin Island Water",
+   "brand": "Shobi Perfumery",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0775/1063/9854/files/shobi2_2fe82312-b70a-4a40-ba5f-8fdd35e418aa.png?v=1793849694",
+   "source": "https://decantified.com/products/shobi-virgin-island-water-1ml-sample-decant"
+  },
+  {
+   "id": "x-parfumat-by-edossa-726-island",
+   "name": "726 Island",
+   "brand": "Parfumat (by Edossa)",
+   "country": "Spain",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/15937.jpg?v=1771066071",
+   "source": "https://arabicparfums.com/products/island-parfumat-by-edossa-50ml"
+  },
+  {
+   "id": 101955,
+   "name": "Coconut Lagoon",
+   "brand": "Paris Corner",
+   "country": "UAE",
+   "year": 2024,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://decantified.com/products/coconut-lagoon-by-paris-corner-1ml-sample-decant"
+  },
+  {
+   "id": 86979,
+   "name": "Larimar (No. 75)",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://altfragrances.com/products/inspired-by-baccarat-rouge-540-virgin-island-water"
+  },
+  {
+   "id": 69119,
+   "name": "Caribbean",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2021,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "catalogue:perfume_dupes"
+  },
+  {
+   "id": 70639,
+   "name": "Isla Tropical Privé",
+   "brand": "Parfums Vintage",
+   "country": "UK",
+   "year": 2020,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "https://www.parfumo.com/Perfumes/Parfums_Vintage/Isla_Tropical_Prive"
+  },
+  {
+   "id": 106191,
+   "name": "Stant Aquae",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": null,
+   "source": "catalogue:perfume_dupes"
+  }
+ ],
+ "top3": [
+  139839,
+  120605,
+  null
+ ]
+}

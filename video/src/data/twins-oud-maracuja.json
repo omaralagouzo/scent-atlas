@@ -1,0 +1,339 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 83842,
+  "name": "Oud Maracujá",
+  "brand": "Maison Crivelli",
+  "year": 2023,
+  "gender": "unisex",
+  "votes": 5720
+ },
+ "gender_rank": 123,
+ "twins": 21,
+ "twin_houses": 21,
+ "twin_countries": 6,
+ "by_country": {
+  "UAE": 11,
+  "Netherlands": 1,
+  "Spain": 2,
+  "USA": 3,
+  "Australia": 1,
+  "UK": 1
+ },
+ "first_twin_year": 2020,
+ "per_year": {
+  "2020": 1,
+  "2024": 8,
+  "2025": 5,
+  "2026": 3
+ },
+ "copied_rank": 28,
+ "more_copied": 27,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 94714,
+  "name": "Azzure Aoud",
+  "brand": "French Avenue",
+  "country": "UAE",
+  "year": 2024,
+  "votes": 1777,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 94714,
+   "name": "Azzure Aoud",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 1777,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 102896,
+   "name": "Passionfroudh",
+   "brand": "Fugazzi",
+   "country": "Netherlands",
+   "year": 2025,
+   "votes": 674,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 89766,
+   "name": "Ajwad Pink to Pink",
+   "brand": "Lattafa Perfumes",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 590,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 99960,
+   "name": "Ignite Oud",
+   "brand": "Ahmed Al Maghribi",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 479,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 107605,
+   "name": "Oud Madness",
+   "brand": "Fragrance World",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 288,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 125490,
+   "name": "Blackberry Oud",
+   "brand": "Zara",
+   "country": "Spain",
+   "year": 2026,
+   "votes": 205,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 103447,
+   "name": "Exotic Oud",
+   "brand": "Gulf Orchid",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 125,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 97681,
+   "name": "Itqan Gold",
+   "brand": "Zimaya",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 88,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 122804,
+   "name": "Fursan Brown",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2020,
+   "votes": 63,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 115538,
+   "name": "Qissat Al Najah Nedawi",
+   "brand": "Arabiyat Prestige",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 41,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 105236,
+   "name": "Hurriya",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 38,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 112772,
+   "name": "Armaf x Christian Provenzano II",
+   "brand": "Armaf",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 25,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-maison-alhambra-lattafa-the-memory-of-oud",
+   "name": "The Memory Of Oud",
+   "brand": "Maison Alhambra (Lattafa)",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 141468,
+   "name": "Passion Fruit Oudh",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-mood-swings",
+   "name": "Mood Swings",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-positive",
+   "name": "Positive",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-yom-layl-oud-of-passion",
+   "name": "Oud Of Passion",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 2024,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 128052,
+   "name": "Velvet Aura",
+   "brand": "Cranford",
+   "country": null,
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-divain-divain-479",
+   "name": "divain.479",
+   "brand": "divain",
+   "country": "Spain",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-luttfan-oud-emirati",
+   "name": "Oud Emirati",
+   "brand": "Luttfan",
+   "country": null,
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  },
+  {
+   "id": "x-alexandria-uk-miraculous-oud",
+   "name": "Miraculous Oud",
+   "brand": "Alexandria UK",
+   "country": "UK",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  103447,
+  122804,
+  94714
+ ],
+ "hidden": [
+  "x-alexandria-uk-miraculous-oud",
+  "x-luttfan-oud-emirati"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "from": "angels-share-on-the-rocks.confirmed.json",
+ "twins": [
+  {
+   "id": "x-riiffs-veloce",
+   "name": "Veloce",
+   "brand": "Riiffs",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Veloce-100ml-Extrait-De-Parfum-Riiffs-193195656.png",
+   "source": "https://beautyadvisor.com.br/perfume/riiffs--veloce/"
+  },
+  {
+   "id": 120872,
+   "name": "Obsidian",
+   "brand": "French Avenue",
+   "country": "UAE",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.120872.jpg",
+   "source": "https://emiratesoud.co.uk/products/obsidian-french-avenue"
+  },
+  {
+   "id": 140284,
+   "name": "On the Rocks",
+   "brand": "Bidaya Parfums",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.140284.jpg",
+   "source": "https://beautyadvisor.com.br/perfume/bidaya--s-x-on-the-rocks/",
+   "note": "real name: S*x on the Rocks (shown and said as 'On the Rocks')"
+  },
+  {
+   "id": "x-afnan-stardust",
+   "name": "Stardust",
+   "brand": "Afnan",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Stardust-Perfume-100ml-Extrait-de-Parfum-Afnan-285381321.jpg",
+   "source": "https://beautyadvisor.com.br/perfume/afnan--stardust/"
+  },
+  {
+   "id": 133650,
+   "name": "Abinus (Aabinus)",
+   "brand": "Ard Al Zaafaran",
+   "country": "UAE",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://fimgs.net/mdimg/perfume/o.133650.jpg",
+   "source": "https://emiratesoud.co.uk/products/abinus-perfume-ard-al-zaafaran"
+  },
+  {
+   "id": "x-oakcha-frosted-spirit",
+   "name": "Frosted Spirit",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0246/7666/3358/files/OAKCHA_FROSTED-SPIRIT_PDP_MAIN_WHITE_1x1_v1.jpg",
+   "source": "https://www.oakcha.com/products/frosted-spirit"
+  },
+  {
+   "id": "x-the-dua-brand-icy-angelic-elixir",
+   "name": "Icy Angelic Elixir",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/1094/9932/files/icy-angelic-elixir-front-revamp_427cb85b-e7a1-4d8c-9189-5eee13d443b6.webp",
+   "source": "https://theduabrand.com/products/icy-angelic-elixir"
+  },
+  {
+   "id": "x-bujairami-fresh-booz",
+   "name": "Fresh Booz",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0719/2294/2103/files/2302-32_cf9f8421-1cb8-45a6-99bd-3caaa970f57e.jpg",
+   "source": "https://bujairami.com.au/products/fresh-booz-inspired-by-angels-share-on-the-rocks-by-kilian"
+  },
+  {
+   "id": "x-fragrenza-roxange",
+   "name": "Roxange",
+   "brand": "Fragrenza",
+   "country": null,
+   "year": 2026,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0027/8708/2353/files/roxange-product-clean.jpg",
+   "source": "https://fragrenza.com/products/roxange"
+  },
+  {
+   "id": "x-yom-layl-angel-over-ice",
+   "name": "Angel Over Ice",
+   "brand": "Yom & Layl",
+   "country": "USA",
+   "year": 2025,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0780/1346/4884/files/Angel_Over_Ice.png",
+   "source": "https://yomlayl.com/products/angel-over-ice"
+  },
+  {
+   "id": "x-lorinna-paris-on-the-rocks-no148",
+   "name": "On The Rocks nº148",
+   "brand": "Lorinna Paris",
+   "country": null,
+   "year": null,
+   "verdict": "confirmed",
+   "image_url": "https://cdn.shopify.com/s/files/1/0815/8848/6483/files/lorinna-on-the-rocks-nr148-extract-de-parfum-unisex-50-ml.webp",
+   "source": "https://arabicparfums.com/products/on-the-rocks-148-extracto-de-perfume-lorinna"
+  }
+ ],
+ "top3": [
+  "x-riiffs-veloce",
+  120872,
+  null
+ ]
+}

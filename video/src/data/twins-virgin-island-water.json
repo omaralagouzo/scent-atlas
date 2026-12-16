@@ -1,0 +1,352 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 111515,
+  "name": "Virgin Island Water",
+  "brand": "Creed",
+  "year": 2025,
+  "gender": "unisex",
+  "votes": 919
+ },
+ "gender_rank": 1620,
+ "twins": 21,
+ "twin_houses": 19,
+ "twin_countries": 7,
+ "by_country": {
+  "UAE": 3,
+  "USA": 9,
+  "Brazil": 2,
+  "UK": 1,
+  "Indonesia": 1,
+  "Australia": 2,
+  "Spain": 1
+ },
+ "first_twin_year": 2016,
+ "per_year": {
+  "2016": 1,
+  "2017": 1,
+  "2019": 1,
+  "2020": 2,
+  "2021": 2,
+  "2024": 1,
+  "2025": 6,
+  "2026": 3
+ },
+ "copied_rank": 28,
+ "more_copied": 27,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 120605,
+  "name": "Aquatica",
+  "brand": "Rayhaan",
+  "country": "UAE",
+  "year": 2025,
+  "votes": 2993,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": true,
+ "flankers": [
+  {
+   "id": 899,
+   "name": "Virgin Island Water 2007",
+   "year": 2007,
+   "twins": 7
+  }
+ ],
+ "twin_list": [
+  {
+   "id": 120605,
+   "name": "Aquatica",
+   "brand": "Rayhaan",
+   "country": "UAE",
+   "year": 2025,
+   "votes": 2993,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 101955,
+   "name": "Coconut Lagoon",
+   "brand": "PARIS CORNER",
+   "country": "UAE",
+   "year": 2024,
+   "votes": 808,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 47808,
+   "name": "Hawaii Volcano",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": 2017,
+   "votes": 341,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 69119,
+   "name": "Caribbean",
+   "brand": "Nuancielo",
+   "country": "Brazil",
+   "year": 2021,
+   "votes": 175,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 39641,
+   "name": "Caribbean Waters",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2016,
+   "votes": 152,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 106191,
+   "name": "Stant Aquae",
+   "brand": "In The Box",
+   "country": "Brazil",
+   "year": 2025,
+   "votes": 90,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86965,
+   "name": "Caribbean Water (No. 52)",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2019,
+   "votes": 38,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 93058,
+   "name": "Secret Lagoon",
+   "brand": "Oakcha",
+   "country": "USA",
+   "year": 2021,
+   "votes": 35,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 70639,
+   "name": "Isla Tropical Privé",
+   "brand": "Parfums Vintage",
+   "country": "UK",
+   "year": 2020,
+   "votes": 32,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 139991,
+   "name": "Island Sun",
+   "brand": "Khadlaj Perfumes",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 30,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 139839,
+   "name": "Imperium",
+   "brand": "Mykonos",
+   "country": "Indonesia",
+   "year": 2025,
+   "votes": 26,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 137661,
+   "name": "Ibiza (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 24,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": 86979,
+   "name": "Larimar (No. 75)",
+   "brand": "ALT. Fragrances",
+   "country": "USA",
+   "year": 2020,
+   "votes": 3,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-bujairami-kokomo-paradise-formerly-miami",
+   "name": "Kokomo Paradise (formerly Miami)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-hk-perfumes-light-of-my-life",
+   "name": "Light Of My Life",
+   "brand": "HK Perfumes",
+   "country": "USA",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-ca-perfume-virgin-island-water-no-509",
+   "name": "Virgin Island Water (No. 509)",
+   "brand": "CA Perfume",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-chez-pierre-feels-like-summer",
+   "name": "Feels Like Summer",
+   "brand": "Chez Pierre",
+   "country": null,
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-shobi-perfumery-virgin-island-water",
+   "name": "Virgin Island Water",
+   "brand": "Shobi Perfumery",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-parfumat-by-edossa-726-island",
+   "name": "726 Island",
+   "brand": "Parfumat (by Edossa)",
+   "country": "Spain",
+   "year": 2025,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-eternal-fragrance-escape",
+   "name": "Escape",
+   "brand": "Eternal Fragrance",
+   "country": "USA",
+   "year": 0,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-montagne-parfums-buko",
+   "name": "Buko",
+   "brand": "Montagne Parfums",
+   "country": "USA",
+   "year": 0,
+   "votes": 0,
+   "confidence": "likely"
+  }
+ ],
+ "curated": true,
+ "top3": [
+  139839,
+  120605,
+  null
+ ],
+ "hidden": [
+  "x-eternal-fragrance-escape",
+  "x-montagne-parfums-buko",
+  "x-shobi-perfumery-virgin-island-water"
+ ]
+}

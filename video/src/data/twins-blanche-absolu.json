@@ -1,0 +1,174 @@
+{
+ "generated": "2026-12-16",
+ "catalog_count": 140297,
+ "original": {
+  "id": 103743,
+  "name": "Blanche Absolu",
+  "brand": "Byredo",
+  "year": 2025,
+  "gender": "unisex",
+  "votes": 705
+ },
+ "gender_rank": 2148,
+ "twins": 5,
+ "twin_houses": 5,
+ "twin_countries": 5,
+ "by_country": {
+  "Australia": 1,
+  "Indonesia": 1,
+  "UAE": 1,
+  "USA": 1,
+  "UK": 1
+ },
+ "first_twin_year": 2026,
+ "per_year": {
+  "2026": 5
+ },
+ "copied_rank": 212,
+ "more_copied": 211,
+ "ranking": [
+  {
+   "id": 9828,
+   "name": "Aventus",
+   "brand": "Creed",
+   "twins": 82
+  },
+  {
+   "id": 33519,
+   "name": "Baccarat Rouge 540",
+   "brand": "Maison Francis Kurkdjian",
+   "twins": 54
+  },
+  {
+   "id": 55157,
+   "name": "Erba Pura",
+   "brand": "Xerjoff",
+   "twins": 42
+  },
+  {
+   "id": 18471,
+   "name": "Invictus",
+   "brand": "Rabanne",
+   "twins": 37
+  },
+  {
+   "id": 31861,
+   "name": "Sauvage",
+   "brand": "Dior",
+   "twins": 37
+  },
+  {
+   "id": 62615,
+   "name": "Angels' Share",
+   "brand": "By Kilian",
+   "twins": 36
+  },
+  {
+   "id": 14982,
+   "name": "La Vie Est Belle",
+   "brand": "Lancôme",
+   "twins": 33
+  },
+  {
+   "id": 3747,
+   "name": "1 Million",
+   "brand": "Rabanne",
+   "twins": 30
+  },
+  {
+   "id": 611,
+   "name": "Coco Mademoiselle",
+   "brand": "Chanel",
+   "twins": 29
+  },
+  {
+   "id": 39681,
+   "name": "Good Girl",
+   "brand": "Carolina Herrera",
+   "twins": 29
+  },
+  {
+   "id": 25324,
+   "name": "Black Opium",
+   "brand": "Yves Saint Laurent",
+   "twins": 28
+  },
+  {
+   "id": 41222,
+   "name": "Tygar",
+   "brand": "Bvlgari",
+   "twins": 28
+  }
+ ],
+ "top_twin": {
+  "id": 137662,
+  "name": "Too Damn Clean (Extrait)",
+  "brand": "Bujairami",
+  "country": "Australia",
+  "year": 2026,
+  "votes": 13,
+  "confidence": "confirmed",
+  "house": null
+ },
+ "top_twin_beats_original": false,
+ "flankers": [],
+ "twin_list": [
+  {
+   "id": 137662,
+   "name": "Too Damn Clean (Extrait)",
+   "brand": "Bujairami",
+   "country": "Australia",
+   "year": 2026,
+   "votes": 13,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-velixir-parfums-ether-extrait-de-parfum",
+   "name": "Ether (Extrait de Parfum)",
+   "brand": "Velixir Parfums",
+   "country": "Indonesia",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-maison-alhambra-lattafa-afterglow-snowlight",
+   "name": "Afterglow Snowlight",
+   "brand": "Maison Alhambra (Lattafa)",
+   "country": "UAE",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-the-dua-brand-white-beauty-absolu-extrait",
+   "name": "White Beauty Absolu (Extrait)",
+   "brand": "The Dua Brand",
+   "country": "USA",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  },
+  {
+   "id": "x-fragrenza-blanora",
+   "name": "Blanora",
+   "brand": "Fragrenza",
+   "country": "UK",
+   "year": 2026,
+   "votes": 0,
+   "confidence": "confirmed",
+   "house": null
+  }
+ ],
+ "curated": true,
+ "top3": [
+  null,
+  null,
+  "x-maison-alhambra-lattafa-afterglow-snowlight"
+ ],
+ "hidden": []
+}
