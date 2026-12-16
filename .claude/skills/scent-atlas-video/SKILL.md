@@ -85,6 +85,11 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
       it: "So which twins do people reach for most?" (most ratings / views), "which get closest on the notes?",
       "the best smelling, by the reviews", "the most popular". Say it in the voice, and caption it if there's room. A
       per-item reason ("with a video near two million views") doesn't replace it. Every video, every series.
+    - **A twins podium is a top 3, never a top 4** (owner, 2026-12-16). When the owner names the twins, their order is
+      the podium (first named = number one) and the measure is "So which twins get closest to the original?". With fewer
+      than three real dupes on the market, don't call it a top 3: say so ("these are the only two dupes on the market").
+    - **A twins episode counts every twin from the big dupe houses** (owner, 2026-12-16): confirmed and likely twins
+      both count; a twin with no usable photo is counted and named in the posting notes but kept off every wall.
 14. **Order of work: script → voiceover → video.** The video is built on the voice; reveals land on their words.
 15. **Voice:** ElevenLabs `eleven_v4`, narrator **Asher** (`UaYTS0wayjmO9KD1LR4R`), curious, never hyped.
     **Content pace, not storytelling** (owner, 2026-12-02: the musk video was "way too slow… it needs to say content
@@ -551,6 +556,33 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-16. The owner's top-3 batch: Most Copied #54-69, City of Stars v2, Layton v2 (18 videos).**
+  - Owner: top 3 only ("never a top 4"), in the owner's order; every big dupe house in; the five originals the owner
+    didn't rank got their top 3 from a web and TikTok search for the best-known dupes, said as "So which twins do people
+    reach for most?" (clone-video views plus catalogue ratings). Both now rules (13).
+  - The owner's names can carry the wrong house: research found Modhesh Noble is Zimaya's and Nitro Elixir Dumont's (not
+    Rayhaan's / Bujairami's), and Oud Madness is Fragrance World's. Say the real house and tell the owner.
+  - Built as a pipeline from one spec per episode (scratchpad helpers, worth porting to `scripts/` if the format
+    stays): `merge_all` (confirmed + likely, keep the research verdict), `mc_prep` (curate, local photos, data,
+    cutouts), `fixdata` (re-add photo-less twins as `hidden`, normalise countries, recount), `gen_ep` (script.ts +
+    index.tsx + registration from the spec; hook, reveal and countdown lines built from the data), `mkpost` (the post
+    with the full twin list and its [likely] / [counted, not shown] flags).
+  - House counts: match houses on a normalised name (drop "Perfumes", "Fragrances", "Parfums", "Paris", "The",
+    "Brand", "Premium"): "Dua Fragrances" and "The Dua Brand", "Al Haramain" and "Al Haramain Perfumes" are one house.
+    The loose match once counted City of Dua twice.
+  - Two podium twins from one house (Lattafa #1 and #3, Fragrance World #2 and #3): give each pick its cue with `nth`
+    in the order the voice says them, and the "Number one:" card too.
+  - Data countries arrive as prose ("Belgium (verify)", "UAE, not verified"): drop anything uncertain, then fill from a
+    house-country map for the big dupe houses.
+  - A white bottle on white (Drunk Lovers) defeats rembg: chroma-key the brand's coloured-background shot instead, then
+    desaturate the spill. Check every hero against the version in the title (Blanche Absolu v1 showed the 2009 Blanche).
+  - Messy research photos (a notes card next to the bottle, fruit props, a generic house bottle with another name on
+    it) go to `hidden`: counted, not shown.
+  - Whisper: "Mojave Ghost Absolu, by Byredo" swallowed the "by"; "Byredo's Mojave Ghost Absolu" read right with a
+    name prompt. Neither phrasing is safe for Byredo: read the line back every time.
+  - A redo of an old-format episode (Layton, 2026-12-05) is rebuilt on the current template from a spec; its old
+    voice clips are deleted so the manifest holds only the new beats. Clips work in generated peaks (`C('…')` + credit).
+
 - **2026-12-15. Most Copied #49 v2: Bal d'Afrique with every twin (owner).**
   - Owner: put the Absolu twins we'd set aside (Too Damn Good, Karus Gold, Belgravia) on the podium and include every twin
     found (EDP confirmed + likely, all the Absolu's). Keep flanker twins and likely twins in the research file with their
@@ -568,7 +600,7 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     `/products/<handle>.json`): Yom & Layl and Banadir both call theirs a Decision dupe outright. A twin whose name holds a
     religious word is said and shown by the rest of its name, with its label masked on the cutout.
   - "Byredo's" blended twice in a new line ("Barredos"); "Bal d'Afrique, by Byredo" read right (Whisper hears it with a
-    name prompt). Prefer "<name>, by <house>" over a possessive house name.
+    name prompt). (2026-12-16: the reverse happened on Mojave Ghost Absolu; check every Byredo line.)
 
 - **2026-12-14. Most Copied #51-53: Halfeti, Naxos, Blonde Amber (three research agents in parallel, one per perfume).**
   - All three passed 5+ confirmed twins; Halfeti's catalogue had only 3 links, research found 8 (makers' own "inspired by"
