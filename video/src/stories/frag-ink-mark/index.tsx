@@ -63,7 +63,7 @@ export const beats = fragBeats({
       { id: 'x-ink-mark-mod', house: 'Mod', when: { cue: 'Mod' } },
       { id: 'x-ink-mark-volare', house: 'Volare', when: { cue: 'Volare' } },
     ],
-    pill: { text: '+ one more', when: { cue: 'version' } },
+    pill: { text: '+ one more', when: { cue: 'Nyx' } },
     lines: [
       { segs: [{ t: 'Five copies', big: true, hl: HL.twist, cue: 'Five' }, { t: 'before it left China.', cue: 'China', br: true }], size: 150 },
     ],
