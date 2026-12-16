@@ -1,25 +1,25 @@
 {
- "id": "twins-interlude-black-iris",
- "title": "Amouage Interlude Black Iris",
- "series": "most-copied",
- "episode": 65,
- "made": "2026-12-16",
- "story": "twins-interlude-black-iris",
- "version": "v2",
- "video": "out/twins-interlude-black-iris-v2.mp4",
- "cover": "out/covers/twins-interlude-black-iris.jpg",
- "hook": "Seven perfumes, all trying to smell like this one iris and smoke bottle.",
- "caption": "Seven perfumes, all trying to smell like this one iris and smoke bottle. It's Interlude Black Iris, by Amouage. Seven twins, from seven houses, in four countries.\n\nAmouage calls it an overpainting: eight years on, the same perfumer painted iris over his own Interlude. Pierre Negrin made it in twenty twenty: powdery iris, laid over smoky frankincense. Its smoke is frankincense, the resin Oman has traded for centuries. And Amouage looks after a whole valley of the trees.\n\nSo which twins do people reach for most? Number three: Alexandria's Aromatic Conflict Black. Number two: Maison Asrar's Fresh Iris. And number one, the most reached for: Fragrance World's Valour Night Iris. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@amouage",
-   "who": "Amouage (the perfume and the press images); handle to check on their site",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 7 twins, 7 houses: MAISON ASRAR Fresh Iris (UAE); Alexandria Fragrances Aromatic Conflict Black (USA); Fragrance World Valour Night Iris (UAE); The Dua Brand King's Precious Iris & Oud (USA); Bujairami Obsidian (Extrait) (Australia); Palermo Perfumes 561 (Inspired By Interlude Black Iris) (Australia); Perfume Parlour Break LIII (UK) [likely] [counted, not shown]. Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes): #1 Fragrance World Valour Night Iris, #2 Maison Asrar Fresh Iris, #3 Alexandria Aromatic Conflict Black. Sources: Twins = research (interlude-black-iris.json; confirmed + likely; Interlude Man's own twins not counted). Perfume Parlour Break LIII counted, not shown. | Amouage calls it an 'overpainting': Pierre Negrin painted iris over his own 2012 Interlude (Amouage). | Frankincense, traded from Oman for centuries; Amouage looks after the Wadi Dawkah frankincense reserve (trade and nature only). | Pierre Negrin, 2020; iris over frankincense smoke. | Countdown = the dupes people reach for most (clone-video views, then catalogue ratings): Fragrance World Valour Night Iris (~19.9K views + a 51K guide), Maison Asrar Fresh Iris (32), Alexandria Aromatic Conflict Black (20). A thin field: 7 twins. Original $395."
- },
- "notes": "v2 (2026-12-16). Countdown: #3 Aromatic Conflict Black, #2 Fresh Iris, #1 Valour Night Iris; the other twins tiny above it."
+  "id": "twins-interlude-black-iris",
+  "title": "Amouage Interlude Black Iris",
+  "series": "most-copied",
+  "episode": 65,
+  "made": "2026-12-16",
+  "story": "twins-interlude-black-iris",
+  "version": "v3",
+  "video": "out/twins-interlude-black-iris-v3.mp4",
+  "cover": "out/covers/twins-interlude-black-iris.jpg",
+  "hook": "Seven perfumes, all trying to smell like this one iris and smoke bottle.",
+  "caption": "Seven perfumes, all trying to smell like this one iris and smoke bottle. It's Interlude Black Iris, by Amouage. Seven twins, from seven houses, in four countries.\n\nAmouage calls it an overpainting: eight years on, the same perfumer painted iris over his own Interlude. Pierre Negrin made it in twenty twenty: powdery iris, laid over smoky frankincense. Its smoke is frankincense, the resin Oman has traded for centuries. And Amouage looks after a whole valley of the trees.\n\nSo which twins do people reach for most? Number three: Alexandria's Aromatic Conflict Black. Number two: Maison Asrar's Fresh Iris. And number one, the most reached for: Fragrance World's Valour Night Iris. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@amouage",
+      "who": "Amouage (the perfume and the press images); handle to check on their site",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 7 twins, 7 houses: MAISON ASRAR Fresh Iris (UAE); Alexandria Fragrances Aromatic Conflict Black (USA); Fragrance World Valour Night Iris (UAE); The Dua Brand King's Precious Iris & Oud (USA); Bujairami Obsidian (Extrait) (Australia); Palermo Perfumes 561 (Inspired By Interlude Black Iris) (Australia); Perfume Parlour Break LIII (UK) [likely] [counted, not shown]. Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes): #1 Fragrance World Valour Night Iris, #2 Maison Asrar Fresh Iris, #3 Alexandria Aromatic Conflict Black. Sources: Twins = research (interlude-black-iris.json; confirmed + likely; Interlude Man's own twins not counted). Perfume Parlour Break LIII counted, not shown. | Amouage calls it an 'overpainting': Pierre Negrin painted iris over his own 2012 Interlude (Amouage). | Frankincense, traded from Oman for centuries; Amouage looks after the Wadi Dawkah frankincense reserve (trade and nature only). | Pierre Negrin, 2020; iris over frankincense smoke. | Countdown = the dupes people reach for most (clone-video views, then catalogue ratings): Fragrance World Valour Night Iris (~19.9K views + a 51K guide), Maison Asrar Fresh Iris (32), Alexandria Aromatic Conflict Black (20). A thin field: 7 twins. Original $395. v3 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked."
+  },
+  "notes": "v2 (2026-12-16). Countdown: #3 Aromatic Conflict Black, #2 Fresh Iris, #1 Valour Night Iris; the other twins tiny above it."
 }

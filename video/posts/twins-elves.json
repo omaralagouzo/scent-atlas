@@ -1,25 +1,25 @@
 {
- "id": "twins-elves",
- "title": "eLVes",
- "series": "most-copied",
- "episode": 37,
- "made": "2026-12-14",
- "story": "twins-elves",
- "version": "v1",
- "video": "out/twins-elves-v1.mp4",
- "cover": "out/covers/twins-elves.jpg",
- "hook": "12 perfumes, all trying to smell like this one purple bottle.",
- "caption": "12 perfumes, all trying to smell like this one purple bottle. It's Louis Vuitton's eLVes: 12 twins, from 12 houses, in at least 3 countries.\n\nExcept, you don't say elves. You say it like the French elles: they, for women. And the L and V in the middle are Louis Vuitton's initials. Jacques Cavallier says it took him five years and over a hundred tries, and his final judge was his wife. Inside: two roses, and lily of the valley, a flower that gives no oil, captured with a new process from Grasse. Five years to make it. The twins took months.\n\nNumber three: Lucy, by Yom and Layl. Number two: Bujairami's Velvet Vice, with a purple bottle of its own. And number one, the UK press pick: Spirits, by ALT. Fragrances. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@louisvuitton",
-   "who": "Louis Vuitton (the perfume and the campaign photo)",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 13 confirmed twins, 12 shown (Generic Perfumes' A+ oil has no photo); 12 houses; known countries USA 6, Australia 1, UK 1 (AZ Perfumes, Parfumour, Goldstar and Oil Perfumery not settled, so 'at least three'). Oakcha's twin has a myth word in its name: shown as 'Oakcha's version', label blurred, off the podium. April 2025, Jacques Cavallier Belletrud (NST, Elle Singapore). The name: said 'elles' (they, women), the L and V are LV's initials (Elle SG, NST). Five years and over 100 takes, his wife the final tester (Grazia USA: his story). Bulgarian rose absolute + CO2 Centifolia rose from Grasse; lily of the valley, a 'silent' flower captured with a new Grasse process (Grazia, Elle SG, Beautyscene). Podium (research top 3 with #3 swapped for the myth name): ALT. Fragrances Spirits (UK press pick, Living360), Bujairami Velvet Vice (purple bottle), Yom & Layl Lucy. LV has no eLVes TikTok; stills: LV's campaign visual (via Grazia USA), lily of the valley (Fragrantica / Fotolia)."
- },
- "notes": "v1 (2026-12-14). Peaks: you say it 'elles', and the L V inside are LV's initials (the campaign still zooms into the label), five years and 100+ tries judged by his wife, two roses and the silent flower, five years to make it, months to copy it (all 12 drop in). Podium Spirits, Velvet Vice, Lucy; the other 9 tiny above it."
+  "id": "twins-elves",
+  "title": "eLVes",
+  "series": "most-copied",
+  "episode": 37,
+  "made": "2026-12-14",
+  "story": "twins-elves",
+  "version": "v2",
+  "video": "out/twins-elves-v2.mp4",
+  "cover": "out/covers/twins-elves.jpg",
+  "hook": "12 perfumes, all trying to smell like this one purple bottle.",
+  "caption": "12 perfumes, all trying to smell like this one purple bottle. It's Louis Vuitton's eLVes: 12 twins, from 12 houses, in at least 3 countries.\n\nExcept, you don't say elves. You say it like the French elles: they, for women. And the L and V in the middle are Louis Vuitton's initials. Jacques Cavallier says it took him five years and over a hundred tries, and his final judge was his wife. Inside: two roses, and lily of the valley, a flower that gives no oil, captured with a new process from Grasse. Five years to make it. The twins took months.\n\nNumber three: Lucy, by Yom and Layl. Number two: Bujairami's Velvet Vice, with a purple bottle of its own. And number one, the UK press pick: Spirits, by ALT. Fragrances. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@louisvuitton",
+      "who": "Louis Vuitton (the perfume and the campaign photo)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 13 confirmed twins, 12 shown (Generic Perfumes' A+ oil has no photo); 12 houses; known countries USA 6, Australia 1, UK 1 (AZ Perfumes, Parfumour, Goldstar and Oil Perfumery not settled, so 'at least three'). Oakcha's twin has a myth word in its name: shown as 'Oakcha's version', label blurred, off the podium. April 2025, Jacques Cavallier Belletrud (NST, Elle Singapore). The name: said 'elles' (they, women), the L and V are LV's initials (Elle SG, NST). Five years and over 100 takes, his wife the final tester (Grazia USA: his story). Bulgarian rose absolute + CO2 Centifolia rose from Grasse; lily of the valley, a 'silent' flower captured with a new Grasse process (Grazia, Elle SG, Beautyscene). Podium (research top 3 with #3 swapped for the myth name): ALT. Fragrances Spirits (UK press pick, Living360), Bujairami Velvet Vice (purple bottle), Yom & Layl Lucy. LV has no eLVes TikTok; stills: LV's campaign visual (via Grazia USA), lily of the valley (Fragrantica / Fotolia). v2 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked."
+  },
+  "notes": "v1 (2026-12-14). Peaks: you say it 'elles', and the L V inside are LV's initials (the campaign still zooms into the label), five years and 100+ tries judged by his wife, two roses and the silent flower, five years to make it, months to copy it (all 12 drop in). Podium Spirits, Velvet Vice, Lucy; the other 9 tiny above it."
 }

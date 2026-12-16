@@ -85,6 +85,14 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
       it: "So which twins do people reach for most?" (most ratings / views), "which get closest on the notes?",
       "the best smelling, by the reviews", "the most popular". Say it in the voice, and caption it if there's room. A
       per-item reason ("with a video near two million views") doesn't replace it. Every video, every series.
+    - **The countdown is the measure once, then the ranks only** (owner, 2026-12-16: "wtf is this views shit… that
+      section should only mention what people are going for most by either rating or popularity… just mention it
+      once… and then mention each fragrance and it's ranking. That's it"). Exactly: "So which twins do people reach
+      for most? Number three: X. Number two: Y. And number one: Z." No views, prices, rating counts or asides in the
+      voice, and no repeat of the measure on a rank ("the closest", "the most reached for"). Captions: one lead card
+      with the measure and a "Number one: Z" card. The ratings pill under each podium bottle stays (it's the data).
+    - **A Velixir twin is named in the countdown and shown unblurred** (owner, 2026-12-16: "still doesn't say the name
+      of the velixir bottle"): "Velixir's Persephone", never "Velixir's own version" (rule 2's exception).
     - **A twins podium is a top 3, never a top 4** (owner, 2026-12-16). When the owner names the twins, their order is
       the podium (first named = number one) and the measure is "So which twins get closest to the original?". With fewer
       than three real dupes on the market, don't call it a top 3: say so ("these are the only two dupes on the market").
@@ -241,7 +249,8 @@ huge drop-off, people thought it was over). Keep every line between hook and CTA
 answered or turned by the very next line.
 
 **Countdowns say what they rank** (rule 13): the podium line opens with the measure ("So which twins do people reach for
-most? Number three: …"), never a bare "Number three".
+most? Number three: X. Number two: Y. And number one: Z."), never a bare "Number three", and nothing else on the ranks:
+no views, prices or asides.
 
 Check a script against the arc before recording: list its peaks with their times (from ~2.7 words a second at 1.2x).
 No stretch longer than ~20s without a new number, contrast or reveal; no peak saved for the middle.
@@ -557,6 +566,19 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-16. Countdown clean-up across every unposted twins video (41 videos).**
+  - Owner on California Dream: the Velixir twin wasn't named and the countdown carried views and asides they never
+    approved. Rule 13 now fixes the countdown's exact shape (measure once, then the ranks only), and Velixir twins are
+    named (Persephone, Poseidon, Selene, Harmonia; Aphrodite, Concordia and Himeros renamed in the data for the walls).
+  - Done as one batch script over 39 twins stories (`favs:` line, caption cards, pick cues) plus two Fragrance Story
+    twins lines; re-voiced with `--only favs`, cuecheck 0 fallbacks everywhere, then re-rendered in three detached lanes
+    with auto-publish on clean QA.
+  - Whisper read-back with a list of names as `initial_prompt` dropped "Number two" and invented a repeat: on a
+    countdown line, read back with an empty prompt and check the words-per-second rate (2.3-3.0 is a clean take).
+  - The seven Velixir cut-outs that had their label blurred were re-cut from the source photos, so the name shows.
+  - Posted videos (Virgin Island Water, The Most Wanted, Layton, Météore) were left alone; Météore still says
+    "Velixir's own version" and needs the owner's call.
 
 - **2026-12-16. Bottle cut-out audit (owner: "some of the bottles, if not sometimes the main bottle even, is fucked up
   … the cap maybe sometimes is removed, like Veloce by Riiffs").**
