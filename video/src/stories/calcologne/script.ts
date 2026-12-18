@@ -34,7 +34,7 @@ export const script: Record<string, string> = {
   school: "[warm, fast-paced] His high-school signature? Thallium, every single day, for five years.",
   halfeti: "[excited, fast-paced] But his favourite of all time? Penhaligon's Halfeti. His first niche blind buy, the one that started everything.",
   taste: '[playful, fast-paced] His taste? Woody, spicy, creamy vanilla, with power. Plain sweet? Not for him.',
-  hate: '[playful, fast-paced] And the ones he can\'t stand? Oud for Greatness, which to him smells like a tire.',
+  hate: '[playful, fast-paced] And the ones he can\'t stand? Ood for Greatness, which to him smells like a tire.',
   trade: '[curious, fast-paced] He also loves fantasy football trades. So when he found out you can trade perfumes, it was a wrap: fifty bottles became five hundred.',
   yacht: "[intrigued, fast-paced] Then, Dubai. On Rayhaan's yacht, the owner asked what he thought of their Halfeti-style perfume. Cal said: great, but it doesn't last.",
   tiger: '[excited, fast-paced] So they made it with him: Rayhaan Tiger, Cal Cologne Edition, with rooibos tea on top. His own Calfeti.',

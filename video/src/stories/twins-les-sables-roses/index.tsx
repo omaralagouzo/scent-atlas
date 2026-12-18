@@ -52,7 +52,7 @@ export const beats = twinsBeats({
   origin: { year: '2019', when: { at: 6 }, perfumer: 'Jacques Cavallier', perfumerAt: { cue: 'Jacques' },
     notes: [
       { img: N('rose'), label: 'Rose', when: { cue: 'rose' } },
-      { img: N('oud'), label: 'Oud', when: { cue: 'oud' } },
+      { img: N('oud'), label: 'Oud', when: { cue: 'ood' } },
     ],
     lines: [
       { segs: [{ t: 'Rose over oud.', big: true, hl: HL.rose, cue: 'rose' }], size: 170 },

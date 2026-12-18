@@ -14,7 +14,7 @@ export const script: Record<string, string> = {
   hook: "[intrigued, fast-paced] Eight perfumes, all trying to smell like this one dark rose bottle.",
   reveal: "[intrigued, fast-paced] It's Halfeti, by Penhaligon's. Eight twins, from eight houses, in four countries.",
   rose: "[curious, fast-paced] It's named after a town in Turkey whose roses bloom so dark, they look black.",
-  origin: "[warm, fast-paced] Christian Provenzano made it in twenty fifteen: a dark rose, over oud.",
+  origin: "[warm, fast-paced] Christian Provenzano made it in twenty fifteen: a dark rose, over ood.",
   town: "[intrigued, fast-paced] And that town is half under water. A dam flooded part of old Halfeti, and today, boats glide past its houses.",
   favs: "[excited, fast-paced] So which twins do people reach for most, by ratings? Number three: Paris Corner's Warm Leather. Number two: Rayhaan's Tiger. And number one: Lattafa's Mohra.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",

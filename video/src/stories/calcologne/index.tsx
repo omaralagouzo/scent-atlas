@@ -64,7 +64,7 @@ export const beats: Beat[] = [
   // beat: hate (his joke, not our verdict)
   reelBeat('hate', script.hate, {
     shots: [{ src: C('cal-tire'), when: { at: 0 }, credit: H }],
-    lines: [lead('can\'t stand:', 'stand', 'Oud for Greatness', 'Oud', HL.num, 130), big('"like a tire"', 'tire', HL.twist, 150)],
+    lines: [lead('can\'t stand:', 'stand', 'Oud for Greatness', 'Ood', HL.num, 130), big('"like a tire"', 'tire', HL.twist, 150)],
     sfx: [{ src: 'stamp-thud', when: { cue: 'tire' }, volume: 0.3 }],
   }),
   // beat: trade

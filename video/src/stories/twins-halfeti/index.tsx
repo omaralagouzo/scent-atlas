@@ -51,10 +51,10 @@ export const beats = twinsBeats({
   origin: { year: '2015', when: { at: 6 }, perfumer: 'Christian Provenzano', perfumerAt: { cue: 'Christian' },
     notes: [
       { img: N('rose'), label: 'Rose', when: { cue: 'rose' } },
-      { img: N('oud'), label: 'Oud', when: { cue: 'oud' } },
+      { img: N('oud'), label: 'Oud', when: { cue: 'ood' } },
     ],
     lines: [
-      { segs: [{ t: 'A dark rose', big: true, hl: HL.rose, cue: 'dark' }, { t: 'over oud.', cue: 'oud', br: true }], size: 170 },
+      { segs: [{ t: 'A dark rose', big: true, hl: HL.rose, cue: 'dark' }, { t: 'over oud.', cue: 'ood', br: true }], size: 170 },
     ] },
   // beat: favs
   favs: { picks: [
