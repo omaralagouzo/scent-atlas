@@ -592,6 +592,13 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     `ideas.json` without diffing its count.
   - ElevenLabs credits can't be read with this key (no `user_read`); a 1-character TTS probe that succeeds means there is
     a balance. All four episodes recorded (about 4,800 characters, 4 re-takes).
+  - The 1-fps sheets caught what the clip contact sheet at 0.4 s couldn't: a wedding photo (his wife, guests) inset in
+    the top of Sean's "married in YSL Y" clip (cropped with `focus: '50% 100%'`, zoom 1.3), strangers on a Dubai street
+    later in Cal's yacht clip (swapped for his own clips), and TJ's first frame carrying his burned-in "WORST MANCERA
+    FRAGRANCE" caption (fine in the hate beat, never as the opener). Check each clip across its whole window, and read
+    burned-in captions on the clips that open a video.
+  - The kit's `shelfBeat` labels didn't wrap (three long names ran together): they now wrap (`whiteSpace: 'normal'`,
+    balanced, padded).
 
 - **2026-12-16. Countdown clean-up across every unposted twins video (41 videos).**
   - Owner on California Dream: the Velixir twin wasn't named and the countdown carried views and asides they never
