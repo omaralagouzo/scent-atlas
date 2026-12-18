@@ -1,0 +1,41 @@
+{
+  "id": "calcologne",
+  "title": "Cal Cologne",
+  "series": "nose",
+  "episode": 9,
+  "made": "2026-12-18",
+  "story": "calcologne",
+  "version": "v1",
+  "video": "out/calcologne-v1.mp4",
+  "cover": "out/covers/calcologne.jpg",
+  "hook": "That's Cal, from Cal Cologne. He loved one perfume so much, he bought it as soap, lotion, and body wash.",
+  "caption": "\"Sensational.\" That's Cal, from Cal Cologne, and he loved one perfume so much he bought it as soap, lotion and body wash.\n\nFrom Zimbabwe, living in the Arizona heat, and asking his family for perfume \"since I was a wee lad\". His high-school signature: Thallium, every day for five years. His favourite of all time: Penhaligon's Halfeti, his first niche blind buy, the one that started everything (\"If they made a toothpaste, I'd get me some Halfeti toothpaste\"). His taste: woody, spicy, creamy vanilla, with power: \"I want to smell like the Prince of Dubai.\" The one he can't stand: Oud for Greatness, which to him smells like a tire.\n\nHe's also hooked on fantasy football trades, so when he found out you can trade perfumes, it was a wrap: 50 bottles became 500. Then, in Dubai, on Rayhaan's yacht, he told the owner their Halfeti-style perfume smelled great but didn't last (\"Am I consulting you right now?\"). So they made it with him: Rayhaan Tiger, Cal Cologne Edition, with rooibos tea on top. A year later came Thriller with Maison Asrar: his take on the YSL he'd loved for years, after six months and 33 lab samples.\n\nHis favourite is in Scent Atlas: open Halfeti and see what smells closest.\n\nWhich perfume would you buy as soap? Comment it 👇\n\nBehind the Nose, Episode 9. Clips: @calcologne",
+  "tags": [
+    {
+      "handle": "@calcologne",
+      "who": "Cal (his clips)",
+      "required": true
+    },
+    {
+      "handle": "Penhaligon's",
+      "who": "Halfeti",
+      "required": false,
+      "note": "handle unverified"
+    },
+    {
+      "handle": "Rayhaan",
+      "who": "Tiger, Cal Cologne Edition",
+      "required": false,
+      "note": "handle unverified"
+    },
+    {
+      "handle": "Maison Asrar",
+      "who": "Thriller",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "Which perfume would you buy as soap?",
+  "notes": "v1 (2026-12-18, owner's brief: person first, the Top Frag v3 / Jaysmellys v3 structure, no view/follower/like counts, no ages). Opens on his 'sensational'; the Halfeti obsession (soap, lotion, body wash, 'Halfeti toothpaste'); Zimbabwe and Phoenix, 'since I was a wee lad'; Thallium in high school; taste and 'the Prince of Dubai'; Oud for Greatness 'like a tire' (his joke); fantasy football trading, 50 -> 500 bottles; Rayhaan's yacht ('Am I consulting you right now?', 'Shooters shoot'), Tiger Cal Cologne Edition (rooibos tea), Thriller with Maison Asrar (6 months, 33 lab samples). Sources: his own TikToks (research/calcologne.md). Not confirmed, so not said: England at 8 and the US at 15 (third-party only), 'since 8', his age, the yacht party's month, what he asked Rayhaan for, his full name. Left out: his family and girlfriend, a political video.",
+  "trials": []
+}

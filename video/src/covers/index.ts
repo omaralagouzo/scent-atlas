@@ -135,6 +135,26 @@ export const COVERS: Record<string, CoverProps> = {
     series: NOSE, ep: 7, kicker: '59 of his 60 TikToks passed 1M', headline: 'That word?\n*¡Espectacular!*', disc: { y: 1270, r: 430 },
     hero: { kind: 'face', key: 'andres', w: 1200 },
   },
+  scentswithsean: {
+    series: NOSE, ep: 8, kicker: 'Meet Scents with Sean', headline: 'A union carpenter\nwith *320 perfumes*', disc: { y: 1290, r: 420 },
+    hero: { kind: 'face', key: 'sean', w: 1100 },
+    extras: [{ kind: 'bubble', text: 'Simply perfection.', x: 640, y: 960, rotate: 5, tail: 'left', size: 56 }],
+  },
+  calcologne: {
+    series: NOSE, ep: 9, kicker: 'Meet Cal Cologne', headline: 'He bought his favourite\nas *soap*', disc: { y: 1290, r: 420 },
+    hero: { kind: 'face', key: 'cal', w: 1100, x: 640 },
+    extras: [{ kind: 'bubble', text: 'Sensational!', x: 250, y: 860, rotate: -5, tail: 'right', size: 56 }],
+  },
+  neeb: {
+    series: NOSE, ep: 10, kicker: 'Meet Neeb, from Aromatix', headline: 'The hospital’s\n*cologne guy*', disc: { y: 1290, r: 420 },
+    hero: { kind: 'face', key: 'neeb', w: 1100, x: 640 },
+    extras: [{ kind: 'bubble', text: 'They are me!', x: 250, y: 860, rotate: -5, tail: 'right', size: 56 }],
+  },
+  tjtalksscents: {
+    series: NOSE, ep: 11, kicker: 'Meet TJ Talks Scents', headline: 'His nose is\n*on a wall*', size: 160, disc: { y: 1290, r: 420 },
+    hero: { kind: 'face', key: 'tj', w: 1100, x: 640 },
+    extras: [{ kind: 'bubble', text: 'Yes people!', x: 250, y: 860, rotate: -5, tail: 'right', size: 56 }],
+  },
 
   // ---------------------------------------------------------------------------------------- The most-copied
   'twins-sauvage': twins(sauvage as TwinsData, 1),

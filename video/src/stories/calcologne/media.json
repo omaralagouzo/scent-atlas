@@ -1,0 +1,198 @@
+{
+ "_doc": "Third-party media for Behind the Nose #9: Cal (@calcologne), 2026-12-18. His own TikTok clips (credited on screen), re-fetched by scripts/fetch_media.py; audio kept only on his own lines (cut on Whisper word timings). Avoided: his family and girlfriend, a political video, other guests at the Thriller launch, follower/view counts. Research: research/calcologne.md. Files are not committed.",
+ "clips": [
+  {
+   "id": "cal-sens-1",
+   "url": "https://www.tiktok.com/@calcologne/video/7437664835241872682",
+   "start": 38.7,
+   "dur": 0.9,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-sens-2",
+   "url": "https://www.tiktok.com/@calcologne/video/7536000334540606750",
+   "start": 30.45,
+   "dur": 0.9,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-sens-long",
+   "url": "https://www.tiktok.com/@calcologne/video/7542248162879229215",
+   "start": 27.0,
+   "dur": 4.9,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-halfeti-fav",
+   "url": "https://www.tiktok.com/@calcologne/video/7399436059970374954",
+   "start": 0.0,
+   "dur": 3.75,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-toothpaste",
+   "url": "https://www.tiktok.com/@calcologne/video/7399436059970374954",
+   "start": 112.0,
+   "dur": 2.9,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-halfeti-soaps",
+   "url": "https://www.tiktok.com/@calcologne/video/7399436059970374954",
+   "start": 40.0,
+   "dur": 2.5,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-zimbabwe",
+   "url": "https://www.tiktok.com/@calcologne/video/7508865347953478942",
+   "start": 21.7,
+   "dur": 1.7,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-cricket",
+   "url": "https://www.tiktok.com/@calcologne/video/7508865347953478942",
+   "start": 25.7,
+   "dur": 2.0,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-weelad",
+   "url": "https://www.tiktok.com/@calcologne/video/7452072484028943646",
+   "start": 2.55,
+   "dur": 3.0,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-highschool",
+   "url": "https://www.tiktok.com/@calcologne/video/7446093678864583966",
+   "start": 3.4,
+   "dur": 2.7,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-first-shelf",
+   "url": "https://www.tiktok.com/@calcologne/video/7369818657544801567",
+   "start": 0.5,
+   "dur": 2.5,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-trading",
+   "url": "https://www.tiktok.com/@calcologne/video/7403489808603041067",
+   "start": 12.7,
+   "dur": 1.9,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-ysl6",
+   "url": "https://www.tiktok.com/@calcologne/video/7378246840275176750",
+   "start": 0.0,
+   "dur": 1.5,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-prince",
+   "url": "https://www.tiktok.com/@calcologne/video/7382693617250389294",
+   "start": 97.8,
+   "dur": 2.9,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-yacht",
+   "url": "https://www.tiktok.com/@calcologne/video/7472569503965056287",
+   "start": 19.6,
+   "dur": 3.0,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-consulting",
+   "url": "https://www.tiktok.com/@calcologne/video/7472569503965056287",
+   "start": 87.7,
+   "dur": 1.7,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-shooters",
+   "url": "https://www.tiktok.com/@calcologne/video/7472569503965056287",
+   "start": 140.7,
+   "dur": 1.0,
+   "credit": "@calcologne",
+   "audio": true
+  },
+  {
+   "id": "cal-tiger-bottle",
+   "url": "https://www.tiktok.com/@calcologne/video/7453583396359392543",
+   "start": 139.5,
+   "dur": 2.5,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-calfetti",
+   "url": "https://www.tiktok.com/@calcologne/video/7597976149003603230",
+   "start": 51.4,
+   "dur": 2.1,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-thriller",
+   "url": "https://www.tiktok.com/@calcologne/video/7600426611074190647",
+   "start": 0.0,
+   "dur": 3.1,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-thriller-name",
+   "url": "https://www.tiktok.com/@calcologne/video/7600426611074190647",
+   "start": 4.1,
+   "dur": 2.9,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-33-samples",
+   "url": "https://www.tiktok.com/@calcologne/video/7600426611074190647",
+   "start": 118.8,
+   "dur": 2.5,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-launch",
+   "url": "https://www.tiktok.com/@calcologne/video/7603192047360642334",
+   "start": 4.0,
+   "dur": 2.5,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-worst",
+   "url": "https://www.tiktok.com/@calcologne/video/7676316972589616415",
+   "start": 67.9,
+   "dur": 1.8,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-tire",
+   "url": "https://www.tiktok.com/@calcologne/video/7376447250492378410",
+   "start": 19.0,
+   "dur": 2.5,
+   "credit": "@calcologne"
+  },
+  {
+   "id": "cal-500",
+   "url": "https://www.tiktok.com/@calcologne/video/7521848123434552607",
+   "start": 9.0,
+   "dur": 2.5,
+   "credit": "@calcologne"
+  }
+ ]
+}

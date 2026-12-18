@@ -1,0 +1,35 @@
+{
+  "id": "scentswithsean",
+  "title": "Scents with Sean",
+  "series": "nose",
+  "episode": 8,
+  "made": "2026-12-18",
+  "story": "scentswithsean",
+  "version": "v1",
+  "video": "out/scentswithsean-v1.mp4",
+  "cover": "out/covers/scentswithsean.jpg",
+  "hook": "That's Sean, from Scents with Sean: a union carpenter who tests his perfumes through a sweaty work day, on the job site.",
+  "caption": "\"I'm in construction. I am in fact a union carpenter. I swing a hammer for a living.\" That's Sean, from Scents with Sean, and he tests his perfumes through a sweaty work day, on the job site.\n\nHow it started, in his words: \"I'm a Reddit demon.\" \"Dupes got me started.\" And one of his first bottles, YSL Y, is the one he got married in. His taste: freshies, blues and metallics, and lately ambers; cherry tobacco or heavy cinnamon, usually not. His number one out of 320 bottles: Louis Vuitton Imagination, \"absolute perfection\". Close behind: Ex Nihilo Brompton Immortals, BTSO Black Crème and Byredo Rose of No Man's Land (\"the Byredo Bandit has spoken\").\n\nHis running joke? Creed. And yet Aventus made his top 15.\n\nThen came Construction Scents (a perfume, a hi-vis vest, a full day of work: \"simply perfection\"), Scent Fest in San Francisco, Dubai and the Burj Khalifa, and his own decant shop: only the fragrances he actually wears.\n\nHis number one is in Scent Atlas: open Imagination and see what smells closest.\n\nWhat's your daily driver? Comment it 👇\n\nBehind the Nose, Episode 8. Clips: @scentswithsean",
+  "tags": [
+    {
+      "handle": "@scentswithsean",
+      "who": "Sean (his clips)",
+      "required": true
+    },
+    {
+      "handle": "Louis Vuitton",
+      "who": "Imagination",
+      "required": false,
+      "note": "handle unverified"
+    },
+    {
+      "handle": "Ex Nihilo",
+      "who": "Brompton Immortals",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "What's your daily driver?",
+  "notes": "v1 (2026-12-18, owner's brief: person first, the Top Frag v3 / Jaysmellys v3 structure, no view/follower/like counts, no ages). Opens on his own voice ('union carpenter', 'swing a hammer for a living'); how he started in his voice (Reddit demon, dupes, married in YSL Y); taste; #1 LV Imagination of 320 bottles; top picks; the Creed running joke ('does not perform' x3) and its twist (Aventus #7 of his top 15); Construction Scents ('simply perfection'); Scent Fest, Dubai, the Burj Khalifa; his decant shop ('content creation full time'). Sources: his own TikToks, site and YouTube bio (research/scentswithsean.md). Not confirmed, so not said: when he started, his first-ever bottle, where he lives, his surname, whether 'Ex Nihilo ambassador' is an official deal. Left out: his family, money totals, the Louis Vuitton kick-out story.",
+  "trials": []
+}

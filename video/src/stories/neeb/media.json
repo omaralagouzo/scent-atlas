@@ -1,0 +1,154 @@
+{
+ "_doc": "Third-party media for Behind the Nose #10: Neeb (@aromatix.neeb), 2026-12-18. His own TikTok clips (credited on screen), re-fetched by scripts/fetch_media.py; audio kept only on his own lines (cut on Whisper word timings). His long story video (7566744198288805175) is mined only for career and fragrance lines; its health, family, money, dispute and faith parts are off-limits. Research: research/aromatix-neeb.md. Files are not committed.",
+ "clips": [
+  {
+   "id": "nb-name",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7566744198288805175",
+   "start": 22.1,
+   "dur": 2.2,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-cologne-guy",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7566744198288805175",
+   "start": 667.3,
+   "dur": 1.6,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  },
+  {
+   "id": "nb-oud-life",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7566744198288805175",
+   "start": 748.8,
+   "dur": 1.25,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  },
+  {
+   "id": "nb-obsess",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7566744198288805175",
+   "start": 812.45,
+   "dur": 1.4,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  },
+  {
+   "id": "nb-bakhoor-child",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7566744198288805175",
+   "start": 1411.25,
+   "dur": 1.0,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  },
+  {
+   "id": "nb-yemen",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7483274664488340779",
+   "start": 44.3,
+   "dur": 2.2,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  },
+  {
+   "id": "nb-bakhoor-burn",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7483274664488340779",
+   "start": 10.0,
+   "dur": 2.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-first-tiktok",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7123802148617440555",
+   "start": 0.0,
+   "dur": 2.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-coconut",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7246129033103297838",
+   "start": 8.5,
+   "dur": 2.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-they-are-me",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7458431189729201454",
+   "start": 96.25,
+   "dur": 2.7,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  },
+  {
+   "id": "nb-a-to-z",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7458431189729201454",
+   "start": 245.0,
+   "dur": 3.4,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-bottles-car",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7436051816753777951",
+   "start": 117.5,
+   "dur": 2.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-day-one",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7511850984327400750",
+   "start": 103.6,
+   "dur": 2.4,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-my-vibe",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7436565669597990175",
+   "start": 18.6,
+   "dur": 2.8,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-or-dont",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7436565669597990175",
+   "start": 131.7,
+   "dur": 2.2,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  },
+  {
+   "id": "nb-grasse",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7702490816647793934",
+   "start": 478,
+   "dur": 2.5,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-heritage",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7715671002771983646",
+   "start": 12.6,
+   "dur": 3.8,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-event",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7687397246383443230",
+   "start": 0.0,
+   "dur": 3.4,
+   "credit": "@aromatix.neeb"
+  },
+  {
+   "id": "nb-begun",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7687397246383443230",
+   "start": 116.7,
+   "dur": 1.0,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  },
+  {
+   "id": "nb-close-nose",
+   "url": "https://www.tiktok.com/@aromatix.neeb/video/7439942371745254698",
+   "start": 27.9,
+   "dur": 2.3,
+   "credit": "@aromatix.neeb",
+   "audio": true
+  }
+ ]
+}

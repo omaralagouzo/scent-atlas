@@ -1,0 +1,29 @@
+{
+  "id": "neeb",
+  "title": "Neeb (Aromatix)",
+  "series": "nose",
+  "episode": 10,
+  "made": "2026-12-18",
+  "story": "neeb",
+  "version": "v1",
+  "video": "out/neeb-v1.mp4",
+  "cover": "out/covers/neeb.jpg",
+  "hook": "That's Neeb, from Aromatix. Before perfume, he ran hospital shifts, and everyone knew him as the cologne guy.",
+  "caption": "\"I was known as the cologne guy.\" That's Neeb, from Aromatix: before perfume, he ran hospital shifts, and everyone knew him as the cologne guy.\n\nBorn and raised in Washington, D.C., with roots in Yemen, he grew up with perfume oils and bakhoor. One day at TJ Maxx he bought a tripod; his first review was Stronger With You, filmed on the floor. Oud? \"Like, that's my life.\" \"I don't invest, I obsess.\" His vibe: oud, cardamom, caramel, ambery and woody. For life: Dior Homme Parfum and Dylan Blue. And when one isn't for him: \"Check this one out… or don't.\"\n\nHe reviewed Middle Eastern perfumes before it was cool, then came his own: Aromatix with French Avenue, Carnal Desire and Royal Taboo (\"They are me!\"). Next he moved to Dubai just for Aromatix, then Grasse with IFF. And now a heritage line: Yemeni bakhoor and qishr coffee, turned into perfume.\n\nHis own Platine Blanc is in Scent Atlas: open it and see what smells closest.\n\nWhich perfume made you the cologne guy at work? Comment it 👇\n\nBehind the Nose, Episode 10. Clips: @aromatix.neeb",
+  "tags": [
+    {
+      "handle": "@aromatix.neeb",
+      "who": "Neeb (his clips)",
+      "required": true
+    },
+    {
+      "handle": "French Avenue",
+      "who": "Aromatix x French Avenue",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "Which perfume made you the cologne guy at work?",
+  "notes": "v1 (2026-12-18, owner's brief: person first, the Top Frag v3 / Jaysmellys v3 structure, no view/follower/like counts, no ages, heritage only in his words). Opens on 'I was known as the cologne guy'; D.C. and Yemen ('Yemen, which I'm actually from'), oils and bakhoor 'since I was a child'; the TJ Maxx tripod, first review Stronger With You; 'that's my life', 'I don't invest, I obsess'; his vibe and for-life bottles; 'Check this one out… or don't'; Aromatix x French Avenue ('They are me!'); Dubai, Grasse with IFF, a heritage line (bakhoor, qishr). Sources: his own TikToks (research/aromatix-neeb.md). Not confirmed, so not said: his full name (third-party only; on screen 'Neeb'), the job title 'respiratory therapist' (he says 'respiratory program', 'shift lead'), the IFF perfumer's surname. Left out (his long story video): health, family, relationships, money, disputes, faith. His line has its own video (aromatix).",
+  "trials": []
+}

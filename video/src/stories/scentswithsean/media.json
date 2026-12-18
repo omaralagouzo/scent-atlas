@@ -1,0 +1,184 @@
+{
+ "_doc": "Third-party media for Behind the Nose #8: Sean (@scentswithsean), 2026-12-18. His own TikTok clips (credited on screen), re-fetched by scripts/fetch_media.py; audio kept only on his own lines (cut on Whisper word timings: he swears mid-sentence, so every window stops before it). Avoided: his wife, daughter and brother, the shirtless 'kicked out' clip, strangers, money totals. Research: research/scentswithsean.md. Files are not committed.",
+ "clips": [
+  {
+   "id": "sws-carpenter",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7659212412473576734",
+   "start": 9.7,
+   "dur": 2.4,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-hammer",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7659212412473576734",
+   "start": 12.6,
+   "dur": 1.5,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-jobsite",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7673401598638329119",
+   "start": 81.8,
+   "dur": 2.7,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-jobsite-wide",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7673401598638329119",
+   "start": 23.5,
+   "dur": 2.5,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-reddit-demon",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7624182435579694366",
+   "start": 5.8,
+   "dur": 3.0,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-dupe-demon",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7696761704432045343",
+   "start": 6.6,
+   "dur": 2.3,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-married",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7628981449659567374",
+   "start": 0.2,
+   "dur": 1.8,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-y-bottle",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7628981449659567374",
+   "start": 3.0,
+   "dur": 2.0,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-goat",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7686996965023960350",
+   "start": 1.6,
+   "dur": 1.9,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-goat-2",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7686996965023960350",
+   "start": 4.1,
+   "dur": 2.4,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-bandit",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7686996965023960350",
+   "start": 29.8,
+   "dur": 1.6,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-blackcreme",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7686996965023960350",
+   "start": 71.0,
+   "dur": 2.5,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-decision",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7686996965023960350",
+   "start": 50.0,
+   "dur": 2.5,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-glaze",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7686996965023960350",
+   "start": 102.6,
+   "dur": 1.6,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-creed-1",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7647313796221930782",
+   "start": 21.92,
+   "dur": 1.0,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-creed-2",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7647313796221930782",
+   "start": 23.76,
+   "dur": 0.9,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-creed-3",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7647313796221930782",
+   "start": 25.42,
+   "dur": 0.8,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-symphony",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7670627726952336670",
+   "start": 0.0,
+   "dur": 1.7,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-scentfest",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7656500001060801823",
+   "start": 0.0,
+   "dur": 1.7,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-dubai",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7693254668482268446",
+   "start": 16.3,
+   "dur": 2.6,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-burj",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7694642664125271326",
+   "start": 1.0,
+   "dur": 2.5,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-site",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7677038014702423327",
+   "start": 24.5,
+   "dur": 2.4,
+   "credit": "@scentswithsean",
+   "audio": true
+  },
+  {
+   "id": "sws-site-wall",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7677038014702423327",
+   "start": 30.0,
+   "dur": 2.5,
+   "credit": "@scentswithsean"
+  },
+  {
+   "id": "sws-cracking",
+   "url": "https://www.tiktok.com/@scentswithsean/video/7662416403479137567",
+   "start": 0.0,
+   "dur": 1.3,
+   "credit": "@scentswithsean"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "_doc": "Third-party media for Behind the Nose #11: TJ (@tjtalksscents), 2026-12-18. His own TikTok clips (credited on screen), re-fetched by scripts/fetch_media.py; audio kept only on his own lines (cut on Whisper word timings). Avoided: his family, partner and wedding, his twin, the 'Michelle's Story' link, other creators' faces. Research: research/tjtalksscents.md. Files are not committed.",
+ "clips": [
+  {
+   "id": "tj-yes-1",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7227162631285509403",
+   "start": 0.0,
+   "dur": 0.74,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-yes-2",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7307346442153250081",
+   "start": 0.0,
+   "dur": 0.64,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-yes-3",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7288399326710140192",
+   "start": 0.0,
+   "dur": 0.84,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-nose-wall",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7348918483385617697",
+   "start": 27.6,
+   "dur": 2.5,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-nose-scan",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7327757938288889121",
+   "start": 0.0,
+   "dur": 2.5,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-nose-mad",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7348918483385617697",
+   "start": 54.9,
+   "dur": 1.5,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-stores",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7332187248344960288",
+   "start": 0.0,
+   "dur": 2.5,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-first-tiktok",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7160731902259858694",
+   "start": 12.0,
+   "dur": 2.5,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-zara",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7227162631285509403",
+   "start": 38.5,
+   "dur": 2.0,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-first-two",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7227162631285509403",
+   "start": 74.0,
+   "dur": 2.5,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-noir-extreme",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7227162631285509403",
+   "start": 106.1,
+   "dur": 1.9,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-noir-bottle",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7227162631285509403",
+   "start": 85.0,
+   "dur": 2.5,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-robot",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7296191968982420769",
+   "start": 22.6,
+   "dur": 1.4,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-pod",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7272403576817847585",
+   "start": 15.0,
+   "dur": 2.5,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-youtube",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7296191968982420769",
+   "start": 69.5,
+   "dur": 2.0,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-decants",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7319949051024215329",
+   "start": 8.0,
+   "dur": 2.6,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-event",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7309558086262344993",
+   "start": 2.2,
+   "dur": 3.0,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-eiffel",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7268347442192502049",
+   "start": 8.8,
+   "dur": 2.8,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-broke",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7268583310664731936",
+   "start": 0.0,
+   "dur": 3.3,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-slept",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7288399326710140192",
+   "start": 22.0,
+   "dur": 1.6,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-loves-me",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7288399326710140192",
+   "start": 82.45,
+   "dur": 2.6,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-no",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7321448780039998753",
+   "start": 5.95,
+   "dur": 2.1,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-floor-cleaner",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7307346442153250081",
+   "start": 44.45,
+   "dur": 1.95,
+   "credit": "@tjtalksscents",
+   "audio": true
+  },
+  {
+   "id": "tj-vanilla",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7257220541965159706",
+   "start": 20.2,
+   "dur": 1.6,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-holy-grail",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7456875024201403681",
+   "start": 2.5,
+   "dur": 2.0,
+   "credit": "@tjtalksscents"
+  },
+  {
+   "id": "tj-angels-x3",
+   "url": "https://www.tiktok.com/@tjtalksscents/video/7662057065208253719",
+   "start": 17.7,
+   "dur": 2.3,
+   "credit": "@tjtalksscents"
+  }
+ ]
+}

@@ -119,6 +119,10 @@ import { beats as twinsDiorHommeIntense } from './stories/twins-dior-homme-inten
 import { beats as twinsLayton } from './stories/twins-layton'
 import { beats as twinsTygar } from './stories/twins-tygar'
 import { beats as jaysmellys } from './stories/jaysmellys'
+import { beats as scentswithsean } from './stories/scentswithsean'
+import { beats as calcologne } from './stories/calcologne'
+import { beats as neeb } from './stories/neeb'
+import { beats as tjtalksscents } from './stories/tjtalksscents'
 import { beats as topfrag } from './stories/topfrag'
 import { beats as noelDeyzel } from './stories/noel-deyzel'
 import { beats as scenttakes } from './stories/scenttakes'
@@ -305,6 +309,10 @@ export function Root() {
       {storyComposition('twins-layton', twinsLayton)}
       {storyComposition('twins-tygar', twinsTygar)}
       {storyComposition('jaysmellys', jaysmellys)}
+      {storyComposition('scentswithsean', scentswithsean)}
+      {storyComposition('calcologne', calcologne)}
+      {storyComposition('neeb', neeb)}
+      {storyComposition('tjtalksscents', tjtalksscents)}
       {storyComposition('topfrag', topfrag)}
       {storyComposition('noel-deyzel', noelDeyzel)}
       {storyComposition('scenttakes', scenttakes)}

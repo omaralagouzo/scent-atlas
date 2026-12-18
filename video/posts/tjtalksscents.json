@@ -1,0 +1,35 @@
+{
+  "id": "tjtalksscents",
+  "title": "TJ Talks Scents",
+  "series": "nose",
+  "episode": 11,
+  "made": "2026-12-18",
+  "story": "tjtalksscents",
+  "version": "v1",
+  "video": "out/tjtalksscents-v1.mp4",
+  "cover": "out/covers/tjtalksscents.jpg",
+  "hook": "That's TJ, from TJ Talks Scents. His nose is on a wall in Liberty London. Literally.",
+  "caption": "\"Yes people!\" That's TJ, from TJ Talks Scents, and his nose is on a wall in Liberty London. Literally.\n\nBut he started out too shy to test perfume in big stores. Money was tight, so he learned through samples, every week. First Zara on a budget, Prada L'Homme and Bleu de Chanel; then one gift, Tom Ford Noir Extreme, \"changed the game for me\". His first TikTok had no face, just a robot voice; then he posted almost every day of 2023. His taste: vanilla and gourmands you want to drink; beast-mode projection, not for him. The one he can't stand: Cosmic Pepper by Mancera (\"a bad floor cleaner\", in his words).\n\nHis number one since his very first video: Kilian's Angels' Share. Will anything beat it? \"No.\" In Paris the bottle broke; he says he slept next to what was left. Then a new bottle: \"she still loves me.\" Then came a podcast, a YouTube channel, his own evening at Harrods and decants, for anyone starting where he did. And in Liberty London they scanned his nose and put it on the wall: \"It's actually mad.\"\n\nHis number one is in Scent Atlas: open Angels' Share and see what smells closest.\n\nWhich bottle would you sleep next to? Comment it 👇\n\nBehind the Nose, Episode 11. Clips: @tjtalksscents",
+  "tags": [
+    {
+      "handle": "@tjtalksscents",
+      "who": "TJ (his clips)",
+      "required": true
+    },
+    {
+      "handle": "Kilian Paris",
+      "who": "Angels' Share",
+      "required": false,
+      "note": "handle unverified"
+    },
+    {
+      "handle": "Liberty London",
+      "who": "the wall of noses",
+      "required": false,
+      "note": "handle unverified"
+    }
+  ],
+  "comment_prompt": "Which bottle would you sleep next to?",
+  "notes": "v1 (2026-12-18, owner's brief: person first, the Top Frag v3 / Jaysmellys v3 structure, no view/follower/like counts, no ages, no 'Michelle's Story'). Opens on 'Yes people'; his nose on Liberty London's wall (hook and payoff); too shy for big stores, samples every week (his site); Zara, Prada L'Homme, Bleu de Chanel, Noir Extreme 'changed the game for me'; faceless first TikTok (31 Oct 2022), posting every day of 2023; taste; Cosmic Pepper 'a bad floor cleaner' (his joke); Angels' Share, 'No.', the broken bottle, 'she still loves me'; podcast, YouTube, Harrods evening, decants. Sources: his own TikToks, bio and site (research/tjtalksscents.md). Not said: his age, his real name, family/partner/wedding, his twin, Jaysmellys as his cousin, who dropped the bottle, Michelle's Story.",
+  "trials": []
+}

@@ -82,5 +82,49 @@
   "musk-deer": {
     "src": "img/musk/musk-deer-1.jpg",
     "model": "isnet-general-use"
+  },
+  "sean": {
+    "src": "clips/scentswithsean/sws-site-wall.mp4",
+    "t": 1.0,
+    "crop": [
+      0,
+      270,
+      720,
+      780
+    ],
+    "model": "isnet-general-use"
+  },
+  "cal": {
+    "src": "clips/calcologne/cal-sens-long.mp4",
+    "t": 1.5,
+    "crop": [
+      0,
+      180,
+      720,
+      1000
+    ],
+    "model": "isnet-general-use"
+  },
+  "neeb": {
+    "src": "clips/neeb/nb-they-are-me.mp4",
+    "t": 1.95,
+    "crop": [
+      0,
+      360,
+      720,
+      1120
+    ],
+    "model": "birefnet-general"
+  },
+  "tj": {
+    "src": "clips/tjtalksscents/tj-loves-me.mp4",
+    "t": 1.55,
+    "crop": [
+      0,
+      250,
+      720,
+      1000
+    ],
+    "model": "isnet-general-use"
   }
 }
