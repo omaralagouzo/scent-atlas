@@ -77,8 +77,8 @@ export const beats: Beat[] = [
   }),
   // beat: yacht
   reelBeat('yacht', script.yacht, {
-    shots: [{ src: C('cal-yacht'), when: { at: 0 }, credit: H }, { src: cut(TIGER), when: { cue: 'Halfeti', offset: -4 }, ...BOTTLE },
-      { src: C('cal-consulting'), when: { cue: 'Cal', offset: -6 }, credit: H }],
+    shots: [{ src: C('cal-consulting'), when: { at: 0 }, focus: ['50% 40%', '50% 42%'], credit: H }, { src: cut(TIGER), when: { cue: 'Halfeti', offset: -4 }, ...BOTTLE },
+      { src: C('cal-33-samples'), when: { cue: 'Cal', offset: -6 }, credit: H }],
     pills: [{ text: 'Beauty World, Dubai', when: { cue: 'Dubai' } }],
     lines: [big('Dubai', 'Dubai', HL.gold, 170), big('"great, but it doesn\'t last"', 'great', HL.twist, 110)],
     sfx: [{ src: 'whoosh-air', when: { cue: 'Dubai', offset: -4 }, volume: 0.25 }],
