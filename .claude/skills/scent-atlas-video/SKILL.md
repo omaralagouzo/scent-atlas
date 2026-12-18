@@ -481,6 +481,11 @@ in the video"). Every post gets a designed cover, never a frame of the video:
   - After every take: Whisper read-back, then `python3 scripts/cuecheck.py <story>` (every cue lands on its word).
   - Years before "…" get clipped; a year needs ~0.6s.
 - **Names to watch:** Khamrah, Lattafa, Kilian, Armaf, Afnan, Kurkdjian, Club de Nuit, Bujairami (IPA in the file).
+- **Oud is "ood"** (owner, 2026-12-18: "pronounced oud, as in like AWD, instead of oud, as in like OOD. Please fix it").
+  Asher says it right mid-sentence, but "over oud." at the end of a sentence came out "out" / "ide", and a sentence
+  starting "Oud for Greatness" came out "awd", on every retake. Spell the voice text "ood" there ("over ood.",
+  "Ood for Greatness"), keep "Oud" in the captions, and move any cue on that word to "ood". Check every oud line with
+  `scripts/phonemes.py`: it must read `uː d`, never `aʊ d` / `aɪ d` / `aʊ t`. Whisper can't hear the difference.
 - **Brand names pull the next word into French** (owner, 2026-12-09: "when we say Louis Vuitton, the Imagination is said
   in a French accent … it should just be Louis Vuitton Imagination, and Byredo Animalique"). After "Louis Vuitton" a
   plain take can say i-ma-zhi-na-SYON. Imagination, Byredo (bye-RAY-doh) and Animalique now have IPA entries.
@@ -566,6 +571,11 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-18. Oud pronunciation pass (owner).** A phoneme check of every "oud" in the 73 unposted videos' voice lines
+  (39 lines, 17 videos: Whisper word times + wav2vec2 phonemes on each word) found three wrong: Cal Cologne (hate:
+  "awd"), Halfeti (origin: "over ide") and Les Sables Roses (origin: "over out"). A plain retake repeated each mistake;
+  the "ood" spelling fixed all three. Re-rendered as new Studio versions.
 
 - **2026-12-18. Behind the Nose #8-11: Scents with Sean, Cal Cologne, Neeb, TJ Talks Scents (four at once).**
   - Owner's brief: the person-first structure of Top Frag v3 / Jaysmellys v3, no view, follower or like counts (covers
