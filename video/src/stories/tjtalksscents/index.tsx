@@ -18,7 +18,7 @@ const TOP: [string, string] = ['50% 35%', '50% 37%']
 
 export const beats: Beat[] = [
   // beat: open (his own voice: his opener)
-  montageBeat('open', { hits: [{ src: C('tj-yes-2'), len: 19, word: 'YES PEOPLE' }, { src: C('tj-yes-3'), len: 25, word: 'YES PEOPLE' }], word: '', credit: H }),
+  montageBeat('open', { hits: [{ src: C('tj-yes-1'), len: 22, word: 'YES PEOPLE' }, { src: C('tj-yes-3'), len: 25, word: 'YES PEOPLE' }], word: '', credit: H }),
   // beat: hook
   reelBeat('hook', script.hook, {
     shots: [{ src: C('tj-holy-grail'), when: { at: 0 }, focus: TOP, credit: H }, { src: C('tj-nose-wall'), when: { cue: 'nose', offset: -6 }, credit: H }],
@@ -27,7 +27,7 @@ export const beats: Beat[] = [
     sfx: [{ src: 'impact-deep', when: { cue: 'TJ' }, volume: 0.3 }, { src: 'stamp-thud', when: { cue: 'Literally' }, volume: 0.3 }],
   }),
   // beat: series
-  seriesBeat(script.series, { episode: 11, name: { cue: 'TJ', offset: 0 }, clip: C('tj-yes-1'), credit: H }),
+  seriesBeat(script.series, { episode: 11, name: { cue: 'TJ', offset: 0 }, clip: C('tj-holy-grail'), credit: H }),
   // beat: shy (how he started: samples)
   reelBeat('shy', script.shy, {
     shots: [{ src: C('tj-stores'), when: { at: 0 }, focus: ['50% 30%', '50% 32%'], credit: H }, { src: C('tj-vanilla'), when: { cue: 'samples', offset: -6 }, focus: TOP, credit: H }],
