@@ -225,7 +225,7 @@ export function shelfBeat(id: string, vo: string, cfg: { bottles: { id: number; 
           return p > 0 ? (
             <div key={i}>
               <Bottle id={b.id} x={x} floor={1380} h={h} reflection={0.16} opacity={p} lift={(1 - p) * 220} />
-              {b.label && <div style={{ position: 'absolute', left: x - gap / 2 - 20, width: gap + 40, top: 1410, textAlign: 'center', fontFamily: font.sans, fontWeight: 700, fontSize: n > 3 ? 28 : 32, lineHeight: 1.15, color: sand[900], opacity: p }}>{b.label}</div>}
+              {b.label && <div style={{ position: 'absolute', left: x - gap / 2 - 20, width: gap + 40, top: 1410, textAlign: 'center', fontFamily: font.sans, fontWeight: 700, fontSize: n > 3 ? 28 : 32, lineHeight: 1.15, color: sand[900], opacity: p, whiteSpace: 'normal', textWrap: 'balance', padding: '0 24px', boxSizing: 'border-box' }}>{b.label}</div>}
             </div>
           ) : null
         })}

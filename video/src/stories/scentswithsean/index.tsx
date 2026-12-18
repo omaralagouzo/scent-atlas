@@ -32,7 +32,7 @@ export const beats: Beat[] = [
   seriesBeat(script.series, { episode: 8, name: { cue: 'Scents', offset: 0 }, clip: C('sws-cracking'), credit: H }),
   // beat: start (his own voice: how it started)
   montageBeat('start', { hits: [{ src: C('sws-reddit-demon'), len: 84, word: '"REDDIT DEMON."', focus: '50% 45%' }, { src: C('sws-dupe-demon'), len: 68, word: '"DUPES GOT ME STARTED."', focus: '50% 40%' },
-    { src: C('sws-married'), len: 52, word: '"MARRIED IN YSL Y."', focus: '50% 45%' }], word: '', credit: H }),
+    { src: C('sws-married'), len: 52, word: '"MARRIED IN YSL Y."', focus: '50% 100%', zoom: [1.3, 1.32] }], word: '', credit: H }),
   // beat: taste
   tasteBeat('taste', script.taste, {
     chips: [{ img: 'img/notes/sea-notes.jpg', label: 'Freshies & blues', yes: true, when: { cue: 'Freshies' } }, { img: 'img/notes/amber.jpg', label: 'Metallics & ambers', yes: true, when: { cue: 'metallics' } },
