@@ -567,6 +567,32 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-18. Behind the Nose #8-11: Scents with Sean, Cal Cologne, Neeb, TJ Talks Scents (four at once).**
+  - Owner's brief: the person-first structure of Top Frag v3 / Jaysmellys v3, no view, follower or like counts (covers
+    and captions too), no ages, unconfirmed facts out and listed. Four research agents mined each creator's own TikToks
+    (subtitles, Whisper word timings, frames): `video/research/<id>.md` holds facts with ids and timestamps, loves and
+    hates, the journey, catchphrases with cut points, media and cover frames, and the "unconfirmed, left out" list.
+  - Third-party bios were wrong or unconfirmable: Cal's "England at 8, US at 15" (in none of 1,121 subtitled videos),
+    Fragrantica's "Shop Aromatix 2023" (his own video: March 2025), TJ's site "November 2022" (his first TikTok is
+    31 Oct 2022). The creator's own words win, and a third-party-only fact is not said.
+  - More of their own voice: each episode has 4-6 `montageBeat`s of them saying it ("I swing a hammer for a living",
+    "Halfeti toothpaste", "They are me!", "she still loves me"), so narration stays short and the person carries it. Cut
+    every voice clip on Whisper word timings from the downloaded file, not the research's estimate: half the windows
+    were 0.3-1 s off (cut-off words, a lead-in "known as", "They are." without "me").
+  - Montage stamps longer than ~22 characters wrap to three lines and run into the card: keep the stamped quote to the
+    key words ("THE BYREDO BANDIT.", "FULL TIME.", "…OR DON'T.").
+  - `tasteBeat` holds four chips (a fifth lands on top of the third); `shelfBeat` labels for three bottles must be short
+    (no "House · Name"). Two pills in one reel need different `top`s.
+  - Voice: a line starting "Then," came out "Then, then" three times on eleven-v4 (Neeb, TJ); start with another word.
+    "the cologne guy?" at the end of a line was heard as "clone guy" (a real risk for a creator who rejects clones):
+    "the cologne guy at work?" reads clearly.
+  - Cover bubbles over a face: put the bubble on the left (`tail: 'right'`, y ~860) and the hero at x 640.
+  - `build_ideas.py` is behind `ideas.json` (82 ideas were added straight into the JSON): re-running it dropped them.
+    Patch `ideas.json` / `SERIES.md` directly, or bring the builder up to date first. Never commit a rebuilt
+    `ideas.json` without diffing its count.
+  - ElevenLabs credits can't be read with this key (no `user_read`); a 1-character TTS probe that succeeds means there is
+    a balance. All four episodes recorded (about 4,800 characters, 4 re-takes).
+
 - **2026-12-16. Countdown clean-up across every unposted twins video (41 videos).**
   - Owner on California Dream: the Velixir twin wasn't named and the countdown carried views and asides they never
     approved. Rule 13 now fixes the countdown's exact shape (measure once, then the ranks only), and Velixir twins are
