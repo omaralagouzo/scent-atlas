@@ -186,6 +186,18 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
      cover paths, hook, caption (the script as prose plus the CTA, ready to paste), tags (handles checked on the
      brand's own site), comment prompt, notes, and `trials` when there are trial reels. **No hashtags** (owner,
      2026-12-05: "they don't matter"). Trial reels share the main caption.
+   - **Captions never get us restricted** (owner, 2026-12-19, after TikTok kept Mojave Ghost Absolu and Vibrato off
+     the For You feed while The Most Wanted ran: "never create a caption that gets us restricted like this again. Just
+     remove that from the caption itself. But we can keep it in the video"). The caption is not the script word for
+     word. In every caption:
+     - **No closeness-to-the-original wording:** never "closest to the original", "the closest", "smells just like",
+       "the best dupe", "1:1". Rank twins neutrally ("Here are the top three twins. Number three: … And number one: …")
+       or by popularity when that's the measure ("which twins do people reach for most?").
+     - **No prices of twins and no twin-vs-original price comparisons** ("about $45, against $325", "$28, not $350").
+       A price of the original alone (a limited edition, a launch price) is fine.
+     - **No counterfeit words in our own voice:** "dupe", "clone", "knockoff", "replica", "fake". Say "twin". A
+       creator's own quote with "dupe" stays out of the caption too.
+     - The video itself may keep its voice lines (the owner's call); only the caption changes.
    - **Publish:** `python3 scripts/studio.py publish <id>`. The Studio (the owner's private posting site,
      https://scent-atlas-studio.onrender.com, `studio/`) shows it on the board with its video, cover, caption, tags
      and trial reels; the owner saves the files from there and marks each one posted. A new version of a post keeps
@@ -571,6 +583,14 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-19. Caption restriction pass (owner).** TikTok kept two posted twins videos off For You (Mojave Ghost
+  Absolu, Vibrato); The Most Wanted ran. Their stored captions differed in one way: the two restricted ones ranked
+  "closest to the original… the closest" (Vibrato adding "$45, against $325"), The Most Wanted ranked "reach for most".
+  A pattern, not proof, but the owner made it a rule (step 9). 26 unposted Studio captions were rewritten (ranking
+  wording, twin prices, "dupe"/"clone"); posted ones were left as posted. Also found: the round-3 countdown voice change
+  never reached the captions, which still carried the old asides. A voice-line change must be mirrored in the
+  caption.
 
 - **2026-12-18. Oud pronunciation pass (owner).** A phoneme check of every "oud" in the 73 unposted videos' voice lines
   (39 lines, 17 videos: Whisper word times + wav2vec2 phonemes on each word) found three wrong: Cal Cologne (hate:

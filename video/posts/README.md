@@ -43,6 +43,10 @@ site, `studio/` at the repo root). Renders and covers are not committed. The pub
 
 - **`video` and `cover`** are paths relative to `video/`.
 - **`caption`** is the main post's caption. Trial reels share it: the owner posts one caption for all of them.
+  It must never carry the wording that got two posts kept off TikTok's For You feed (owner, 2026-12-19): no "closest to
+  the original" / "the closest" rankings, no twin prices or twin-vs-original price comparisons, no "dupe" / "clone" /
+  "knockoff" / "replica". Rank twins neutrally ("Here are the top three twins…") or by popularity. See the playbook,
+  section 2, step 9.
 - **`trials`** are the trial reels. Each is the same video with a different hook and super hook. Label them A-E in
   the order they were made.
 - **`made`** is the date of the version being published.
