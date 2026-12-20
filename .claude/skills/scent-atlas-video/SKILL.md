@@ -90,7 +90,8 @@ loop). The idea bank and the series live in `video/ideas/` (`SERIES.md`, `ideas.
       once… and then mention each fragrance and it's ranking. That's it"). Exactly: "So which twins do people reach
       for most? Number three: X. Number two: Y. And number one: Z." No views, prices, rating counts or asides in the
       voice, and no repeat of the measure on a rank ("the closest", "the most reached for"). Captions: one lead card
-      with the measure and a "Number one: Z" card. The ratings pill under each podium bottle stays (it's the data).
+      with the measure and a "Number one: Z" card. No stats on screen either (owner, 2026-12-20): the podium shows
+      name and house only (the template's ratings pills are off; `favs.stats: true` brings them back).
     - **A Velixir twin is named in the countdown and shown unblurred** (owner, 2026-12-16: "still doesn't say the name
       of the velixir bottle"): "Velixir's Persephone", never "Velixir's own version" (rule 2's exception).
     - **A twins podium is a top 3, never a top 4** (owner, 2026-12-16). When the owner names the twins, their order is
@@ -583,6 +584,11 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-20. Le Male Le Parfum v3 (owner).** A new podium the owner ranked by YouTube clone comparison reviews
+  (1 John Gustav, 2 Glacier Le Noir, 3 Ajmal Vibe). The measure line says it once ("So which twins win the YouTube
+  comparison reviews?"), the caption carries the same line with no closeness wording or prices, and the ratings pills
+  came off the podium: "no rating counts" covers what's on screen, not just the voice.
 
 - **2026-12-19. Caption restriction pass (owner).** TikTok kept two posted twins videos off For You (Mojave Ghost
   Absolu, Vibrato); The Most Wanted ran. Their stored captions differed in one way: the two restricted ones ranked
