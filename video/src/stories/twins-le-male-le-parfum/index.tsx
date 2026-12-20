@@ -55,7 +55,7 @@ export const beats = twinsBeats({
       { segs: [{ t: "Hot cardamom", big: true, hl: HL.amber, cue: "hot" }, { t: "over powdery iris.", cue: "over", br: true }], size: 150 },
     ] },
   // beat: favs
-  favs: { picks: [
+  favs: { stats: false, picks: [
       { id: 78109, name: "Vibe", house: "Ajmal", place: 3, when: { cue: "Ajmal" } },
       { id: 93646, name: "Glacier Le Noir", house: "Maison Alhambra", place: 2, when: { cue: "Maison" } },
       { id: 118835, name: "John Gustav", house: "Fragrance World", place: 1, when: { cue: "Fragrance" } },
