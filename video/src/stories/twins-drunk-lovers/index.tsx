@@ -1,4 +1,4 @@
-// The most-copied series: BORNTOSTANDOUT Drunk Lovers (owner's top-3 batch, 2026-12-16). Countdown: the owner's top 3, closest to the original.
+// The most-copied series: BORNTOSTANDOUT Drunk Lovers (owner's top-3 batch, 2026-12-16). Countdown: the owner's top 3, closest to the original. v3 (owner, 2026-12-20): the twins people reach for most: 1 Mahd Al Dhahab Extrait, 2 Mahd Al Dhahab, 3 Wing Man; the Drunk Lovers cut-out re-made from the brand photo (whole bottle).
 import data from '../../data/twins-drunk-lovers.json'
 import { ctaCues, ctaLines, HL, hookLines, revealLines } from '../twins/lines'
 import { twinsBeats, type TwinsData } from '../twins/template'
@@ -6,7 +6,7 @@ import { script } from './script'
 
 const I = (f: string) => `img/twins-drunk-lovers/${f}.jpg`
 const N = (f: string) => `img/notes/${f}.jpg`
-const PODIUM: (number | string)[] = [126944, "x-arabiyat-prestige-mahd-al-dhahab-extrait", 139788]
+const PODIUM: (number | string)[] = [139788, 107083, "x-arabiyat-prestige-mahd-al-dhahab-extrait"]
 const HIDDEN: (number | string)[] = (data as unknown as TwinsData).hidden ?? []
 const TWINS = (data as unknown as TwinsData).twin_list.map((t) => t.id).filter((id) => !HIDDEN.includes(id))
 
@@ -55,14 +55,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 126944, name: "Blind Ecstasy", house: "Bidaya", place: 3, when: { cue: "Bidaya" } },
-      { id: "x-arabiyat-prestige-mahd-al-dhahab-extrait", name: "Mahd Al Dhahab Extrait", house: "Arabiyat Prestige", place: 2, when: { cue: "Arabiyat" } },
-      { id: 139788, name: "Wing Man", house: "Steffi", place: 1, when: { cue: "Steffi" } },
+      { id: 139788, name: "Wing Man", house: "Steffi", place: 3, when: { cue: "Steffi" } },
+      { id: 107083, name: "Mahd Al Dhahab", house: "Arabiyat Prestige", place: 2, when: { cue: "Arabiyat" } },
+      { id: "x-arabiyat-prestige-mahd-al-dhahab-extrait", name: "Mahd Al Dhahab Extrait", house: "Arabiyat Prestige", place: 1, when: { cue: "Arabiyat", nth: 2 } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Steffi" }, { t: "Wing Man.", big: true, hl: HL.twist, cue: "Wing", br: true }], size: 170 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Arabiyat", nth: 2 }, { t: "Mahd Al Dhahab Extrait.", big: true, hl: HL.twist, cue: "Extrait", br: true }], size: 130 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-drl-like.jpg', dupes: 'screens/tw-drl-ui-like.png', scrollTo: 1701, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -71,5 +71,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: "Wing Man, easily.", lines: ctaLines() },
+  cta: { ...ctaCues, text: "Mahd Al Dhahab Extrait, easily.", lines: ctaLines() },
 })
