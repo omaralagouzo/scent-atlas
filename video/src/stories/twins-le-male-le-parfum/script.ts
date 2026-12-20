@@ -12,7 +12,9 @@ export const script: Record<string, string> = {
   rated: "[curious, fast-paced] Nearly twenty nine thousand ratings: no perfume launched in twenty twenty has more, in our catalogue.",
   origin: "[warm, fast-paced] Quentin Bisch and Nathalie Gracia-Cetto made it in twenty twenty: hot cardamom, over powdery iris.",
   torso: "[intrigued, fast-paced] That torso and its tin can go back to the very first Le Male, in nineteen ninety five. Le Parfum dressed it in black.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Fragrance World's Essencia. Number two: Fragrance World's John Gustav. And number one: Maison Alhambra's Glacier Le Noir.",
+  // v3 (owner, 2026-12-20): ranked by YouTube clone comparison reviews (The Nice Smelling Gentleman's four-clone battle,
+  // Perfume Passion's clone war, Extra Gents Scents), as the owner set it; Essencia comes off the podium.
+  favs: "[excited, fast-paced] So which twins win the YouTube comparison reviews? Number three: Ajmal's Vibe. Number two: Maison Alhambra's Glacier Le Noir. And number one: Fragrance World's John Gustav.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

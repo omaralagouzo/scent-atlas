@@ -1,4 +1,4 @@
-// The most-copied series: Jean Paul Gaultier Le Male Le Parfum (owner's batch, 2026-12-16: best-known dupes). Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes).
+// The most-copied series: Jean Paul Gaultier Le Male Le Parfum (owner's batch, 2026-12-16: best-known dupes). Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes). v3 (owner, 2026-12-20): ranked by YouTube clone comparison reviews: 1 John Gustav, 2 Glacier Le Noir, 3 Ajmal Vibe.
 import data from '../../data/twins-le-male-le-parfum.json'
 import { ctaCues, ctaLines, HL, hookLines, revealLines } from '../twins/lines'
 import { twinsBeats, type TwinsData } from '../twins/template'
@@ -6,7 +6,7 @@ import { script } from './script'
 
 const I = (f: string) => `img/twins-le-male-le-parfum/${f}.jpg`
 const N = (f: string) => `img/notes/${f}.jpg`
-const PODIUM: (number | string)[] = ["x-fragrance-world-essencia-la-homme-le-parfum", 118835, 93646]
+const PODIUM: (number | string)[] = [78109, 93646, 118835]
 const HIDDEN: (number | string)[] = (data as unknown as TwinsData).hidden ?? []
 const TWINS = (data as unknown as TwinsData).twin_list.map((t) => t.id).filter((id) => !HIDDEN.includes(id))
 
@@ -56,14 +56,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: "x-fragrance-world-essencia-la-homme-le-parfum", name: "Essencia", house: "Fragrance World", place: 3, when: { cue: "Fragrance" } },
-      { id: 118835, name: "John Gustav", house: "Fragrance World", place: 2, when: { cue: "Fragrance", nth: 2 } },
-      { id: 93646, name: "Glacier Le Noir", house: "Maison Alhambra", place: 1, when: { cue: "Maison" } },
+      { id: 78109, name: "Vibe", house: "Ajmal", place: 3, when: { cue: "Ajmal" } },
+      { id: 93646, name: "Glacier Le Noir", house: "Maison Alhambra", place: 2, when: { cue: "Maison" } },
+      { id: 118835, name: "John Gustav", house: "Fragrance World", place: 1, when: { cue: "Fragrance" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Maison" }, { t: "Glacier Le Noir.", big: true, hl: HL.twist, cue: "Glacier", br: true }], size: 140 },
+      { segs: [{ t: "Top of the", cue: "win" }, { t: "comparison reviews.", big: true, hl: HL.twist, cue: "comparison", br: true }], size: 150 },
+      { segs: [{ t: "Number one:", cue: "Fragrance" }, { t: "John Gustav.", big: true, hl: HL.twist, cue: "John", br: true }], size: 150 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-lmp-like.jpg', dupes: 'screens/tw-lmp-ui-like.png', scrollTo: 1464, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -72,5 +72,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: "Glacier Le Noir, easily.", lines: ctaLines() },
+  cta: { ...ctaCues, text: "John Gustav, easily.", lines: ctaLines() },
 })
