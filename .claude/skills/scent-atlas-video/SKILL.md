@@ -585,6 +585,13 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 
 ## 12. Lessons log (newest first; add an entry every video)
 
+- **2026-12-20. Drunk Lovers v3 (owner: "it isn't complete").** The fimgs photo of BTSO Drunk Lovers crops the bottle
+  (the cap's edge and the base run off the image), so no cut-out could be whole. Source a full-bottle photo first: the
+  brand's own Shopify image (`borntostandout.com/cdn/shop/files/100-DRUNK_LOVERS.jpg?width=2000`, whole bottle on red),
+  cropped to the bottle, then BiRefNet. A white bottle shot on a coloured set comes out tinted: everything outside the
+  label band was set to its own luminance (neutral white), keeping only the saturated label letters. New podium by "reach
+  for most" (Mahd Al Dhahab Extrait, Mahd Al Dhahab, Wing Man). Check the cut-out's source photo is whole before cutting.
+
 - **2026-12-20. Le Male Le Parfum v3 (owner).** A new podium the owner ranked by YouTube clone comparison reviews
   (1 John Gustav, 2 Glacier Le Noir, 3 Ajmal Vibe). The measure line says it once ("So which twins win the YouTube
   comparison reviews?"), the caption carries the same line with no closeness wording or prices, and the ratings pills
