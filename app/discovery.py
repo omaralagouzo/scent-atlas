@@ -31,6 +31,7 @@ from pathlib import Path
 import sqlalchemy as sa
 
 import avatar
+import discovery_twins
 from userdb import discovery_images, discovery_items, discovery_runs
 
 ID_BASE = 10_000_000
@@ -953,8 +954,12 @@ def display_name(name: str, conc: str | None) -> str:
     return f"{name} {conc}"
 
 
-def merged_catalog(base: Path, rows: list[dict], work_dir: Path) -> Path:
-    """A copy of the catalogue database with the published discoveries added (base is never modified)."""
+TWINS_DIR = Path(__file__).resolve().parent.parent / "data" / "discovery" / "twins"
+
+
+def merged_catalog(base: Path, rows: list[dict], work_dir: Path, twins_dir: Path | None = TWINS_DIR) -> Path:
+    """A copy of the catalogue database with the published discoveries added (base is never modified), with their
+    twin links from twins_dir (see discovery_twins)."""
     work_dir.mkdir(parents=True, exist_ok=True)
     out = work_dir / "catalog-with-discoveries.db"
     tmp = work_dir / "catalog-with-discoveries.tmp"
@@ -992,6 +997,10 @@ def merged_catalog(base: Path, rows: list[dict], work_dir: Path) -> Path:
                         next_note += 1
                     con.execute("INSERT OR IGNORE INTO perfume_notes (perfume_id, note_id, layer, position) VALUES (?, ?, ?, ?)",
                                 (pid, notes[k][0], layer, pos))
+        try:
+            discovery_twins.add_twins(con, rows, twins_dir, ID_BASE)
+        except Exception as e:  # noqa: BLE001  (a bad twins file must not keep the new releases off the site)
+            print(f"[scent-atlas] discovery twins skipped ({e!r})")
         con.execute("UPDATE notes SET perfume_count = (SELECT COUNT(DISTINCT perfume_id) FROM perfume_notes WHERE note_id = notes.id) "
                     "WHERE id IN (SELECT note_id FROM perfume_notes WHERE perfume_id >= ?)", (ID_BASE,))
         con.commit()
