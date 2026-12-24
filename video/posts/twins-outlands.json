@@ -1,25 +1,67 @@
 {
- "id": "twins-outlands",
- "title": "Outlands",
- "series": "most-copied",
- "episode": 43,
- "made": "2026-12-14",
- "story": "twins-outlands",
- "version": "v2",
- "video": "out/twins-outlands-v2.mp4",
- "cover": "out/covers/twins-outlands.jpg",
- "hook": "11 perfumes, all trying to smell like this one patchouli and amber bottle.",
- "caption": "11 perfumes, all trying to smell like this one patchouli and amber bottle. It's Amouage's Outlands: 11 twins, from 10 houses, and it only came out in 2024.\n\nFor six months, its oil rests with Australian sandalwood chips, while the alcohol ages in French oak barrels. Cécile Zarokian built it on patchouli and amber, with a bright, spicy opening. And its perfumer says that when it launched, it sold out online in 48 hours.\n\nNumber three: Bujairami's Boss Life, about $40. Number two: Arabiyat Prestige's Ramad Oriental, about €45. And number one: Rayhaan's Terra, about $40, against nearly $500. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
- "tags": [
-  {
-   "handle": "@amouage",
-   "who": "Amouage (the perfume and the press images)",
-   "required": true
-  }
- ],
- "comment_prompt": "Which twin do you think smells closest?",
- "extra": {
-  "notes": "The Amouage + Byredo run (2026-12-14). Twins: 11 confirmed, 10 houses, 3 known countries (Faan's not found). Double infusion: six months with Australian sandalwood chips, alcohol aged in French oak (Amouage films and copy). Cécile Zarokian, October 2024; her account says it sold out online within 48 hours. Podium: Terra (~$41; 116K-view video), Ramad Oriental (EUR 44.99), Boss Life (A$60). Outlands $475 / 100 ml."
- },
- "notes": "v2 (2026-12-14), from the Amouage + Byredo run. Peaks: sandalwood chips and oak barrels, Cécile Zarokian's patchouli and amber, sold out in 48 hours (her words). Podium Boss Life, Ramad Oriental, Terra; the other 8 tiny above it. v2: a second label, French oak barrels, takes over from Australian sandalwood on the barrels shot."
+  "id": "twins-outlands",
+  "title": "Outlands",
+  "series": "most-copied",
+  "episode": 43,
+  "made": "2026-12-14",
+  "story": "twins-outlands",
+  "version": "v2",
+  "video": "out/twins-outlands-v2.mp4",
+  "cover": "out/covers/twins-outlands.jpg",
+  "hook": "11 perfumes, all trying to smell like this one patchouli and amber bottle.",
+  "caption": "11 perfumes, all trying to smell like this one patchouli and amber bottle. It's Amouage's Outlands: 11 twins, from 10 houses, and it only came out in 2024.\n\nFor six months, its oil rests with Australian sandalwood chips, while the alcohol ages in French oak barrels. Cécile Zarokian built it on patchouli and amber, with a bright, spicy opening. And its perfumer says that when it launched, it sold out online in 48 hours.\n\nNumber three: Bujairami's Boss Life, about $40. Number two: Arabiyat Prestige's Ramad Oriental, about €45. And number one: Rayhaan's Terra, about $40, against nearly $500. Open it in Scent Atlas to see what smells closest, ranked by how sure we are.\n\nFollow for the next one, and comment the twin you think smells closest.",
+  "tags": [
+    {
+      "handle": "@amouage",
+      "who": "Amouage (the perfume and the press images)",
+      "required": true
+    }
+  ],
+  "comment_prompt": "Which twin do you think smells closest?",
+  "extra": {
+    "notes": "The Amouage + Byredo run (2026-12-14). Twins: 11 confirmed, 10 houses, 3 known countries (Faan's not found). Double infusion: six months with Australian sandalwood chips, alcohol aged in French oak (Amouage films and copy). Cécile Zarokian, October 2024; her account says it sold out online within 48 hours. Podium: Terra (~$41; 116K-view video), Ramad Oriental (EUR 44.99), Boss Life (A$60). Outlands $475 / 100 ml."
+  },
+  "notes": "v2 (2026-12-14), from the Amouage + Byredo run. Peaks: sandalwood chips and oak barrels, Cécile Zarokian's patchouli and amber, sold out in 48 hours (her words). Podium Boss Life, Ramad Oriental, Terra; the other 8 tiny above it. v2: a second label, French oak barrels, takes over from Australian sandalwood on the barrels shot.",
+  "trials": [
+    {
+      "id": "twins-outlands-hook-a",
+      "label": "A",
+      "story": "twins-outlands-hook-a",
+      "version": "v1",
+      "video": "out/twins-outlands-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Amouage's Outlands. And those two? Just two of its eleven twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-outlands-hook-b",
+      "label": "B",
+      "story": "twins-outlands-hook-b",
+      "version": "v1",
+      "video": "out/twins-outlands-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Amouage's Outlands has been copied eleven times, by ten houses, in three countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-outlands-hook-c",
+      "label": "C",
+      "story": "twins-outlands-hook-c",
+      "version": "v1",
+      "video": "out/twins-outlands-hook-c-v1.mp4",
+      "hook": "Patchouli and amber. Eleven perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Amouage's Outlands. Eleven twins, from ten houses, and it only came out in twenty twenty four.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-outlands-hook-d",
+      "label": "D",
+      "story": "twins-outlands-hook-d",
+      "version": "v1",
+      "video": "out/twins-outlands-hook-d-v1.mp4",
+      "hook": "Twelve bottles. Eleven are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Amouage's Outlands. Every other bottle here is one of its twins, from ten houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
