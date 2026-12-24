@@ -20,8 +20,8 @@ function Pyramid() {
   return (
     <NoteTiers3D top={620} height={980} tiers={[
       { label: 'TOP', color: '#6fbf8e', at: top, notes: [{ img: 'img/notes/bergamot.jpg', name: 'Bergamot' }, { img: 'img/notes/spearmint.jpg', name: 'Spearmint' }] },
-      { label: 'HEART', color: '#a98bd3', at: heart, notes: [{ img: 'img/notes/geranium.jpg', name: 'Geranium' }, { img: 'img/notes/lavender.jpg', name: 'Lavender' }] },
-      { label: 'BASE', color: '#c4925e', at: base, notes: [{ img: 'img/notes/sandalwood.jpg', name: 'Sandalwood' }, { img: 'img/notes/cedarwood.jpg', name: 'Cedar' }] },
+      { label: 'HEART', color: '#a98bd3', at: heart, notes: [{ img: 'img/notes/geranium.jpg', name: 'Geranium' }, { img: 'img/notes/lavender.jpg', name: 'Lavandin' }] },
+      { label: 'BASE', color: '#c4925e', at: base, notes: [{ img: 'img/notes/sandalwood.jpg', name: 'Sandalwood' }, { img: 'img/notes/ambroxan.jpg', name: 'Ambrox' }] },
     ]} />
   )
 }
@@ -73,7 +73,7 @@ export const beats = twinsBeats({
     notes: [{ img: 'img/notes/bergamot.jpg', label: 'Bergamot', when: { cue: 'bergamot' } }, { img: 'img/notes/sandalwood.jpg', label: 'Sandalwood', when: { cue: 'sandalwood' } }],
     lines: [
       { segs: [{ t: 'Built by', cue: 'Two' }, { t: 'two perfumers.', big: true, hl: HL.gold, cue: 'Two', br: true }], size: 140 },
-      { segs: [{ t: 'Fresh on top,', big: true, hl: HL.citrus, cue: 'top' }, { t: 'woody at the base.', big: true, hl: HL.smoke, cue: 'cedar', br: true }], size: 120 },
+      { segs: [{ t: 'Fresh on top,', big: true, hl: HL.citrus, cue: 'top' }, { t: 'woody at the base.', big: true, hl: HL.smoke, cue: 'ambrox', br: true }], size: 120 },
     ] },
   // beat: favs
   favs: { picks: [

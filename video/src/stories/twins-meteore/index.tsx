@@ -70,7 +70,7 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 'x-velixir-met', name: "Velixir's version", house: 'Velixir', place: 3, when: { cue: 'Velixir' } },
+      { id: 'x-velixir-met', name: "Uranus", house: 'Velixir', place: 3, when: { cue: 'Velixir' } },
       { id: 'x-maison-des-parfums-mirabilia', name: 'Mirabilia', house: 'Maison des Parfums', place: 2, when: { cue: 'Mirabilia' } },
       { id: 119252, name: 'Shiyaaka Snow', house: 'Khadlaj', place: 1, when: { cue: 'Khadlaj' } },
     ],
