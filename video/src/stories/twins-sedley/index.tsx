@@ -9,7 +9,12 @@ import { twinsBeats, useAt, type TwinsData } from '../twins/template'
 import { script } from './script'
 
 const C = (f: string) => `clips/twins-sedley/${f}.mp4`
-const REST = [86345, 'x-fragrance-world-sedley-1983-line', 'x-mijou-fragrances-scent-8', 'x-bujairami-ignite', 'x-fragrenza-sedrano', 'x-lunar-co-sedlair-formerly-medley']
+// the podium (owner, 2026-12-24): 1 Armaf Valer, 2 "the bujairami" (Loco; Ignite is its other Sedley twin: swap B2), 3 Fragrance
+// World's own "Sedley". Every other shown twin sits in the row above (hidden ones only count).
+const B2 = { id: 'x-bujairami-loco', name: 'Loco' }
+const PODIUM: (number | string)[] = [132262, B2.id, 'x-fragrance-world-sedley-1983-line']
+const SHOWN = (data as TwinsData).twin_list.map((t) => t.id).filter((id) => !((data as TwinsData).hidden ?? []).includes(id))
+const REST = SHOWN.filter((id) => !PODIUM.includes(id))
 
 // v3 (owner, 2026-12-24): more visuals and 3D, constant motion; all three note layers (the glass pyramid); no price or
 // ratings pills on the podium.
@@ -38,10 +43,10 @@ export const beats = twinsBeats({
   home: [48.86, 2.35],
   originAfter: 1,
   // beat: hook
-  hook: { num: { cue: 'Nine' }, thisOne: { cue: 'this' }, lines: hookLines(9, 'Nine', 'blue bottle', HL.blue) },
+  hook: { num: { cue: 'Twenty' }, thisOne: { cue: 'this' }, lines: hookLines(24, 'Twenty-four', 'blue bottle', HL.blue) },
   // beat: reveal
-  reveal: { name: { cue: 'Sedley' }, twins: { cue: 'Nine' }, houses: { cue: 'eight' }, countries: { cue: 'three' },
-    lines: revealLines('Sedley', 'Sedley', 9, 'Nine', 'from 8 houses, in 3+ countries.', HL.blue) },
+  reveal: { name: { cue: 'Sedley' }, twins: { cue: 'Twenty' }, houses: { cue: 'twenty', nth: 2 }, countries: { cue: 'five' },
+    lines: revealLines('Sedley', 'Sedley', 24, 'Twenty', 'from 22 houses, in 5+ countries.', HL.blue) },
   peaks: [
     // beat: hotcold
     { id: 'hotcold', framed: true,
@@ -59,7 +64,7 @@ export const beats = twinsBeats({
       sfx: [{ src: 'card-swipe', when: { cue: 'see', offset: -3 }, volume: 0.22 }, { src: 'pop', when: { cue: 'cool' }, volume: 0.25 }] },
     // beat: sprite
     { id: 'sprite', scene: Fizz,
-      wall: { ids: [82727, 132262, 114244, ...REST], when: { cue: 'every', offset: -2 }, cols: 5, h: 150, top: 760 },
+      wall: { ids: SHOWN, when: { cue: 'every', offset: -2 }, cols: 6, h: 118, top: 720 },
       pills: [{ text: '“Sprite in a bottle”', when: { cue: 'Sprite' } }],
       lines: [
         { segs: [{ t: 'Its nickname:', cue: 'nickname' }, { t: 'Sprite in a bottle.', big: true, hl: HL.citrus, cue: 'Sprite', br: true }], size: 130 },
@@ -77,14 +82,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 114244, name: "Posh Sirius", house: 'Fragrance World', place: 3, when: { cue: "Fragrance" } },
-      { id: 132262, name: "Valer", house: 'Armaf', place: 2, when: { cue: "Armaf" } },
-      { id: 82727, name: "Maahir Legacy", house: 'Lattafa', place: 1, when: { cue: "Lattafa" } },
+      { id: 'x-fragrance-world-sedley-1983-line', name: 'Sedley', house: 'Fragrance World', place: 3, when: { cue: 'Fragrance' } },
+      { id: B2.id, name: B2.name, house: 'Bujairami', place: 2, when: { cue: 'Bujairami' } },
+      { id: 132262, name: 'Valer', house: 'Armaf', place: 1, when: { cue: 'Armaf' } },
     ],
-    rest: { ids: REST, when: { cue: 'which', offset: 6 } },
+    rest: { ids: REST, when: { cue: 'which', offset: 6 }, h: 60, gap: 10 },
     lines: [
-      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Lattafa" }, { t: "Maahir Legacy.", big: true, hl: HL.twist, cue: "Maahir", br: true }], size: 170 },
+      { segs: [{ t: 'Closest to', cue: 'closest' }, { t: 'the original.', big: true, hl: HL.twist, cue: 'original', br: true }], size: 160 },
+      { segs: [{ t: 'Number one:', cue: 'Armaf' }, { t: 'Valer.', big: true, hl: HL.twist, cue: 'Valer', br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-sedley-like.jpg', dupes: 'screens/tw-sedley-ui-like.png', scrollTo: 1625, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -93,5 +98,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: 'Maahir Legacy, every time.', lines: ctaLines() },
+  cta: { ...ctaCues, text: 'Valer, every time.', lines: ctaLines() },
 })

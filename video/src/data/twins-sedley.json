@@ -10,13 +10,15 @@
   "votes": 6332
  },
  "gender_rank": 99,
- "twins": 9,
- "twin_houses": 8,
- "twin_countries": 3,
+ "twins": 24,
+ "twin_houses": 22,
+ "twin_countries": 5,
  "by_country": {
-  "UAE": 5,
-  "USA": 1,
-  "Germany": 1
+  "UAE": 6,
+  "USA": 5,
+  "Germany": 1,
+  "Australia": 1,
+  "Brazil": 1
  },
  "first_twin_year": 2019,
  "per_year": {
@@ -192,12 +194,155 @@
    "year": null,
    "votes": 0,
    "confidence": "confirmed"
+  },
+  {
+   "id": "x-bujairami-loco",
+   "name": "Loco",
+   "brand": "Bujairami",
+   "country": "UAE",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-barrett-fragrances-stallion",
+   "name": "Stallion",
+   "brand": "Barrett Fragrances",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-yom-layl-sahil",
+   "name": "Sahil",
+   "brand": "Yom & Layl",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-maison-appalachia-mendota",
+   "name": "Mendota",
+   "brand": "Maison Appalachia",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-hkperfumes-mojito",
+   "name": "Mojito",
+   "brand": "hkPerfumes",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-the-dupe-spot-384",
+   "name": "#384",
+   "brand": "The Dupe Spot",
+   "country": "Australia",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-lucianno-dominion-titan",
+   "name": "Dominion Titan",
+   "brand": "Lucianno",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-al-maham-leedys",
+   "name": "Leedy's",
+   "brand": "Al Maham",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-scentedelic-enlightened-mist",
+   "name": "Enlightened Mist",
+   "brand": "Scentedelic",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": 94990,
+   "name": "Blue Stallion",
+   "brand": "Alexandria Fragrances",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-la-ree-meadow-creek",
+   "name": "Meadow Creek",
+   "brand": "La Ree",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-monac-attar-sidley",
+   "name": "Sidley",
+   "brand": "Monac Attar",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-maknz-sedly",
+   "name": "Sedly",
+   "brand": "MAKNZ",
+   "country": "USA",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-brian-peterson-cxlvi",
+   "name": "CXLVI",
+   "brand": "Brian Peterson",
+   "country": "Brazil",
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
+  },
+  {
+   "id": "x-velore-tormenta",
+   "name": "Tormenta",
+   "brand": "Velore",
+   "country": null,
+   "year": null,
+   "votes": 0,
+   "confidence": "confirmed"
   }
  ],
  "curated": true,
  "top3": [
-  82727,
   132262,
-  114244
+  "x-bujairami-loco",
+  "x-fragrance-world-sedley-1983-line"
+ ],
+ "hidden": [
+  "x-brian-peterson-cxlvi",
+  "x-la-ree-meadow-creek",
+  "x-maknz-sedly",
+  "x-monac-attar-sidley",
+  "x-scentedelic-enlightened-mist",
+  "x-velore-tormenta"
  ]
 }
