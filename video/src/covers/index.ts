@@ -359,7 +359,7 @@ export const COVERS: Record<string, CoverProps> = {
     hero: { kind: 'bottle', id: 10145, h: 820, floor: 1630 },
   },
   'frag-epic-woman': {
-    kicker: 'Amouage’s green bottle', headline: 'It began with\nan *opera*', disc: { y: 1220, r: 420 },
+    kicker: 'Amouage Epic Woman', headline: 'It began with\nan *opera*', disc: { y: 1220, r: 420 },
     hero: { kind: 'bottle', id: 6538, h: 820, floor: 1630 },
   },
   'frag-dans-la-peau': {

@@ -15,7 +15,7 @@ export const beats = fragBeats({
   // beat: name
   name: { plinth: 'Amouage', dust: { cue: 'Epic' },
     lines: [
-      { segs: [{ t: 'Epic.', big: true, hl: HL.green, cue: 'Epic' }], size: 170 },
+      { segs: [{ t: 'Epic Woman.', big: true, hl: HL.green, cue: 'Epic' }], size: 170 },
       { segs: [{ t: 'It started with', cue: 'started' }, { t: 'an opera.', big: true, hl: HL.rose, cue: 'opera', br: true }], size: 150 },
     ] },
   peaks: [
@@ -25,10 +25,10 @@ export const beats = fragBeats({
         { src: I('aic-tang-camel-and-rider'), when: { at: 0 }, focus: ['50% 50%', '50% 45%'], zoom: [1.05, 1.15] },
         { src: I('note-tea-fimgs106'), when: { cue: 'tea' }, focus: ['50% 50%', '50% 50%'], zoom: [1.05, 1.15] },
       ],
-      pills: [{ text: 'Arab + Chinese trade', when: { cue: 'Arab' } }],
+      pills: [{ text: 'with Epic Man, its pair', when: { cue: 'pair' } }],
       lines: [
-        { segs: [{ t: 'A tribute to', cue: 'tribute' }, { t: 'the Silk Road.', big: true, hl: HL.amber, cue: 'Silk', br: true }], size: 150 },
-        { segs: [{ t: 'Chinese', cue: 'Chinese', nth: 2 }, { t: 'tea.', big: true, hl: HL.green, cue: 'tea', br: true }], size: 160 },
+        { segs: [{ t: 'The treasures of', cue: 'treasures' }, { t: 'the Silk Road.', big: true, hl: HL.amber, cue: 'Silk', br: true }], size: 150 },
+        { segs: [{ t: 'At its heart:', cue: 'keeps' }, { t: 'Chinese tea.', big: true, hl: HL.green, cue: 'Chinese', br: true }], size: 160 },
       ] },
     // beat: jade
     { id: 'jade', framed: true,
@@ -42,7 +42,7 @@ export const beats = fragBeats({
     // beat: strength
     { id: 'strength', framed: true,
       shots: [{ src: I('amouage-epic56'), when: { at: 0 }, focus: ['50% 50%', '50% 45%'], zoom: [1.6, 2.0] }],
-      pills: [{ text: 'Epic 56', when: { cue: 'called' } }],
+      pills: [{ text: 'Epic 56 Woman', when: { cue: 'called' } }],
       lines: [
         { segs: [{ t: '56%', big: true, hl: HL.num, cue: 'fifty' }, { t: 'perfume oil.', cue: 'perfume', br: true }], size: 170 },
       ] },
@@ -61,7 +61,7 @@ export const beats = fragBeats({
   twins: {
     picks: [
       { id: 'x-dua-mrs-sultans-elixir', house: 'Dua', when: { cue: 'Dua' } },
-      { id: 'x-dua-mrs-sultans-elixir-56', house: 'Dua · for Epic 56', when: { cue: 'second' } },
+      { id: 'x-dua-mrs-sultans-elixir-56', house: 'Dua · for Epic 56 Woman', when: { cue: 'second' } },
     ],
     lines: [
       { segs: [{ t: 'Dua made', cue: 'Dua' }, { t: 'two versions.', big: true, hl: HL.twist, cue: 'second', br: true }], size: 150 },
