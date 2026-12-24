@@ -8,7 +8,7 @@ import { script } from './script'
 
 const C = (f: string) => `clips/twins-limmensite/${f}.mp4`
 const I = (f: string) => `img/twins-limmensite/${f}.jpg`
-const PODIUM: (number | string)[] = [83666, 139834, 87044]
+const PODIUM: (number | string)[] = [87044, 83666, 139834]
 
 export const beats = twinsBeats({
   data: data as TwinsData,
@@ -69,13 +69,13 @@ export const beats = twinsBeats({
   // beat: favs
   favs: { picks: [
       { id: 87044, name: "Immense", house: 'ALT.', place: 3, when: { cue: "ALT" } },
-      { id: 139834, name: "Next Level", house: 'Bujairami', place: 2, when: { cue: "Bujairami" } },
-      { id: 83666, name: "Jean Lowe Immortal", house: 'Maison Alhambra', place: 1, when: { cue: "Maison" } },
+      { id: 83666, name: "Jean Lowe Immortal", house: 'Maison Alhambra', place: 2, when: { cue: "Maison" } },
+      { id: 139834, name: "Next Level", house: 'Bujairami', place: 1, when: { cue: "Bujairami" } },
     ],
     rest: { ids: (data as TwinsData).twin_list.map((t) => t.id).filter((id) => !PODIUM.includes(id)), when: { cue: 'which', offset: 6 }, h: 66, gap: 18 },
     lines: [
-      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Maison" }, { t: "Jean Lowe Immortal.", big: true, hl: HL.twist, cue: "Jean", br: true }], size: 140 },
+      { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Bujairami" }, { t: "Next Level.", big: true, hl: HL.twist, cue: "Next", br: true }], size: 160 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-im-like.jpg', dupes: 'screens/tw-im-ui-like.png', scrollTo: 1438, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -84,5 +84,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: 'Jean Lowe Immortal, easily.', lines: ctaLines() },
+  cta: { ...ctaCues, text: 'Next Level, easily.', lines: ctaLines() },
 })

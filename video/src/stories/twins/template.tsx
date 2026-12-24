@@ -446,8 +446,10 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
           return (
             <div key={'b' + i}>
               {d.visible && <Bottle id={pk.id} x={x} floor={top + 2} h={h} lift={d.lift} scaleY={d.scaleY} reflection={0} />}
-              <div style={{ position: 'absolute', left: x - LW / 2, width: LW, top: top + 110, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>
-                <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: FOUR ? (pk.name.length > 12 ? 28 : 34) : pk.name.length > 12 ? 34 : 40, letterSpacing: '-0.02em', color: sand[900], lineHeight: 1.05 }}>{pk.name}</div>
+              {/* the label stays inside its plinth (owner, 2026-12-24: "Jean Lowe Immortal" ran wider than its block): long
+                  names wrap onto balanced lines at the plinth's width */}
+              <div style={{ position: 'absolute', left: x - (pk.place === 1 ? PW + 30 : PW) / 2 + 10, width: (pk.place === 1 ? PW + 30 : PW) - 20, top: top + 110, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>
+                <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: FOUR ? (pk.name.length > 12 ? 28 : 34) : pk.name.length > 12 ? 34 : 40, letterSpacing: '-0.02em', color: sand[900], lineHeight: 1.05, whiteSpace: 'normal', textWrap: 'balance', overflowWrap: 'anywhere' }}>{pk.name}</div>
                 <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 26, color: sand[600], marginTop: 6 }}>{pk.house}</div>
                 <div style={{ display: 'inline-block', marginTop: 14, padding: '8px 18px', borderRadius: 999, background: pk.place === 1 ? ember[500] : '#fff', color: pk.place === 1 ? '#fff' : sand[900],
                   boxShadow: '0 16px 28px -18px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 28, fontVariantNumeric: 'tabular-nums',
