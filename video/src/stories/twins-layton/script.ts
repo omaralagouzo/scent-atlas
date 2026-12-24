@@ -12,7 +12,8 @@ export const script: Record<string, string> = {
   dandy: "[curious, fast-paced] The house says it was inspired by eighteenth-century gentlemen of taste, the spirit that later defined the French dandy.",
   origin: "[warm, fast-paced] It launched in twenty sixteen, by Hamid Merati-Kashani: crisp apple, then lavender.",
   rank: "[intrigued, fast-paced] Not bad for a house born in two thousand and nine: Layton is now the eighth most rated unisex perfume in our catalogue.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Khadlaj's Azure Velvet. Number two: Orientica's Royal Blue. And number one, the closest: Assaf's King Enable.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Khadlaj's Azure Velvet. Number two: Orientica's Royal Blue. And number one: Assaf's King Enable.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

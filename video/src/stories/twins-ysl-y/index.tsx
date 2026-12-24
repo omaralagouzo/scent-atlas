@@ -77,8 +77,8 @@ export const beats = twinsBeats({
       { id: 70465, name: 'Fakhar Black', house: 'Lattafa', place: 1, when: { cue: 'Fakhar' } },
     ],
     lines: [
-      { segs: [{ t: 'The twins people', cue: 'which' }, { t: 'reach for most.', big: true, hl: HL.twist, cue: 'reach', br: true }], size: 130 },
-      { segs: [{ t: 'All three under', cue: 'under' }, { t: '$40.', big: true, hl: HL.num, cue: 'forty' }], size: 140 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Lattafa" }, { t: "Fakhar Black.", big: true, hl: HL.twist, cue: "Fakhar", br: true }], size: 160 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-yy-perfume.jpg', dupes: 'screens/tw-yy-ui-dupes.png', scrollTo: 4250, all: { cue: 'all' }, card: { cue: 'ranked' }, lines: appLines('Y', 14) },

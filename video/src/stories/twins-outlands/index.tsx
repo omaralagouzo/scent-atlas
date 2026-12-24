@@ -67,8 +67,8 @@ export const beats = twinsBeats({
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: 'Number three:', cue: 'Bujairami' }, { t: 'Bujairami.', big: true, hl: HL.twist, cue: 'Bujairami', br: true }], size: 170 },
-      { segs: [{ t: 'Number one:', cue: 'Rayhaan' }, { t: '$40 vs ~$500.', big: true, hl: HL.num, cue: 'against', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Rayhaan" }, { t: "Terra.", big: true, hl: HL.twist, cue: "Terra", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-out-like.jpg', dupes: 'screens/tw-out-ui-like.png', scrollTo: 1869, all: { cue: 'see' }, card: { cue: 'ranked' },

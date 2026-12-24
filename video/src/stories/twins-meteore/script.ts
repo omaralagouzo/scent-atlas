@@ -20,7 +20,8 @@ export const script: Record<string, string> = {
   sixth: "[curious, fast-paced] It came out in twenty twenty, as bottle number six of Louis Vuitton's men's line.",
   origin: '[intrigued, fast-paced] Jacques Cavallier built it on mandarin, set against three peppers: black, pink and Sichuan.',
   world: '[curious, fast-paced] Its ingredients come from four continents. And they say even its vetiver is distilled to take the smoke out.',
-  favs: "[excited, fast-paced] Five years later, TikTok found its twins. Number three: Velixir's own version. Number two: Mirabilia, by Maison des Parfums. And number one, with a video near two million views: Khadlaj's Shiyaaka Snow.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] Five years later, TikTok found its twins. So which do people reach for most? Number three: Velixir's version. Number two: Mirabilia, by Maison des Parfums. And number one: Khadlaj's Shiyaaka Snow.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

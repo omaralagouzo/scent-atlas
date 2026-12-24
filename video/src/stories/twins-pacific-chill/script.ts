@@ -21,7 +21,8 @@ export const script: Record<string, string> = {
   origin: '[curious, fast-paced] Jacques Cavallier made it in twenty twenty three: blackcurrant, mint and orange, over carrot seed and basil.',
   smoothie: "[intrigued, fast-paced] His own words? The fragrance equivalent of an Erewhon smoothie.",
   painting: "[curious, fast-paced] And that blue-to-green glass? It comes from Alex Israel's painting of his favourite hike, where the green hills meet the sea.",
-  favs: "[excited, fast-paced] So which twins get closest? Number three: Rayhaan's Pacific Aura. Number two: Afnan's Rare Reef. And number one, with a review past a million views: Maison Alhambra's Jean Lowe Vibe.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Rayhaan's Pacific Aura. Number two: Afnan's Rare Reef. And number one: Maison Alhambra's Jean Lowe Vibe.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

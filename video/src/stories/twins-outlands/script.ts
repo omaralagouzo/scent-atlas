@@ -14,7 +14,8 @@ export const script: Record<string, string> = {
   barrels: "[curious, fast-paced] For six months, its oil rests with Australian sandalwood chips, while the alcohol ages in French oak barrels.",
   origin: "[warm, fast-paced] Cécile Zarokian built it on patchouli and amber, with a bright, spicy opening.",
   soldout: "[intrigued, fast-paced] And its perfumer says that when it launched, it sold out online in forty eight hours.",
-  favs: "[excited, fast-paced] Number three: Bujairami's Boss Life, about forty dollars. Number two: Arabiyat Prestige's Ramad Oriental, about forty five euros. And number one: Rayhaan's Terra, about forty dollars, against nearly five hundred.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Bujairami's Boss Life. Number two: Arabiyat Prestige's Ramad Oriental. And number one: Rayhaan's Terra.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

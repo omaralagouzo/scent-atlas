@@ -12,7 +12,8 @@ export const script: Record<string, string> = {
   rated: "[curious, fast-paced] Over twelve thousand ratings: it's Azzaro's most rated perfume, ahead of even its nineteen ninety six classic, Chrome.",
   origin: "[warm, fast-paced] It came out in twenty twenty one, with just three notes: hot cardamom, sticky toffee, and amberwood.",
   barrel: "[intrigued, fast-paced] Azzaro calls it the barrel bottle, the icon of the whole Wanted line.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Lattafa's Ansaam Silver. Number two: Rayhaan's Wolf. And number one, the most reached for: Lattafa's Asad Bourbon.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Lattafa's Ansaam Silver. Number two: Rayhaan's Wolf. And number one: Lattafa's Asad Bourbon.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

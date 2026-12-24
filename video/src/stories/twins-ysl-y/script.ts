@@ -22,7 +22,8 @@ export const script: Record<string, string> = {
   letter: '[intrigued, fast-paced] In twenty seventeen, they brought the letter back, for men. Y is Yves. Y is the question. Y is you.',
   origin: '[curious, fast-paced] A year later, Dominique Ropion made it deeper. Apple and ginger on top, warm amberwood underneath.',
   face: '[intrigued, fast-paced] With Lenny Kravitz as its face, it became the fifth most-rated men\'s perfume in our whole catalogue.',
-  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Maison Alhambra's Yeah! Number two: Armaf Odyssey Mega. And number one: Lattafa Fakhar Black. All three under forty dollars.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Maison Alhambra's Yeah! Number two: Armaf Odyssey Mega. And number one: Lattafa Fakhar Black.",
   app: '[warm, fast-paced] Open Y in Scent Atlas, and see all fourteen, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

@@ -17,7 +17,8 @@ export const script: Record<string, string> = {
   label: "[curious, fast-paced] Look at the label: every bottle they make prints its perfumer's name. And the founder says this one is half their sales.",
   origin: "[warm, fast-paced] Quentin Bisch made it in twenty twenty: crushed Thai basil, over Akigalawood, a peppery patchouli wood.",
   wood: "[intrigued, fast-paced] And that wood grows on no tree. Givaudan makes Akigalawood from leftover patchouli oil, using enzymes.",
-  favs: "[excited, fast-paced] So which twins do people reach for most? By ratings, number three: Arabiyat Prestige's Bois Blanc. Number two: Alezz Oud's Hersh Lahab. And number one, the most rated: Assaf's Attacks, about seventy five dollars, against around a hundred and thirty.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] So which twins do people reach for most, by ratings? Number three: Arabiyat Prestige's Bois Blanc. Number two: Alezz Ood's Hersh Lahab. And number one: Assaf's Attacks.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

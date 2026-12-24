@@ -65,7 +65,6 @@ export const beats = twinsBeats({
     lines: [
       { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
       { segs: [{ t: "Number one:", cue: "Mykonos" }, { t: "Imperium.", big: true, hl: HL.twist, cue: "Imperium", br: true }], size: 160 },
-      { segs: [{ t: "~$60 vs ~$490.", big: true, hl: HL.num, cue: "against" }], size: 150 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-viw-like.jpg', dupes: 'screens/tw-viw-ui-like.png', scrollTo: 1479, all: { cue: 'see' }, card: { cue: 'ranked' },

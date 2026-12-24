@@ -76,8 +76,8 @@ export const beats = twinsBeats({
     ],
     rest: { ids: (data as TwinsData).twin_list.map((t) => t.id).filter((id) => !PODIUM.includes(id)), when: { cue: 'TikTok' }, h: 66, gap: 18 },
     lines: [
-      { segs: [{ t: 'TikTok found', cue: 'TikTok' }, { t: 'its twins.', big: true, hl: HL.twist, cue: 'twins', br: true }], size: 150 },
-      { segs: [{ t: 'Number one: a video near', cue: 'video' }, { t: '2M views.', big: true, hl: HL.num, cue: 'million', br: true }], size: 150 },
+      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Khadlaj" }, { t: "Shiyaaka Snow.", big: true, hl: HL.twist, cue: "Shiyaaka", br: true }], size: 150 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-met-like.jpg', dupes: 'screens/tw-met-ui-like.png', scrollTo: 1577, all: { cue: 'see' }, card: { cue: 'ranked' },

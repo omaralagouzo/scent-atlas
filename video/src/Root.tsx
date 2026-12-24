@@ -137,6 +137,34 @@ import { hookVariants as millionHooks } from './stories/million-hooks'
 import { hookVariants as tobaccoHooks } from './stories/tobacco-hooks'
 import { hookVariants as dhiHooks } from './stories/dhi-hooks'
 import { hookVariants as absavHooks } from './stories/absav-hooks'
+import { hookVariants as twinsTheMostWantedHooks } from './stories/twins-the-most-wanted-hooks'
+import { hookVariants as twinsMyslfLabsoluHooks } from './stories/twins-myslf-labsolu-hooks'
+import { hookVariants as twinsMojaveGhostAbsoluHooks } from './stories/twins-mojave-ghost-absolu-hooks'
+import { hookVariants as twinsSuperleggeraHooks } from './stories/twins-superleggera-hooks'
+import { hookVariants as twinsLeMaleLeParfumHooks } from './stories/twins-le-male-le-parfum-hooks'
+import { hookVariants as twinsVibratoHooks } from './stories/twins-vibrato-hooks'
+import { hookVariants as twinsAngelsShareOnTheRocksHooks } from './stories/twins-angels-share-on-the-rocks-hooks'
+import { hookVariants as twinsOudMaracujaHooks } from './stories/twins-oud-maracuja-hooks'
+import { hookVariants as twinsBabycatHooks } from './stories/twins-babycat-hooks'
+import { hookVariants as twinsVirginIslandWaterHooks } from './stories/twins-virgin-island-water-hooks'
+import { hookVariants as twinsNaxosHooks } from './stories/twins-naxos-hooks'
+import { hookVariants as twinsBoisImperialHooks } from './stories/twins-bois-imperial-hooks'
+import { hookVariants as twinsDecisionHooks } from './stories/twins-decision-hooks'
+import { hookVariants as twinsOutlandsHooks } from './stories/twins-outlands-hooks'
+import { hookVariants as twinsBalDafriqueHooks } from './stories/twins-bal-dafrique-hooks'
+import { hookVariants as twinsCaliforniaDreamHooks } from './stories/twins-california-dream-hooks'
+import { hookVariants as twinsMeteoreHooks } from './stories/twins-meteore-hooks'
+import { hookVariants as twinsPacificChillHooks } from './stories/twins-pacific-chill-hooks'
+import { hookVariants as twinsYslYHooks } from './stories/twins-ysl-y-hooks'
+import { hookVariants as twinsTygarHooks } from './stories/twins-tygar-hooks'
+import { hookVariants as twinsLeMaleElixirHooks } from './stories/twins-le-male-elixir-hooks'
+import { hookVariants as twinsLaytonHooks } from './stories/twins-layton-hooks'
+import { hookVariants as twinsInvictusHooks } from './stories/twins-invictus-hooks'
+import { hookVariants as twinsBleuDeChanelHooks } from './stories/twins-bleu-de-chanel-hooks'
+import { hookVariants as twinsUltraMaleHooks } from './stories/twins-ultra-male-hooks'
+import { hookVariants as twinsSauvageHooks } from './stories/twins-sauvage-hooks'
+import { hookVariants as twinsGoodGirlHooks } from './stories/twins-good-girl-hooks'
+import { hookVariants as twinsAngelsShareHooks } from './stories/twins-angels-share-hooks'
 import { hookVariants as sedleyHooks } from './stories/sedley-hooks'
 import { hookVariants as ahsHooks } from './stories/ahs-hooks'
 import { hookVariants as ombreHooks } from './stories/ombre-hooks'
@@ -327,6 +355,34 @@ export function Root() {
       {Object.entries(tobaccoHooks).map(([k, b]) => storyComposition(`tobacco-hook-${k}`, b))}
       {Object.entries(dhiHooks).map(([k, b]) => storyComposition(`dhi-hook-${k}`, b))}
       {Object.entries(absavHooks).map(([k, b]) => storyComposition(`absav-hook-${k}`, b))}
+      {Object.entries(twinsTheMostWantedHooks).map(([k, b]) => storyComposition(`twins-the-most-wanted-hook-${k}`, b))}
+      {Object.entries(twinsMyslfLabsoluHooks).map(([k, b]) => storyComposition(`twins-myslf-labsolu-hook-${k}`, b))}
+      {Object.entries(twinsMojaveGhostAbsoluHooks).map(([k, b]) => storyComposition(`twins-mojave-ghost-absolu-hook-${k}`, b))}
+      {Object.entries(twinsSuperleggeraHooks).map(([k, b]) => storyComposition(`twins-superleggera-hook-${k}`, b))}
+      {Object.entries(twinsLeMaleLeParfumHooks).map(([k, b]) => storyComposition(`twins-le-male-le-parfum-hook-${k}`, b))}
+      {Object.entries(twinsVibratoHooks).map(([k, b]) => storyComposition(`twins-vibrato-hook-${k}`, b))}
+      {Object.entries(twinsAngelsShareOnTheRocksHooks).map(([k, b]) => storyComposition(`twins-angels-share-on-the-rocks-hook-${k}`, b))}
+      {Object.entries(twinsOudMaracujaHooks).map(([k, b]) => storyComposition(`twins-oud-maracuja-hook-${k}`, b))}
+      {Object.entries(twinsBabycatHooks).map(([k, b]) => storyComposition(`twins-babycat-hook-${k}`, b))}
+      {Object.entries(twinsVirginIslandWaterHooks).map(([k, b]) => storyComposition(`twins-virgin-island-water-hook-${k}`, b))}
+      {Object.entries(twinsNaxosHooks).map(([k, b]) => storyComposition(`twins-naxos-hook-${k}`, b))}
+      {Object.entries(twinsBoisImperialHooks).map(([k, b]) => storyComposition(`twins-bois-imperial-hook-${k}`, b))}
+      {Object.entries(twinsDecisionHooks).map(([k, b]) => storyComposition(`twins-decision-hook-${k}`, b))}
+      {Object.entries(twinsOutlandsHooks).map(([k, b]) => storyComposition(`twins-outlands-hook-${k}`, b))}
+      {Object.entries(twinsBalDafriqueHooks).map(([k, b]) => storyComposition(`twins-bal-dafrique-hook-${k}`, b))}
+      {Object.entries(twinsCaliforniaDreamHooks).map(([k, b]) => storyComposition(`twins-california-dream-hook-${k}`, b))}
+      {Object.entries(twinsMeteoreHooks).map(([k, b]) => storyComposition(`twins-meteore-hook-${k}`, b))}
+      {Object.entries(twinsPacificChillHooks).map(([k, b]) => storyComposition(`twins-pacific-chill-hook-${k}`, b))}
+      {Object.entries(twinsYslYHooks).map(([k, b]) => storyComposition(`twins-ysl-y-hook-${k}`, b))}
+      {Object.entries(twinsTygarHooks).map(([k, b]) => storyComposition(`twins-tygar-hook-${k}`, b))}
+      {Object.entries(twinsLeMaleElixirHooks).map(([k, b]) => storyComposition(`twins-le-male-elixir-hook-${k}`, b))}
+      {Object.entries(twinsLaytonHooks).map(([k, b]) => storyComposition(`twins-layton-hook-${k}`, b))}
+      {Object.entries(twinsInvictusHooks).map(([k, b]) => storyComposition(`twins-invictus-hook-${k}`, b))}
+      {Object.entries(twinsBleuDeChanelHooks).map(([k, b]) => storyComposition(`twins-bleu-de-chanel-hook-${k}`, b))}
+      {Object.entries(twinsUltraMaleHooks).map(([k, b]) => storyComposition(`twins-ultra-male-hook-${k}`, b))}
+      {Object.entries(twinsSauvageHooks).map(([k, b]) => storyComposition(`twins-sauvage-hook-${k}`, b))}
+      {Object.entries(twinsGoodGirlHooks).map(([k, b]) => storyComposition(`twins-good-girl-hook-${k}`, b))}
+      {Object.entries(twinsAngelsShareHooks).map(([k, b]) => storyComposition(`twins-angels-share-hook-${k}`, b))}
       {Object.entries(sedleyHooks).map(([k, b]) => storyComposition(`sedley-hook-${k}`, b))}
       {Object.entries(ahsHooks).map(([k, b]) => storyComposition(`ahs-hook-${k}`, b))}
       {Object.entries(ombreHooks).filter(([k]) => ['a', 'b', 'c', 'd'].includes(k)).map(([k, b]) => storyComposition(`ombre-hook-${k}`, b))}

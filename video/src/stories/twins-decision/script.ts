@@ -20,7 +20,8 @@ export const script: Record<string, string> = {
   summit: "[curious, fast-paced] Amouage's creative director hiked up Jebel Shams, Oman's highest mountain, and found juniper trees twisted like sculptures.",
   origin: "[warm, fast-paced] Quentin Bisch turned them into juniper berry and frankincense, over cedar and vanilla.",
   lightning: "[intrigued, fast-paced] Up there, lightning splits the junipers open. Many survive and keep growing. So he named it Decision.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Iven's Peace. Number two: Maison Asrar's Ameer, about fifty dollars. And number one, the closest: Rayhaan's Vantage, about forty dollars, against nearly four hundred.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Iven's Peace. Number two: Maison Asrar's Ameer. And number one: Rayhaan's Vantage.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

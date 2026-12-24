@@ -12,7 +12,8 @@ export const script: Record<string, string> = {
   sail: "[curious, fast-paced] It began on a boat: a sailing trip through the Virgin Islands, with the sea air full of lime and coconut.",
   origin: "[warm, fast-paced] Olivier Creed and his son Erwin made it in two thousand seven: zesty lime, over creamy coconut.",
   flask: "[intrigued, fast-paced] And the bottle? Creed shaped it like a classic hip flask, and made it blue, for the Caribbean sea.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bujairami's Ibiza. Number two: Rayhaan's Aquatica. And number one, the closest: Mykonos' Imperium, about sixty dollars, against nearly five hundred.",
+  // trials (owner, 2026-12-24): the countdown says once what it ranks, then the places; no stats, prices or asides.
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bujairami's Ibiza. Number two: Rayhaan's Aquatica. And number one: Mykonos' Imperium.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }
