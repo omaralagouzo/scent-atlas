@@ -21,5 +21,47 @@
   "extra": {
     "notes": "The Louis Vuitton line request (2026-12-13). Deep pass: 34 twins found, 28 shown from 28 houses in 8 countries (Spain, USA, Australia, UAE, UK, Mexico, Indonesia, Germany). Left out: three with no photo, two with no usable bottle photo, and Dua's second twin (a myth name). Velixir's twin has a myth name: said and shown as 'Velixir's version', label blurred. 2020, the fourth LV Cologne Perfume, Jacques Cavallier Belletrud. Cavallier: 'California and Los Angeles are my second home. I love the sunset in Malibu' (Men's Folio). Alex Israel's sunset-gradient packaging: 'for the first time, that collaborative spirit has been extended into the realm of fragrance' (W Magazine, 2020). Clips: LV's 2026 Alex Israel road-trip film (@louisvuitton). Podium = research top 3: Velixir's version (a 246K-view head-to-head TikTok), Volaré Moroccan Dream (~$45 vs $265-$295), Bujairami Ocean Eyes (TikTok 'dupe wars'). The 658K-view 'one of the worst' TikTok is not used. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v3 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked. Caption (2026-12-19, owner): 'closest to the original' ranking wording and twin price comparisons removed after two TikTok For You restrictions; the video is unchanged."
   },
-  "notes": "v1 (2026-12-14). Peaks: LV's own film (the bottle on a car hood through LA at sunset), Cavallier's Malibu sunset (mandarin, pear), Alex Israel's sunset box (LV's artists in perfume, a first). Podium Velixir's version, Moroccan Dream, Ocean Eyes; the other 25 tiny above it."
+  "notes": "v1 (2026-12-14). Peaks: LV's own film (the bottle on a car hood through LA at sunset), Cavallier's Malibu sunset (mandarin, pear), Alex Israel's sunset box (LV's artists in perfume, a first). Podium Velixir's version, Moroccan Dream, Ocean Eyes; the other 25 tiny above it.",
+  "trials": [
+    {
+      "id": "twins-california-dream-hook-a",
+      "label": "A",
+      "story": "twins-california-dream-hook-a",
+      "version": "v1",
+      "video": "out/twins-california-dream-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Louis Vuitton's California Dream. And those two? Just two of its twenty eight twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-california-dream-hook-b",
+      "label": "B",
+      "story": "twins-california-dream-hook-b",
+      "version": "v1",
+      "video": "out/twins-california-dream-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Louis Vuitton's California Dream has been copied twenty eight times, by twenty eight houses, in eight countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-california-dream-hook-c",
+      "label": "C",
+      "story": "twins-california-dream-hook-c",
+      "version": "v1",
+      "video": "out/twins-california-dream-hook-c-v1.mp4",
+      "hook": "Mandarin and pear. Twenty eight perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Louis Vuitton's California Dream. Twenty eight twins, from twenty eight houses, in eight countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-california-dream-hook-d",
+      "label": "D",
+      "story": "twins-california-dream-hook-d",
+      "version": "v1",
+      "video": "out/twins-california-dream-hook-d-v1.mp4",
+      "hook": "Twenty nine bottles. Twenty eight are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Louis Vuitton's California Dream. Every other bottle here is one of its twins, from twenty eight houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
