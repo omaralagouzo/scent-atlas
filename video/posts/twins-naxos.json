@@ -21,5 +21,47 @@
   "extra": {
     "notes": "Owner's request (2026-12-14). 15 confirmed twins, 15 houses, 5 countries: Rayhaan Italia, Nusuk Ateeq, Paris Corner Voux Elegante, French Avenue Fierte Luna, Maison Asrar Muharib, Arabiyat Prestige Ramad, Atralia Magma Ember Dusk, Volare Mexican Bronco, Nabeel Fulad Azm (UAE); Alexandria Fragrances 1981X (maker: inspired by Naxos), The Dua Brand Fortune (maker: Naxos dupe), Echo Perfumes Tobacco and Honey (USA); Laverne King Tobacco (Saudi Arabia); Nuancielo Mead (Brazil; counted, not shown: no bottle photo); Caline Mystic White (Germany). Likely, not counted: Reyane Tradition Insurrection II Wild, Maison Alhambra The Aurum Luxura, Mad Parfumeur Treasure, ~20 single-source small houses. Rejected: Lattafa Khamrah Qahwa (loose overlap), King of Kings Chapter II, 'Maison Alhambra Naxos' / 'Lattafa Naxos' (mislabels). Countdown = the twins people reach for most, by rating count in our catalogue (1,229 / 809 / 510). 1861 line: xerjoff.com. Sicily tribute: Xerjoff; Naxos in Sicily: Wikipedia (the name link isn't claimed). Perfumer undisclosed. Naxos $221 (US). Avoided: the box's Trinacria emblem and the two 'hands' campaign shots. v3 (2026-12-16): re-rendered after the bottle audit; 2 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v4 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked. Caption (2026-12-19, owner): 'closest to the original' ranking wording and twin price comparisons removed after two TikTok For You restrictions; the video is unchanged."
   },
-  "notes": "v2 (2026-12-14). Peaks: the 1861 line (Italy united, 150 years), honey over tobacco leaf, Sicily's own Naxos. Countdown by ratings: Voux Elegante, Ateeq, Italia; the other 11 tiny above it (Mead counted, not shown). v2: Mead off the opening wall (label photo, no bottle)."
+  "notes": "v2 (2026-12-14). Peaks: the 1861 line (Italy united, 150 years), honey over tobacco leaf, Sicily's own Naxos. Countdown by ratings: Voux Elegante, Ateeq, Italia; the other 11 tiny above it (Mead counted, not shown). v2: Mead off the opening wall (label photo, no bottle).",
+  "trials": [
+    {
+      "id": "twins-naxos-hook-a",
+      "label": "A",
+      "story": "twins-naxos-hook-a",
+      "version": "v1",
+      "video": "out/twins-naxos-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Naxos, by Xerjoff. And those two? Just two of its fifteen twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-naxos-hook-b",
+      "label": "B",
+      "story": "twins-naxos-hook-b",
+      "version": "v1",
+      "video": "out/twins-naxos-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Naxos, by Xerjoff, has been copied fifteen times, by fifteen houses, in five countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-naxos-hook-c",
+      "label": "C",
+      "story": "twins-naxos-hook-c",
+      "version": "v1",
+      "video": "out/twins-naxos-hook-c-v1.mp4",
+      "hook": "Honey and tobacco leaf. Fifteen perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Naxos, by Xerjoff. Fifteen twins, from fifteen houses, in five countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-naxos-hook-d",
+      "label": "D",
+      "story": "twins-naxos-hook-d",
+      "version": "v1",
+      "video": "out/twins-naxos-hook-d-v1.mp4",
+      "hook": "Sixteen bottles. Fifteen are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Naxos, by Xerjoff. Every other bottle here is one of its twins, from fifteen houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
