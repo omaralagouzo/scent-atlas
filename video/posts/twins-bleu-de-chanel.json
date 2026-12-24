@@ -18,5 +18,46 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": []
+  "trials": [
+    {
+      "id": "twins-bleu-de-chanel-hook-a",
+      "label": "A",
+      "story": "twins-bleu-de-chanel-hook-a",
+      "version": "v1",
+      "video": "out/twins-bleu-de-chanel-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Bleu de Chanel. And those two? Just two of its twenty seven twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-bleu-de-chanel-hook-b",
+      "label": "B",
+      "story": "twins-bleu-de-chanel-hook-b",
+      "version": "v1",
+      "video": "out/twins-bleu-de-chanel-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Bleu de Chanel has been copied twenty seven times, by eighteen houses, in nine countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-bleu-de-chanel-hook-c",
+      "label": "C",
+      "story": "twins-bleu-de-chanel-hook-c",
+      "version": "v1",
+      "video": "out/twins-bleu-de-chanel-hook-c-v1.mp4",
+      "hook": "Grapefruit and sandalwood. Twenty seven perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Bleu de Chanel. Twenty-seven twins, from eighteen houses, in nine countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-bleu-de-chanel-hook-d",
+      "label": "D",
+      "story": "twins-bleu-de-chanel-hook-d",
+      "version": "v1",
+      "video": "out/twins-bleu-de-chanel-hook-d-v1.mp4",
+      "hook": "Twenty eight bottles. Twenty seven are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Bleu de Chanel. Every other bottle here is one of its twins, from eighteen houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
