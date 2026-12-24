@@ -1,0 +1,941 @@
+[
+ {
+  "brand": "Maison Alhambra",
+  "name": "Opulence Leather",
+  "concentration": "EDP",
+  "gender": "men",
+  "release_date": null,
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Cardamom"
+   ],
+   "middle": [
+    "Leather",
+    "Jasmine Sambac"
+   ],
+   "base": [
+    "Amber",
+    "Moss",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "description": "A leather fragrance that opens with cardamom, centres on leather and jasmine sambac, and dries down to amber, moss and patchouli.",
+  "image_url": "https://www.intenseoud.com/cdn/shop/files/maison-alhambra-opulence-leather-eau-de-parfum-100ml-image-2.png?v=1793817877&width=3840",
+  "official_url": null,
+  "sources": [
+   {
+    "url": "https://www.intenseoud.com/collections/all-under-30/products/opulence-leather-edp-spray-100ml-3-4oz-by-maison-alhambra-long-lasting-spicy-floral-ambery-fragrance",
+    "title": "IntenseOud - Opulence Leather Eau de Parfum Spray 100ml by Maison Alhambra",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "concentration",
+     "gender",
+     "image"
+    ]
+   },
+   {
+    "url": "https://www.perfume.com/maison-alhambra/maison-alhambra-opulence-leather/men-cologne",
+    "title": "Perfume.com - Maison Alhambra Opulence Leather (search snippet; page 403 to fetch)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.walmart.com/ip/Maison-Alhambra-Men-s-Opulence-Leather-EDP-Spray-3-4-oz-Fragrances-6291108730041/1854824811",
+    "title": "Walmart - Maison Alhambra Men's Opulence Leather EDP Spray 3.4 oz (search snippet)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://www.target.com/p/maison-alhambra-opulence-leather-eau-de-parfum-for-men/-/A-1006856314",
+    "title": "Target - Maison Alhambra Opulence Leather Eau de Parfum for Men (search snippet)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://perfumeoriental.com/en/products/perfume-opulence-leather-maison-alhambra",
+    "title": "Perfume Oriental - Opulence Leather Maison Alhambra EDP for Men",
+    "kind": "retailer",
+    "supports": [
+     "gender",
+     "concentration",
+     "identity"
+    ]
+   },
+   {
+    "url": "https://www.cosmeticsonline.net.au/products/maison-alhambra-opulence-leather-eau-de-parfum-100ml",
+    "title": "Cosmetics Online AU - Opulence Leather EDP 100ml ('launched in 2022')",
+    "kind": "retailer",
+    "supports": [
+     "release_date",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://www.fragrancenet.com/cologne/maison-alhambra/maison-alhambra-opulence-leather/eau-de-parfum",
+    "title": "FragranceNet - Opulence Leather ('Introduced in 2021', search snippet)",
+    "kind": "retailer",
+    "supports": [
+     "release_date"
+    ]
+   }
+  ],
+  "comment": "Notes (Cardamom / Leather, Jasmine Sambac / Amber, Moss, Patchouli) agree across IntenseOud, Walmart, Target, Perfume.com and Fragrance Outlet. Outliers: Perfume Oriental lists leather, amber / floral notes, spices / woody, smoky notes, and MyPerfumeShop lists bergamot / jasmine, saffron, thyme / amber, vanilla, leather; both ignored. Formerly sold as 'Amber & Leather' (Perfume Oriental, Walmart). Retailers say it was inspired by Tom Ford Ombre Leather. Gender: most listings say men (Target, Walmart, Perfume Oriental, Superdrug 'for him'); IntenseOud says 'Unisex, Male', Perfume.com 'unisex leaning masculine', Cosmetics Online 'non-gendered'. Release year conflicts (FragranceNet 2021; Cosmetics Online and FragranceCart 2022), so it is left null. No perfumer is credited anywhere. No official page: maisonalhambra.com is behind a storefront password, lattafa.com returned 403. Fragrantica (all mirrors) and fragrancenet returned 403 or a Cloudflare challenge; Parfumo has no entry (404). Image: IntenseOud Shopify CDN, 1080x1080 JPEG (the width=3840 parameter still serves 1080), HTTP 200 image/jpeg. Checked by eye: the 'OPULENCE LEATHER' black bottle alone, cap on, no box, white studio background with a soft floor reflection.",
+  "status": "released",
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.7,
+   "concentration": 0.9
+  }
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Flowers W",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Ginger"
+   ],
+   "middle": [
+    "Amber"
+   ],
+   "base": [
+    "Sandalwood"
+   ],
+   "general": []
+  },
+  "family": null,
+  "description": "A unisex spicy-amber scent: fresh ginger over a warm amber heart and a creamy sandalwood base.",
+  "image_url": null,
+  "official_url": "https://sa.osmaperfumes.com/en/flowers-w/p1633651920",
+  "sources": [
+   {
+    "url": "https://sa.osmaperfumes.com/en/flowers-w/p1633651920",
+    "title": "OSMA official store (sa.osmaperfumes.com)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.6
+  },
+  "comment": "Notes, gender and size (75 ml) from the official product page. Concentration: the store just says 'perfume'; EDP as for Amalfi."
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Fruity D",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [
+   "Gaël Monteiro"
+  ],
+  "notes": {
+   "top": [
+    "Cherry"
+   ],
+   "middle": [
+    "Rose"
+   ],
+   "base": [
+    "Oud"
+   ],
+   "general": []
+  },
+  "family": null,
+  "description": "A unisex fruity rose: cherry opening, a rose heart and an oud base.",
+  "image_url": null,
+  "official_url": "https://sa.osmaperfumes.com/en/fruity-d/p1973625807",
+  "sources": [
+   {
+    "url": "https://sa.osmaperfumes.com/en/fruity-d/p1973625807",
+    "title": "OSMA official store (sa.osmaperfumes.com)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image",
+     "perfumers"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0.9,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.6
+  },
+  "comment": "Notes, gender, perfumer and size (75 ml) from the official product page. Bottle cut out of the official photo that also showed its tube box. Concentration: the store just says 'perfume'; EDP as for Amalfi."
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Osma M",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [
+   "Dalia Izem"
+  ],
+  "notes": {
+   "top": [
+    "Pineapple"
+   ],
+   "middle": [
+    "Coconut"
+   ],
+   "base": [
+    "Vanilla"
+   ],
+   "general": []
+  },
+  "family": null,
+  "description": "A bright, sweet unisex scent: pineapple, creamy coconut and warm vanilla.",
+  "image_url": null,
+  "official_url": "https://sa.osmaperfumes.com/en/osma-m-perfume-top-2025-scent-with-a-unique-signature/p1107067043",
+  "sources": [
+   {
+    "url": "https://sa.osmaperfumes.com/en/osma-m-perfume-top-2025-scent-with-a-unique-signature/p1107067043",
+    "title": "OSMA official store (sa.osmaperfumes.com)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image",
+     "perfumers"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0.9,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.6
+  },
+  "comment": "150 ml line (like Osma O and Osma A). Notes, gender and perfumer from the official product page; the page title calls it a 'top 2025 scent'. Not the same perfume as Aromatic M, which is already in the catalogue. Concentration: the store just says 'perfume'; EDP as for Amalfi."
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Osma Charming",
+  "concentration": "EDP",
+  "gender": null,
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Pear"
+   ],
+   "middle": [
+    "Orris"
+   ],
+   "base": [
+    "Vanilla",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "family": null,
+  "description": "A soft, elegant scent: radiant pear, an orris heart and a vanilla-patchouli base.",
+  "image_url": null,
+  "official_url": "https://sa.osmaperfumes.com/en/osma-charming-perfume-150ml/p1930020000",
+  "sources": [
+   {
+    "url": "https://sa.osmaperfumes.com/en/osma-charming-perfume-150ml/p1930020000",
+    "title": "OSMA official store (sa.osmaperfumes.com)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0,
+   "concentration": 0.6
+  },
+  "comment": "150 ml. Notes from the official page's fragrance story. The page gives no gender (customer reviews call it feminine); reviews date back to May 2025. Concentration: the store just says 'perfume'; EDP as for Amalfi."
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Sola",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [
+   "Carmita Magalhães"
+  ],
+  "notes": {
+   "top": [
+    "White Flowers"
+   ],
+   "middle": [
+    "Pineapple"
+   ],
+   "base": [
+    "Oud",
+    "Agarwood",
+    "Amber"
+   ],
+   "general": []
+  },
+  "family": null,
+  "description": "A warm golden unisex scent: white florals, a juicy pineapple heart and an oud, agarwood and amber base.",
+  "image_url": null,
+  "official_url": "https://sa.osmaperfumes.com/en/sola-perfume-75ml-original-osma-perfumes/p744687888",
+  "sources": [
+   {
+    "url": "https://sa.osmaperfumes.com/en/sola-perfume-75ml-original-osma-perfumes/p744687888",
+    "title": "OSMA official store (sa.osmaperfumes.com)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image",
+     "perfumers"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0.9,
+   "image": 0.95,
+   "gender": 0.9,
+   "concentration": 0.6
+  },
+  "comment": "Bloom collection, 75 ml. Notes, gender and perfumer from the official product page. Concentration: the store just says 'perfume'; EDP as for Amalfi."
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Baby Blue",
+  "concentration": "EDP",
+  "gender": null,
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": [
+    "Flowers",
+    "Vanilla",
+    "Musk"
+   ]
+  },
+  "family": null,
+  "description": "A gentle baby fragrance for little boys with flowers, vanilla and musk.",
+  "image_url": null,
+  "official_url": "https://sa.osmaperfumes.com/en/baby-blue-perfume-75-ml/p918568896",
+  "sources": [
+   {
+    "url": "https://sa.osmaperfumes.com/en/baby-blue-perfume-75-ml/p918568896",
+    "title": "OSMA official store (sa.osmaperfumes.com)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0,
+   "concentration": 0.6
+  },
+  "comment": "A baby fragrance ('For Baby Boys'), 75 ml, from the 'Baby Osma' range. Notes are the product page's summary line only. Gender left empty because the catalogue has no baby category; the owner may prefer to reject it. Concentration: the store just says 'perfume'; EDP as for Amalfi."
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Baby Pink",
+  "concentration": "EDP",
+  "gender": null,
+  "release_date": null,
+  "status": "released",
+  "perfumers": [],
+  "notes": {
+   "top": [],
+   "middle": [],
+   "base": [],
+   "general": [
+    "Rose",
+    "Fruits",
+    "Musk"
+   ]
+  },
+  "family": null,
+  "description": "A gentle baby fragrance for little girls with rose, fruits and musk.",
+  "image_url": null,
+  "official_url": "https://sa.osmaperfumes.com/en/baby-pink-perfume-75-ml/p1697791234",
+  "sources": [
+   {
+    "url": "https://sa.osmaperfumes.com/en/baby-pink-perfume-75-ml/p1697791234",
+    "title": "OSMA official store (sa.osmaperfumes.com)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0,
+   "concentration": 0.6
+  },
+  "comment": "A baby fragrance ('For Baby Girls'), 75 ml, from the 'Baby Osma' range. Notes are the product page's summary line only. Gender left empty because the catalogue has no baby category; the owner may prefer to reject it. Concentration: the store just says 'perfume'; EDP as for Amalfi."
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Osma Noir",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "status": "released",
+  "perfumers": [
+   "Philippe Courtier"
+  ],
+  "notes": {
+   "top": [
+    "Saffron"
+   ],
+   "middle": [
+    "Rosemary"
+   ],
+   "base": [
+    "Oud"
+   ],
+   "general": []
+  },
+  "family": null,
+  "description": "A calm, deep unisex scent: Indian saffron, rosemary and oud.",
+  "image_url": null,
+  "official_url": "https://sa.osmaperfumes.com/en/osma-noir-body-spray-100ml-original-osma-perfumes/p506517672",
+  "sources": [
+   {
+    "url": "https://sa.osmaperfumes.com/en/osma-noir-body-spray-100ml-original-osma-perfumes/p506517672",
+    "title": "OSMA official store (sa.osmaperfumes.com)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "image",
+     "perfumers"
+    ]
+   }
+  ],
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.9,
+   "perfumers": 0.9,
+   "image": 0,
+   "gender": 0.9,
+   "concentration": 0.6
+  },
+  "comment": "Winter perfume (100 ml), the companion of Osma Rouge (already in the catalogue). Its own perfume page has been removed from the store (it now sells in the Noir package and as a body spray); notes, gender and perfumer from the body-spray page, which describes the same scent. No bottle-only photo of the perfume was found. Concentration: the store just says 'perfume'; EDP as for Amalfi."
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Cotton C",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": "2025",
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Red Berries"
+   ],
+   "middle": [
+    "Turkish Rose"
+   ],
+   "base": [
+    "Sandalwood"
+   ],
+   "general": []
+  },
+  "description": "A soft unisex rose fragrance that opens on red berries, centres on Turkish rose and settles on sandalwood.",
+  "image_url": null,
+  "official_url": "https://mahally.com/ar/products/465941588/1828499897/",
+  "sources": [
+   {
+    "url": "https://mahally.com/ar/products/465941588/1828499897/",
+    "title": "OSMA store on Mahally - عطر كوتون سي / 75 مل (description image: 'كوتون سي - 75 مل - للجنسين'; opening توت أحمر, heart ورد تركي, base خشب الصندل)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.nahdionline.com/en-sa/osma-cotton-c-perfume-unisex-20-ml/pdp/103711091",
+    "title": "Nahdi - Osma Cotton C Eau de Parfum 20ml (structured notes: Red Berries / Turkish Rose / Sandalwood; prose mentions raspberry and oud)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://bottoud.com/products/osma-cotton-c-eau-de-parfum-75ml",
+    "title": "Bottoud - OSMA Cotton C Eau de Parfum 75ml (Raspberry / Turkish Rose / Oud and Sandalwood)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://www.parfumo.com/Perfumes/osma/cotton-c",
+    "title": "Parfumo - Cotton - C by Osma (2025, women and men)",
+    "kind": "aggregator",
+    "supports": [
+     "release_date",
+     "gender",
+     "notes"
+    ]
+   }
+  ],
+  "comment": "Official pyramid from OSMA's own storefront on Mahally (description image): top Red Berries, heart Turkish Rose, base Sandalwood (the story text calls it 'عود الصندل', i.e. sandalwood), marked unisex (للجنسين). Nahdi's structured list matches this. Bottoud and Nahdi's prose (and the store meta description you quoted) say raspberry and add oud in the base. Parfumo has a quite different, 'source-backed' pyramid: top Bulgarian Rose, Taif Rose, Turkish Rose; heart Assam Oud, Patchouli; base Bourbon Vanilla CO2, Mysore Sandalwood. It does not match the brand's own listing, so it is not used for the pyramid. Parfumo gives the year as 2025, the only year found. Perfume.com and FragranceX 'Osma Cotton C Parfum' pages list cotton or linen, lemon, lily, white musk and cedar. These look auto-generated, contradict the brand, and were ignored. No perfumer found. Not on Fragrantica in any search result. mahally.com is Salla's marketplace; this is OSMA's own storefront there (store username 'osmaperfumes', same product IDs as sa.osmaperfumes.com). Its product description is an image; notes were read from that image.",
+  "status": "released",
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0.6,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.7,
+   "concentration": 0.6
+  }
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Rosa",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Cotton Candy"
+   ],
+   "middle": [
+    "Musk"
+   ],
+   "base": [
+    "Vanilla",
+    "Tonka Bean"
+   ],
+   "general": []
+  },
+  "description": "A sweet gourmand musk that opens on a cotton-candy accord, softens into musk and rests on vanilla and tonka bean.",
+  "image_url": null,
+  "official_url": "https://mahally.com/ar/products/465941588/1338021362/",
+  "sources": [
+   {
+    "url": "https://mahally.com/ar/products/465941588/1338021362/",
+    "title": "OSMA store on Mahally - عطر روزا / 75 مل (description image: 'روزا - 75مل - للنساء'; notes الحلوى, المسك, حبوب التونكا, فانيليا; story: candy opening, musk heart, vanilla and tonka base)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://otorsharqiyah.com/collections/osma/products/rosa-osma-75-ml",
+    "title": "Otor Sharqiyah - Rosa OSMA 75 ml (Top Candy / Heart Musk / Base Tonka Bean, Vanilla; unisex; EDP)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "concentration",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://luxurious-fragrances.com/produit/rosa-osma/",
+    "title": "Luxurious Fragrances - Rosa d'Osma, eau de parfum mixte musquée vanillée 75 ml (declared notes musk and vanilla only; EAN 6287036287757)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "concentration",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://bottoud.com/products/osma-rosa-eau-de-parfum-75ml",
+    "title": "Bottoud - OSMA Rosa Eau de Parfum 75ml (Red Berries and Raspberry / Rose / White Musk and Vanilla; For Women)",
+    "kind": "retailer",
+    "supports": [
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://www.tiktok.com/@iamkeeeithm/video/7654554433270861064",
+    "title": "TikTok caption, posted 2026-06-23: trying 'Rosa, Verda, and Lila from OSMA' (no notes)",
+    "kind": "other",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "comment": "Official pyramid from OSMA's Mahally storefront description image: top Candy (الحلوى, drawn as cotton candy; the text says 'a sweetness like cotton candy'), heart Musk, base Vanilla and Tonka Bean. It says 'للنساء' (for women). Otor Sharqiyah gives the same pyramid but labels it unisex, and Luxurious Fragrances calls it mixte. Bottoud labels it For Women but gives red berries, raspberry / rose / white musk, vanilla, which looks mixed up with the older Rose P/Rose B. Do not confuse it with Nahdi's 'Osma Rose' 75 ml (https://www.nahdionline.com/en-sa/osma-rose-perfume-eau-de-parfum-unisex-75-ml/pdp/103934050). That listing gives Red Berries / Rose / White Musk and credits Margherita Carini, but its own text calls the scent 'Rose Bee' and its Arabic title is 'روز' (Rose), not 'روزا' (Rosa). No release year found; it was on sale by June 2026 (TikTok post). No perfumer found. Not on Parfumo (the osma/rosa page is empty) or Fragrantica. mahally.com is Salla's marketplace; this is OSMA's own storefront there (store username 'osmaperfumes', same product IDs as sa.osmaperfumes.com). Its product description is an image; notes were read from that image.",
+  "status": "released",
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.7,
+   "concentration": 0.6
+  }
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Lila",
+  "concentration": "EDP",
+  "gender": "women",
+  "release_date": null,
+  "perfumers": [
+   "Carmita Magalhães"
+  ],
+  "notes": {
+   "top": [
+    "Rose"
+   ],
+   "middle": [
+    "Iris",
+    "Violet"
+   ],
+   "base": [
+    "Musk"
+   ],
+   "general": []
+  },
+  "description": "A quiet powdery floral that opens on soft rose, moves to iris and violet and settles on warm musk.",
+  "image_url": null,
+  "official_url": "https://mahally.com/ar/products/465941588/1487610249/",
+  "sources": [
+   {
+    "url": "https://mahally.com/ar/products/465941588/1487610249/",
+    "title": "OSMA store on Mahally - عطر ليلا/ 75 مل (description image: 'ليلا - 75مل - للنساء'; notes الورد, السوسن, البنفسج, المسك; story: rose opening, iris and violet heart, musk)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://www.nahdionline.com/en-sa/osma-lila-perfume-eau-de-parfum-unisex-75-ml/pdp/103934033",
+    "title": "Nahdi - Osma Lila Perfume Eau de Parfum Unisex - 75 ml (prose: opens with rose, powdery iris and violet, then musk; Gender: Unisex)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://bottoud.com/products/osma-lila-eau-de-parfum-75ml",
+    "title": "Bottoud - OSMA Lila Eau de Parfum 75ml, Bloom Collection (Rose / Iris and Violet / Musk; unisex)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://otorsharqiyah.com/collections/osma/products/lila-osma-75-ml",
+    "title": "Otor Sharqiyah - Lila OSMA 75 ml (Rose / Iris, Violet / Musk; unisex; EDP)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://osmaperfumes.com/",
+    "title": "OSMA store page as quoted in the task (perfumer Carmita Magalhães); not fetched by me",
+    "kind": "official",
+    "supports": [
+     "perfumers"
+    ]
+   }
+  ],
+  "comment": "Four sources agree on the pyramid: Rose / Iris, Violet / Musk. Gender conflicts: OSMA's own description image says 'للنساء' (for women), while Nahdi, Bottoud and Otor Sharqiyah all say unisex. The perfumer credit (Carmita Magalhães) comes only from the store hint you gave. No other source names a perfumer, and the first page of Parfumo's Carmita Magalhães list does not show Osma. It belongs to the Bloom Collection (Bottoud). No release year found; it was on sale by June 2026 (TikTok). Not on Parfumo or Fragrantica. mahally.com is Salla's marketplace; this is OSMA's own storefront there (store username 'osmaperfumes', same product IDs as sa.osmaperfumes.com). Its product description is an image; notes were read from that image.",
+  "status": "released",
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.85,
+   "perfumers": 0.8,
+   "image": 0.95,
+   "gender": 0.7,
+   "concentration": 0.6
+  }
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Verda",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Mandarin"
+   ],
+   "middle": [
+    "Rose",
+    "Praline"
+   ],
+   "base": [
+    "Musk",
+    "Ambrettolide"
+   ],
+   "general": []
+  },
+  "description": "A fresh floral-gourmand that opens on juicy mandarin, softens into rose and praline and dries to musk and ambrettolide.",
+  "image_url": null,
+  "official_url": "https://mahally.com/ar/products/465941588/1642325100/",
+  "sources": [
+   {
+    "url": "https://www.nahdionline.com/en-sa/osma-verda-perfume-edp-75-ml/pdp/103934025",
+    "title": "Nahdi - Osma Verda Perfume Eau de Parfum Unisex - 75 ml (Top Notes: Mandarins; Heart Notes: Praline, Rose; Base Notes: Musk, Ambretolide)",
+    "kind": "retailer",
+    "supports": [
+     "identity",
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://mahally.com/ar/products/465941588/1642325100/",
+    "title": "OSMA store on Mahally - عطر فيردا / 75 مل (description image: notes المندرين, الورد, برالين, المسك, زيوت عطرية; text: mandarin opening, rose and praline heart, musk and ambrettolide base)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://otorsharqiyah.com/products/verda-osma-75-ml",
+    "title": "Otor Sharqiyah - Verda OSMA 75 ml (Mandarin / Praline, Rose / Musk, Ambrettolide; unisex)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   },
+   {
+    "url": "https://bottoud.com/products/osma-verda-eau-de-parfum-75ml",
+    "title": "Bottoud - OSMA Verda Eau de Parfum 75ml (Mandarin / Rose and Praline / Musk and 'Ameltolide'; unisex)",
+    "kind": "retailer",
+    "supports": [
+     "notes",
+     "gender",
+     "concentration"
+    ]
+   }
+  ],
+  "comment": "Pyramid consistent across Nahdi, Otor Sharqiyah, Bottoud and OSMA's own Mahally description (text and image): top Mandarin, heart Rose and Praline, base Musk and Ambrettolide (spelled 'Ambretolide' or 'Ameltolide' by some retailers). The official image shows no gender. Nahdi, Bottoud and Otor Sharqiyah all say unisex, though the sa store lists it under Women's in search snippets. Nahdi's Arabic title spells it 'فيردي'. A noon UAE listing exists (https://www.noon.com/uae-en/verda-eau-de-parfum-75ml/Z3471D72390A5DFA925B3Z/p/), but it returned 503 and its snippet gives the same notes. No release year or perfumer found; it was on sale by June 2026 (TikTok). Not on Parfumo or Fragrantica. mahally.com is Salla's marketplace; this is OSMA's own storefront there (store username 'osmaperfumes', same product IDs as sa.osmaperfumes.com). Its product description is an image; notes were read from that image.",
+  "status": "released",
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.7,
+   "concentration": 0.6
+  }
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Verte",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Vanilla Orchid",
+    "Jasmine"
+   ],
+   "middle": [
+    "Heliotrope",
+    "Iris",
+    "Tonka Bean"
+   ],
+   "base": [
+    "Madagascar Vanilla",
+    "White Musk",
+    "Amber"
+   ],
+   "general": []
+  },
+  "description": "A soft powdery floral-amber that opens on vanilla orchid and jasmine, turns powdery with heliotrope, iris and tonka, and settles on Madagascar vanilla, white musk and amber.",
+  "image_url": null,
+  "official_url": "https://mahally.com/ar/products/465941588/1587766314/",
+  "sources": [
+   {
+    "url": "https://mahally.com/ar/products/465941588/1587766314/",
+    "title": "OSMA store on Mahally - عطر فيرت / 75 مل (description image: 'فيرت - 75مل - للجنسين'; 'قصة العطر' text: vanilla orchid and jasmine opening; heliotrope, iris and tonka heart; Madagascar vanilla, white musk and soft amber base)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   }
+  ],
+  "comment": "The only source with notes is OSMA's own Mahally storefront description image, which is marked unisex (للجنسين). CAVEAT: that image's 'المكونات العطرية' list is identical, word for word, to Blanche's (lychee, bergamot / damask rose, peony, vanilla orchid / Madagascar vanilla, tonka, ambery woods, soft musk, patchouli), which looks like a copy-paste error. The pyramid here therefore comes from Verte's own 'قصة العطر' (fragrance story) text. That text matches the image's illustrations (vanilla flower, amber, jasmine, iris, tonka beans) and the intro line ('vanilla orchid, powdery iris and warm amber'). Treat it as moderately reliable. Verte is in the 'Verte Collection' (bottle with a peacock emblem). No retailer listing found: not on Nahdi, Bottoud, Otor Sharqiyah, Luxurious Fragrances, Parfumo (empty osma/verte page) or Fragrantica. Arabic searches for 'عطر فيرت اوسما' returned only OSMA store pages and an unrelated Azha 'Verte'. No year or perfumer found. mahally.com is Salla's marketplace; this is OSMA's own storefront there (store username 'osmaperfumes', same product IDs as sa.osmaperfumes.com). Its product description is an image; notes were read from that image.",
+  "status": "released",
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.6,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.7,
+   "concentration": 0.6
+  }
+ },
+ {
+  "brand": "Osma Perfumes",
+  "name": "Blanche",
+  "concentration": "EDP",
+  "gender": "unisex",
+  "release_date": null,
+  "perfumers": [],
+  "notes": {
+   "top": [
+    "Lychee",
+    "Bergamot"
+   ],
+   "middle": [
+    "Damask Rose",
+    "Peony",
+    "Vanilla Orchid"
+   ],
+   "base": [
+    "Madagascar Vanilla",
+    "Tonka Bean",
+    "Ambery Woods",
+    "Musk",
+    "Patchouli"
+   ],
+   "general": []
+  },
+  "description": "A creamy floral vanilla that opens on lychee and bergamot, blooms with Damask rose, peony and vanilla orchid, and rests on Madagascar vanilla, tonka, ambery woods, soft musk and patchouli.",
+  "image_url": null,
+  "official_url": "https://mahally.com/ar/products/465941588/1748880399/",
+  "sources": [
+   {
+    "url": "https://mahally.com/ar/products/465941588/1748880399/",
+    "title": "OSMA store on Mahally - عطر بلانش / 75 مل (description image: 'بلانش - 75مل - للجنسين'; المقدمة: الليتشي، البرغموت; القلب: الورد الدمشقي، الفاوانيا، أوركيد الفانيليا; القاعدة: فانيليا مدغشقر، حبوب التونكا، الأخشاب العنبرية، المسك الناعم، الباتشولي)",
+    "kind": "official",
+    "supports": [
+     "identity",
+     "notes",
+     "gender"
+    ]
+   },
+   {
+    "url": "https://ae.osmaperfumes.com/en/blanche-collection-original-osma-perfumes/p369656495",
+    "title": "OSMA UAE - Blanche Collection, 'A Touch of Vanilla, A World of Elegance' (search snippet only; not fetched)",
+    "kind": "official",
+    "supports": [
+     "identity"
+    ]
+   }
+  ],
+  "comment": "The pyramid comes from OSMA's own Mahally storefront description image, which lists the notes explicitly. Its 'fragrance story' text agrees: lychee and bergamot / Damask rose, peony, vanilla orchid / Madagascar vanilla, tonka, ambery woods, soft musk, patchouli. It is marked unisex (للجنسين), though search snippets show the sa store listing it under both Men's and Women's. Translation notes: الفاوانيا = peony, الأخشاب العنبرية = ambery woods, المسك الناعم = soft musk (recorded as 'Musk'). The collection tagline is 'A Touch of Vanilla, A World of Elegance'. No retailer listing found: not on Nahdi, Bottoud, Otor Sharqiyah, Luxurious Fragrances, Parfumo (empty osma/blanche page) or Fragrantica. Searches for 'Blanche Osma' and 'بلانش اوسما' return only OSMA store pages and unrelated Byredo or Ausmane products. No year or perfumer found. mahally.com is Salla's marketplace; this is OSMA's own storefront there (store username 'osmaperfumes', same product IDs as sa.osmaperfumes.com). Its product description is an image; notes were read from that image.",
+  "status": "released",
+  "confidence": {
+   "identity": 0.95,
+   "release_date": 0,
+   "notes": 0.85,
+   "perfumers": 0,
+   "image": 0.95,
+   "gender": 0.7,
+   "concentration": 0.6
+  }
+ }
+]
