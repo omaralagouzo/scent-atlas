@@ -21,5 +21,47 @@
   "extra": {
     "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 25 twins, 21 houses: French Avenue Ravine Ginger (UAE); Arabiyat Prestige Aristo (UAE); MAISON ASRAR Majesty (UAE); In The Box Essenza Nobile (Brazil); MAISON ASRAR Regent (UAE); Rasasi Hawas Highness (UAE); Mykonos Sorrento (Indonesia); Maison Alhambra Philos Messenger (UAE); Bharara Viking Dubai (USA); Arabiyat Prestige Aariz (UAE); Mawwal Arabia Najma; Khadlaj Perfumes Lé Prestige Empress (UAE); Bujairami Vibration (Australia); Amaran Funoon Amaze; Al Wataniah Attar Al Wesal Gold (UAE); Rasasi Hawas Private Luceo (UAE); PARIS CORNER Voux Alma Verde (UAE); Rasasi Murade (UAE); L'Orientale Fragrances Night De Paris Ouranos; The Dua Brand Vibrant Dreams (Extrait) (USA); Rayhaan Amazonica (UAE); HK Perfumes (hkPERFUMES) Adventure (Extrait) (USA); Yom & Layl Pitch Perfect (USA); Bravanzo Vestige [likely] [counted, not shown]; Aromara Vibra (Extrait, 35%) (UK) [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Maison Asrar Regent, #2 Rasasi Hawas Highness, #3 Bujairami Vibration. Sources: Twins = research (vibrato.json; confirmed + likely; owner: every big dupe house in). Bravanzo Vestige, Aromara Vibra counted, not shown (no photo). | Sospiro is Italian for a sigh; its bottles are named in the language of music (sospirointernational.com). | Christian Provenzano, 2022; grapefruit and ginger. More than fifty years at the bench; Sospiro calls Vibrato its viral hit (brand copy: 'Sospiro calls'). | Countdown = the owner's top 3, closest to the original: Maison Asrar Regent (~EUR 41), Rasasi Hawas Highness, Bujairami Vibration (weakest evidence of the three). Vibrato $326 / 100 ml. v2 (2026-12-16): re-rendered after the bottle audit; 4 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v3 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked. Caption (2026-12-19, owner): 'closest to the original' ranking wording and twin price comparisons removed after two TikTok For You restrictions; the video is unchanged."
   },
-  "notes": "v1 (2026-12-16). Countdown: #3 Vibration, #2 Hawas Highness, #1 Regent; the other twins tiny above it."
+  "notes": "v1 (2026-12-16). Countdown: #3 Vibration, #2 Hawas Highness, #1 Regent; the other twins tiny above it.",
+  "trials": [
+    {
+      "id": "twins-vibrato-hook-a",
+      "label": "A",
+      "story": "twins-vibrato-hook-a",
+      "version": "v1",
+      "video": "out/twins-vibrato-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Vibrato, by Sospiro. And those two? Just two of its twenty five twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-vibrato-hook-b",
+      "label": "B",
+      "story": "twins-vibrato-hook-b",
+      "version": "v1",
+      "video": "out/twins-vibrato-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Vibrato, by Sospiro, has been copied twenty five times, by twenty one houses, in six countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-vibrato-hook-c",
+      "label": "C",
+      "story": "twins-vibrato-hook-c",
+      "version": "v1",
+      "video": "out/twins-vibrato-hook-c-v1.mp4",
+      "hook": "Grapefruit and ginger. Twenty five perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Vibrato, by Sospiro. Twenty five twins, from twenty one houses.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-vibrato-hook-d",
+      "label": "D",
+      "story": "twins-vibrato-hook-d",
+      "version": "v1",
+      "video": "out/twins-vibrato-hook-d-v1.mp4",
+      "hook": "Twenty four bottles. Twenty three are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Vibrato, by Sospiro. Every other bottle here is one of its twins, from twenty one houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
