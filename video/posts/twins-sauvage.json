@@ -20,5 +20,46 @@
   "comment_prompt": "Which twin do you think smells closest?",
   "pinned_comment": "Which Sauvage twin is the closest? Salvo, Club de Nuit Urban Elixir, something else? 👇",
   "notes": "Clip credits: @diorbeauty, @jeremyfragrance, @colognetalk, @redolessence (TikTok).",
-  "trials": []
+  "trials": [
+    {
+      "id": "twins-sauvage-hook-a",
+      "label": "A",
+      "story": "twins-sauvage-hook-a",
+      "version": "v1",
+      "video": "out/twins-sauvage-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Dior Sauvage. And those two? Just two of its thirty seven twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-sauvage-hook-b",
+      "label": "B",
+      "story": "twins-sauvage-hook-b",
+      "version": "v1",
+      "video": "out/twins-sauvage-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Dior Sauvage has been copied thirty seven times, by twenty six houses, in eight countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-sauvage-hook-c",
+      "label": "C",
+      "story": "twins-sauvage-hook-c",
+      "version": "v1",
+      "video": "out/twins-sauvage-hook-c-v1.mp4",
+      "hook": "Bergamot and ambroxan. Thirty seven perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Dior Sauvage. Thirty-seven twins, from twenty-six houses, in eight countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-sauvage-hook-d",
+      "label": "D",
+      "story": "twins-sauvage-hook-d",
+      "version": "v1",
+      "video": "out/twins-sauvage-hook-d-v1.mp4",
+      "hook": "Thirty eight bottles. Thirty seven are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Dior Sauvage. Every other bottle here is one of its twins, from twenty six houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
