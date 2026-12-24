@@ -21,5 +21,47 @@
   "extra": {
     "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 13 twins, 13 houses: French Avenue Obsidian (UAE); Bidaya Parfums On the Rocks (UAE); Ard Al Zaafaran Abinus (Aabinus) (UAE); Riiffs Veloce (UAE); Afnan Stardust (UAE); Oakcha Frosted Spirit (USA); The Dua Brand Icy Angelic Elixir (USA) [counted, not shown]; Bujairami Fresh Booz (Australia); Fragrenza Roxange (UK); Yom & Layl Angel Over Ice (USA); Lorinna Paris On The Rocks nº148 [counted, not shown]; HK Perfumes Notes of Gold (USA) [counted, not shown]; Shaikh Saeed Devil's Angel Amberox [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Riiffs Veloce, #2 French Avenue Obsidian, #3 Bidaya On the Rocks. Sources: Twins = research (angels-share-on-the-rocks.json; confirmed + likely; owner: every big dupe house in). Bidaya's twin is said and shown as 'On the Rocks' (a word in its real name is masked). Dua Icy Angelic Elixir (winged figure on the label), Lorinna 148, HK Notes of Gold, Shaikh Saeed Amberox counted, not shown. | Kilian Hennessy: his father and grandfather drank cognac neat; he drinks it on ice, so he bottled that (press: The Arcadia, Now Smell This). | Frosted bottle like a glass of cognac on ice (Kilian copy via press). | Benoist Lapouza, 2025; cognac over bitter orange (press). | Countdown = the owner's top 3, closest to the original: Riiffs Veloce, French Avenue Obsidian, Bidaya On the Rocks. Original GBP 210 / 50 ml. v2 (2026-12-16): re-rendered after the bottle audit; 2 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v3 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked. Caption (2026-12-19, owner): 'closest to the original' ranking wording and twin price comparisons removed after two TikTok For You restrictions; the video is unchanged."
   },
-  "notes": "v1 (2026-12-16). Countdown: #3 On the Rocks, #2 Obsidian, #1 Veloce; the other twins tiny above it."
+  "notes": "v1 (2026-12-16). Countdown: #3 On the Rocks, #2 Obsidian, #1 Veloce; the other twins tiny above it.",
+  "trials": [
+    {
+      "id": "twins-angels-share-on-the-rocks-hook-a",
+      "label": "A",
+      "story": "twins-angels-share-on-the-rocks-hook-a",
+      "version": "v1",
+      "video": "out/twins-angels-share-on-the-rocks-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Angels' Share on the Rocks, by Kilian. And those two? Just two of its thirteen twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-angels-share-on-the-rocks-hook-b",
+      "label": "B",
+      "story": "twins-angels-share-on-the-rocks-hook-b",
+      "version": "v1",
+      "video": "out/twins-angels-share-on-the-rocks-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Angels' Share on the Rocks, by Kilian, has been copied thirteen times, by thirteen houses, in four countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-angels-share-on-the-rocks-hook-c",
+      "label": "C",
+      "story": "twins-angels-share-on-the-rocks-hook-c",
+      "version": "v1",
+      "video": "out/twins-angels-share-on-the-rocks-hook-c-v1.mp4",
+      "hook": "Cognac and bitter orange. Thirteen perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Angels' Share on the Rocks, by Kilian. Thirteen twins, from thirteen houses.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-angels-share-on-the-rocks-hook-d",
+      "label": "D",
+      "story": "twins-angels-share-on-the-rocks-hook-d",
+      "version": "v1",
+      "video": "out/twins-angels-share-on-the-rocks-hook-d-v1.mp4",
+      "hook": "Ten bottles. Nine are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Angels' Share on the Rocks, by Kilian. Every other bottle here is one of its twins, from thirteen houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
