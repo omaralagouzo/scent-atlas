@@ -21,5 +21,47 @@
   "extra": {
     "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 37 twins, 34 houses: Al Haramain Perfumes Detour Noir (UAE); Lalique White in Black (France); The Woods Collection Dusk (France); Orientica Premium Royal Bleu (UAE); In The Box Lord Town (Brazil); Alexandria Fragrances Royal Equestrian (USA); Orientica Premium Xclusif Oud Bleu (UAE); Khadlaj Perfumes Azure Velvet (Extrait) (UAE); Zimaya Royal Paragon (UAE); Luxodor Loyal Agar (UAE); PARIS CORNER North Stag Expressions II Deux (UAE); Bharara Bleu (USA); Armaf The Lion's Club Rugir (UAE); Thera Cosméticos Lion (Brazil); Maison Alhambra Leyden (UAE); Assaf King Enable (Saudi Arabia); ALT. Fragrances Stallion (USA); Bujairami Date Night (Australia); Mawwal Arabia Janah; Oakcha Blue Smoke (Extrait) (USA); Auraa Desire by Rasasi Bluish Moon (Extrait) (UAE); Mad Parfumeur Trono (Turkey); Fragrenza Erba Speziata (Italy); The Dua Brand Royal Chariot Attar (USA); Al Haramain Amber Oud Exclusif Bleu (UAE) [counted, not shown]; Fragrance World Layton (UAE) [counted, not shown]; divain divain.695 (Spain) [counted, not shown]; CA Perfume Layton (No. 347) (USA) [counted, not shown]; HK Perfumes 5 Carats (USA) [counted, not shown]; Chez Pierre Tuxedo [counted, not shown]; Montagne Parfums Vanille Fraiche (USA) [counted, not shown]; Aromara Chivarly (UK) [counted, not shown]; Lorinna Paris Layton 122 [counted, not shown]; Emper Unicorn (UAE) [counted, not shown]; Fragrance World Epoque Artistique (UAE) [likely] [counted, not shown]; Mod Fragrance Royal Prestige [likely] [counted, not shown]; Yom & Layl Power Play (USA) [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Assaf King Enable, #2 Orientica Royal Bleu, #3 Khadlaj Azure Velvet. Sources: v2 (2026-12-16, owner): twins = research layton-v2.json, confirmed + likely, Layton (2016) only (Layton Exclusif twins not counted): 37 twins from 34 houses in 10 known countries; 13 with no photo counted, not shown. v1 said 18 catalogue twins from 16 houses. | Launched 2016, perfumer Hamid Merati-Kashani (Parfumo; catalogue); apple, then lavender (us.parfums-de-marly.com/products/layton). | 'Inspired by the spirit that would later define the French dandies, Layton embodies 18th-century gentlemen of taste' (the brand's 'Beyond Layton' film, product page). PDM founded 2009 by Julien Sprecher. | 19,086 ratings: the 8th most-rated unisex perfume in our catalogue (story_twins, 2026-12-05). | Countdown = the owner's top 3, closest to the original: Assaf King Enable (catalogue 'King | Assaf'), Orientica Royal Bleu, Khadlaj Azure Velvet."
   },
-  "notes": "v2 (2026-12-16): rebuilt on the current twins format with the owner's top 3 (King Enable, Royal Bleu, Azure Velvet) and 37 twins. v2 (2026-12-16). Countdown: #3 Azure Velvet, #2 Royal Bleu, #1 King Enable; the other twins tiny above it. v1 (2026-12-05): the old format, 18 catalogue twins, no podium."
+  "notes": "v2 (2026-12-16): rebuilt on the current twins format with the owner's top 3 (King Enable, Royal Bleu, Azure Velvet) and 37 twins. v2 (2026-12-16). Countdown: #3 Azure Velvet, #2 Royal Bleu, #1 King Enable; the other twins tiny above it. v1 (2026-12-05): the old format, 18 catalogue twins, no podium.",
+  "trials": [
+    {
+      "id": "twins-layton-hook-a",
+      "label": "A",
+      "story": "twins-layton-hook-a",
+      "version": "v1",
+      "video": "out/twins-layton-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Layton, by Parfums de Marly. And those two? Just two of its thirty seven twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-layton-hook-b",
+      "label": "B",
+      "story": "twins-layton-hook-b",
+      "version": "v1",
+      "video": "out/twins-layton-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Layton, by Parfums de Marly, has been copied thirty seven times, by thirty four houses, in ten countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-layton-hook-c",
+      "label": "C",
+      "story": "twins-layton-hook-c",
+      "version": "v1",
+      "video": "out/twins-layton-hook-c-v1.mp4",
+      "hook": "Apple and lavender. Thirty seven perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Layton, by Parfums de Marly. Thirty seven twins, from thirty four houses.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-layton-hook-d",
+      "label": "D",
+      "story": "twins-layton-hook-d",
+      "version": "v1",
+      "video": "out/twins-layton-hook-d-v1.mp4",
+      "hook": "Twenty five bottles. Twenty four are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Layton, by Parfums de Marly. Every other bottle here is one of its twins, from thirty four houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
