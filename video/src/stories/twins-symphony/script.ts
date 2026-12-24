@@ -16,13 +16,17 @@
 export const voice = { model: 'eleven_v4', tempo: 1.25 } // content pace (playbook rule 15)
 
 export const script: Record<string, string> = {
-  hook: '[intrigued, fast-paced] Sixteen perfumes, all trying to smell like this one bottle with a metal flower on top.',
-  reveal: "[intrigued, fast-paced] It's Louis Vuitton's Symphony. Sixteen twins, from fifteen houses, in at least five countries.",
+  hook: '[intrigued, fast-paced] Seventeen perfumes, all trying to smell like this one bottle with a metal flower on top.',
+  reveal: "[intrigued, fast-paced] It's Louis Vuitton's Symphony. Seventeen twins, from fifteen houses, in at least five countries.",
   cap: '[curious, fast-paced] That flower is one sheet of aluminium, sculpted by Frank Gehry. His first ever perfume bottle, at ninety two.',
   oh: "[intrigued, fast-paced] His brief: when you look at it, you say, Oh! And when you smell it, you say, Ah!",
   origin: '[curious, fast-paced] Jacques Cavallier threw out the usual pyramid, and kept three notes: grapefruit, ginger and bergamot.',
   murano: '[intrigued, fast-paced] Then in twenty twenty two, the flower came in hand blown Murano glass. Fifty bottles, five thousand euros each.',
-  favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Bujairami's Psycho. Number two: Reflection, by Mykonos. And number one: Khadlaj's Island Dreams.",
+  // v4 (owner, 2026-12-24): closest to the original, in the owner's order (#1 Reflection Elixir, #2 Psycho; #3 Melody, The
+  // Dua Brand's own "inspired by Symphony", two clone guides at about 89-93% similar); Island Dreams stays among the twins.
+  // Reflection Elixir (Mykonos, extrait; shop notes grapefruit, bergamot, ginger, rhubarb leaves, peach, ylang-ylang,
+  // magnolia, ambroxan, musk, chypre accord) added: 17 twins.
+  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: The Dua Brand's Melody. Number two: Bujairami's Psycho. And number one: Mykonos' Reflection Elixir.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

@@ -10,7 +10,7 @@ import { script } from './script'
 
 const C = (f: string) => `clips/twins-symphony/${f}.mp4`
 const I = (f: string) => `img/twins-symphony/${f}.jpg`
-const PODIUM: (number | string)[] = [113593, 121124, 123003]
+const PODIUM: (number | string)[] = [86385, 123003, 139183]
 
 export const beats = twinsBeats({
   data: data as TwinsData,
@@ -18,10 +18,10 @@ export const beats = twinsBeats({
   home: [48.86, 2.35],
   originAfter: 2,
   // beat: hook
-  hook: { num: { cue: 'Sixteen' }, thisOne: { cue: 'this' }, lines: hookLines(16, 'Sixteen', 'metal flower', HL.twist) },
+  hook: { num: { cue: 'Seventeen' }, thisOne: { cue: 'this' }, lines: hookLines(17, 'Seventeen', 'metal flower', HL.twist) },
   // beat: reveal
-  reveal: { name: { cue: 'Symphony' }, twins: { cue: 'Sixteen' }, houses: { cue: 'fifteen' }, countries: { cue: 'five' },
-    lines: revealLines('Symphony', 'Symphony', 16, 'Sixteen', 'from 15 houses, in 5+ countries.', HL.twist) },
+  reveal: { name: { cue: 'Symphony' }, twins: { cue: 'Seventeen' }, houses: { cue: 'fifteen' }, countries: { cue: 'five' },
+    lines: revealLines('Symphony', 'Symphony', 17, 'Seventeen', 'from 15 houses, in 5+ countries.', HL.twist) },
   peaks: [
     // beat: cap
     { id: 'cap', framed: true,
@@ -70,14 +70,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 123003, name: "Psycho", house: 'Bujairami', place: 3, when: { cue: "Bujairami" } },
-      { id: 121124, name: "Reflection", house: 'Mykonos', place: 2, when: { cue: "Reflection" } },
-      { id: 113593, name: "Island Dreams", house: 'Khadlaj', place: 1, when: { cue: "Khadlaj" } },
+      { id: 86385, name: "Melody", house: 'The Dua Brand', place: 3, when: { cue: "Dua" } },
+      { id: 123003, name: "Psycho", house: 'Bujairami', place: 2, when: { cue: "Bujairami" } },
+      { id: 139183, name: "Reflection Elixir", house: 'Mykonos', place: 1, when: { cue: "Mykonos" } },
     ],
     rest: { ids: (data as TwinsData).twin_list.map((t) => t.id).filter((id) => !PODIUM.includes(id)), when: { cue: 'which', offset: 6 }, h: 62, gap: 16 },
     lines: [
-      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Khadlaj" }, { t: "Island Dreams.", big: true, hl: HL.twist, cue: "Island", br: true }], size: 170 },
+      { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Mykonos" }, { t: "Reflection Elixir.", big: true, hl: HL.twist, cue: "Reflection", br: true }], size: 140 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-sy-like.jpg', dupes: 'screens/tw-sy-ui-like.png', scrollTo: 1185, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -86,5 +86,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: 'Island Dreams, easily.', lines: ctaLines() },
+  cta: { ...ctaCues, text: 'Reflection Elixir, easily.', lines: ctaLines() },
 })
