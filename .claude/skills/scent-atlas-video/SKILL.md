@@ -612,6 +612,8 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     original's name as "the Fragrance World twin called Sedley". BiRefNet (~14 GB) can't run beside four renders: use
     `cutout.py --fast` for coloured bottles or a white flood fill, and check every cut on a dark and a light background.
     A stretch where a 3D piece waits for its cue needs something on stage (a tinted glass outline, the perfumers' names).
+  - Trial reels for the 28 posted most-copied episodes are done (112 reels, all in the Studio, 2026-12-24). The
+    auto-publisher (scratchpad `tautopub.sh`) now lets through the copier beam (format b) and the shell-game swap (format a).
   - Trial reels: the QA's "text at the frame edge" flags full-screen photos and clips (dark detail at the edge), and the
     copier format's scan beam reads as a blink; check by eye, then publish. A cut-out that lost its cap (Ramz Silver)
     shows up big in the shell game: check the A-format bottles on a contact sheet.
