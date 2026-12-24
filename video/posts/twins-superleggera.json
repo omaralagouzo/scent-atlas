@@ -21,5 +21,47 @@
   "extra": {
     "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 5 twins, 5 houses: Nuancielo Alpha Leggera (Brazil); Velixir Ares (Indonesia); Montagne Parfums Alcantara Supreme (USA); The Dua Brand His Aspiration (Super-Light Sport) (USA); Bujairami Superstar (Australia). Countdown: the twins people reach for most: views of dupe videos plus rating counts in our catalogue (research picks; owner asked for the best-known dupes): #1 Velixir Ares, #2 Montagne Alcantara Supreme, #3 The Dua Brand His Aspiration. Sources: Twins = research (superleggera.json; confirmed + likely; the 2004 Allure Homme Sport's twins not counted). Velixir Ares said by its product name (owner). | Superleggera: Italian for 'super light', from featherweight race cars. | Jacques Polge made Allure Homme Sport (2004); his son Olivier made Superleggera (2024). | Olivier Polge, 2024; grapefruit over musk (Chanel). | Countdown = the dupes people reach for most (clone-video views): Velixir Ares (27K-view video), Montagne Alcantara Supreme (23.3K), Dua His Aspiration (maker-confirmed; no popularity numbers). Superleggera $173 / 100 ml. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v3 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked."
   },
-  "notes": "v1 (2026-12-16). Countdown: #3 His Aspiration, #2 Alcantara Supreme, #1 Ares; the other twins tiny above it."
+  "notes": "v1 (2026-12-16). Countdown: #3 His Aspiration, #2 Alcantara Supreme, #1 Ares; the other twins tiny above it.",
+  "trials": [
+    {
+      "id": "twins-superleggera-hook-a",
+      "label": "A",
+      "story": "twins-superleggera-hook-a",
+      "version": "v1",
+      "video": "out/twins-superleggera-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Allure Homme Sport Superleggera, by Chanel. And those two? Just two of its five twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-superleggera-hook-b",
+      "label": "B",
+      "story": "twins-superleggera-hook-b",
+      "version": "v1",
+      "video": "out/twins-superleggera-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Allure Homme Sport Superleggera, by Chanel, has been copied five times, by five houses, in four countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-superleggera-hook-c",
+      "label": "C",
+      "story": "twins-superleggera-hook-c",
+      "version": "v1",
+      "video": "out/twins-superleggera-hook-c-v1.mp4",
+      "hook": "Grapefruit and musk. Five perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Allure Homme Sport Superleggera, by Chanel. Five twins, from five houses, in four countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-superleggera-hook-d",
+      "label": "D",
+      "story": "twins-superleggera-hook-d",
+      "version": "v1",
+      "video": "out/twins-superleggera-hook-d-v1.mp4",
+      "hook": "Six bottles. Five are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Allure Homme Sport Superleggera, by Chanel. Every other bottle here is one of its twins, from five houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
