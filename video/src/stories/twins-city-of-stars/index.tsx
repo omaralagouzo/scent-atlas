@@ -1,4 +1,4 @@
-// The most-copied series: Louis Vuitton City of Stars (the LV line, 2026-12-14). One night out in LA ("the sensuality of
+// The most-copied series: Louis Vuitton City of Stars (the LV line, 2026-12-14). One night out in LA ("the sensuality of v5 (owner, 2026-12-24): no ranking: five top fragrances inspired by it, in no particular order.
 // the night"), five citruses led by blood orange, Alex Israel's box ("a city made of stars"), the launch on the roof of
 // Hollywood's movie museum, then the twins people reach for on a podium (the other 9 tiny above it). v2 (2026-12-16): 29 twins, the
 // owner's top 3 (Asteria, Onyx Galaxy, Houdini), Velixir's twin said by product name (owner). Template in ../twins; sources in script.ts.
@@ -9,7 +9,7 @@ import { script } from './script'
 
 const C = (f: string) => `clips/twins-city-of-stars/${f}.mp4`
 const I = (f: string) => `img/twins-city-of-stars/${f}.jpg`
-const PODIUM: (number | string)[] = [127608, 'x-khadlaj-perfumes-onyx-galaxy', 124584]
+const PODIUM: (number | string)[] = [127608, 124584, 'x-volare-lattafa-s-sister-brand-golden-hour', 'x-alt-fragrances-starlit-city', 'x-alexandria-fragrances-city-of-angels']
 const HIDDEN: (number | string)[] = (data as unknown as TwinsData).hidden ?? []
 
 export const beats = twinsBeats({
@@ -68,15 +68,16 @@ export const beats = twinsBeats({
       { segs: [{ t: 'Led by', cue: 'led' }, { t: 'blood orange.', big: true, hl: HL.twist, cue: 'blood', br: true }], size: 150 },
     ] },
   // beat: favs
-  favs: { picks: [
-      { id: 124584, name: "Houdini", house: 'Bujairami', place: 3, when: { cue: "Bujairami" } },
-      { id: 'x-khadlaj-perfumes-onyx-galaxy', name: "Onyx Galaxy", house: 'Khadlaj', place: 2, when: { cue: "Khadlaj" } },
+  favs: { lineup: true, picks: [
       { id: 127608, name: "Asteria", house: 'Velixir', place: 1, when: { cue: "Velixir" } },
+      { id: 124584, name: "Houdini", house: 'Bujairami', place: 2, when: { cue: "Bujairami" } },
+      { id: 'x-volare-lattafa-s-sister-brand-golden-hour', name: "Golden Hour", house: 'Volaré', place: 2, when: { cue: "Golden" } },
+      { id: 'x-alt-fragrances-starlit-city', name: "Starlit City", house: 'ALT.', place: 2, when: { cue: "ALT" } },
+      { id: 'x-alexandria-fragrances-city-of-angels', name: "City of Angels", house: 'Alexandria', place: 2, when: { cue: "Alexandria" } },
     ],
-    rest: { ids: (data as unknown as TwinsData).twin_list.map((t) => t.id).filter((id) => !PODIUM.includes(id) && !HIDDEN.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Velixir" }, { t: "Asteria.", big: true, hl: HL.twist, cue: "Asteria", br: true }], size: 170 },
+      { segs: [{ t: "Inspired by", cue: "inspired" }, { t: "City of Stars.", big: true, hl: HL.twist, cue: "City", br: true }], size: 150 },
+      { segs: [{ t: "In no", cue: "no" }, { t: "particular order.", big: true, hl: HL.gold, cue: "particular", br: true }], size: 150 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-cos-like.jpg', dupes: 'screens/tw-cos-ui-like.png', scrollTo: 1517, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -85,5 +86,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: 'Asteria, easily.', lines: ctaLines() },
+  cta: { ...ctaCues, text: 'Houdini, all day.', lines: ctaLines() },
 })

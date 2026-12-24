@@ -24,7 +24,9 @@ export const script: Record<string, string> = {
   origin: '[curious, fast-paced] Jacques Cavallier packed in five citruses from three countries, led by blood orange.',
   stars: '[intrigued, fast-paced] Then Alex Israel painted its box. In his words: a city made of stars, and its people are stars.',
   launch: "[curious, fast-paced] And it was unveiled on the roof of Hollywood's own movie museum.",
-  favs: "[excited, fast-paced] So which twins get closest to the original? Number three: Bujairami's Houdini. Number two: Khadlaj's Onyx Galaxy. And number one: Velixir's Asteria.",
+  // v5 (owner, 2026-12-24): no ranking. The top fragrances inspired by City of Stars, in no particular order, five of them
+  // (known, rated and called close: Asteria, Houdini, Golden Hour, Starlit City, City of Angels); Asteria by name only.
+  favs: "[excited, fast-paced] So here are the top fragrances inspired by City of Stars, in no particular order: Velixir's Asteria, Bujairami's Houdini, Volaré's Golden Hour, ALT's Starlit City, and Alexandria's City of Angels.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',
   cta: '[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.',
 }

@@ -80,7 +80,8 @@ export interface TwinsCfg {
   originAfter?: number
   /** the favourite twins on a podium (owner 2026-12-08: the original's story, then the twins people love most) */
   /** podium ratings pills are off by default (owner, 2026-12-20: no rating counts in the ranking); stats: true shows them */
-  favs?: { id?: string; stats?: boolean; picks: { id: number | string; name: string; house: string; when: At; place: 1 | 2 | 3 | 4; tag?: string }[]; lines: Card[]
+  /** lineup: no ranking (owner, 2026-12-24, City of Stars): equal plinths in a row, no numbers, no winner */
+  favs?: { id?: string; stats?: boolean; lineup?: boolean; picks: { id: number | string; name: string; house: string; when: At; place: 1 | 2 | 3 | 4; tag?: string }[]; lines: Card[]
     /** the rest of the twins as tiny real bottles in a row at the top middle, between the caption and the podium (owner 2026-12-12);
      *  the podium drops are shortened so no falling bottle crosses the row */
     rest?: { ids: (number | string)[]; when: At; floor?: number; h?: number; gap?: number } }
@@ -410,7 +411,11 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     const POS: Record<number, { x: number; top: number }> = FOUR
       ? { 4: { x: 190, top: 1250 }, 3: { x: 420, top: 1200 }, 2: { x: 650, top: 1140 }, 1: { x: 880, top: 1070 } }
       : { 1: { x: 540, top: 1080 }, 2: { x: 225, top: 1170 }, 3: { x: 855, top: 1220 } }
-    const PW = FOUR ? 210 : 270 // plinth width (#1 gets 30 more)
+    const LINE = !!F.picks.length && F.lineup === true
+    const NL = F.picks.length
+    const PW = LINE ? Math.min(200, 860 / NL - 14) : FOUR ? 210 : 270 // plinth width (#1 gets 30 more, except in a lineup)
+    const at_ = (pk: { place: number }, i: number) => (LINE ? { x: 110 + (860 / NL) * (i + 0.5), top: 1180 } : POS[pk.place])
+    const wide = (pk: { place: number }) => (!LINE && pk.place === 1 ? PW + 30 : PW)
     const LW = FOUR ? 220 : 340 // label width
     const votes = (id: number | string) => D.twin_list.find((t) => t.id === id)?.votes ?? 0
     const R = F.rest
@@ -432,13 +437,13 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         })}
         {/* the plinths stand from the first frame; the twins land on their names */}
         {F.picks.map((pk, i) => {
-          const { x, top } = POS[pk.place]
-          return <Plinth key={'pl' + i} x={x} top={top} w={pk.place === 1 ? PW + 30 : PW} h={1700 - top} name={`${pk.place}`} nameSize={46} at={Math.max(0, (3 - pk.place) * 4)} />
+          const { x, top } = at_(pk, i)
+          return <Plinth key={'pl' + i} x={x} top={top} w={wide(pk)} h={1700 - top} name={LINE ? '' : `${pk.place}`} nameSize={46} at={LINE ? i * 2 : Math.max(0, (3 - pk.place) * 4)} />
         })}
         {F.picks.map((pk, i) => {
           const at = times[i]
-          const { x, top } = POS[pk.place]
-          const h = FOUR ? (pk.place === 1 ? 290 : 240) : pk.place === 1 ? 330 : 270
+          const { x, top } = at_(pk, i)
+          const h = LINE ? 230 : FOUR ? (pk.place === 1 ? 290 : 240) : pk.place === 1 ? 330 : 270
           // eslint-disable-next-line react-hooks/rules-of-hooks
           const d = useDrop(at + 2, R ? Math.max(30, Math.min(300, top + 2 - h - rFloor - 6)) : 300, 12)
           const p = ramp(frame, at, at + 10, out3)
@@ -448,14 +453,14 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
               {d.visible && <Bottle id={pk.id} x={x} floor={top + 2} h={h} lift={d.lift} scaleY={d.scaleY} reflection={0} />}
               {/* the label stays inside its plinth (owner, 2026-12-24: "Jean Lowe Immortal" ran wider than its block): long
                   names wrap onto balanced lines at the plinth's width */}
-              <div style={{ position: 'absolute', left: x - (pk.place === 1 ? PW + 30 : PW) / 2 + 10, width: (pk.place === 1 ? PW + 30 : PW) - 20, top: top + 110, textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>
-                <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: FOUR ? (pk.name.length > 12 ? 28 : 34) : pk.name.length > 12 ? 34 : 40, letterSpacing: '-0.02em', color: sand[900], lineHeight: 1.05, whiteSpace: 'normal', textWrap: 'balance', overflowWrap: 'anywhere' }}>{pk.name}</div>
-                <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 26, color: sand[600], marginTop: 6 }}>{pk.house}</div>
+              <div style={{ position: 'absolute', left: x - wide(pk) / 2 + (LINE ? 2 : 10), width: wide(pk) - (LINE ? 4 : 20), top: top + (LINE ? 40 : 110), textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>
+                <div style={{ fontFamily: font.sans, fontWeight: 750, fontSize: LINE ? (pk.name.length > 10 ? 26 : 30) : FOUR ? (pk.name.length > 12 ? 28 : 34) : pk.name.length > 12 ? 34 : 40, letterSpacing: '-0.02em', color: sand[900], lineHeight: 1.05, whiteSpace: 'normal', textWrap: 'balance', overflowWrap: 'anywhere' }}>{pk.name}</div>
+                <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: LINE ? 22 : 26, color: sand[600], marginTop: 6, whiteSpace: 'normal', textWrap: 'balance' }}>{pk.house}</div>
                 <div style={{ display: 'inline-block', marginTop: 14, padding: '8px 18px', borderRadius: 999, background: pk.place === 1 ? ember[500] : '#fff', color: pk.place === 1 ? '#fff' : sand[900],
                   boxShadow: '0 16px 28px -18px rgba(60,40,20,.5)', fontFamily: font.sans, fontWeight: 700, fontSize: 28, fontVariantNumeric: 'tabular-nums',
                   visibility: pk.tag || (F.stats === true && votes(pk.id) >= 25) ? 'visible' : 'hidden' }}>{pk.tag ?? `${fmt(Math.round(votes(pk.id) * run))} ratings`}</div>
               </div>
-              {pk.place === 1 && <DustBurst x={x} y={top - 160} start={at + 2} count={200} radius={260} />}
+              {!LINE && pk.place === 1 && <DustBurst x={x} y={top - 160} start={at + 2} count={200} radius={260} />}
             </div>
           )
         })}
@@ -463,7 +468,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         <Watermark />
         {F.picks.map((pk, i) => <Sfx key={'g' + i} at={times[i] + 2} src="glass-set-down" volume={0.4} />)}
         {R && <Sfx at={cRest} src="ticks" volume={0.2} dur={R.ids.length * 3 + 6} />}
-        {F.picks.map((pk, i) => <Sfx key={'c' + i} at={times[i] + 2} src="counter-run" volume={0.18} dur={22} />)}
+        {!LINE && F.picks.map((pk, i) => <Sfx key={'c' + i} at={times[i] + 2} src="counter-run" volume={0.18} dur={22} />)}
       </Stage>
     )
   }
