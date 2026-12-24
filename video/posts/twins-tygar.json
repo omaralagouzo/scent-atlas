@@ -23,5 +23,46 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": []
+  "trials": [
+    {
+      "id": "twins-tygar-hook-a",
+      "label": "A",
+      "story": "twins-tygar-hook-a",
+      "version": "v1",
+      "video": "out/twins-tygar-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Bvlgari Tygar. And those two? Just two of its twenty eight twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-tygar-hook-b",
+      "label": "B",
+      "story": "twins-tygar-hook-b",
+      "version": "v1",
+      "video": "out/twins-tygar-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Bvlgari Tygar has been copied twenty eight times, by twenty three houses, in four countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-tygar-hook-c",
+      "label": "C",
+      "story": "twins-tygar-hook-c",
+      "version": "v1",
+      "video": "out/twins-tygar-hook-c-v1.mp4",
+      "hook": "Grapefruit and ambergris. Twenty eight perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Bvlgari Tygar. Twenty-eight twins, from twenty-three houses, all since twenty twenty.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-tygar-hook-d",
+      "label": "D",
+      "story": "twins-tygar-hook-d",
+      "version": "v1",
+      "video": "out/twins-tygar-hook-d-v1.mp4",
+      "hook": "Twenty nine bottles. Twenty eight are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Bvlgari Tygar. Every other bottle here is one of its twins, from twenty three houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
