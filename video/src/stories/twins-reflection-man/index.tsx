@@ -1,4 +1,4 @@
-// The most-copied series: Amouage Reflection Man (the Amouage run, 2026-12-14). The cap shaped like a khanjar hilt,
+// The most-copied series: Amouage Reflection Man (the Amouage run, 2026-12-14). The cap shaped like a khanjar hilt, v5 (owner, 2026-12-24): closest to the original: 1 Bujairami Cascade, 2 Khadlaj Shiyaaka for Men, 3 The Dua Brand Desert Reflection.
 // Lucas Sieuzac's neroli and iris (2007), Parfumo's number six men's perfume, then the podium.
 import data from '../../data/twins-reflection-man.json'
 import { ctaCues, ctaLines, HL, hookLines, revealLines } from '../twins/lines'
@@ -7,7 +7,7 @@ import { script } from './script'
 
 const I = (f: string) => `img/twins-reflection-man/${f}.jpg`
 const N = (f: string) => `img/notes/${f}.jpg`
-const PODIUM: (number | string)[] = [86018, 'x-paris-corner-killer-oud-killer-oud-revolution', 86143]
+const PODIUM: (number | string)[] = [86018, 86143, 'x-bujairami-cascade']
 const TWINS = (data as unknown as TwinsData).twin_list.map((t) => t.id)
 
 export const beats = twinsBeats({
@@ -59,14 +59,14 @@ export const beats = twinsBeats({
     ] },
   // beat: favs
   favs: { picks: [
-      { id: 86018, name: "Desert Reflection", house: 'Dua', place: 3, when: { cue: "Dua" } },
-      { id: 'x-paris-corner-killer-oud-killer-oud-revolution', name: "Killer Oud Revolution", house: 'Paris Corner', place: 2, when: { cue: "Pari" } },
-      { id: 86143, name: "Shiyaaka Silver", house: 'Khadlaj', place: 1, when: { cue: "Khadlaj" } },
+      { id: 86018, name: "Desert Reflection", house: 'The Dua Brand', place: 3, when: { cue: "Dua" } },
+      { id: 86143, name: "Shiyaaka for Men", house: 'Khadlaj', place: 2, when: { cue: "Khadlaj" } },
+      { id: 'x-bujairami-cascade', name: "Cascade", house: 'Bujairami', place: 1, when: { cue: "Bujairami" } },
     ],
     rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 160 },
-      { segs: [{ t: "Number one:", cue: "Khadlaj" }, { t: "Shiyaaka Silver.", big: true, hl: HL.twist, cue: "Shiyaaka", br: true }], size: 140 },
+      { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
+      { segs: [{ t: "Number one:", cue: "Bujairami" }, { t: "Cascade.", big: true, hl: HL.twist, cue: "Cascade", br: true }], size: 170 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-ref-like.jpg', dupes: 'screens/tw-ref-ui-like.png', scrollTo: 1444, all: { cue: 'see' }, card: { cue: 'ranked' },
@@ -75,5 +75,5 @@ export const beats = twinsBeats({
       { segs: [{ t: 'see what', cue: 'see' }, { t: 'smells closest.', big: true, hl: HL.gold, cue: 'smells', br: true }], size: 120 },
     ] },
   // beat: cta
-  cta: { ...ctaCues, text: 'Shiyaaka Silver, easily.', lines: ctaLines() },
+  cta: { ...ctaCues, text: 'Cascade, easily.', lines: ctaLines() },
 })
