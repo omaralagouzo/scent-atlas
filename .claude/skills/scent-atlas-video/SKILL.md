@@ -607,6 +607,14 @@ in the video"). Every post gets a designed cover, never a frame of the video:
     and `Fizz3D`. three.js lessons: a 4-segment cylinder with smooth normals plus clearcoat reflects black at the
     silhouette (use `toNonIndexed()` + flat shading); shadows of floating pieces read as dark blocks on the floor (use
     a CSS contact shadow under the base); never leave the stage empty before a 3D piece arrives (draw its outline).
+  - Sedley v3: 24 researched twins (18 shown: 5 without a clean photo, and one whose label shows a Buddha figure, are
+    counted, not shown). Whisper heard "Fragrance World's Sedley" as "Fragrance World, sadly": name a twin that shares the
+    original's name as "the Fragrance World twin called Sedley". BiRefNet (~14 GB) can't run beside four renders: use
+    `cutout.py --fast` for coloured bottles or a white flood fill, and check every cut on a dark and a light background.
+    A stretch where a 3D piece waits for its cue needs something on stage (a tinted glass outline, the perfumers' names).
+  - Trial reels: the QA's "text at the frame edge" flags full-screen photos and clips (dark detail at the edge), and the
+    copier format's scan beam reads as a blink; check by eye, then publish. A cut-out that lost its cap (Ramz Silver)
+    shows up big in the shell game: check the A-format bottles on a contact sheet.
   - Captions: six more unposted captions still had "So which twins get closest?" or view-count asides; captions are now
     synced to the voice countdown, neutral.
 
