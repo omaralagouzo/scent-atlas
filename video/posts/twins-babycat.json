@@ -21,5 +21,47 @@
   "extra": {
     "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 19 twins, 16 houses: PARIS CORNER Rifaaqat (UAE); Lattafa Perfumes Ishq Al Shuyukh Gold (UAE); Zara Sensual Vanilla (Spain); French Avenue Fierte (UAE); Maison Alhambra Ebene (Ébène) (UAE); Arabiyat Prestige Nayel Queen (UAE); The Dua Brand Vanilla Baby (USA); Fragrance World Bubbly (UAE); Fragrance World Abraaj Valour (UAE); Alexandria Fragrances Tomcat (USA); Oakcha Street Art (USA); Bujairami Loose Ends (Extrait) (Australia); Bujairami Pounce (Australia); HK Perfumes Vibe (USA); Wicked Good Velvet Purr (USA) [counted, not shown]; Fragrenza Felbour (UK); Cranford Onyxa; HK Perfumes Star Code (USA) [counted, not shown]; Parfumat Tiny Tiger 759 (Spain) [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Paris Corner Rifaaqat, #2 Bujairami Loose Ends, #3 French Avenue Fierte. Sources: Twins = research (babycat.json; confirmed + likely; owner: every big dupe house in). Star Code, Tiny Tiger 759, Velvet Purr counted, not shown (no clean photo). | Named after Saint Laurent's leopard print; the house dates it to a 1968 silk dress (YSL copy; said as 'the house says'). The V&A dress shown is 1986: not captioned with a year. | Dominique Ropion, 2022; raw Bourbon vanilla and leather (YSL). Since 2025 the bottle reads 'Babycat Raw Bourbon' (same scent). | Countdown = the owner's top 3, closest to the original: Paris Corner Rifaaqat (~$25), Bujairami Loose Ends, French Avenue Fierte. Babycat ~$240 / 75 ml. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v3 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked. Caption (2026-12-19, owner): 'closest to the original' ranking wording and twin price comparisons removed after two TikTok For You restrictions; the video is unchanged."
   },
-  "notes": "v1 (2026-12-16). Countdown: #3 Fierte, #2 Loose Ends, #1 Rifaaqat; the other twins tiny above it."
+  "notes": "v1 (2026-12-16). Countdown: #3 Fierte, #2 Loose Ends, #1 Rifaaqat; the other twins tiny above it.",
+  "trials": [
+    {
+      "id": "twins-babycat-hook-a",
+      "label": "A",
+      "story": "twins-babycat-hook-a",
+      "version": "v1",
+      "video": "out/twins-babycat-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Babycat, by Yves Saint Laurent. And those two? Just two of its nineteen twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-babycat-hook-b",
+      "label": "B",
+      "story": "twins-babycat-hook-b",
+      "version": "v1",
+      "video": "out/twins-babycat-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Babycat, by Yves Saint Laurent, has been copied nineteen times, by sixteen houses, in five countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-babycat-hook-c",
+      "label": "C",
+      "story": "twins-babycat-hook-c",
+      "version": "v1",
+      "video": "out/twins-babycat-hook-c-v1.mp4",
+      "hook": "Vanilla and leather. Nineteen perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Babycat, by Yves Saint Laurent. Nineteen twins, from sixteen houses.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-babycat-hook-d",
+      "label": "D",
+      "story": "twins-babycat-hook-d",
+      "version": "v1",
+      "video": "out/twins-babycat-hook-d-v1.mp4",
+      "hook": "Seventeen bottles. Sixteen are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Babycat, by Yves Saint Laurent. Every other bottle here is one of its twins, from sixteen houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
