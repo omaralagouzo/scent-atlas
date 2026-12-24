@@ -26,5 +26,46 @@
   "comment_prompt": "Which twin do you think smells closest?",
   "pinned_comment": "Khamrah or the original? Which twin is the closest? 👇",
   "notes": "Clip credits: @kilianparis, @tjtalksscents (TikTok). Photo: cognac glass by Archaeodontosaurus, Wikimedia Commons (CC BY-SA 3.0).",
-  "trials": []
+  "trials": [
+    {
+      "id": "twins-angels-share-hook-a",
+      "label": "A",
+      "story": "twins-angels-share-hook-a",
+      "version": "v1",
+      "video": "out/twins-angels-share-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Kilian's Angels' Share. And those two? Just two of its thirty six twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-angels-share-hook-b",
+      "label": "B",
+      "story": "twins-angels-share-hook-b",
+      "version": "v1",
+      "video": "out/twins-angels-share-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Kilian's Angels' Share has been copied thirty six times, by twenty seven houses, in five countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-angels-share-hook-c",
+      "label": "C",
+      "story": "twins-angels-share-hook-c",
+      "version": "v1",
+      "video": "out/twins-angels-share-hook-c-v1.mp4",
+      "hook": "Cognac and cinnamon. Thirty six perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Kilian's Angels' Share. Thirty-six twins, from twenty-seven houses, in five countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-angels-share-hook-d",
+      "label": "D",
+      "story": "twins-angels-share-hook-d",
+      "version": "v1",
+      "video": "out/twins-angels-share-hook-d-v1.mp4",
+      "hook": "Thirty seven bottles. Thirty six are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Kilian's Angels' Share. Every other bottle here is one of its twins, from twenty seven houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
