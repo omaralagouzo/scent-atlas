@@ -21,5 +21,47 @@
   "extra": {
     "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 14 twins, 14 houses: Dumont Nitro Elixir (Pour Homme, Extrait) (UAE); Rasasi Hawas Thunder (UAE); Mykonos Conquer (Extrait de Parfum) (Indonesia); Zimaya Modhesh Noble (UAE); Riiffs Perfumes Virtus (Extrait) (UAE); In The Box Me And I Absolu (Brazil); Gulf Orchid Mosaic (UAE); Cranford Dynamo; Bujairami Pulse Fiction (Australia); The Dua Brand True Self Absolute (USA); CA Perfume Ginger Blossom (No. 1137) (USA); MPF (My Perfumes) Sahil Absolu (UAE); Perfume Parlour Myself Absolute For Men (No. 2435) (UK) [counted, not shown]; Armaf Club de Nuit Intenso Fuego (UAE) [likely] [counted, not shown]. Countdown: the owner top 3, closest to the original: #1 Mykonos Conquer, #2 Zimaya Modhesh Noble, #3 Dumont Nitro Elixir. Sources: Twins = research (myslf-labsolu.json; confirmed + likely; the regular MYSLF's twins not counted). Armaf CDNI Fuego, Perfume Parlour Myself Absolute counted, not shown. | Owner's top 3 with the makers corrected: Modhesh Noble is Zimaya's (not Rayhaan's), Nitro Elixir is Dumont's (not Bujairami's; Bujairami's L'Absolu twin is Pulse Fiction). | Same tall YSL bottle, a dark silver mirror finish (YSL). | The perfumers wanted to 'infuse it with light': ginger over orange blossom (YSL). | Daniela Andrier, Christophe Raynaud, Antoine Maisondieu, 2025. | Countdown = the owner's top 3, closest to the original: Mykonos Conquer, Zimaya Modhesh Noble, Dumont Nitro Elixir. L'Absolu $210 / 100 ml. v2 (2026-12-16): re-rendered after the bottle audit; 2 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v3 (2026-12-16): re-rendered after the bottle audit; 2 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v4 (2026-12-16): the original's bottle rebuilt solid (background removal had cut away its mirror body; owner). v5 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked."
   },
-  "notes": "v1 (2026-12-16). Countdown: #3 Nitro Elixir, #2 Modhesh Noble, #1 Conquer; the other twins tiny above it."
+  "notes": "v1 (2026-12-16). Countdown: #3 Nitro Elixir, #2 Modhesh Noble, #1 Conquer; the other twins tiny above it.",
+  "trials": [
+    {
+      "id": "twins-myslf-labsolu-hook-a",
+      "label": "A",
+      "story": "twins-myslf-labsolu-hook-a",
+      "version": "v1",
+      "video": "out/twins-myslf-labsolu-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Myself L'Absolu, by Yves Saint Laurent. And those two? Just two of its fourteen twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-myslf-labsolu-hook-b",
+      "label": "B",
+      "story": "twins-myslf-labsolu-hook-b",
+      "version": "v1",
+      "video": "out/twins-myslf-labsolu-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Myself L'Absolu, by Yves Saint Laurent, has been copied fourteen times, by fourteen houses, in six countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-myslf-labsolu-hook-c",
+      "label": "C",
+      "story": "twins-myslf-labsolu-hook-c",
+      "version": "v1",
+      "video": "out/twins-myslf-labsolu-hook-c-v1.mp4",
+      "hook": "Ginger and orange blossom. Fourteen perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Myself L'Absolu, by Yves Saint Laurent. Fourteen twins, from fourteen houses.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-myslf-labsolu-hook-d",
+      "label": "D",
+      "story": "twins-myslf-labsolu-hook-d",
+      "version": "v1",
+      "video": "out/twins-myslf-labsolu-hook-d-v1.mp4",
+      "hook": "Thirteen bottles. Twelve are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Myself L'Absolu, by Yves Saint Laurent. Every other bottle here is one of its twins, from fourteen houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
