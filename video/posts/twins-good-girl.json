@@ -20,5 +20,46 @@
   "comment_prompt": "Which twin do you think smells closest?",
   "pinned_comment": "Which Good Girl twin is the closest? 👇",
   "notes": "Clip credits: @carolinaherreraofficial (TikTok).",
-  "trials": []
+  "trials": [
+    {
+      "id": "twins-good-girl-hook-a",
+      "label": "A",
+      "story": "twins-good-girl-hook-a",
+      "version": "v1",
+      "video": "out/twins-good-girl-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Carolina Herrera's Good Girl. And those two? Just two of its twenty nine twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-good-girl-hook-b",
+      "label": "B",
+      "story": "twins-good-girl-hook-b",
+      "version": "v1",
+      "video": "out/twins-good-girl-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Carolina Herrera's Good Girl has been copied twenty nine times, by twenty four houses, in nine countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-good-girl-hook-c",
+      "label": "C",
+      "story": "twins-good-girl-hook-c",
+      "version": "v1",
+      "video": "out/twins-good-girl-hook-c-v1.mp4",
+      "hook": "Jasmine and tonka. Twenty nine perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Carolina Herrera's Good Girl. Twenty-nine twins, from twenty-four houses, in nine countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-good-girl-hook-d",
+      "label": "D",
+      "story": "twins-good-girl-hook-d",
+      "version": "v1",
+      "video": "out/twins-good-girl-hook-d-v1.mp4",
+      "hook": "Thirty bottles. Twenty nine are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Carolina Herrera's Good Girl. Every other bottle here is one of its twins, from twenty four houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
