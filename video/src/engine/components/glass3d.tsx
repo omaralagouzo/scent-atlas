@@ -61,20 +61,21 @@ export function NoteTiers3D({ tiers, top = 600, height = 1000, width = 1080, spi
   const rAt = (y: number) => R * (1 - y / H)
   const geos = useMemo(() => [0, 1, 2].map((i) => {
     const y1 = cuts[i], y0 = cuts[i + 1]
-    const g = new THREE.CylinderGeometry(Math.max(0.02, rAt(y1)) * 0.985, rAt(y0) * 0.985, (y1 - y0) * 0.96, 4, 1, false)
+    const g = new THREE.CylinderGeometry(Math.max(0.02, rAt(y1)) * 0.985, rAt(y0) * 0.985, (y1 - y0) * 0.96, 4, 1, false).toNonIndexed()
     g.rotateY(Math.PI / 4)
+    g.computeVertexNormals() // flat faces: smooth normals on 4 segments reflected black at the silhouette
     return g
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }), [])
   const edges = useMemo(() => geos.map((g) => new THREE.EdgesGeometry(g)), [geos])
   const mats = useMemo(() => tiers.map((t) => new THREE.MeshPhysicalMaterial({
-    color: t.color, roughness: 0.16, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.08, transparent: true, opacity: 0.86,
-    sheen: 0.6, sheenColor: new THREE.Color('#ffffff'), emissive: new THREE.Color(t.color), emissiveIntensity: 0.08,
+    color: t.color, roughness: 0.32, metalness: 0, clearcoat: 0.25, clearcoatRoughness: 0.2, transparent: true, opacity: 0.9, depthWrite: false, side: THREE.FrontSide,
+    flatShading: true, emissive: new THREE.Color(t.color), emissiveIntensity: 0.18,
   })), [tiers])
   const edgeMat = useMemo(() => new THREE.LineBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.9 }), [])
   const cam = useMemo(() => new THREE.PerspectiveCamera(30, width / height, 0.1, 100), [width, height])
-  const dolly = interpolate(frame, [0, 240], [17.5, 15.8], clamp)
-  cam.position.set(0, 4.4, dolly)
+  const dolly = interpolate(frame, [0, 240], [22.5, 20.5], clamp)
+  cam.position.set(0, 4.6, dolly)
   cam.lookAt(0, 2.75, 0)
   cam.updateMatrixWorld()
   const yaw = 0.35 + frame * spin
@@ -96,8 +97,15 @@ export function NoteTiers3D({ tiers, top = 600, height = 1000, width = 1080, spi
         <ThreeCanvas width={width} height={height} shadows style={{ position: 'absolute', inset: 0 }} gl={{ antialias: true, alpha: true }}>
           <Rig cam={cam} />
           <Lights />
-          <ShadowFloor y={-0.02} />
+          <ambientLight intensity={0.9} />
+          <directionalLight position={[7, 6, 9]} intensity={1.1} color="#fff8ef" />
           <group rotation={[0, yaw, 0]}>
+            {/* the empty pyramid is drawn in fine glass lines from the first frame; each tier fills it on its word */}
+            {[0, 1, 2].map((i) => (
+              <lineSegments key={'g' + i} geometry={edges[i]} position={[0, (cuts[i] + cuts[i + 1]) / 2, 0]}>
+                <lineBasicMaterial color={sand[500]} transparent opacity={0.85 * (1 - arrive[i])} />
+              </lineSegments>
+            ))}
             {[0, 1, 2].map((i) => {
               const p = arrive[i]
               if (p <= 0) return null
@@ -106,7 +114,7 @@ export function NoteTiers3D({ tiers, top = 600, height = 1000, width = 1080, spi
               const bob = p >= 1 ? Math.sin(frame * 0.06 + i) * 0.04 : 0
               return (
                 <group key={i} position={[o[0] * (1 - p), y + o[1] * (1 - p) + bob, o[2] * (1 - p)]} scale={0.6 + 0.4 * p}>
-                  <mesh geometry={geos[i]} material={mats[i]} castShadow receiveShadow />
+                  <mesh geometry={geos[i]} material={mats[i]} />
                   <lineSegments geometry={edges[i]} material={edgeMat} />
                 </group>
               )
@@ -127,19 +135,21 @@ export function NoteTiers3D({ tiers, top = 600, height = 1000, width = 1080, spi
           </group>
         </ThreeCanvas>
       </div>
+      <div style={{ position: 'absolute', left: 540 - 260, width: 520, top: top + (1 - (new THREE.Vector3(0, 0, R * 0.7).project(cam).y + 1) / 2) * height - 34, height: 60, borderRadius: '50%',
+        background: 'radial-gradient(closest-side, rgba(70,50,30,.28), rgba(70,50,30,0))', opacity: arrive[2] }} />
       {tiers.map((t, i) => {
         const p = ramp(frame, t.at + 2, t.at + 14, outBack)
         const q = ramp(frame, t.at + 2, t.at + 12)
-        const y = screenY[i]
+        const y = screenY[1] + (i - 1) * 245
         return (
           <div key={'t' + i} style={{ position: 'absolute', left: 0, top: y - 95, width: 1080, height: 190, opacity: q }}>
             {t.notes.slice(0, 2).map((n, j) => (
               <div key={j} style={{ position: 'absolute', left: j === 0 ? 40 : 820, top: 0, width: 220, textAlign: 'center', transform: `scale(${0.6 + 0.4 * p}) translateX(${(1 - q) * (j === 0 ? -60 : 60)}px)` }}>
-                <Img src={staticFile(n.img)} style={{ width: 150, height: 150, borderRadius: 999, objectFit: 'cover', border: '6px solid #fff', boxShadow: '0 22px 30px -20px rgba(60,40,20,.55)' }} />
+                <Img src={staticFile(n.img)} style={{ width: 150, height: 150, borderRadius: 999, objectFit: 'cover', border: '6px solid #fff', outline: `5px solid ${t.color}`, boxShadow: '0 22px 30px -20px rgba(60,40,20,.55)' }} />
                 <div style={{ marginTop: 4, fontFamily: font.sans, fontWeight: 700, fontSize: 28, color: sand[900] }}>{n.name}</div>
               </div>
             ))}
-            <div style={{ position: 'absolute', left: 0, right: 0, top: -8, textAlign: 'center' }}>
+            <div style={{ position: 'absolute', left: 0, right: 0, top: screenY[i] - y + 95 - 20, textAlign: 'center' }}>
               <span style={{ display: 'inline-block', padding: '6px 16px', borderRadius: 999, background: t.color, color: '#fff', fontFamily: font.sans, fontWeight: 800, fontSize: 22, letterSpacing: '0.08em', boxShadow: '0 12px 22px -14px rgba(30,20,10,.6)' }}>{t.label}</span>
             </div>
           </div>
@@ -169,7 +179,7 @@ function citrusTexture(): THREE.Texture {
 }
 
 /** A soda tumbler: rising bubbles from `at`, two ice cubes, a citrus wheel and a mint sprig; the camera circles slowly. */
-export function Fizz3D({ at = 0, top = 600, height = 1000, width = 1080, tint = '#dff3c4' }: { at?: number; top?: number; height?: number; width?: number; tint?: string }) {
+export function Fizz3D({ at = 0, top = 600, height = 1000, width = 1080, tint = '#cdeea0' }: { at?: number; top?: number; height?: number; width?: number; tint?: string }) {
   const frame = useCurrentFrame()
   const GH = 4.2, GR = 1.45 // glass height and radius
   const glassGeo = useMemo(() => {
@@ -193,7 +203,7 @@ export function Fizz3D({ at = 0, top = 600, height = 1000, width = 1080, tint = 
   const bubbleMat = useMemo(() => new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.05, transparent: true, opacity: 0.75, clearcoat: 1 }), [])
   const bubbles = useMemo(() => {
     const r = rand(23)
-    return Array.from({ length: 170 }, () => ({ a: r() * Math.PI * 2, rr: Math.sqrt(r()) * GR * 0.8, ph: r() * 200, sp: 0.022 + r() * 0.03, s: 0.025 + r() * 0.05, w: r() * 6 }))
+    return Array.from({ length: 260 }, () => ({ a: r() * Math.PI * 2, rr: Math.sqrt(r()) * GR * 0.85, ph: r() * 200, sp: 0.03 + r() * 0.04, s: 0.03 + r() * 0.06, w: r() * 6 }))
   }, [])
   const spray = useMemo(() => {
     const r = rand(29)
@@ -201,7 +211,7 @@ export function Fizz3D({ at = 0, top = 600, height = 1000, width = 1080, tint = 
   }, [])
   const cam = useMemo(() => new THREE.PerspectiveCamera(30, width / height, 0.1, 100), [width, height])
   const orbit = -0.35 + frame * 0.006
-  const dist = interpolate(frame, [0, 200], [13.5, 11.8], clamp)
+  const dist = interpolate(frame, [0, 200], [10.6, 9.4], clamp)
   cam.position.set(Math.sin(orbit) * dist, 3.6, Math.cos(orbit) * dist)
   cam.lookAt(0, 2.0, 0)
   cam.updateMatrixWorld()
@@ -212,6 +222,7 @@ export function Fizz3D({ at = 0, top = 600, height = 1000, width = 1080, tint = 
       <ThreeCanvas width={width} height={height} shadows style={{ position: 'absolute', inset: 0 }} gl={{ antialias: true, alpha: true }}>
         <Rig cam={cam} />
         <Lights warm="#f6ffe8" />
+        <ambientLight intensity={0.6} />
         <ShadowFloor y={0} opacity={0.16} />
         <mesh geometry={liqGeo} material={liqMat} position={[0, (fill - 0.2) / 2 + 0.12, 0]} />
         {[0, 1].map((k) => (
