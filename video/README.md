@@ -27,7 +27,7 @@ video/
                        Turntable, MiniStacks, Droplets, Flow, Treaty, FlipDate, CommentBox, FollowButton, Gauge, GiftBox, PriceTag,
                        RankBars, IntensityCurve, Donut),
                        props (Plinth, Laurel, Queue, Reel, Pane, Note, KintsugiBowl, Guitar, Bust, Helix, Vial, Molecule), objects (AccordTubes, FillGrid, Blotter,
-                       FocusRing), sugar3d, series (SeriesCard: the series opener), photo (FullBleed, ImageReel:
+                       FocusRing), sugar3d, glass3d (NoteTiers3D: the note pyramid in three glass tiers; Fizz3D: a soda glass), series (SeriesCard: the series opener), photo (FullBleed, ImageReel:
                        full-screen photos with Ken Burns moves, for photo-led videos); see the skill, section 5
   src/stories/<id>/    index.tsx (the beats), script.ts (voiceover lines)
   src/stories/twins/   the most-copied series template (twinsBeats + shared captions); each twins-<id>/ is a config.

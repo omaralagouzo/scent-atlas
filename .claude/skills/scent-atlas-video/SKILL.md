@@ -416,6 +416,14 @@ Every episode of a series:
   `srcW` = its pixel width, rings on the counts), `tasteBeat` (note chips with yes / no), `shelfBeat` (their bottles
   as cutouts), `appBeat` (smells-like in the phone), `ctaBeat` (the ask, the last beat).
 
+**Glass 3D** (`glass3d.tsx`, 2026-12-24)
+- `NoteTiers3D`: the note pyramid as a turning glass pyramid in three tiers (top, heart, base) in their accord colours,
+  each sliding in on its word, two note photos per tier ringed in the tier colour; the empty pyramid is drawn in fine
+  lines from frame 0. Use it whenever the voice names the layers: show all three, never two.
+- `Fizz3D`: a soda tumbler with ice, a citrus wheel, mint and carbonation that never stops ("Sprite in a bottle").
+- In twins episodes: `PeakCfg.scene` / `origin.scene` take a component in place of the hero bottle; `favs.lineup` lays
+  the picks on equal plinths with no numbers (an "in no particular order" list).
+
 **Signature** (`dust.tsx`, `dusttext.tsx`)
 - `DustBurst` when something lands, `DustLogo` on the end card, `DustWords` for a key word.
 - Ember only, never glowing, 2-3 moments a video.
@@ -584,6 +592,24 @@ in the video"). Every post gets a designed cover, never a frame of the video:
 - **New-release videos** from approved discovery candidates: status, notes, what it may smell like, its twin.
 
 ## 12. Lessons log (newest first; add an entry every video)
+
+- **2026-12-24. Epic Woman v2, Symphony v4, L'Immensité v5, City of Stars v5, Sedley visuals (owner's notes).**
+  - Epic Woman: the video said "Epic" throughout; the owner caught that it is Epic Woman's bottle and video. Re-research
+    moved the Silk Road framing to the pair (Moodie Davitt 2009: Epic Woman = Turandot, Epic Man = the Silk Road journey)
+    and named "Epic 56 Woman". A one-word name for a gendered pair is a mistake: say the full product name.
+  - Closeness countdowns in the owner's order (Symphony: Reflection Elixir, Psycho, Melody; L'Immensité: Next Level,
+    Jean Lowe Immortal, Immense). Adding a twin changes the count everywhere (hook, reveal, caption).
+  - City of Stars: "no ranking, in no particular order" = a lineup of equal plinths (`favs.lineup`), no numbers, no winner.
+  - Podium names now wrap inside their plinth ("Jean Lowe Immortal" ran past its block).
+  - Bottle cut-outs from small tight-cropped photos look cut off (Mykonos Reflection): re-cut from a large shop photo
+    (Shopify `products/<handle>.json` lists full-size images) with a white flood fill.
+  - Sedley: the owner wants constant motion and 3D, and every note layer the voice names on screen. Built `NoteTiers3D`
+    and `Fizz3D`. three.js lessons: a 4-segment cylinder with smooth normals plus clearcoat reflects black at the
+    silhouette (use `toNonIndexed()` + flat shading); shadows of floating pieces read as dark blocks on the floor (use
+    a CSS contact shadow under the base); never leave the stage empty before a 3D piece arrives (draw its outline).
+  - Captions: six more unposted captions still had "So which twins get closest?" or view-count asides; captions are now
+    synced to the voice countdown, neutral.
+
 
 - **2026-12-20. Drunk Lovers v3 (owner: "it isn't complete").** The fimgs photo of BTSO Drunk Lovers crops the bottle
   (the cap's edge and the base run off the image), so no cut-out could be whole. Source a full-bottle photo first: the
