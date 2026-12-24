@@ -62,8 +62,12 @@ const dSuper = { thisOne: { cue: 'this' }, name: { cue: "Bvlgari" }, chips: [
 ] }
 // beat: end
 
+// the twins on screen: visible in the episode and with a cut-out (a twin without a photo is counted, never drawn)
+const SHOWN = new Set<string>(["70839", "76764", "81763", "95133", "83135", "108888", "85095", "112548", "87084", "107708", "77867", "83048", "106599", "92584", "103876", "113923", "131604", "106425", "75219", "105586", "102004", "107873", "85131", "86108", "103391", "104499", "120895", "97318"])
+const D = { ...(data as unknown as TwinsData), twin_list: (data as unknown as TwinsData).twin_list.filter((t) => SHOWN.has(String(t.id))) }
+
 export const hookVariants = trialVariants({
-  data: data as unknown as TwinsData, base: beats, hooks: HOOKS,
+  data: D, base: beats, hooks: HOOKS,
   a: { twins: [{ id: 70839, house: "Afnan" }, { id: 76764, house: "Rue Broca" }], hook: aHook, super: aSuper },
   b: { hook: bHook, super: bSuper },
   c: { notes: cHook.notes, hook: cHook, super: cSuper },

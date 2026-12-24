@@ -47,8 +47,8 @@ const cSuper = { name: { cue: "Virgin" }, chips: [
   { segs: [{ t: "It's", cue: "It's" }, { t: "Virgin Island Water.", big: true, hl: HL.twist, cue: "Virgin", br: true }], size: 130 },
 ] }
 // beat: d.hook
-const dHook = { num: { cue: "Twenty" }, find: { cue: 'find' }, lines: [
-  { segs: [{ t: "22 bottles.", big: true, hl: HL.num, cue: "Twenty" }], size: 170 },
+const dHook = { num: { cue: "Nineteen" }, find: { cue: 'find' }, lines: [
+  { segs: [{ t: "19 bottles.", big: true, hl: HL.num, cue: "Nineteen" }], size: 170 },
   { segs: [{ t: "Only one is", cue: "Only" }, { t: "the original.", big: true, hl: HL.gold, cue: "original", br: true }], size: 150 },
   { segs: [{ t: "Can you", cue: "Can" }, { t: "find it?", big: true, hl: HL.amber, cue: "find" }], size: 170 },
 ] }
@@ -62,8 +62,12 @@ const dSuper = { thisOne: { cue: 'this' }, name: { cue: "Virgin" }, chips: [
 ] }
 // beat: end
 
+// the twins on screen: visible in the episode and with a cut-out (a twin without a photo is counted, never drawn)
+const SHOWN = new Set<string>(["120605", "101955", "47808", "69119", "39641", "106191", "86965", "93058", "70639", "139991", "139839", "137661", "86979", "x-bujairami-kokomo-paradise-formerly-miami", "x-hk-perfumes-light-of-my-life", "x-ca-perfume-virgin-island-water-no-509", "x-chez-pierre-feels-like-summer", "x-parfumat-by-edossa-726-island"])
+const D = { ...(data as unknown as TwinsData), twin_list: (data as unknown as TwinsData).twin_list.filter((t) => SHOWN.has(String(t.id))) }
+
 export const hookVariants = trialVariants({
-  data: data as unknown as TwinsData, base: beats, hooks: HOOKS,
+  data: D, base: beats, hooks: HOOKS,
   a: { twins: [{ id: 137661, house: "Bujairami" }, { id: 120605, house: "Rayhaan" }], hook: aHook, super: aSuper },
   b: { hook: bHook, super: bSuper },
   c: { notes: cHook.notes, hook: cHook, super: cSuper },

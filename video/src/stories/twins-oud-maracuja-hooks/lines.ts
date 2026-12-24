@@ -15,7 +15,7 @@ export const HOOKS: Record<string, { hook: string; super: string }> = {
     super: "[intrigued, fast-paced] It's Oud Maracuja, by Maison Crivelli. Twenty one twins, from twenty one houses.",
   },
   d: {
-    hook: "[intrigued, fast-paced] Twenty two bottles. Twenty one are twins. Only one is the original. Can you find it?",
+    hook: "[intrigued, fast-paced] Twenty bottles. Nineteen are twins. Only one is the original. Can you find it?",
     super: "[intrigued, fast-paced] It's this one: Ood Maracuja, by Maison Crivelli. Every other bottle here is one of its twins, from twenty one houses.",
   },
 }

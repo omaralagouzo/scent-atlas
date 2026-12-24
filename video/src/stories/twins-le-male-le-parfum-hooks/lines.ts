@@ -15,7 +15,7 @@ export const HOOKS: Record<string, { hook: string; super: string }> = {
     super: "[intrigued, fast-paced] It's Le Male Le Parfum, by Jean Paul Gaultier. Fourteen twins, from twelve houses, in five countries.",
   },
   d: {
-    hook: "[intrigued, fast-paced] Fifteen bottles. Fourteen are twins. Only one is the original. Can you find it?",
+    hook: "[intrigued, fast-paced] Fourteen bottles. Thirteen are twins. Only one is the original. Can you find it?",
     super: "[intrigued, fast-paced] It's this one: Le Male Le Parfum, by Jean Paul Gaultier. Every other bottle here is one of its twins, from twelve houses.",
   },
 }

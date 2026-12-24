@@ -15,7 +15,7 @@ export const HOOKS: Record<string, { hook: string; super: string }> = {
     super: "[intrigued, fast-paced] It's Bal d'Afrique, by Byredo. With its Absolu, thirty twins, from twenty six houses, in seven countries.",
   },
   d: {
-    hook: "[intrigued, fast-paced] Thirty one bottles. Thirty are twins. Only one is the original. Can you find it?",
+    hook: "[intrigued, fast-paced] Twenty nine bottles. Twenty eight are twins. Only one is the original. Can you find it?",
     super: "[intrigued, fast-paced] It's this one: Bal d'Afrique, by Byredo. Every other bottle here is one of its twins, from twenty six houses.",
   },
 }

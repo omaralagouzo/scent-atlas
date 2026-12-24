@@ -15,7 +15,7 @@ export const HOOKS: Record<string, { hook: string; super: string }> = {
     super: "[intrigued, fast-paced] It's The Most Wanted, by Azzaro. Fifteen twins, from twelve houses, in five countries.",
   },
   d: {
-    hook: "[intrigued, fast-paced] Sixteen bottles. Fifteen are twins. Only one is the original. Can you find it?",
+    hook: "[intrigued, fast-paced] Fifteen bottles. Fourteen are twins. Only one is the original. Can you find it?",
     super: "[intrigued, fast-paced] It's this one: The Most Wanted, by Azzaro. Every other bottle here is one of its twins, from twelve houses.",
   },
 }

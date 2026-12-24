@@ -47,8 +47,8 @@ const cSuper = { name: { cue: "Bal" }, chips: [
   { segs: [{ t: "It's", cue: "It's" }, { t: "Bal d'Afrique.", big: true, hl: HL.twist, cue: "Bal", br: true }], size: 150 },
 ] }
 // beat: d.hook
-const dHook = { num: { cue: "Thirty" }, find: { cue: 'find' }, lines: [
-  { segs: [{ t: "31 bottles.", big: true, hl: HL.num, cue: "Thirty" }], size: 170 },
+const dHook = { num: { cue: "Twenty" }, find: { cue: 'find' }, lines: [
+  { segs: [{ t: "29 bottles.", big: true, hl: HL.num, cue: "Twenty" }], size: 170 },
   { segs: [{ t: "Only one is", cue: "Only" }, { t: "the original.", big: true, hl: HL.gold, cue: "original", br: true }], size: 150 },
   { segs: [{ t: "Can you", cue: "Can" }, { t: "find it?", big: true, hl: HL.amber, cue: "find" }], size: 170 },
 ] }
@@ -62,8 +62,12 @@ const dSuper = { thisOne: { cue: 'this' }, name: { cue: "Bal" }, chips: [
 ] }
 // beat: end
 
+// the twins on screen: visible in the episode and with a cut-out (a twin without a photo is counted, never drawn)
+const SHOWN = new Set<string>(["98985", "88723", "137097", "138705", "79836", "135313", "63088", "52887", "85201", "139666", "92996", "111002", "86453", "125816", "142188", "x-ca-perfume-ballet-d-afrique", "x-fragrenza-selva-africana", "x-aromara-mirage", "x-wicked-good-africa", "x-hk-perfumes-spring-flower", "x-scentleys-bal-africa", "x-khalis-luxury-ball-de-africa", "x-chez-pierre-african-day", "x-divain-divain-340", "x-sona-parfums-bois-tropique", "x-aromara-mirage-absolu", "x-fragrenza-afrivo", "x-yom-layl-ballin"])
+const D = { ...(data as unknown as TwinsData), twin_list: (data as unknown as TwinsData).twin_list.filter((t) => SHOWN.has(String(t.id))) }
+
 export const hookVariants = trialVariants({
-  data: data as unknown as TwinsData, base: beats, hooks: HOOKS,
+  data: D, base: beats, hooks: HOOKS,
   a: { twins: [{ id: 135313, house: "Bujairami" }, { id: 138705, house: "Maison Asrar" }], hook: aHook, super: aSuper },
   b: { hook: bHook, super: bSuper },
   c: { notes: cHook.notes, hook: cHook, super: cSuper },

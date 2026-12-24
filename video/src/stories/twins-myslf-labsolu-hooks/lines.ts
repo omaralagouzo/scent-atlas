@@ -15,7 +15,7 @@ export const HOOKS: Record<string, { hook: string; super: string }> = {
     super: "[intrigued, fast-paced] It's Myself L'Absolu, by Yves Saint Laurent. Fourteen twins, from fourteen houses.",
   },
   d: {
-    hook: "[intrigued, fast-paced] Fifteen bottles. Fourteen are twins. Only one is the original. Can you find it?",
+    hook: "[intrigued, fast-paced] Thirteen bottles. Twelve are twins. Only one is the original. Can you find it?",
     super: "[intrigued, fast-paced] It's this one: Myself L'Absolu, by Yves Saint Laurent. Every other bottle here is one of its twins, from fourteen houses.",
   },
 }

@@ -15,7 +15,7 @@ export const HOOKS: Record<string, { hook: string; super: string }> = {
     super: "[intrigued, fast-paced] It's Angels' Share on the Rocks, by Kilian. Thirteen twins, from thirteen houses.",
   },
   d: {
-    hook: "[intrigued, fast-paced] Fourteen bottles. Thirteen are twins. Only one is the original. Can you find it?",
+    hook: "[intrigued, fast-paced] Ten bottles. Nine are twins. Only one is the original. Can you find it?",
     super: "[intrigued, fast-paced] It's this one: Angels' Share on the Rocks, by Kilian. Every other bottle here is one of its twins, from thirteen houses.",
   },
 }

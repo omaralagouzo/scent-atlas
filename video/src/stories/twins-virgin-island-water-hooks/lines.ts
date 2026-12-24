@@ -15,7 +15,7 @@ export const HOOKS: Record<string, { hook: string; super: string }> = {
     super: "[intrigued, fast-paced] It's Virgin Island Water, by Creed. Twenty one twins, from nineteen houses.",
   },
   d: {
-    hook: "[intrigued, fast-paced] Twenty two bottles. Twenty one are twins. Only one is the original. Can you find it?",
+    hook: "[intrigued, fast-paced] Nineteen bottles. Eighteen are twins. Only one is the original. Can you find it?",
     super: "[intrigued, fast-paced] It's this one: Virgin Island Water, by Creed. Every other bottle here is one of its twins, from nineteen houses.",
   },
 }

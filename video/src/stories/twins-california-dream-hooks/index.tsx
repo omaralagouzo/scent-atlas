@@ -62,8 +62,12 @@ const dSuper = { thisOne: { cue: 'this' }, name: { cue: "Louis" }, chips: [
 ] }
 // beat: end
 
+// the twins on screen: visible in the episode and with a cut-out (a twin without a photo is counted, never drawn)
+const SHOWN = new Set<string>(["85882", "108686", "127601", "x-bujairami-ocean-eyes", "x-volare-moroccan-dream", "x-chez-pierre-american-dream", "x-lucianno-california-vibe", "x-divain-divain-1041", "x-ca-perfume-sunset-pacific", "x-yom-layl-cali-mood", "x-mod-fragrances-glimmer", "x-the-dupe-spot-60", "x-hkperfumes-cali-light", "x-oil-perfumery-impression-of-california-dream", "x-goldstar-fragrances-ca-2328", "x-banadir-fragrance-banadir-92", "x-epris-californian-nights-n676", "x-amaari-parfum-california-nights", "x-perfumeme-625", "x-nicholas-charles-fragrances-inspired-by-california-dream", "x-perfumare-no852", "x-parfums-nox-852", "x-mythic-essence-niche-25", "x-acqua-di-gabia-nicho320", "x-mystical-luxe-n95", "x-louixury-parfum-california-dreams", "x-roze-roze", "x-the-cleany-12"])
+const D = { ...(data as unknown as TwinsData), twin_list: (data as unknown as TwinsData).twin_list.filter((t) => SHOWN.has(String(t.id))) }
+
 export const hookVariants = trialVariants({
-  data: data as unknown as TwinsData, base: beats, hooks: HOOKS,
+  data: D, base: beats, hooks: HOOKS,
   a: { twins: [{ id: "x-bujairami-ocean-eyes", house: "Bujairami" }, { id: "x-volare-moroccan-dream", house: "Volaré" }], hook: aHook, super: aSuper },
   b: { hook: bHook, super: bSuper },
   c: { notes: cHook.notes, hook: cHook, super: cSuper },

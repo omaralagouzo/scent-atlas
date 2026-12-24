@@ -71,6 +71,7 @@ def info(s: str) -> dict:
     n, houses, countries = data["twins"], data.get("twin_houses"), data.get("twin_countries")
     hidden = set(map(str, data.get("hidden") or []))
     visible = [t for t in data["twin_list"] if str(t["id"]) not in hidden]
+    shown = [str(t["id"]) for t in visible if (ROOT / f"public/img/cut/{t['id']}.png").exists()]
     # the podium's #3 and #2 (PODIUM lists places 3, 2, 1); else the two most-rated twins with a cut-out
     pod = re.search(r"const PODIUM[^=]*= \[(.*?)\]", idx)
     picks = {}
@@ -87,7 +88,7 @@ def info(s: str) -> dict:
         if lab not in [x[1] for x in notes]:
             notes.append((img, lab))
     notes = notes[:3]
-    return dict(s=s, data=data, phrase=phrase, n=n, houses=houses, countries=countries, two=two, notes=notes, reveal=reveal,
+    return dict(s=s, data=data, shown=shown, phrase=phrase, n=n, houses=houses, countries=countries, two=two, notes=notes, reveal=reveal,
                 name=data["original"]["name"], brand=short_house(data["original"]["brand"]))
 
 
@@ -125,7 +126,7 @@ def _lines(i: dict) -> dict:
         "b": {"hook": B_HOOK, "super": f"[intrigued, fast-paced] {ph_subj} has been copied {N} times" + (f", {c}." if c else ".")},
         "c": {"hook": f"[curious, fast-paced] {notes_txt}. {N[0].upper() + N[1:]} perfumes are chasing this one smell. Do you know it?",
               "super": i["reveal"]},
-        "d": {"hook": f"[intrigued, fast-paced] {words(i['n'] + 1)[0].upper() + words(i['n'] + 1)[1:]} bottles. {N[0].upper() + N[1:]} are twins. Only one is the original. Can you find it?",
+        "d": {"hook": f"[intrigued, fast-paced] {cap(words(len(i['shown']) + 1))} bottles. {cap(words(len(i['shown'])))} are twins. Only one is the original. Can you find it?",
               "super": f"[intrigued, fast-paced] It's this one: {ph}. Every other bottle here is one of its twins" + (f", from {words(i['houses'])} houses." if i["houses"] and i["houses"] > 1 else ".")},
     }
 
@@ -144,6 +145,10 @@ def num_cues(text: str, phrases: list) -> list:
         out.append(f"{{ cue: '{pw[0]}'" + (f", nth: {k}" if k > 1 else "") + " }")
         start = pos + len(pw)
     return out
+
+
+def cap(t: str) -> str:
+    return t[0].upper() + t[1:]
 
 
 def ts(x: str) -> str:
@@ -171,7 +176,7 @@ def write(i: dict, L: dict) -> None:
     Ncap = N[0].upper() + N[1:]
     ncue = N.split()[0]
     Ncue = Ncap.split()[0]
-    n1 = words(Nnum + 1)
+    n1 = words(len(i["shown"]) + 1)
     n1cap = n1[0].upper() + n1[1:]
     namecue = cue_word(ood(i["phrase"]))
     brand, name = i["brand"], i["name"]
@@ -251,7 +256,7 @@ const cSuper = {{ name: {{ cue: {ts(rev_cue)} }}, chips: [
 ] }}
 // beat: d.hook
 const dHook = {{ num: {{ cue: {ts(n1cap.split()[0])} }}, find: {{ cue: 'find' }}, lines: [
-  {card([{'t': f'{Nnum + 1} bottles.', 'big': True, 'hl': 'num', 'cue': n1cap.split()[0]}], 170)},
+  {card([{'t': f'{len(i["shown"]) + 1} bottles.', 'big': True, 'hl': 'num', 'cue': n1cap.split()[0]}], 170)},
   {card([{'t': 'Only one is', 'cue': 'Only'}, {'t': 'the original.', 'big': True, 'cue': 'original', 'br': True}], 150)},
   {card([{'t': 'Can you', 'cue': 'Can'}, {'t': 'find it?', 'big': True, 'hl': 'amber', 'cue': 'find'}], 170)},
 ] }}
@@ -265,8 +270,12 @@ const dSuper = {{ thisOne: {{ cue: 'this' }}, name: {{ cue: {ts(namecue)} }}, ch
 ] }}
 // beat: end
 
+// the twins on screen: visible in the episode and with a cut-out (a twin without a photo is counted, never drawn)
+const SHOWN = new Set<string>({json.dumps(i["shown"])})
+const D = {{ ...(data as unknown as TwinsData), twin_list: (data as unknown as TwinsData).twin_list.filter((t) => SHOWN.has(String(t.id))) }}
+
 export const hookVariants = trialVariants({{
-  data: data as unknown as TwinsData, base: beats, hooks: HOOKS,
+  data: D, base: beats, hooks: HOOKS,
   a: {{ twins: [{two}], hook: aHook, super: aSuper }},
   b: {{ hook: bHook, super: bSuper }},
   c: {{ notes: cHook.notes, hook: cHook, super: cSuper }},
