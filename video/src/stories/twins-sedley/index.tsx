@@ -3,11 +3,34 @@
 // tiny above it). Twins = the researched list (twins.json). Template in ../twins; sources in script.ts.
 import data from '../../data/twins-sedley.json'
 import { ctaCues, ctaLines, HL, hookLines, revealLines } from '../twins/lines'
-import { twinsBeats, type TwinsData } from '../twins/template'
+import { useCurrentFrame, interpolate } from 'remotion'
+import { Fizz3D, NoteTiers3D } from '../../engine/components/glass3d'
+import { twinsBeats, useAt, type TwinsData } from '../twins/template'
 import { script } from './script'
 
 const C = (f: string) => `clips/twins-sedley/${f}.mp4`
 const REST = [86345, 'x-fragrance-world-sedley-1983-line', 'x-mijou-fragrances-scent-8', 'x-bujairami-ignite', 'x-fragrenza-sedrano', 'x-lunar-co-sedlair-formerly-medley']
+
+// v3 (owner, 2026-12-24): more visuals and 3D, constant motion; all three note layers (the glass pyramid); no price or
+// ratings pills on the podium.
+function Pyramid() {
+  const top = useAt({ cue: 'bergamot', offset: -2 }, 30)
+  const heart = useAt({ cue: 'geranium', offset: -2 }, 70)
+  const base = useAt({ cue: 'sandalwood', offset: -2 }, 110)
+  return (
+    <NoteTiers3D top={620} height={980} tiers={[
+      { label: 'TOP', color: '#6fbf8e', at: top, notes: [{ img: 'img/notes/bergamot.jpg', name: 'Bergamot' }, { img: 'img/notes/spearmint.jpg', name: 'Spearmint' }] },
+      { label: 'HEART', color: '#a98bd3', at: heart, notes: [{ img: 'img/notes/geranium.jpg', name: 'Geranium' }, { img: 'img/notes/lavender.jpg', name: 'Lavender' }] },
+      { label: 'BASE', color: '#c4925e', at: base, notes: [{ img: 'img/notes/sandalwood.jpg', name: 'Sandalwood' }, { img: 'img/notes/cedarwood.jpg', name: 'Cedar' }] },
+    ]} />
+  )
+}
+function Fizz() {
+  const frame = useCurrentFrame()
+  const wall = useAt({ cue: 'every', offset: -2 }, 90)
+  const o = interpolate(frame, [wall - 8, wall + 2], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
+  return o > 0 ? <div style={{ position: 'absolute', inset: 0, opacity: o, transform: `scale(${1 + (1 - o) * 0.08})` }}><Fizz3D at={2} top={640} height={960} /></div> : null
+}
 
 export const beats = twinsBeats({
   data: data as TwinsData,
@@ -35,7 +58,7 @@ export const beats = twinsBeats({
       ],
       sfx: [{ src: 'card-swipe', when: { cue: 'see', offset: -3 }, volume: 0.22 }, { src: 'pop', when: { cue: 'cool' }, volume: 0.25 }] },
     // beat: sprite
-    { id: 'sprite',
+    { id: 'sprite', scene: Fizz,
       wall: { ids: [82727, 132262, 114244, ...REST], when: { cue: 'every', offset: -2 }, cols: 5, h: 150, top: 760 },
       pills: [{ text: '“Sprite in a bottle”', when: { cue: 'Sprite' } }],
       lines: [
@@ -46,17 +69,17 @@ export const beats = twinsBeats({
       sfx: [{ src: 'pop', when: { cue: 'Sprite' }, volume: 0.3 }, { src: 'ticks', when: { cue: 'every', offset: -2 }, volume: 0.2, dur: 20 }] },
   ],
   // beat: origin
-  origin: { year: '2019', when: { at: 6 },
+  origin: { year: '2019', when: { at: 6 }, scene: Pyramid,
     notes: [{ img: 'img/notes/bergamot.jpg', label: 'Bergamot', when: { cue: 'bergamot' } }, { img: 'img/notes/sandalwood.jpg', label: 'Sandalwood', when: { cue: 'sandalwood' } }],
     lines: [
       { segs: [{ t: 'Built by', cue: 'Two' }, { t: 'two perfumers.', big: true, hl: HL.gold, cue: 'Two', br: true }], size: 140 },
-      { segs: [{ t: 'Bergamot and spearmint,', big: true, hl: HL.citrus, cue: 'bergamot' }, { t: 'sandalwood underneath.', big: true, hl: HL.smoke, cue: 'sandalwood', br: true }], size: 110 },
+      { segs: [{ t: 'Fresh on top,', big: true, hl: HL.citrus, cue: 'top' }, { t: 'woody at the base.', big: true, hl: HL.smoke, cue: 'cedar', br: true }], size: 120 },
     ] },
   // beat: favs
   favs: { picks: [
       { id: 114244, name: "Posh Sirius", house: 'Fragrance World', place: 3, when: { cue: "Fragrance" } },
       { id: 132262, name: "Valer", house: 'Armaf', place: 2, when: { cue: "Armaf" } },
-      { id: 82727, name: "Maahir Legacy", house: 'Lattafa', place: 1, when: { cue: "Lattafa" }, tag: 'about $30' },
+      { id: 82727, name: "Maahir Legacy", house: 'Lattafa', place: 1, when: { cue: "Lattafa" } },
     ],
     rest: { ids: REST, when: { cue: 'which', offset: 6 } },
     lines: [

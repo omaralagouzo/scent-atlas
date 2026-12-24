@@ -16,7 +16,7 @@ export const script: Record<string, string> = {
   hook: '[intrigued, fast-paced] Nine perfumes, all trying to smell like this one blue bottle.',
   reveal: "[intrigued, fast-paced] It's Parfums de Marly's Sedley. Nine twins, from eight houses, in at least three countries.",
   hotcold: '[curious, fast-paced] In twenty nineteen, Parfums de Marly wanted hot and cold, in one see-through bottle. Warm citrus against cool spearmint.',
-  origin: '[curious, fast-paced] Two perfumers built it: bergamot and spearmint on top, geranium and lavender in the heart, sandalwood underneath.',
+  origin: '[curious, fast-paced] Two perfumers built it: bergamot and spearmint on top, geranium and lavender at the heart, and sandalwood and cedar at the base.',
   sprite: '[intrigued, fast-paced] Fans gave it a nickname: Sprite in a bottle. So every twin gets judged on one thing: does it get the fizz?',
   favs: "[excited, fast-paced] So which twins do people reach for most? Number three: Fragrance World's Posh Sirius. Number two: Armaf's Valer. And number one: Lattafa's Maahir Legacy.",
   app: '[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.',

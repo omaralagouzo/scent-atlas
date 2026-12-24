@@ -1,3 +1,4 @@
+import type React from 'react'
 // "The most-copied" series template, on the format of the Aventus video (the owner's best performer: "the structure +
 // the popularity of the fragrance"), with the owner's notes of 2026-12-03:
 // - every twin on screen is a different real twin from the catalogue (perfume_dupes, any confidence, good or bad);
@@ -66,6 +67,8 @@ export interface PeakCfg {
   enter?: 'cut' | 'blur'
   /** shots in a rounded card in the safe middle on the studio stage (FramedReel, the safe-zone layout), not full screen */
   framed?: boolean
+  /** a custom set piece (a 3D scene) on the studio stage in place of the hero bottle (owner, 2026-12-24: more 3D) */
+  scene?: React.FC
 }
 
 export interface TwinsCfg {
@@ -74,7 +77,8 @@ export interface TwinsCfg {
   home: [number, number]
   hook: { num: At; thisOne: At; lines: Card[] }
   reveal: { name: At; twins: At; houses: At; countries: At; lines: Card[] }
-  origin: { year: string; when: At; perfumer?: string; perfumerAt?: At; notes: { img: string; label: string; when: At }[]; lines: Card[] }
+  /** scene: a custom set piece in place of the bottle and two notes (e.g. NoteTiers3D: all three layers) */
+  origin: { year: string; when: At; perfumer?: string; perfumerAt?: At; notes: { img: string; label: string; when: At }[]; lines: Card[]; scene?: React.FC }
   peaks: PeakCfg[]
   /** how many peaks play before the origin beat (default 0: origin right after the reveal) */
   originAfter?: number
@@ -241,7 +245,8 @@ export function makePeak(pk: PeakCfg, O: number | string) {
     return (
       <Stage from="warm" to="neutral" t={0.3}>
         {pk.wall && <TwinWall ids={pk.wall.ids} at={tWall} focusAt={1e9} cols={pk.wall.cols} h={pk.wall.h} top={pk.wall.top} />}
-        {!pk.bottles?.length && <Bottle id={O} x={540} floor={1400} h={480} reflection={0.18} opacity={ramp(frame, 0, 8) * (pk.wall ? 1 - ramp(frame, tWall - 10, tWall) : 1)} />}
+        {pk.scene && <pk.scene />}
+        {!pk.bottles?.length && !pk.scene && <Bottle id={O} x={540} floor={1400} h={480} reflection={0.18} opacity={ramp(frame, 0, 8) * (pk.wall ? 1 - ramp(frame, tWall - 10, tWall) : 1)} />}
         {body}
       </Stage>
     )
@@ -340,6 +345,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
     }
     return (
       <Stage from="neutral" to="warm" t={0.4}>
+        {cfg.origin.scene ? <cfg.origin.scene /> : <>
         <Plinth x={540} top={1360} w={380} h={220} name={cfg.origin.year} nameSize={40} at={0} />
         {d.visible && <Bottle id={O} x={540} floor={1362} h={440} lift={d.lift} scaleY={d.scaleY} reflection={0} />}
         {cfg.origin.perfumer && (
@@ -349,6 +355,7 @@ export function twinsBeats(cfg: TwinsCfg): Beat[] {
         )}
         {note(0, n0)}
         {note(1, n1)}
+        </>}
         <DustBurst x={540} y={1150} start={cYear} count={180} radius={260} />
         <Lines cards={cfg.origin.lines} />
         <Watermark />
