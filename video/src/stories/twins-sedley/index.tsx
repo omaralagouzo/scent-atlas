@@ -5,6 +5,8 @@ import data from '../../data/twins-sedley.json'
 import { ctaCues, ctaLines, HL, hookLines, revealLines } from '../twins/lines'
 import { useCurrentFrame, interpolate } from 'remotion'
 import { Fizz3D, NoteTiers3D } from '../../engine/components/glass3d'
+import { font } from '../../engine/fonts'
+import { sand } from '../../engine/theme'
 import { twinsBeats, useAt, type TwinsData } from '../twins/template'
 import { script } from './script'
 
@@ -22,12 +24,22 @@ function Pyramid() {
   const top = useAt({ cue: 'bergamot', offset: -2 }, 30)
   const heart = useAt({ cue: 'geranium', offset: -2 }, 70)
   const base = useAt({ cue: 'sandalwood', offset: -2 }, 110)
+  const two = useAt({ cue: 'Two' }, 4)
+  const frame = useCurrentFrame()
+  const p = interpolate(frame, [two - 4, two + 8], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
+  const q = interpolate(frame, [top - 6, top + 4], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })
   return (
+    <>
+    {/* the two perfumers (Firmenich), while the voice says "two perfumers", before the tiers arrive */}
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 1600, textAlign: 'center', opacity: p * q, transform: `translateY(${(1 - p) * 24}px)` }}>
+      <span style={{ display: 'inline-block', padding: '14px 30px', borderRadius: 999, background: 'rgba(253,250,245,.96)', boxShadow: '0 22px 36px -22px rgba(30,20,10,.55)', fontFamily: font.sans, fontWeight: 700, fontSize: 36, color: sand[900] }}>Olivier Cresp · Hamid Merati-Kashani</span>
+    </div>
     <NoteTiers3D top={620} height={980} tiers={[
       { label: 'TOP', color: '#6fbf8e', at: top, notes: [{ img: 'img/notes/bergamot.jpg', name: 'Bergamot' }, { img: 'img/notes/spearmint.jpg', name: 'Spearmint' }] },
       { label: 'HEART', color: '#a98bd3', at: heart, notes: [{ img: 'img/notes/geranium.jpg', name: 'Geranium' }, { img: 'img/notes/lavender.jpg', name: 'Lavandin' }] },
       { label: 'BASE', color: '#c4925e', at: base, notes: [{ img: 'img/notes/sandalwood.jpg', name: 'Sandalwood' }, { img: 'img/notes/ambroxan.jpg', name: 'Ambrox' }] },
     ]} />
+    </>
   )
 }
 function Fizz() {

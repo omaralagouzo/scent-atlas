@@ -106,6 +106,11 @@ export function NoteTiers3D({ tiers, top = 600, height = 1000, width = 1080, spi
                 <lineBasicMaterial color={sand[500]} transparent opacity={0.85 * (1 - arrive[i])} />
               </lineSegments>
             ))}
+            {[0, 1, 2].map((i) => (arrive[i] < 1 ? (
+              <mesh key={'gf' + i} geometry={geos[i]} position={[0, (cuts[i] + cuts[i + 1]) / 2, 0]}>
+                <meshPhysicalMaterial color="#ffffff" roughness={0.1} transparent opacity={0.28 * (1 - arrive[i])} depthWrite={false} clearcoat={0.4} flatShading />
+              </mesh>
+            ) : null))}
             {[0, 1, 2].map((i) => {
               const p = arrive[i]
               if (p <= 0) return null
