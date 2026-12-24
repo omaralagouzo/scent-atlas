@@ -18,7 +18,48 @@
     }
   ],
   "comment_prompt": "Which twin do you think smells closest?",
-  "trials": [],
+  "trials": [
+    {
+      "id": "twins-ysl-y-hook-a",
+      "label": "A",
+      "story": "twins-ysl-y-hook-a",
+      "version": "v1",
+      "video": "out/twins-ysl-y-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Yves Saint Laurent's Why. And those two? Just two of its fourteen twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-ysl-y-hook-b",
+      "label": "B",
+      "story": "twins-ysl-y-hook-b",
+      "version": "v1",
+      "video": "out/twins-ysl-y-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Yves Saint Laurent's Why has been copied fourteen times, by eleven houses, in four countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-ysl-y-hook-c",
+      "label": "C",
+      "story": "twins-ysl-y-hook-c",
+      "version": "v1",
+      "video": "out/twins-ysl-y-hook-c-v1.mp4",
+      "hook": "Apple and ginger. Fourteen perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Yves Saint Laurent's Why. The Eau de Parfum. Fourteen twins, from eleven houses, in four countries.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-ysl-y-hook-d",
+      "label": "D",
+      "story": "twins-ysl-y-hook-d",
+      "version": "v1",
+      "video": "out/twins-ysl-y-hook-d-v1.mp4",
+      "hook": "Fifteen bottles. Fourteen are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Yves Saint Laurent's Why. Every other bottle here is one of its twins, from eleven houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ],
   "extra": {
     "notes": "New Most Copied shape (owner, 2026-12-08): the original's story first, then the twins people reach for most on a podium; no ratings twist. Photo credits: Yves Saint Laurent holding Y, 1966 © Giancarlo Botti / Gamma-Rapho via Musée Yves Saint Laurent Paris; Y bottle sketch, Musée YSL Paris."
   }
