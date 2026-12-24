@@ -21,5 +21,47 @@
   "extra": {
     "notes": "Owner's top-3 batch (2026-12-16): every big dupe house in. 9 twins, 9 houses: Rayhaan Nava Sol (UAE); Lattafa Perfumes Petra Viola (UAE); Bujairami Dead Serious (Extrait) (Australia); The Dua Brand Mojave Sand Absolu (Extrait) (USA); Velixir Orpheus (Extrait de Parfum) (Indonesia); Jo Milano Paris Terracotta Beige; HK Perfumes Essence Theory (Extrait) (USA); Montagne Parfums Mojave Spirit Absolu (Parfum Extrait) (USA); Perfume Parlour Mojave Phantom Absolu (No. 2583) (UK). Countdown: the owner top 3, closest to the original: #1 Velixir Orpheus, #2 Rayhaan Nava Sol, #3 Bujairami Dead Serious. Sources: Twins = research (mojave-ghost-absolu.json; confirmed + likely; the regular Mojave Ghost's twins not counted). Velixir Orpheus said by its product name (owner). | Mojave Ghost is Byredo's best seller in America; ten years in, it became the first Absolu (Glossy). | Its cap looks like burnt wood, from Ben Gorham's childhood in the forests of Canada and Sweden (Cake the Mag). | Mojave Ghost Absolu, 2024: sapodilla fruit with an overdose of violet; Byredo names no perfumer. | Countdown = the owner's top 3, closest to the original: Velixir Orpheus, Rayhaan Nava Sol, Bujairami Dead Serious. Absolu $290 / 50 ml. v2 (2026-12-16): re-rendered after the bottle audit; 1 bottle cut-out(s) re-cut (background removal had cut caps, white bodies or glare areas). v3 (2026-12-16, owner): the countdown says once what it ranks, then each twin and its place (no views, prices or asides); Velixir twins named; bottle cut-outs re-checked."
   },
-  "notes": "v1 (2026-12-16). Countdown: #3 Dead Serious, #2 Nava Sol, #1 Orpheus; the other twins tiny above it."
+  "notes": "v1 (2026-12-16). Countdown: #3 Dead Serious, #2 Nava Sol, #1 Orpheus; the other twins tiny above it.",
+  "trials": [
+    {
+      "id": "twins-mojave-ghost-absolu-hook-a",
+      "label": "A",
+      "story": "twins-mojave-ghost-absolu-hook-a",
+      "version": "v1",
+      "video": "out/twins-mojave-ghost-absolu-hook-a-v1.mp4",
+      "hook": "One of these is the original. The other two are copies. Can you tell which?",
+      "super_hook": "It's this one: Byredo's Mojave Ghost Absolu. And those two? Just two of its nine twins.",
+      "idea": "shell game: the original and two twins shuffle, the original lifts out"
+    },
+    {
+      "id": "twins-mojave-ghost-absolu-hook-b",
+      "label": "B",
+      "story": "twins-mojave-ghost-absolu-hook-b",
+      "version": "v1",
+      "video": "out/twins-mojave-ghost-absolu-hook-b-v1.mp4",
+      "hook": "In fragrance, you know you've made it when everyone starts making their own version.",
+      "super_hook": "Byredo's Mojave Ghost Absolu has been copied nine times, by nine houses, in five countries.",
+      "idea": "the copier: the original, and its twins fill in around it"
+    },
+    {
+      "id": "twins-mojave-ghost-absolu-hook-c",
+      "label": "C",
+      "story": "twins-mojave-ghost-absolu-hook-c",
+      "version": "v1",
+      "video": "out/twins-mojave-ghost-absolu-hook-c-v1.mp4",
+      "hook": "Violet and sweet fruit. Nine perfumes are chasing this one smell. Do you know it?",
+      "super_hook": "It's Byredo's Mojave Ghost Absolu. Nine twins, from nine houses.",
+      "idea": "guess it from the notes: a grey silhouette, its notes pop in, the twins crowd it, then it colours in"
+    },
+    {
+      "id": "twins-mojave-ghost-absolu-hook-d",
+      "label": "D",
+      "story": "twins-mojave-ghost-absolu-hook-d",
+      "version": "v1",
+      "video": "out/twins-mojave-ghost-absolu-hook-d-v1.mp4",
+      "hook": "Ten bottles. Nine are twins. Only one is the original. Can you find it?",
+      "super_hook": "It's this one: Byredo's Mojave Ghost Absolu. Every other bottle here is one of its twins, from nine houses.",
+      "idea": "find the original: every twin and the original in one wall, a ring hunts and locks on it"
+    }
+  ]
 }
