@@ -15,7 +15,10 @@ export const script: Record<string, string> = {
   crown: "[curious, fast-paced] Look at the cap: every Clive Christian bottle wears a crown. The house says Queen Victoria granted it, in eighteen seventy two.",
   origin: "[warm, fast-paced] Vincent Ricord made it in twenty twenty two: smoky blonde tobacco, melting into sweet tonka.",
   recipe: "[intrigued, fast-paced] And they say it packs two hundred and nineteen ingredients, at twenty five percent perfume oil.",
-  favs: "[excited, fast-paced] So which twins do people reach for most, by ratings? Number three: Maison Asrar's Faris Al Arab. Number two: Lattafa's Art of Arabia Three. And number one: French Avenue's Amber Empire.",
+  // v4 (owner, 2026-12-25): no ranking. Four that get very close to the original, in no particular order, each with an
+  // approximate price on screen (US shop listings for 100 ml, 2026-12-25: French Avenue Amber Empire $34-45, Maison Asrar
+  // Faris Al Arab $44.99 Jomashop, Khadlaj Onyx Gold $41.95 FragranceX, Bujairami Mafia Boss extrait $41.99 PerfumeBox).
+  favs: "[excited, fast-paced] So which twins get closest to the original? Here are four, in no particular order: French Avenue's Amber Empire, Maison Asrar's Faris Al Arab, Khadlaj's Onyx Gold, and Bujairami's Mafia Boss.",
   app: "[warm, fast-paced] Open it in Scent Atlas, and see what smells closest, ranked by how sure we are.",
   cta: "[friendly, fast-paced] Follow for the next one. And comment the twin you think smells closest.",
 }

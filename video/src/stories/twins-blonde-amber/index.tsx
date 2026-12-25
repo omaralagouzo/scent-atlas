@@ -8,7 +8,7 @@ import { script } from './script'
 
 const I = (f: string) => `img/twins-blonde-amber/${f}.jpg`
 const N = (f: string) => `img/notes/${f}.jpg`
-const PODIUM: (number | string)[] = [115637, 92425, 116876]
+const PODIUM: (number | string)[] = [116876, 115637, 120486, 117832]
 const TWINS = (data as unknown as TwinsData).twin_list.map((t) => t.id)
 
 export const beats = twinsBeats({
@@ -59,15 +59,15 @@ export const beats = twinsBeats({
       { segs: [{ t: 'into sweet', cue: 'melting' }, { t: 'tonka.', big: true, hl: HL.gold, cue: 'tonka', br: true }], size: 170 },
     ] },
   // beat: favs
-  favs: { picks: [
-      { id: 115637, name: "Faris Al Arab", house: 'Maison Asrar', place: 3, when: { cue: "Maison" } },
-      { id: 92425, name: "Art of Arabia III", house: 'Lattafa', place: 2, when: { cue: "Lattafa" } },
-      { id: 116876, name: "Amber Empire", house: 'French Avenue', place: 1, when: { cue: "French" } },
+  favs: { lineup: true, picks: [
+      { id: 116876, name: "Amber Empire", house: 'French Avenue', place: 2, when: { cue: "French" }, tag: 'about $35' },
+      { id: 115637, name: "Faris Al Arab", house: 'Maison Asrar', place: 2, when: { cue: "Maison" }, tag: 'about $45' },
+      { id: 120486, name: "Onyx Gold", house: 'Khadlaj', place: 2, when: { cue: "Khadlaj" }, tag: 'about $40' },
+      { id: 117832, name: "Mafia Boss", house: 'Bujairami', place: 2, when: { cue: "Bujairami" }, tag: 'about $40' },
     ],
-    rest: { ids: TWINS.filter((id) => !PODIUM.includes(id)), when: { at: 4 }, h: 62, gap: 12 },
     lines: [
-      { segs: [{ t: "The twins people", cue: "people" }, { t: "reach for most, by ratings.", big: true, hl: HL.twist, cue: "reach", br: true }], size: 150 },
-      { segs: [{ t: "Number one:", cue: "French" }, { t: "Amber Empire.", big: true, hl: HL.twist, cue: "Amber", br: true }], size: 170 },
+      { segs: [{ t: "Closest to", cue: "closest" }, { t: "the original.", big: true, hl: HL.twist, cue: "original", br: true }], size: 160 },
+      { segs: [{ t: "In no", cue: "no" }, { t: "particular order.", big: true, hl: HL.gold, cue: "particular", br: true }], size: 150 },
     ] },
   // beat: app
   app: { screen: 'screens/tw-bla-like.jpg', dupes: 'screens/tw-bla-ui-like.png', scrollTo: 1701, all: { cue: 'see' }, card: { cue: 'ranked' },
